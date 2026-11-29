@@ -19,6 +19,9 @@ import miHooks from "../data/mi-hooks.json";
 import guShorts from "../rd/shorts-guero.json";
 import guHooks from "../data/gu-hooks.json";
 import { gu2, gu2Audio } from "../rd/gu2";
+import { gu3, gu3Audio } from "../rd/gu3";
+import g3Shorts from "../rd/shorts-guero3.json";
+import g3Hooks from "../data/g3-hooks.json";
 import { p1full, p1fullAudio } from "../peli1d/full";
 import { p2full, p2fullAudio } from "../peli2d/full";
 import { p3full, p3fullAudio } from "../peli3/full";
@@ -41,6 +44,7 @@ const FILMS: Record<number, { spec: PartSpec; audio: AudioData; file: string }> 
   10: { spec: rd2, audio: rd2Audio, file: "audio/rd2.wav" },
   11: { spec: rd3, audio: rd3Audio, file: "audio/rd3.wav" },
   12: { spec: gu2, audio: gu2Audio, file: "audio/gu2.wav" },
+  13: { spec: gu3, audio: gu3Audio, file: "audio/gu3.wav" },
 };
 const hooks = hooksData as Record<string, HookAudio>;
 
@@ -60,6 +64,7 @@ const comps = [
   ...build(rdShorts as ShortDef[], rdHooks as Record<string, HookAudio>, "Short"),
   ...build(miShorts as ShortDef[], miHooks as Record<string, HookAudio>, "Short"),
   ...build(guShorts as ShortDef[], guHooks as Record<string, HookAudio>, "Short"),
+  ...build(g3Shorts as ShortDef[], g3Hooks as Record<string, HookAudio>, "Short"),
 ];
 
 export const ShortCompositions: React.FC = () => (

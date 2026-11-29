@@ -1,0 +1,23 @@
+{
+ "id": "gu3",
+ "part": 5,
+ "style": "dyn",
+ "min": 0,
+ "scenes": [
+  {"id": "gancho", "text": "Ahora tú eres el que cobra los doscientos. Pero la vecina nueva no es quien dice ser. El carro en la cochera. Temporada tres."},
+  {"id": "s1a", "text": "Llevas tres semanas siendo el nuevo güero. Cada viernes, un sobre debajo de tu puerta. Cada viernes, uno para la vecina. Ella guarda el Versa sin preguntar nada. Ni una sola pregunta."},
+  {"id": "s1b", "text": "Eso es lo raro. Tú tenías mil preguntas. Ella solo sonríe, recibe el sobre y cierra la puerta. Una noche le escribes al nuevo jefe. Contesta rápido: vigílala."},
+  {"id": "s2a", "text": "Jueves, dos de la mañana. Ves luz en la cochera de la vecina. Cruzas la calle descalzo y te asomas por la rendija."},
+  {"id": "s2b", "text": "Ella tiene la cajuela abierta. Está fotografiando los celulares, uno por uno. Luego le saca una foto a algo más: la libreta. Tu libreta. Y en la última foto, voltea hacia la rendija. Flash. Tu cara."},
+  {"id": "s2c", "text": "Corres a tu casa. Te tiemblan las manos. En tu celular, un mensaje de un número desconocido: lindo pijama."},
+  {"id": "s3a", "text": "Al otro día, debajo de tu puerta no hay sobre. Hay un celular. Lo reconoces. Es el del flaco. El que se quedó tirado en tu cochera la noche que desapareció. Sigue prendido."},
+  {"id": "s3b", "text": "Tiene un mensaje nuevo, escrito hace diez minutos. No estoy muerto. No confíes en ella. Le contestas: ¿dónde estás? Tres puntitos. Luego, nada."},
+  {"id": "s4a", "text": "Esa noche tocan tu portón. Es el güero. Pero ya no trae la camisa planchada. Tiene ojeras, la barba crecida, y voltea hacia la calle cada dos segundos."},
+  {"id": "s4b", "text": "Arriba de mí están cayendo todos, te dice. Uno por uno. Alguien está desarmando la familia desde adentro. Y la última dirección que entró en la libreta fue la de enfrente."},
+  {"id": "s4c", "text": "Los dos voltean hacia la casa de la vecina. Todas las luces están apagadas. Menos una. La de la cochera."},
+  {"id": "s5a", "text": "La cortina de su cochera está abierta. Adentro no está el Versa. Hay una silla y una lámpara. Y parado junto a ella, el flaco. Vivo."},
+  {"id": "s5b", "text": "La vecina sale de la sombra con una placa en la mano. Agente federal. El flaco trabaja con ella desde el día que desapareció. Te enseña la libreta. Todas las direcciones tachadas tienen tu letra."},
+  {"id": "s5c", "text": "Esta libreta te manda veinte años a la cárcel, te dice. O nos entregas al de arriba de todo. El güero da un paso atrás. Y sale corriendo."},
+  {"id": "s5d", "text": "Tú te quedas quieto. Miras al flaco. Él solo dice: perdón, carnal, eras tú o yo. Firmas. Esa noche entra un mensaje de un número que nunca habías visto. Ya sabemos que hablaste. ¿Tú qué hubieras hecho? Déjalo en los comentarios."}
+ ]
+}

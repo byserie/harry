@@ -1,0 +1,66 @@
+[
+ {
+  "id": "G3-1",
+  "film": 13,
+  "scenes": [
+   "s1a",
+   "s1b"
+  ],
+  "teaser": "s1b",
+  "label": "PARTE 1/5",
+  "end": "👉 La historia completa está en mi perfil de YouTube",
+  "hook": "Ahora tú eres el que cobra los 200… pero la vecina nueva no hace ni una sola pregunta."
+ },
+ {
+  "id": "G3-2",
+  "film": 13,
+  "scenes": [
+   "s2a",
+   "s2b",
+   "s2c"
+  ],
+  "teaser": "s2b",
+  "label": "PARTE 2/5",
+  "end": "👉 La historia completa está en mi perfil de YouTube",
+  "hook": "¿Qué harías si tu vecina le saca fotos a tu libreta… y después a tu cara?"
+ },
+ {
+  "id": "G3-3",
+  "film": 13,
+  "scenes": [
+   "s3a",
+   "s3b"
+  ],
+  "teaser": "s3b",
+  "label": "PARTE 3/5",
+  "end": "👉 La historia completa está en mi perfil de YouTube",
+  "hook": "El celular del flaco desaparecido acaba de recibir un mensaje: no estoy muerto."
+ },
+ {
+  "id": "G3-4",
+  "film": 13,
+  "scenes": [
+   "s4a",
+   "s4b",
+   "s4c"
+  ],
+  "teaser": "s4a",
+  "label": "PARTE 4/5",
+  "end": "👉 La historia completa está en mi perfil de YouTube",
+  "hook": "El güero volvió… pero esta vez el que tiene miedo es él."
+ },
+ {
+  "id": "G3-5",
+  "film": 13,
+  "scenes": [
+   "s5a",
+   "s5b",
+   "s5c",
+   "s5d"
+  ],
+  "teaser": "s5b",
+  "label": "PARTE 5/5 · FINAL",
+  "end": "👉 La historia completa está en mi perfil de YouTube",
+  "hook": "La vecina sacó una placa… y la libreta con tu letra era la prueba."
+ }
+]

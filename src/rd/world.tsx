@@ -336,7 +336,7 @@ export const Msg: React.FC<{ text: string; me?: boolean; k?: number; emoji?: boo
   );
 
 /** Hoja de papel grande (carta, folleto). */
-export const Paper: React.FC<{ k: number; title: string; lines: string[]; stamp?: string; highlight?: number }> = ({ k, title, lines, stamp, highlight }) =>
+export const Paper: React.FC<{ k: number; title: string; lines: string[]; stamp?: string; highlight?: number; org?: string }> = ({ k, title, lines, stamp, highlight, org = "CUERPO DE MARINES" }) =>
   k <= 0 ? null : (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", pointerEvents: "none" }}>
       <div
@@ -354,7 +354,7 @@ export const Paper: React.FC<{ k: number; title: string; lines: string[]; stamp?
           color: "#1b1b2f",
         }}
       >
-        <div style={{ fontSize: 30, fontWeight: 700, color: "#2a3a7a", letterSpacing: 2 }}>CUERPO DE MARINES</div>
+        {org ? <div style={{ fontSize: 30, fontWeight: 700, color: "#2a3a7a", letterSpacing: 2 }}>{org}</div> : null}
         <div style={{ fontSize: 46, fontWeight: 700, margin: "12px 0 26px", borderBottom: "4px solid #1b1b2f", paddingBottom: 14 }}>{title}</div>
         {lines.map((l, i) => (
           <div key={i} style={{ fontSize: 32, fontWeight: 700, lineHeight: 1.5, background: highlight === i ? "#ffe14d" : undefined, padding: "2px 8px", borderRadius: 6 }}>

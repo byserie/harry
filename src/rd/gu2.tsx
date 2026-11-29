@@ -21,9 +21,9 @@ const w = (scene: string, word: string, nth = 0, frac = 0.5) => {
     return D(scene) * frac;
   }
 };
-const kIn = (t: number, a: number, b: number) => kf(t, [a, a + 0.35, b - 0.3, b], [0, 1, 1, 0]);
+export const kIn = (t: number, a: number, b: number) => kf(t, [a, a + 0.35, b - 0.3, b], [0, 1, 1, 0]);
 
-const Chapter: React.FC<{ t: number; n: string; title: string; t0?: number }> = ({ t, n, title, t0 = 0.1 }) => {
+export const Chapter: React.FC<{ t: number; n: string; title: string; t0?: number }> = ({ t, n, title, t0 = 0.1 }) => {
   const k = kf(t, [t0, t0 + 0.3, t0 + 2.1, t0 + 2.5], [0, 1, 1, 0]);
   if (k <= 0) return null;
   return (
@@ -35,7 +35,7 @@ const Chapter: React.FC<{ t: number; n: string; title: string; t0?: number }> = 
     </AbsoluteFill>
   );
 };
-const BigText: React.FC<{ t: number; t0: number; t1: number; text: string; color?: string; size?: number }> = ({ t, t0, t1, text, color = "#ffe14d", size = 170 }) => {
+export const BigText: React.FC<{ t: number; t0: number; t1: number; text: string; color?: string; size?: number }> = ({ t, t0, t1, text, color = "#ffe14d", size = 170 }) => {
   const k = kIn(t, t0, t1);
   if (k <= 0) return null;
   return (
@@ -44,7 +44,7 @@ const BigText: React.FC<{ t: number; t0: number; t1: number; text: string; color
     </AbsoluteFill>
   );
 };
-const Dark: React.FC<{ a?: number }> = ({ a = 0.25 }) => <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 55%, rgba(0,0,0,0) 40%, rgba(0,0,10,${a + 0.35}) 100%)`, pointerEvents: "none" }} />;
+export const Dark: React.FC<{ a?: number }> = ({ a = 0.25 }) => <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 55%, rgba(0,0,0,0) 40%, rgba(0,0,10,${a + 0.35}) 100%)`, pointerEvents: "none" }} />;
 
 // ---------------------------------------------------------------- tiempos clave
 const g = { creias: w("gancho", "creias"), ciudad: w("gancho", "ciudad"), temporada: w("gancho", "temporada") };
@@ -119,7 +119,7 @@ const scenes: Record<string, SceneSpec> = {
     ],
     sfx: [{ t: f3.firmas, s: "pop", v: 0.4 }],
     overlay: ({ t }) => (
-      <Paper k={kIn(t, f3.escribes - 0.2, f3.guarda)} title="DECLARACIÓN" lines={["Mi casa: Privada Sauce 12", "Casa del flaco: Calle Olivo 219", "Direcciones de la libreta…", "", "Firma: ____✍️____"]} highlight={kf(t, [f3.flaco, f3.flaco + 0.1], [0, 1]) > 0.5 && t < f3.firmas ? 1 : t >= f3.firmas ? 4 : undefined} />
+      <Paper org="FISCALÍA DE TIJUANA" k={kIn(t, f3.escribes - 0.2, f3.guarda)} title="DECLARACIÓN" lines={["Mi casa: Privada Sauce 12", "Casa del flaco: Calle Olivo 219", "Direcciones de la libreta…", "", "Firma: ____✍️____"]} highlight={kf(t, [f3.flaco, f3.flaco + 0.1], [0, 1]) > 0.5 && t < f3.firmas ? 1 : t >= f3.firmas ? 4 : undefined} />
     ),
   },
   noche1: {
@@ -169,7 +169,7 @@ const scenes: Record<string, SceneSpec> = {
     sfx: [{ t: v3.abres, s: "pop", v: 0.5 }, { t: v3.manda, s: "boom", v: 0.5 }, { t: v3.vibra, s: "chime", v: 0.5 }],
     overlay: ({ t }) => (
       <>
-        <Paper k={kIn(t, v3.bodega - 0.3, v3.vibra - 0.2)} title="📍 Bodega · Salida a Tecate" lines={["", "Si quieres saber", "quién manda,", "ven solo."]} highlight={t > v3.manda ? 3 : undefined} />
+        <Paper org="" k={kIn(t, v3.bodega - 0.3, v3.vibra - 0.2)} title="📍 Bodega · Salida a Tecate" lines={["", "Si quieres saber", "quién manda,", "ven solo."]} highlight={t > v3.manda ? 3 : undefined} />
         <Phone k={kIn(t, v3.vibra - 0.2, D("versa3") + 0.3)} side="left">
           <div style={{ padding: 20, fontWeight: 700, fontSize: 30, color: "#1b1b2f" }}>💬 Jefe</div>
           <Msg text="Mañana. 10 de la noche." k={kf(t, [v3.vibra, v3.vibra + 0.3], [0, 1])} />
@@ -371,7 +371,7 @@ const scenes: Record<string, SceneSpec> = {
       <>
         <Banner t={t} text="2 semanas después" t0={0.1} t1={1.8} color="#fff" />
         <Banner t={t} text="$200 cada viernes 💵 · Renta al día ✅" t0={nu1.viernes - 0.2} t1={nu1.libreta - 0.4} color="#bfffb0" />
-        <Paper k={kIn(t, nu1.libreta - 0.2, D("nuevo1") + 0.3)} title="LIBRETA" lines={LIBRETA} highlight={3} />
+        <Paper org="" k={kIn(t, nu1.libreta - 0.2, D("nuevo1") + 0.3)} title="LIBRETA" lines={LIBRETA} highlight={3} />
       </>
     ),
   },

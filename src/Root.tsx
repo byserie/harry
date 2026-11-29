@@ -19,6 +19,7 @@ import { av2full, av2fullAudio } from "./avatar/av2";
 import { rd2, rd2Audio } from "./rd/rd2";
 import { rd3, rd3Audio } from "./rd/rd3";
 import { gu2, gu2Audio } from "./rd/gu2";
+import { gu3, gu3Audio } from "./rd/gu3";
 import { PromoGU2, promoGU2Frames } from "./rd/promo-gu2";
 import { GUERO_COVERS, MiniaturaGuero2, PortadaGuero } from "./rd/thumbs4";
 import { COVERS, MiniaturaMarines, PortadaShort } from "./rd/world";
@@ -162,6 +163,13 @@ const GU2YT = () => (
     </WideCtx.Provider>
   </LandCtx.Provider>
 );
+const GU3YT = () => (
+  <LandCtx.Provider value>
+    <WideCtx.Provider value>
+      <Part spec={gu3} audio={gu3Audio} audioFile="audio/gu3.wav" />
+    </WideCtx.Provider>
+  </LandCtx.Provider>
+);
 const RD3 = () => <Part spec={rd3} audio={rd3Audio} audioFile="audio/rd3.wav" />;
 const RD3YT = () => (
   <LandCtx.Provider value>
@@ -246,6 +254,7 @@ export const RemotionRoot: React.FC = () => {
         <Still key={`mi${i}`} id={`PortadaMI${i + 1}`} component={() => <PortadaMitad d={d} />} width={1080} height={1920} />
       ))}
       <Composition id="PromoGU2" component={PromoGU2} durationInFrames={promoGU2Frames} fps={30} width={1080} height={1920} />
+      <Composition id="Guero3YT" component={GU3YT} durationInFrames={gu3Audio.durationInFrames} fps={30} width={1920} height={1080} />
       <Composition id="Guero2YT" component={GU2YT} durationInFrames={gu2Audio.durationInFrames} fps={30} width={1920} height={1080} />
       <Composition id="HistoriaMitadYT" component={RD3YT} durationInFrames={rd3Audio.durationInFrames} fps={30} width={1920} height={1080} />
       <Composition id="HistoriaMarinesYT" component={RD2YT} durationInFrames={rd2Audio.durationInFrames} fps={30} width={1920} height={1080} />
