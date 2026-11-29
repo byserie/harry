@@ -3,6 +3,8 @@
   "id": "G3-1",
   "film": 13,
   "scenes": [
+   "s1x",
+   "s1y",
    "s1a",
    "s1b"
   ],
@@ -17,6 +19,7 @@
   "scenes": [
    "s2a",
    "s2b",
+   "s2d",
    "s2c"
   ],
   "teaser": "s2b",
@@ -29,7 +32,9 @@
   "film": 13,
   "scenes": [
    "s3a",
-   "s3b"
+   "s3b",
+   "s3c",
+   "s3d"
   ],
   "teaser": "s3b",
   "label": "PARTE 3/5",
@@ -42,6 +47,7 @@
   "scenes": [
    "s4a",
    "s4b",
+   "s4m",
    "s4c"
   ],
   "teaser": "s4a",
@@ -55,6 +61,7 @@
   "scenes": [
    "s5a",
    "s5b",
+   "s5i",
    "s5c",
    "s5d"
   ],

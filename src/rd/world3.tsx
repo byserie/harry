@@ -365,3 +365,59 @@ export const MapaCocheras: React.FC<{ t: number; k: number; dots: number; zoom?:
     </AbsoluteFill>
   );
 };
+
+/** Cuarto de una casa abandonada: colchón, lámpara de pilas y pared con fotos e hilo rojo. */
+export const CuartoFotos: React.FC<{ t: number; photos?: number; cross?: number }> = ({ t, photos = 1, cross = 0 }) => {
+  const flick = 0.85 + 0.15 * Math.sin(t * 17) * Math.sin(t * 5);
+  const pics = Array.from({ length: 14 }).map((_, i) => ({ x: -320 + (i % 7) * 230 + rnd(`px${i}`) * 40, y: 720 + Math.floor(i / 7) * 200 + rnd(`py${i}`) * 40, r: (rnd(`pr${i}`) - 0.5) * 16 }));
+  return (
+    <Svg>
+      <Defs />
+      <rect x={L} y={0} width={WW} height={H} fill="#3a3428" />
+      {Array.from({ length: 20 }).map((_, i) => (
+        <path key={i} d={`M ${L + rnd(`c${i}`) * WW} ${rnd(`cy${i}`) * 1200} l ${(rnd(`cl${i}`) - 0.5) * 120} ${rnd(`cm${i}`) * 140}`} stroke="#2a2418" strokeWidth={4} />
+      ))}
+      {/* fotos */}
+      <g opacity={photos}>
+        {pics.map((p, i) =>
+          i < pics.length - 1 ? (
+            <line key={`l${i}`} x1={p.x + 70} y1={p.y + 50} x2={pics[i + 1].x + 70} y2={pics[i + 1].y + 50} stroke="#d02a2a" strokeWidth={3} />
+          ) : null,
+        )}
+        {pics.map((p, i) => (
+          <g key={i} transform={`rotate(${p.r} ${p.x + 70} ${p.y + 50})`}>
+            <rect x={p.x} y={p.y} width={140} height={110} fill="#f4f0e4" stroke={INK} strokeWidth={4} />
+            <rect x={p.x + 10} y={p.y + 10} width={120} height={72} fill={["#6a8ab8", "#8a9a6a", "#b88a6a", "#7a7a8a"][i % 4]} />
+            <circle cx={p.x + 70} cy={p.y + 40} r={16} fill="#e8b48f" />
+            <rect x={p.x + 56} y={p.y + 56} width={28} height={26} fill="#2f6fc0" />
+            <circle cx={p.x + 70} cy={p.y + 4} r={6} fill="#d02a2a" />
+          </g>
+        ))}
+        {/* foto central del güero con equis */}
+        <g transform="translate(-260 150) rotate(-3 540 760)">
+          <rect x={450} y={680} width={180} height={150} fill="#f4f0e4" stroke={INK} strokeWidth={5} />
+          <rect x={462} y={692} width={156} height={100} fill="#8a9aa8" />
+          <circle cx={540} cy={732} r={24} fill="#f3d2b6" />
+          <path d="M 516 722 q 24 -26 48 0" fill="#e8c860" />
+          <rect x={520} y={756} width={40} height={36} fill="#f4f4f0" />
+          {cross > 0 ? (
+            <g stroke="#e01a1a" strokeWidth={14} strokeLinecap="round" opacity={cross}>
+              <line x1={455} y1={685} x2={455 + 170 * cross} y2={685 + 140 * cross} />
+              <line x1={625} y1={685} x2={625 - 170 * cross} y2={685 + 140 * cross} />
+            </g>
+          ) : null}
+        </g>
+      </g>
+      <rect x={L} y={1290} width={WW} height={H - 1290} fill="#4a4030" />
+      {/* colchón y lámpara */}
+      <g stroke={INK} strokeWidth={6}>
+        <rect x={-380} y={1240} width={520} height={90} rx={20} fill="#c8b890" />
+        <rect x={-360} y={1250} width={140} height={50} rx={14} fill="#e8dcc0" />
+        <rect x={900} y={1220} width={50} height={90} rx={8} fill="#3a3a44" />
+        <circle cx={925} cy={1214} r={16} fill="#fff3c0" filter="url(#g3)" opacity={flick} />
+      </g>
+      <ellipse cx={925} cy={1300} rx={600} ry={120} fill="#ffe9a8" opacity={0.1 * flick} />
+      <rect x={L} y={0} width={WW} height={H} fill="#0a0a1a" opacity={0.25} />
+    </Svg>
+  );
+};
