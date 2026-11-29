@@ -19,6 +19,7 @@ import { av2full, av2fullAudio } from "./avatar/av2";
 import { rd2, rd2Audio } from "./rd/rd2";
 import { rd3, rd3Audio } from "./rd/rd3";
 import { gu2, gu2Audio } from "./rd/gu2";
+import { PromoGU2, promoGU2Frames } from "./rd/promo-gu2";
 import { GUERO_COVERS, MiniaturaGuero2, PortadaGuero } from "./rd/thumbs4";
 import { COVERS, MiniaturaMarines, PortadaShort } from "./rd/world";
 import { MITAD_COVERS, MiniaturaMitad, PortadaMitad } from "./rd/thumbs3";
@@ -244,6 +245,7 @@ export const RemotionRoot: React.FC = () => {
       {MITAD_COVERS.map((d, i) => (
         <Still key={`mi${i}`} id={`PortadaMI${i + 1}`} component={() => <PortadaMitad d={d} />} width={1080} height={1920} />
       ))}
+      <Composition id="PromoGU2" component={PromoGU2} durationInFrames={promoGU2Frames} fps={30} width={1080} height={1920} />
       <Composition id="Guero2YT" component={GU2YT} durationInFrames={gu2Audio.durationInFrames} fps={30} width={1920} height={1080} />
       <Composition id="HistoriaMitadYT" component={RD3YT} durationInFrames={rd3Audio.durationInFrames} fps={30} width={1920} height={1080} />
       <Composition id="HistoriaMarinesYT" component={RD2YT} durationInFrames={rd2Audio.durationInFrames} fps={30} width={1920} height={1080} />

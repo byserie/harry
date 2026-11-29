@@ -30,6 +30,7 @@ def main(path):
     global LEAD, TAIL, OVERLAP, MIN_SCENE
     if dyn:
         LEAD, TAIL, OVERLAP, MIN_SCENE = 0.3, 0.45, 8, 5.0
+    MIN_SCENE = float(spec.get("minScene", MIN_SCENE))
     sigs = [A.tts(s["text"], i) for i, s in enumerate(spec["scenes"])]
     vdur = [len(x) / A.SR for x in sigs]
     durs = [max(MIN_SCENE, LEAD + d + TAIL) for d in vdur]

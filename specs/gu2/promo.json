@@ -1,0 +1,15 @@
+{
+ "id": "gu2promo",
+ "part": 3,
+ "style": "dyn",
+ "min": 0,
+ "minScene": 2.6,
+ "scenes": [
+  {"id": "p1", "text": "¿Te acuerdas del carro en la cochera?"},
+  {"id": "p2", "text": "Pensaste que todo se había terminado."},
+  {"id": "p3", "text": "Pero alguien todavía tiene llave."},
+  {"id": "p4", "text": "El jefe le tiene miedo a alguien más."},
+  {"id": "p5", "text": "Y el güero nunca fue quien creías."},
+  {"id": "p6", "text": "La temporada dos ya está completa en YouTube. Búscala en mi perfil."}
+ ]
+}
