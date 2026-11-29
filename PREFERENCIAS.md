@@ -1,12 +1,26 @@
 # Preferencias del canal (tener en cuenta siempre)
 
-## Historias divididas en partes (Shorts)
-- Formato vertical 9:16, máximo 3 minutos por parte (si un capítulo es más largo, se parte en dos).
-- Al principio: pregunta gancho con voz + la escena más fuerte de esa parte.
-- Cartel fijo arriba: "PARTE X/N" (la última: "PARTE N/N · FINAL").
-- Al final de TODAS las partes: "👉 La historia completa está en mi perfil de YouTube".
-- Títulos de máximo 100 caracteres, terminando en "(Parte X/N)".
-- Descripción: "Historia basada en un post de Reddit. Parte X de N 👇" + hashtags (máximo 5).
+Guía completa de Shorts y prompts: ver GUIA-SHORTS.md (la pasó el dueño del canal; manda sobre lo anterior).
+
+## Shorts (desde la guía nueva)
+- Formato vertical 9:16, idealmente 45 a 60 segundos.
+- Cada Short se entiende SOLO: nada de "PARTE X/N" ni de depender de otro video.
+- 0–2 s: arranca en el momento más loco (sin "hola" ni contexto), con texto grande en pantalla
+  y el personaje ya moviéndose. Gancho de 10 a 15 palabras como máximo, una palabra en MAYÚSCULAS, cifras concretas.
+- 2–10 s: contexto mínimo. 10–40 s: escalada, algo nuevo cada 5 a 8 segundos.
+- 40–55 s: giro o remate. 55–60 s: cierre que conecta con la primera frase (loop) o pregunta
+  "¿Tú/Vos qué hubieras hecho?".
+- NO cerrar con "mirá la historia completa en mi canal": usar la función de video relacionado de YouTube.
+- Abrir preguntas y responderlas de a una; pausas cortas antes de cada giro.
+- Fórmulas de gancho: llegó CON alguien inesperado / me pidió algo absurdo / me pagaban X por algo raro /
+  lo hizo SOLO para / parecía normal hasta que / motivo ridículo / arrancar por el final /
+  cifra concreta / pregunta directa / nadie me creyó.
+- Título: repite el gancho con una palabra en MAYÚSCULAS.
+- Métrica a mirar: "Visto vs. Deslizado" (>70% bien, <60% cambiar el gancho).
+
+## Hashtags
+- YouTube: máximo 15 por video (si hay más, YouTube los ignora todos). Los 3 primeros son los más fuertes.
+- TikTok: máximo 5.
 
 ## Ritmo (MUY IMPORTANTE)
 - CERO tiempo muerto: la narración va de corrido, sin estirar escenas ni dejar silencios.
@@ -15,6 +29,8 @@
 
 ## Historias largas (YouTube)
 - 16:9 en 1440p, narradas, con globos de diálogo, carteles de capítulo y cámara que centra a los personajes.
+- Largo de 4 a 6 minutos (unas 650 palabras): gancho de 10 s, personajes, 3 escaladas con mini giros,
+  clímax y final con el villano recibiendo su merecido.
 - No mencionar ni promocionar otros canales. Contar la historia con palabras propias.
 - Títulos de YouTube: máximo 100 caracteres.
 - Archivos de más de 500 MB: entregar una copia comprimida.
