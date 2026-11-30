@@ -199,3 +199,12 @@ export const GUERO2B_COVERS: GueroCover[] = [
   { part: "PARTE 4/5", l1: "LLEGÓ EL GÜERO", l2: "y el micrófono no servía 🎙️", c1: "#ffe14d", bg: "garage", a: { who: "flaco", pose: "cower", expr: "surprise" }, b: { who: "guero", pose: "point", expr: "joy" } },
   { part: "PARTE 5/5 · FINAL", l1: "AHORA YO SOY UNA", l2: "de MILES de cocheras 🔴", c1: "#ff5a5a", bg: "mapa", a: { who: "prota", pose: "sad", expr: "sadness" }, b: { who: "guero", pose: "crossed", expr: "joy" } },
 ];
+
+// ---------------------------------------------------------------- temporada 2 (formato TikTok, ganchos nuevos)
+export const GUERO2C_COVERS: GueroCover[] = [
+  { part: "PARTE 1/5", l1: "ALGUIEN TIENE LLAVE", l2: "de mi cochera 🔑", c1: "#ff5a5a", emoji: "🔑", bg: "fiscalia", a: { who: "flaco", pose: "cower", expr: "surprise" }, b: { who: "prota", pose: "surprised", expr: "surprise" } },
+  { part: "PARTE 2/5", l1: "EL CARRO VOLVIÓ", l2: "a mi cochera 😨", c1: "#ff5a5a", emoji: "💧", bg: "versa", a: { who: "prota", pose: "armsUp", expr: "surprise" }, b: { who: "flaco", pose: "cower", expr: "surprise" } },
+  { part: "PARTE 3/5", l1: "EL JEFE TEMBLABA", l2: "de miedo 😰", c1: "#ffb03a", bg: "bodega", a: { who: "jefe", pose: "cower", expr: "sadness" }, b: { who: "prota", pose: "surprised", expr: "surprise" } },
+  { part: "PARTE 4/5", l1: "LLEGÓ EL GÜERO", l2: "y el micrófono no servía 🎙️", c1: "#ffe14d", bg: "garage", a: { who: "flaco", pose: "cower", expr: "surprise" }, b: { who: "guero", pose: "point", expr: "joy" } },
+  { part: "PARTE 5/5 · FINAL", l1: "MILES DE COCHERAS", l2: "no era un solo carro 🔴", c1: "#ff5a5a", bg: "mapa", a: { who: "prota", pose: "surprised", expr: "surprise" }, b: { who: "guero", pose: "pointUp", expr: "joy" } },
+];
