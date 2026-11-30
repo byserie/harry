@@ -18,6 +18,13 @@ Guía completa de Shorts y prompts: ver GUIA-SHORTS.md (la pasó el dueño del c
 - Título: repite el gancho con una palabra en MAYÚSCULAS.
 - Métrica a mirar: "Visto vs. Deslizado" (>70% bien, <60% cambiar el gancho).
 
+## Shorts en partes (formato vigente para series como "El carro en la cochera")
+- SIEMPRE más de 1 minuto (TikTok solo paga videos de más de 1 min). minSec = 61.5.
+- Orden: gancho (máx. 2 renglones, letra grande, afirmación corta) → "⏪ En el capítulo anterior…" (voz + escena fuerte)
+  → la parte → reacción del personaje + pregunta ("¿Tú le abrías la puerta?").
+- Subtítulos a mitad de pantalla (55–65% de la altura), nunca abajo: ahí TikTok pone usuario, descripción y música.
+- Cierre: "Sígueme para la Parte X 👆" (nunca mencionar YouTube en TikTok).
+
 ## Hashtags
 - YouTube: máximo 15 por video (si hay más, YouTube los ignora todos). Los 3 primeros son los más fuertes.
 - TikTok: máximo 5.

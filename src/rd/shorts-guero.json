@@ -10,8 +10,15 @@
   ],
   "teaser": "noche1",
   "label": "PARTE 1/5",
-  "end": "👉 La historia completa está en mi perfil de YouTube",
-  "hook": "Le entregaste la libreta a la fiscalía. Pensaste que se había terminado… hasta que esa noche alguien abrió tu cochera con su propia llave."
+  "end": "Sígueme para la Parte 2 👆",
+  "hook": "Alguien tiene LLAVE de mi cochera.",
+  "recap": {
+   "text": "En la temporada anterior: abriste la cajuela, encontraste una tarjeta a tu nombre y llevaste la libreta a la fiscalía.",
+   "scene": "fiscalia1",
+   "at": 10.39
+  },
+  "ask": "¿Tú bajarías a ver quién abrió?",
+  "minSec": 61.5
  },
  {
   "id": "GU-2",
@@ -23,8 +30,15 @@
   ],
   "teaser": "versa1",
   "label": "PARTE 2/5",
-  "end": "👉 La historia completa está en mi perfil de YouTube",
-  "hook": "¿Qué harías si el carro que ya se llevaron… aparece otra vez en tu cochera?"
+  "end": "Sígueme para la Parte 3 👆",
+  "hook": "El carro que se llevaron… VOLVIÓ a mi cochera.",
+  "recap": {
+   "text": "En el capítulo anterior: escribiste todas las direcciones con tu letra… y a las tres de la mañana alguien abrió tu cochera.",
+   "scene": "noche1",
+   "at": 3.64
+  },
+  "ask": "¿Tú irías solo a esa bodega?",
+  "minSec": 61.5
  },
  {
   "id": "GU-3",
@@ -37,8 +51,15 @@
   ],
   "teaser": "bodega2",
   "label": "PARTE 3/5",
-  "end": "👉 La historia completa está en mi perfil de YouTube",
-  "hook": "Fuiste a buscar al jefe… y encontraste a alguien que le tenía más miedo que tú."
+  "end": "Sígueme para la Parte 4 👆",
+  "hook": "El jefe estaba TEMBLANDO de miedo.",
+  "recap": {
+   "text": "En el capítulo anterior: el Versa volvió con las llantas mojadas, y una nota te mandó solo a una bodega en Tecate.",
+   "scene": "versa2",
+   "at": 1.73
+  },
+  "ask": "¿Tú le abrirías la puerta a alguien esta noche?",
+  "minSec": 61.5
  },
  {
   "id": "GU-4",
@@ -51,8 +72,15 @@
   ],
   "teaser": "mic2",
   "label": "PARTE 4/5",
-  "end": "👉 La historia completa está en mi perfil de YouTube",
-  "hook": "El plan era grabar al jefe confesando… pero el que llegó a la cita fue otro."
+  "end": "Sígueme para la Parte 5 👆",
+  "hook": "El micrófono no servía… y llegó el GÜERO.",
+  "recap": {
+   "text": "En el capítulo anterior: el jefe estaba temblando. Le debía a alguien más. Al que te trajo el carro la primera vez.",
+   "scene": "bodega3",
+   "at": 9.36
+  },
+  "ask": "¿Quién crees que es el verdadero jefe?",
+  "minSec": 61.5
  },
  {
   "id": "GU-5",
@@ -68,7 +96,14 @@
   ],
   "teaser": "mapa1",
   "label": "PARTE 5/5 · FINAL",
-  "end": "👉 La historia completa está en mi perfil de YouTube",
-  "hook": "Creías que era un tipo con un carro… pero era una ciudad entera."
+  "end": "Sígueme para la Temporada 3 👆",
+  "hook": "No era un carro… eran MILES de cocheras.",
+  "recap": {
+   "text": "En el capítulo anterior: el micrófono no estaba conectado a nada. Y el güero dijo: ya no hay jefe.",
+   "scene": "mic3",
+   "at": 0
+  },
+  "ask": "¿Tú le ofrecerías la cochera a la vecina?",
+  "minSec": 61.5
  }
 ]

@@ -51,8 +51,8 @@ const hooks = hooksData as Record<string, HookAudio>;
 const build = (defs: ShortDef[], hk: Record<string, HookAudio>, prefix: string) =>
   defs.map((def) => {
     const film = FILMS[def.film];
-    const C: React.FC = () => <Short def={def} spec={film.spec} audio={film.audio} audioFile={film.file} hook={hk[def.id]} />;
-    return { id: `${prefix}-${def.id}`, C, total: shortTiming(def, film.audio, hk[def.id]).total };
+    const C: React.FC = () => <Short def={def} spec={film.spec} audio={film.audio} audioFile={film.file} hook={hk[def.id]} recap={hk[`${def.id}-recap`]} ask={hk[`${def.id}-ask`]} />;
+    return { id: `${prefix}-${def.id}`, C, total: shortTiming(def, film.audio, hk[def.id], hk[`${def.id}-recap`], hk[`${def.id}-ask`]).total };
   });
 const comps = [
   ...build(list as ShortDef[], hooks, "Short"),
