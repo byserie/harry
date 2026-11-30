@@ -281,3 +281,36 @@ export const GUERO4_COVERS: Cover4[] = [
   { part: "PARTE 4/5", l1: "MI CASERO SABÍA DEMASIADO", l2: "don Ramiro 🏠", c1: "#ff5a5a", bg: "colonia", a: { who: "ramiro", pose: "point", expr: "joy" }, b: { who: "prota", pose: "surprised", expr: "surprise" } },
   { part: "PARTE 5/5 · FINAL", l1: "UNA GRABACIÓN CON MI VOZ", l2: "y un café ☕", c1: "#9ad8ff", emoji: "🎙️", bg: "ramiro", a: { who: "ramiro", pose: "hold", expr: "joy" }, b: { who: "prota", pose: "sad", expr: "sadness" } },
 ];
+
+// ---------------------------------------------------------------- compilado: versión llamativa
+export const MiniaturaGueroTodas2: React.FC = () => (
+  <AbsoluteFill style={{ background: "radial-gradient(ellipse at 72% 50%, #ff3b3b 0%, #8a0f1f 45%, #12060c 85%)", overflow: "hidden" }}>
+    {/* rayos */}
+    <svg width={1280} height={720} style={{ position: "absolute", inset: 0 }}>
+      {Array.from({ length: 18 }).map((_, i) => {
+        const a = (i / 18) * Math.PI * 2;
+        return <path key={i} d={`M 900 380 L ${900 + Math.cos(a) * 1400} ${380 + Math.sin(a) * 1400} L ${900 + Math.cos(a + 0.12) * 1400} ${380 + Math.sin(a + 0.12) * 1400} Z`} fill="#ffffff" opacity={0.06} />;
+      })}
+    </svg>
+    {/* mapa con puntitos rojos atrás */}
+    <div style={{ position: "absolute", left: 700, top: 20, width: 1920, height: 1080, scale: "0.3", transformOrigin: "0 0", rotate: "6deg", opacity: 0.95 }}>
+      <MapaCocheras t={1} k={1} dots={900} zoom={1} label="🔴 MILES DE COCHERAS" />
+    </div>
+    {/* personajes grandes */}
+    <div style={{ position: "absolute", left: 600, top: -560, width: 1080, height: 1920, scale: "0.92", transformOrigin: "0 0" }}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <Figure who="guero" x={640} y={1500} scale={2.5} facing={-1} pose={POSES.hold(4)} expression="joy" showName={false} />
+        <Figure who="prota" x={300} y={1520} scale={2.9} facing={1} pose={POSES.surprised(10)} expression="surprise" showName={false} />
+      </svg>
+    </div>
+    <div style={{ position: "absolute", left: 1120, top: 420, fontSize: 110, rotate: "18deg", filter: "drop-shadow(0 0 18px #ffe14d)" }}>🔑</div>
+    {/* texto */}
+    <div style={{ position: "absolute", left: 24, top: 22, fontFamily: FONT, fontWeight: 700, lineHeight: 0.9 }}>
+      <div style={{ fontSize: 200, color: "#7dff4a", ...stroke(22), rotate: "-6deg", filter: "drop-shadow(0 0 24px rgba(125,255,74,0.7))" }}>$200</div>
+      <div style={{ fontSize: 66, color: "#fff", ...stroke(14), rotate: "-4deg", marginTop: 6 }}>POR GUARDAR UN CARRO</div>
+      <div style={{ fontSize: 150, color: "#ffe14d", ...stroke(20), rotate: "-4deg", marginTop: 6, filter: "drop-shadow(0 0 20px rgba(255,225,77,0.6))" }}>¡ERA LA</div>
+      <div style={{ fontSize: 150, color: "#ffe14d", ...stroke(20), rotate: "-4deg", filter: "drop-shadow(0 0 20px rgba(255,225,77,0.6))" }}>MAFIA!</div>
+    </div>
+    <div style={{ position: "absolute", right: 24, bottom: 24, background: "#ffffff", color: "#121220", fontFamily: FONT, fontWeight: 700, fontSize: 40, padding: "8px 22px", borderRadius: 18, border: "6px solid #121220", rotate: "-3deg", boxShadow: "0 8px 0 rgba(0,0,0,0.5)" }}>HISTORIA COMPLETA · T1–T4</div>
+  </AbsoluteFill>
+);
