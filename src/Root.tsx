@@ -21,7 +21,7 @@ import { rd3, rd3Audio } from "./rd/rd3";
 import { gu2, gu2Audio } from "./rd/gu2";
 import { gu3, gu3Audio } from "./rd/gu3";
 import { PromoGU2, promoGU2Frames } from "./rd/promo-gu2";
-import { GUERO_COVERS, GUERO3_COVERS, MiniaturaGuero2, MiniaturaGuero3, MiniaturaGueroTodas, PortadaGuero, PortadaGuero3 } from "./rd/thumbs4";
+import { GUERO2B_COVERS, MiniaturaGuero2b, GUERO_COVERS, GUERO3_COVERS, MiniaturaGuero2, MiniaturaGuero3, MiniaturaGueroTodas, PortadaGuero, PortadaGuero3 } from "./rd/thumbs4";
 import { COVERS, MiniaturaMarines, PortadaShort } from "./rd/world";
 import { MITAD_COVERS, MiniaturaMitad, PortadaMitad } from "./rd/thumbs3";
 import { TestScene } from "./scenes/TestScene";
@@ -245,6 +245,10 @@ export const RemotionRoot: React.FC = () => {
         <Still key={i} id={`PortadaRD${i + 1}`} component={() => <PortadaShort d={d} />} width={1080} height={1920} />
       ))}
       <Still id="MiniaturaMarines" component={MiniaturaMarines} width={1280} height={720} />
+      <Still id="MiniaturaGuero2b" component={MiniaturaGuero2b} width={1280} height={720} />
+      {GUERO2B_COVERS.map((d, i) => (
+        <Still key={`g2b${i}`} id={`PortadaGU2b${i + 2}`} component={() => <PortadaGuero d={d} />} width={1080} height={1920} />
+      ))}
       <Still id="MiniaturaGuero3" component={MiniaturaGuero3} width={1280} height={720} />
       <Still id="MiniaturaGueroTodas" component={MiniaturaGueroTodas} width={1280} height={720} />
       {GUERO3_COVERS.map((d, i) => (

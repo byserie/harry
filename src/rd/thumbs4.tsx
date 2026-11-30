@@ -169,3 +169,33 @@ export const GUERO3_COVERS: Cover3[] = [
   { part: "PARTE 4/5", l1: "EL GÜERO TIENE MIEDO", l2: "la familia se está cayendo 🔴", c1: "#ffb03a", bg: "garage", a: { who: "prota", pose: "surprised", expr: "surprise" }, b: { who: "guero", pose: "cower", expr: "sadness" } },
   { part: "PARTE 5/5 · FINAL", l1: "ERA AGENTE FEDERAL", l2: "y la libreta tenía MI letra 📓", c1: "#9ad8ff", emoji: "🛡️", bg: "bodega", a: { who: "vecina", pose: "point", expr: "anger" }, b: { who: "prota", pose: "sad", expr: "sadness" } },
 ];
+
+// ---------------------------------------------------------------- temporada 2 (resubida)
+export const MiniaturaGuero2b: React.FC = () => (
+  <AbsoluteFill style={{ background: "#0a0c16", overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: -60, top: -560, width: 1080, height: 1920, scale: "1.2", transformOrigin: "0 0", filter: "saturate(1.2)" }}>
+      <Garage t={1} car tarp={1} door={1} />
+    </div>
+    <Vig />
+    <div style={{ position: "absolute", left: 470, top: -330, width: 1080, height: 1920, scale: "0.72", transformOrigin: "0 0" }}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <Figure who="flaco" x={420} y={1500} scale={2.5} facing={1} pose={POSES.cower(4)} expression="surprise" showName={false} />
+        <Figure who="guero" x={860} y={1500} scale={2.5} facing={-1} pose={POSES.hold(10)} expression="joy" showName={false} />
+      </svg>
+    </div>
+    <div style={{ position: "absolute", left: 1050, top: 330, fontSize: 90, rotate: "15deg" }}>🔑</div>
+    <div style={{ position: "absolute", left: 30, top: 30, background: "#e23b3b", color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 40, padding: "6px 24px", borderRadius: 20, border: "6px solid #121220", rotate: "-4deg" }}>TEMPORADA 2</div>
+    <div style={{ position: "absolute", left: 30, top: 130, width: 660, fontFamily: FONT, fontWeight: 700, lineHeight: 0.95 }}>
+      <div style={{ fontSize: 84, color: "#fff", ...stroke(14), rotate: "-3deg" }}>EL VERDADERO</div>
+      <div style={{ fontSize: 150, color: "#ff5a5a", ...stroke(18), rotate: "-3deg" }}>JEFE</div>
+      <div style={{ marginTop: 20, display: "inline-block", fontSize: 48, color: "#1b1b2f", background: "#ffe14d", border: "6px solid #121220", borderRadius: 22, padding: "6px 24px", rotate: "3deg", boxShadow: "0 8px 0 rgba(0,0,0,0.45)" }}>…estaba en mi cochera 😶</div>
+    </div>
+  </AbsoluteFill>
+);
+
+export const GUERO2B_COVERS: GueroCover[] = [
+  { part: "PARTE 2/5", l1: "APARECIÓ OTRA VEZ", l2: "el carro que se llevaron 😨", c1: "#ff5a5a", emoji: "💧", bg: "versa", a: { who: "prota", pose: "armsUp", expr: "surprise" }, b: { who: "flaco", pose: "cower", expr: "surprise" } },
+  { part: "PARTE 3/5", l1: "EL JEFE ESTABA TEMBLANDO", l2: "solo en una bodega 😰", c1: "#ffb03a", bg: "bodega", a: { who: "jefe", pose: "cower", expr: "sadness" }, b: { who: "prota", pose: "surprised", expr: "surprise" } },
+  { part: "PARTE 4/5", l1: "LLEGÓ EL GÜERO", l2: "y el micrófono no servía 🎙️", c1: "#ffe14d", bg: "garage", a: { who: "flaco", pose: "cower", expr: "surprise" }, b: { who: "guero", pose: "point", expr: "joy" } },
+  { part: "PARTE 5/5 · FINAL", l1: "AHORA YO SOY UNA", l2: "de MILES de cocheras 🔴", c1: "#ff5a5a", bg: "mapa", a: { who: "prota", pose: "sad", expr: "sadness" }, b: { who: "guero", pose: "crossed", expr: "joy" } },
+];
