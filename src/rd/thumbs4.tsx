@@ -208,3 +208,11 @@ export const GUERO2C_COVERS: GueroCover[] = [
   { part: "PARTE 4/5", l1: "LLEGÓ EL GÜERO", l2: "y el micrófono no servía 🎙️", c1: "#ffe14d", bg: "garage", a: { who: "flaco", pose: "cower", expr: "surprise" }, b: { who: "guero", pose: "point", expr: "joy" } },
   { part: "PARTE 5/5 · FINAL", l1: "MILES DE COCHERAS", l2: "no era un solo carro 🔴", c1: "#ff5a5a", bg: "mapa", a: { who: "prota", pose: "surprised", expr: "surprise" }, b: { who: "guero", pose: "pointUp", expr: "joy" } },
 ];
+
+export const GUERO3C_COVERS: Cover3[] = [
+  { part: "PARTE 1/5", l1: "NUNCA HACE PREGUNTAS", l2: "mi vecina nueva 🤐", emoji: "🪪", bg: "colonia", a: { who: "vecina", pose: "hold", expr: "joy" }, b: { who: "prota", pose: "surprised", expr: "surprise" } },
+  { part: "PARTE 2/5", l1: "ME TOMÓ UNA FOTO", l2: "por la rendija 📸", c1: "#ff5a5a", bg: "rendija", a: { who: "vecina", pose: "hold", expr: "joy" }, b: { who: "prota", pose: "cower", expr: "surprise" } },
+  { part: "PARTE 3/5", l1: "FOTOS MÍAS", l2: "en una casa abandonada 😨", c1: "#ff5a5a", bg: "fotos", a: { who: "prota", pose: "surprised", expr: "surprise" }, b: { who: "flaco", pose: "sad", expr: "sadness" } },
+  { part: "PARTE 4/5", l1: "EL GÜERO TENÍA MIEDO", l2: "…de ella 😰", c1: "#ffb03a", bg: "garage", a: { who: "prota", pose: "surprised", expr: "surprise" }, b: { who: "guero", pose: "cower", expr: "sadness" } },
+  { part: "PARTE 5/5 · FINAL", l1: "ERA AGENTE FEDERAL", l2: "mi vecina 🛡️", c1: "#9ad8ff", emoji: "🛡️", bg: "bodega", a: { who: "vecina", pose: "point", expr: "anger" }, b: { who: "prota", pose: "sad", expr: "sadness" } },
+];

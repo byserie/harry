@@ -8,10 +8,17 @@
    "s1a",
    "s1b"
   ],
-  "teaser": "s1b",
+  "teaser": "s1y",
   "label": "PARTE 1/5",
-  "end": "👉 La historia completa está en mi perfil de YouTube",
-  "hook": "Ahora tú eres el que cobra los 200… pero la vecina nueva no hace ni una sola pregunta."
+  "end": "Sígueme para la Parte 2 👆",
+  "hook": "Mi vecina NUNCA hace preguntas.",
+  "recap": {
+   "text": "En la temporada anterior: el güero te enseñó un mapa con miles de cocheras… y ahora tú eres el que cobra los doscientos.",
+   "scene": "gancho",
+   "at": 0
+  },
+  "ask": "¿Tú le mandarías foto de tu credencial?",
+  "minSec": 61.5
  },
  {
   "id": "G3-2",
@@ -24,8 +31,15 @@
   ],
   "teaser": "s2b",
   "label": "PARTE 2/5",
-  "end": "👉 La historia completa está en mi perfil de YouTube",
-  "hook": "¿Qué harías si tu vecina le saca fotos a tu libreta… y después a tu cara?"
+  "end": "Sígueme para la Parte 3 👆",
+  "hook": "Me tomó una FOTO… por la rendija.",
+  "recap": {
+   "text": "En el capítulo anterior: la vecina guardó el Versa sin hacer ni una pregunta… y el nuevo jefe te escribió: vigílala.",
+   "scene": "s1b",
+   "at": 5.83
+  },
+  "ask": "¿Tú le abrirías la puerta mañana?",
+  "minSec": 61.5
  },
  {
   "id": "G3-3",
@@ -36,10 +50,17 @@
    "s3c",
    "s3d"
   ],
-  "teaser": "s3b",
+  "teaser": "s3d",
   "label": "PARTE 3/5",
-  "end": "👉 La historia completa está en mi perfil de YouTube",
-  "hook": "El celular del flaco desaparecido acaba de recibir un mensaje: no estoy muerto."
+  "end": "Sígueme para la Parte 4 👆",
+  "hook": "Fotos MÍAS en una casa abandonada.",
+  "recap": {
+   "text": "En el capítulo anterior: la viste fotografiando tu libreta por la rendija… y te llegó un mensaje: lindo pijama.",
+   "scene": "s2b",
+   "at": 6.3
+  },
+  "ask": "¿Tú le creerías al flaco?",
+  "minSec": 61.5
  },
  {
   "id": "G3-4",
@@ -52,8 +73,15 @@
   ],
   "teaser": "s4a",
   "label": "PARTE 4/5",
-  "end": "👉 La historia completa está en mi perfil de YouTube",
-  "hook": "El güero volvió… pero esta vez el que tiene miedo es él."
+  "end": "Sígueme para la Parte 5 👆",
+  "hook": "El güero tenía MIEDO… de ella.",
+  "recap": {
+   "text": "En el capítulo anterior: el celular del flaco decía: no estoy muerto, no confíes en ella. Y en una pared había fotos tuyas.",
+   "scene": "s3d",
+   "at": 4.22
+  },
+  "ask": "¿Tú entrarías a esa cochera?",
+  "minSec": 61.5
  },
  {
   "id": "G3-5",
@@ -67,7 +95,14 @@
   ],
   "teaser": "s5b",
   "label": "PARTE 5/5 · FINAL",
-  "end": "👉 La historia completa está en mi perfil de YouTube",
-  "hook": "La vecina sacó una placa… y la libreta con tu letra era la prueba."
+  "end": "Sígueme para la Temporada 4 👆",
+  "hook": "Mi vecina era AGENTE federal.",
+  "recap": {
+   "text": "En el capítulo anterior: el güero volvió con miedo… y la única luz prendida de la calle era la de la cochera de la vecina.",
+   "scene": "s4c",
+   "at": 3.93
+  },
+  "ask": "¿Tú habrías firmado?",
+  "minSec": 61.5
  }
 ]
