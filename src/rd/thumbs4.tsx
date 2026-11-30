@@ -216,3 +216,68 @@ export const GUERO3C_COVERS: Cover3[] = [
   { part: "PARTE 4/5", l1: "EL GÜERO TENÍA MIEDO", l2: "…de ella 😰", c1: "#ffb03a", bg: "garage", a: { who: "prota", pose: "surprised", expr: "surprise" }, b: { who: "guero", pose: "cower", expr: "sadness" } },
   { part: "PARTE 5/5 · FINAL", l1: "ERA AGENTE FEDERAL", l2: "mi vecina 🛡️", c1: "#9ad8ff", emoji: "🛡️", bg: "bodega", a: { who: "vecina", pose: "point", expr: "anger" }, b: { who: "prota", pose: "sad", expr: "sadness" } },
 ];
+
+// ---------------------------------------------------------------- temporada 4
+import { CasaSegura, PlayaNoche } from "./world3";
+import { LivingRoom } from "./world2";
+
+export const MiniaturaGuero4: React.FC = () => (
+  <AbsoluteFill style={{ background: "#0a0c16", overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: -60, top: -560, width: 1080, height: 1920, scale: "1.2", transformOrigin: "0 0", filter: "saturate(1.2) brightness(0.8)" }}>
+      <LivingRoom t={1} doorOpen={1} />
+    </div>
+    <Vig />
+    <div style={{ position: "absolute", left: 470, top: -330, width: 1080, height: 1920, scale: "0.72", transformOrigin: "0 0" }}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <Figure who="ramiro" x={420} y={1500} scale={2.5} facing={1} pose={POSES.hold(4)} expression="joy" showName={false} />
+        <Figure who="prota" x={860} y={1500} scale={2.5} facing={-1} pose={POSES.surprised(10)} expression="surprise" showName={false} />
+      </svg>
+    </div>
+    <div style={{ position: "absolute", left: 760, top: 300, fontSize: 100, rotate: "-10deg" }}>☕</div>
+    <div style={{ position: "absolute", left: 30, top: 30, background: "#e23b3b", color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 40, padding: "6px 24px", borderRadius: 20, border: "6px solid #121220", rotate: "-4deg" }}>TEMPORADA 4</div>
+    <div style={{ position: "absolute", left: 30, top: 130, width: 660, fontFamily: FONT, fontWeight: 700, lineHeight: 0.95 }}>
+      <div style={{ fontSize: 80, color: "#fff", ...stroke(14), rotate: "-3deg" }}>EL DE ARRIBA ERA</div>
+      <div style={{ fontSize: 140, color: "#ff5a5a", ...stroke(18), rotate: "-3deg" }}>MI CASERO</div>
+      <div style={{ marginTop: 20, display: "inline-block", fontSize: 46, color: "#1b1b2f", background: "#ffe14d", border: "6px solid #121220", borderRadius: 22, padding: "6px 24px", rotate: "3deg", boxShadow: "0 8px 0 rgba(0,0,0,0.45)" }}>…y me cobraba la renta 📌</div>
+    </div>
+  </AbsoluteFill>
+);
+
+const BG4: Record<string, React.FC> = {
+  segura: () => <CasaSegura t={1} red={1} />,
+  ventana: () => <CasaSegura t={1} dark={1} />,
+  bodega: () => <Bodega t={1} />,
+  colonia: () => <Colonia t={1} note />,
+  ramiro: () => <LivingRoom t={1} doorOpen={1} />,
+};
+void PlayaNoche;
+type Cover4 = { part: string; l1: string; l2: string; c1?: string; emoji?: string; bg: keyof typeof BG4; a: Who; b: Who };
+export const PortadaGuero4: React.FC<{ d: Cover4 }> = ({ d }) => {
+  const Bg = BG4[d.bg];
+  return (
+    <AbsoluteFill style={{ background: "#0a0c16", overflow: "hidden" }}>
+      <div style={{ position: "absolute", inset: 0, filter: "saturate(1.2)" }}>
+        <Bg />
+      </div>
+      <Vig />
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <Figure who={d.a.who} x={330} y={1700} scale={2.7} facing={1} pose={POSES[d.a.pose](8)} expression={d.a.expr} showName={false} />
+        <Figure who={d.b.who} x={770} y={1700} scale={2.7} facing={-1} pose={POSES[d.b.pose](14)} expression={d.b.expr} showName={false} />
+      </svg>
+      <div style={{ position: "absolute", left: 40, top: 60, background: "#e23b3b", color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 60, padding: "10px 34px", borderRadius: 28, border: "7px solid #1b1b2f", rotate: "-4deg", boxShadow: "0 10px 0 rgba(0,0,0,0.4)" }}>{d.part}</div>
+      <div style={{ position: "absolute", right: 40, top: 70, color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 40, ...stroke(10), rotate: "4deg" }}>TEMP. 4</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 230, textAlign: "center", fontFamily: FONT, fontWeight: 700, lineHeight: 0.98, padding: "0 50px" }}>
+        <div style={{ fontSize: 108, color: d.c1 ?? "#ffe14d", ...stroke(16), rotate: "-3deg" }}>{d.l1}</div>
+        <div style={{ marginTop: 26, display: "inline-block", fontSize: 58, color: "#1b1b2f", background: "#ffffff", border: "7px solid #121220", borderRadius: 26, padding: "8px 30px", rotate: "2deg", boxShadow: "0 10px 0 rgba(0,0,0,0.45)" }}>{d.l2}</div>
+      </div>
+      {d.emoji ? <div style={{ position: "absolute", left: 0, right: 0, top: 640, textAlign: "center", fontSize: 150 }}>{d.emoji}</div> : null}
+    </AbsoluteFill>
+  );
+};
+export const GUERO4_COVERS: Cover4[] = [
+  { part: "PARTE 1/5", l1: "ME ENCONTRARON", l2: "en la casa SEGURA 🌊", c1: "#ff5a5a", bg: "segura", a: { who: "guardia", pose: "hold", expr: "neutral" }, b: { who: "prota", pose: "cower", expr: "surprise" } },
+  { part: "PARTE 2/5", l1: "TOCÓ MI VENTANA", l2: "el güero, a las 8 PM 🪟", c1: "#ffe14d", bg: "ventana", a: { who: "guero", pose: "hold", expr: "sadness" }, b: { who: "prota", pose: "surprised", expr: "surprise" } },
+  { part: "PARTE 3/5", l1: "LA MISMA NOTA", l2: "en todas las puertas 📌", c1: "#ffb03a", emoji: "📌", bg: "bodega", a: { who: "guero", pose: "surprised", expr: "surprise" }, b: { who: "prota", pose: "hold", expr: "surprise" } },
+  { part: "PARTE 4/5", l1: "MI CASERO SABÍA DEMASIADO", l2: "don Ramiro 🏠", c1: "#ff5a5a", bg: "colonia", a: { who: "ramiro", pose: "point", expr: "joy" }, b: { who: "prota", pose: "surprised", expr: "surprise" } },
+  { part: "PARTE 5/5 · FINAL", l1: "UNA GRABACIÓN CON MI VOZ", l2: "y un café ☕", c1: "#9ad8ff", emoji: "🎙️", bg: "ramiro", a: { who: "ramiro", pose: "hold", expr: "joy" }, b: { who: "prota", pose: "sad", expr: "sadness" } },
+];
