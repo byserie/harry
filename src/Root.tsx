@@ -20,6 +20,7 @@ import { rd2, rd2Audio } from "./rd/rd2";
 import { rd3, rd3Audio } from "./rd/rd3";
 import { gu2, gu2Audio } from "./rd/gu2";
 import { gu3, gu3Audio } from "./rd/gu3";
+import { BannerYT } from "./rd/banner";
 import { PromoGU2, promoGU2Frames } from "./rd/promo-gu2";
 import { GUERO3C_COVERS, GUERO2C_COVERS, GUERO2B_COVERS, MiniaturaGuero2b, GUERO_COVERS, GUERO3_COVERS, MiniaturaGuero2, MiniaturaGuero3, MiniaturaGueroTodas, PortadaGuero, PortadaGuero3 } from "./rd/thumbs4";
 import { COVERS, MiniaturaMarines, PortadaShort } from "./rd/world";
@@ -268,6 +269,7 @@ export const RemotionRoot: React.FC = () => {
       {MITAD_COVERS.map((d, i) => (
         <Still key={`mi${i}`} id={`PortadaMI${i + 1}`} component={() => <PortadaMitad d={d} />} width={1080} height={1920} />
       ))}
+      <Still id="BannerYT" component={BannerYT} width={2560} height={1440} />
       <Composition id="PromoGU2" component={PromoGU2} durationInFrames={promoGU2Frames} fps={30} width={1080} height={1920} />
       <Composition id="Guero3YT" component={GU3YT} durationInFrames={gu3Audio.durationInFrames} fps={30} width={1920} height={1080} />
       <Composition id="Guero2YT" component={GU2YT} durationInFrames={gu2Audio.durationInFrames} fps={30} width={1920} height={1080} />
