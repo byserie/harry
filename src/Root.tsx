@@ -23,6 +23,7 @@ import { gu3, gu3Audio } from "./rd/gu3";
 import { gu4, gu4Audio } from "./rd/gu4";
 import { BannerYT } from "./rd/banner";
 import { Flyer500 } from "./rd/flyer";
+import { Promo500, promo500Frames } from "./rd/promo500";
 import { CARDS, CardTemporada } from "./rd/cards";
 import { PromoGU2, promoGU2Frames } from "./rd/promo-gu2";
 import { MiniaturaGueroTodas2, GUERO4_COVERS, MiniaturaGuero4, PortadaGuero4, GUERO3C_COVERS, GUERO2C_COVERS, GUERO2B_COVERS, MiniaturaGuero2b, GUERO_COVERS, GUERO3_COVERS, MiniaturaGuero2, MiniaturaGuero3, MiniaturaGueroTodas, PortadaGuero, PortadaGuero3 } from "./rd/thumbs4";
@@ -291,6 +292,7 @@ export const RemotionRoot: React.FC = () => {
       <Still id="Flyer500TK" component={() => <Flyer500 tk />} width={1080} height={1920} />
       <Still id="Flyer500Cuadrado" component={() => <Flyer500 square />} width={1080} height={1080} />
       <Still id="BannerYT" component={BannerYT} width={2560} height={1440} />
+      <Composition id="Promo500" component={Promo500} durationInFrames={promo500Frames} fps={30} width={1080} height={1920} />
       <Composition id="PromoGU2" component={PromoGU2} durationInFrames={promoGU2Frames} fps={30} width={1080} height={1920} />
       <Composition id="Guero4YT" component={GU4YT} durationInFrames={gu4Audio.durationInFrames} fps={30} width={1920} height={1080} />
       <Composition id="Guero3YT" component={GU3YT} durationInFrames={gu3Audio.durationInFrames} fps={30} width={1920} height={1080} />

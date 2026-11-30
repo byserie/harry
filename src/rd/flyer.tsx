@@ -24,7 +24,7 @@ export const Flyer500: React.FC<{ square?: boolean; tk?: boolean }> = ({ square 
         })}
       </svg>
       {/* personajes */}
-      {square ? null : <div style={{ position: "absolute", left: 0, top: square ? -520 : 140, width: 1080, height: 1920, scale: square ? "0.78" : "1", transformOrigin: "50% 0" }}>
+      {square ? null : <div style={{ position: "absolute", left: 0, top: square ? -520 : tk ? 330 : 140, width: 1080, height: 1920, scale: square ? "0.78" : "1", transformOrigin: "50% 0" }}>
         <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
           <Figure who="guero" x={190} y={1880} scale={2.3} facing={1} pose={POSES.pointUp(4)} expression="joy" showName={false} />
           {square ? null : <Figure who="prota" x={540} y={1900} scale={2.6} facing={1} pose={POSES.cheer(8)} expression="joy" showName={false} />}
@@ -34,10 +34,19 @@ export const Flyer500: React.FC<{ square?: boolean; tk?: boolean }> = ({ square 
       <AbsoluteFill style={{ alignItems: "center", paddingTop: square ? 50 : 110, fontFamily: FONT, fontWeight: 700, textAlign: "center" }}>
         <div style={{ fontSize: square ? 60 : 72, color: "#fff", ...stroke(12), letterSpacing: 2 }}>🚗 EL CARRO EN LA COCHERA</div>
         <div style={{ fontSize: square ? 90 : 110, color: "#fff", ...stroke(16), marginTop: 10, rotate: "-3deg" }}>SI LLEGAMOS A</div>
-        <div style={{ fontSize: square ? 300 : 360, color: "#ffe14d", lineHeight: 0.9, ...stroke(26), rotate: "-3deg", filter: "drop-shadow(0 0 30px rgba(255,225,77,0.7))" }}>500</div>
+        {tk ? (
+          <>
+            <div style={{ fontSize: 250, color: "#25f4ee", lineHeight: 0.9, ...stroke(24), rotate: "-3deg", filter: "drop-shadow(0 0 26px rgba(37,244,238,0.6))" }}>10K</div>
+            <div style={{ fontSize: 56, color: "#fff", background: "#121220", border: "7px solid #fff", borderRadius: 26, padding: "6px 30px", marginTop: 4 }}>SEGUIDORES EN TIKTOK</div>
+            <div style={{ fontSize: 70, color: "#fff", ...stroke(12), marginTop: 6 }}>+</div>
+            <div style={{ fontSize: 200, color: "#ffe14d", lineHeight: 0.9, ...stroke(22), rotate: "-3deg", filter: "drop-shadow(0 0 26px rgba(255,225,77,0.7))" }}>500</div>
+          </>
+        ) : (
+          <div style={{ fontSize: square ? 300 : 360, color: "#ffe14d", lineHeight: 0.9, ...stroke(26), rotate: "-3deg", filter: "drop-shadow(0 0 30px rgba(255,225,77,0.7))" }}>500</div>
+        )}
         <div style={{ fontSize: square ? 56 : 64, whiteSpace: "nowrap", color: "#fff", background: "#ff0033", border: "8px solid #121220", borderRadius: 28, padding: "8px 36px", marginTop: 10, boxShadow: "0 12px 0 rgba(0,0,0,0.5)" }}>▶ SUSCRIPTORES EN YOUTUBE</div>
         {tk ? null : <div style={{ fontSize: square ? 72 : 84, whiteSpace: "nowrap", color: "#7dff4a", ...stroke(16), marginTop: square ? 26 : 34, rotate: "2deg", filter: "drop-shadow(0 0 20px rgba(125,255,74,0.6))" }}>SUBO LA TEMPORADA 5 🔥</div>}
-        {tk ? <div style={{ fontSize: 84, color: "#7dff4a", ...stroke(16), marginTop: 40, lineHeight: 1, rotate: "2deg", filter: "drop-shadow(0 0 20px rgba(125,255,74,0.6))" }}>HAGO UNA<br />SÚPER SERIE 🔥</div> : null}
+        {tk ? <div style={{ fontSize: 80, color: "#7dff4a", ...stroke(16), marginTop: 26, lineHeight: 1, rotate: "2deg", filter: "drop-shadow(0 0 20px rgba(125,255,74,0.6))" }}>HAGO UNA<br />SÚPER SERIE 🔥</div> : null}
         <div style={{ fontSize: square ? 40 : 54, color: "#1b1b2f", background: "#ffe14d", border: "7px solid #121220", borderRadius: 24, padding: "8px 28px", marginTop: square ? 16 : 30, rotate: "-2deg", boxShadow: "0 10px 0 rgba(0,0,0,0.45)" }}>{tk ? <>con el comentario con más likes<br />de mi video anclado 📌</> : square ? "+ una SÚPER SERIE del comentario con más likes 💬" : <>+ una SÚPER SERIE del<br />comentario con más likes 💬</>}</div>
       </AbsoluteFill>
       {!square ? (

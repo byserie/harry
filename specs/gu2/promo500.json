@@ -1,0 +1,13 @@
+{
+ "id": "promo500",
+ "part": 9,
+ "style": "dyn",
+ "min": 0,
+ "minScene": 2.4,
+ "scenes": [
+  {"id": "q1", "text": "¿Sabías que TU historia puede ser la próxima serie del canal?"},
+  {"id": "q2", "text": "Si llegamos a diez mil seguidores en TikTok y quinientos suscriptores en YouTube…"},
+  {"id": "q3", "text": "hago una súper serie con el comentario con más likes de mi video anclado."},
+  {"id": "q4", "text": "Comenta tu historia, dale like a la mejor, y suscríbete."}
+ ]
+}
