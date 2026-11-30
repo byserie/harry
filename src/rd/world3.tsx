@@ -421,3 +421,59 @@ export const CuartoFotos: React.FC<{ t: number; photos?: number; cross?: number 
     </Svg>
   );
 };
+
+/** Casa segura en Rosarito: cuarto blanco, colchón, ventana al mar con lucecita roja en la playa. */
+export const CasaSegura: React.FC<{ t: number; night?: boolean; red?: number; dark?: number; knock?: number }> = ({ t, night = true, red = 0, dark = 0, knock = 0 }) => {
+  const blink = red * (Math.sin(t * 3) > 0.2 ? 1 : 0.15);
+  return (
+    <Svg>
+      <Defs />
+      <rect x={L} y={0} width={WW} height={H} fill={night ? "#b8bcc8" : "#eceae4"} />
+      <rect x={L} y={1120} width={WW} height={180} fill={night ? "#a8acb8" : "#dcd8d0"} />
+      {/* ventana al mar */}
+      <g transform={`translate(${knock * Math.sin(t * 60) * 4} 200)`} stroke={INK} strokeWidth={8}>
+        <rect x={460} y={420} width={620} height={460} fill={night ? "#0c1630" : "#8ac8f0"} />
+        <rect x={470} y={700} width={600} height={170} fill={night ? "#10284a" : "#3a8ac8"} stroke="none" />
+        {Array.from({ length: 6 }).map((_, i) => (
+          <path key={i} d={`M ${480 + i * 100} ${740 + (i % 2) * 40} q 25 ${-10 + Math.sin(t * 2 + i) * 6} 50 0`} stroke={night ? "#4a6a9a" : "#d8f0ff"} strokeWidth={4} fill="none" />
+        ))}
+        <rect x={470} y={840} width={600} height={30} fill={night ? "#3a3428" : "#e8d8a8"} stroke="none" />
+        {night ? <circle cx={940} cy={500} r={34} fill="#f0f0e0" stroke="none" filter="url(#g3)" /> : null}
+        {blink > 0 ? <circle cx={680} cy={846} r={9} fill="#ff2a2a" stroke="none" opacity={blink} filter="url(#g3)" /> : null}
+        <line x1={770} y1={420} x2={770} y2={880} />
+        <line x1={460} y1={650} x2={1080} y2={650} />
+      </g>
+      {/* puerta del cuarto */}
+      <g stroke={INK} strokeWidth={6}>
+        <rect x={-380} y={560} width={260} height={740} fill="#c8b89a" />
+        <circle cx={-150} cy={940} r={12} fill="#e8c84a" />
+      </g>
+      <rect x={L} y={1290} width={WW} height={H - 1290} fill={night ? "#8a8a92" : "#c8c0b0"} />
+      <g stroke={INK} strokeWidth={6}>
+        <rect x={1100} y={1220} width={420} height={90} rx={20} fill="#e8e4dc" />
+        <rect x={1120} y={1230} width={130} height={46} rx={14} fill="#f8f6f0" />
+      </g>
+      {night ? <rect x={L} y={0} width={WW} height={H} fill="#0a0a2a" opacity={0.35 + dark * 0.45} /> : null}
+    </Svg>
+  );
+};
+
+/** Playa de Rosarito de noche, con la lucecita roja a lo lejos. */
+export const PlayaNoche: React.FC<{ t: number; red?: number }> = ({ t, red = 1 }) => (
+  <Svg>
+    <Defs />
+    <rect x={L} y={0} width={WW} height={H} fill="#0a1228" />
+    {Array.from({ length: 40 }).map((_, i) => (
+      <circle key={i} cx={L + rnd(`ps${i}`) * WW} cy={rnd(`pt${i}`) * 700} r={2 + rnd(`pr${i}`) * 3} fill="#fff" opacity={0.4 + 0.5 * Math.sin(t * 2 + i)} />
+    ))}
+    <circle cx={1200} cy={260} r={70} fill="#f0f0e0" filter="url(#g3)" />
+    <rect x={L} y={760} width={WW} height={420} fill="#10284a" />
+    {Array.from({ length: 10 }).map((_, i) => (
+      <path key={i} d={`M ${L + i * 220 + Math.sin(t + i) * 30} ${820 + (i % 3) * 90} q 60 -20 120 0`} stroke="#4a6a9a" strokeWidth={5} fill="none" />
+    ))}
+    <path d={`M ${L} 1180 Q 300 ${1150 + Math.sin(t * 1.5) * 15} 800 1170 T ${R} 1160 L ${R} ${H} L ${L} ${H} Z`} fill="#c8b890" opacity={0.25} />
+    <rect x={L} y={1180} width={WW} height={H - 1180} fill="#5a5040" />
+    <circle cx={180} cy={800} r={12} fill="#ff2a2a" opacity={red * (Math.sin(t * 3) > 0.2 ? 1 : 0.15)} filter="url(#g3)" />
+    <rect x={L} y={0} width={WW} height={H} fill="#000020" opacity={0.25} />
+  </Svg>
+);

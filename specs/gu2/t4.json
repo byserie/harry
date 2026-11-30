@@ -1,0 +1,30 @@
+{
+ "id": "gu4",
+ "part": 7,
+ "style": "dyn",
+ "min": 0,
+ "scenes": [
+  {"id": "gancho", "text": "Entregaste al de arriba de todo. Firmaste. Pero hay un problema: nadie sabe quién es. Y él sí sabe quién eres tú. El carro en la cochera. Temporada cuatro."},
+  {"id": "p1a", "text": "La vecina, la agente, te sube a una camioneta sin placas. Te llevan a una casa segura en Rosarito. Paredes blancas, un colchón, una ventana que da al mar. Te quitan el celular. Aquí nadie te encuentra, te dice. Mañana empiezas a declarar."},
+  {"id": "p1b", "text": "En la puerta hay un guardia. Flaco, callado, con una gorra de los Xolos. No te saluda. Solo te mira y apunta algo en una libreta. La agente le da una orden: nadie entra, nadie sale. Él asiente."},
+  {"id": "p1c", "text": "Esa noche no duermes. Escuchas las olas. Los pasos del guardia en el pasillo. A las dos, los pasos se detienen justo afuera de tu puerta. Un minuto. Dos. Y se van."},
+  {"id": "p1d", "text": "A las tres de la mañana, algo vibra debajo de tu almohada. Un celular. Uno que no es tuyo. Nadie te lo dio. Un mensaje: ¿Te gusta el mar? Desde tu ventana se ve muy bonito. Te asomas. En la playa, una lucecita roja se prende… y se apaga."},
+  {"id": "p2a", "text": "Le enseñas el celular a la agente. Lo revisa. Se pone pálida. Este número no existe, dice. Y nadie entra a esta casa sin que yo lo sepa. Entonces, ¿cómo llegó debajo de tu almohada? La agente mira al guardia. El guardia mira el piso."},
+  {"id": "p2b", "text": "Esa tarde la agente sale a buscar la lucecita roja de la playa. Te deja un radio: si no regreso en una hora, llamas a este número. No regresa. Llamas por el radio. Solo se escucha estática… y las olas."},
+  {"id": "p2c", "text": "A las ocho de la noche se va la luz. Y alguien toca la ventana de tu cuarto. Tres golpes. Es el güero. Barba crecida, la camisa rota, sangre seca en la mano. No vengo a hacerte nada. Vengo a pedirte ayuda."},
+  {"id": "p2d", "text": "Yo también recibí el mensaje del mar. Te enseña su celular. La misma frase. La misma hora. Y te dice en voz baja: no confíes en el guardia. A él también le llegan mensajes. Él también está en la lista."},
+  {"id": "p3a", "text": "Escapan por la playa. A lo lejos, la lucecita roja se prende otra vez. Los está siguiendo. El güero te lleva a una bodega de pescadores. Ahí sacan todo lo que tienen: la libreta, los celulares, las fotos de la pared."},
+  {"id": "p3b", "text": "Tiene que haber algo que todos tengamos en común, dice el güero. Revisan las direcciones de la libreta. Una por una. Tu casa. La del flaco. La de la vecina. La del güero, la primera de todas. Y te das cuenta: todas son casas rentadas."},
+  {"id": "p3c", "text": "Te acuerdas del primer día. Debías dos meses de renta. Trece mil pesos. El casero te dejó una nota en la puerta. Tienes hasta el día treinta. El güero se queda helado. A mí también me dejó una nota."},
+  {"id": "p3d", "text": "Y la vecina nueva, el día que se mudó, también tenía la nota del casero pegada en su puerta. Afuera de la bodega, un carro se estaciona. Apaga las luces. Nadie se baja."},
+  {"id": "p4a", "text": "Don Ramiro. El casero. Un señor de setenta años, de bastón, que siempre te preguntaba por tu mamá. Es dueño de veinte casas en la colonia. Todas con cochera. Él escoge a quién le renta. Siempre gente que debe. Siempre gente desesperada."},
+  {"id": "p4b", "text": "Les sube la renta. Les deja la nota. Y una semana después, aparece alguien ofreciendo doscientos dólares por guardar un carro. El güero nunca fue el de arriba. El jefe tampoco. El de arriba de todo era el que te cobraba la renta."},
+  {"id": "p4c", "text": "Vuelven a Tijuana de madrugada. La casa de don Ramiro tiene la luz prendida. La puerta está abierta. Adentro, en la mesa, hay una libreta igual a la tuya. Pero esta tiene todas las direcciones del mapa. Miles."},
+  {"id": "p4d", "text": "Pasas las hojas. Una dirección te llama la atención. Al lado, una gorra de los Xolos dibujada. El guardia de la casa segura. Él también le rentaba a don Ramiro. Él puso el celular. Y en la mesa, una silla vacía. Con un letrero: siéntate, te estaba esperando."},
+  {"id": "p5a", "text": "Don Ramiro sale de la cocina con dos cafés. Tranquilo. Como si fuera domingo. Te sienta frente a él. El güero se queda en la puerta. Yo no robo, dice. Yo solo pongo a la gente frente a una decisión. Y siempre eligen lo mismo."},
+  {"id": "p5b", "text": "Tú también elegiste. Elegiste guardar el carro. Elegiste no preguntar. Elegiste a la vecina. Saca su celular. Es tu voz, en la cochera: oye, ¿tu cochera está vacía? Si yo caigo, dice, esto le llega a la fiscalía. Y tú caes conmigo."},
+  {"id": "p5c", "text": "En eso se escuchan sirenas. Muchas. La vecina entra con diez agentes. Golpeada, con el uniforme lleno de arena, pero viva. El güero levanta su celular. Estaba en llamada con ella desde que entraron. Esta vez, el micrófono sí estaba conectado."},
+  {"id": "p5d", "text": "Don Ramiro lo escuchó todo. Confesó todo. Y tu grabación ya no vale nada. Se lo llevan esposado. Antes de subir a la patrulla, te mira y sonríe. La renta vence el día treinta, mijo."},
+  {"id": "p5e", "text": "Tres meses después, vives en otra ciudad. Otra casa rentada. Una vida tranquila. Una mañana, al salir, ves algo pegado en tu puerta. Una nota del casero nuevo. Tienes hasta el día treinta. Y abajo, escrito a mano: ¿tu cochera está vacía? ¿Quieres temporada cinco? Déjalo en los comentarios."}
+ ]
+}

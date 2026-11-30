@@ -1,0 +1,108 @@
+[
+ {
+  "id": "G4-1",
+  "scenes": [
+   "p1a",
+   "p1b",
+   "p1c",
+   "p1d"
+  ],
+  "teaser": "p1d",
+  "label": "PARTE 1/5",
+  "hook": "Me escondieron en una casa SEGURA… y me encontraron.",
+  "recap": {
+   "text": "En el capítulo anterior: entregaste la libreta. Firmaste tu declaración. Ahora eres testigo.",
+   "scene": "gancho",
+   "at": 0
+  },
+  "ask": "¿Tú le avisarías al guardia… o a la agente?",
+  "end": "Sígueme para la Parte 2 👆",
+  "film": 14,
+  "minSec": 61.5
+ },
+ {
+  "id": "G4-2",
+  "scenes": [
+   "p2a",
+   "p2b",
+   "p2c",
+   "p2d"
+  ],
+  "teaser": "p2c",
+  "label": "PARTE 2/5",
+  "hook": "El güero tocó mi VENTANA a las 8 de la noche.",
+  "recap": {
+   "text": "En el capítulo anterior: en la casa segura, alguien dejó un celular debajo de tu almohada.",
+   "scene": "p1d",
+   "at": 3.09
+  },
+  "ask": "¿Tú le abrirías la ventana al güero?",
+  "end": "Sígueme para la Parte 3 👆",
+  "film": 14,
+  "minSec": 61.5
+ },
+ {
+  "id": "G4-3",
+  "scenes": [
+   "p3a",
+   "p3b",
+   "p3c",
+   "p3d"
+  ],
+  "teaser": "p3b",
+  "label": "PARTE 3/5",
+  "hook": "Todos teníamos la misma NOTA en la puerta.",
+  "recap": {
+   "text": "En el capítulo anterior: la agente desapareció. Y el güero tocó tu ventana.",
+   "scene": "p2c",
+   "at": 2.2
+  },
+  "ask": "¿Tú te habías dado cuenta de las notas?",
+  "end": "Sígueme para la Parte 4 👆",
+  "film": 14,
+  "minSec": 61.5
+ },
+ {
+  "id": "G4-4",
+  "scenes": [
+   "p4a",
+   "p4b",
+   "p4c",
+   "p4d"
+  ],
+  "teaser": "p4b",
+  "label": "PARTE 4/5",
+  "hook": "El señor que me cobraba la renta… sabía DEMASIADO.",
+  "recap": {
+   "text": "En el capítulo anterior: todas las casas de la libreta eran rentadas. Y todos tenían la misma nota.",
+   "scene": "p3c",
+   "at": 5.38
+  },
+  "ask": "¿Tú te sentarías?",
+  "end": "Sígueme para el FINAL 👆",
+  "film": 14,
+  "minSec": 61.5
+ },
+ {
+  "id": "G4-5",
+  "scenes": [
+   "p5a",
+   "p5b",
+   "p5c",
+   "p5d",
+   "p5e"
+  ],
+  "teaser": "p5b",
+  "label": "PARTE 5/5 · FINAL",
+  "hook": "El casero me sirvió café… y me puso una grabación con MI voz.",
+  "recap": {
+   "text": "En el capítulo anterior: el de arriba de todo era don Ramiro, el casero. Y te estaba esperando.",
+   "scene": "p4d",
+   "at": 10.52
+  },
+  "ask": "¿Tú pagarías… o guardarías el carro?",
+  "end": "¿Quieres temporada 5? Comenta 👇",
+  "film": 14,
+  "minSec": 61.5
+ }
+]

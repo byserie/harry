@@ -92,6 +92,8 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   flaco: HUMAN({ top: "#4a9a5a", bottom: "#4a4a5a", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "buzz", eye: "#3a2a1a", build: 0.1 }),
   lic: HUMAN({ female: true, top: "#5a5a64", bottom: "#4a4a54", skin: "#f0c8a8", shade: "#d0a080", hair: "#2a1a14", hairStyle: "bun", eye: "#3a2a1a", build: 0.3, tie: "#f0f0f0" }),
   jefe: HUMAN({ top: "#d8c060", bottom: "#3a3a3a", skin: "#d9a07a", shade: "#b87e58", hair: "#2a2a2a", hairStyle: "bald", eye: "#3a2a1a", build: 1 }),
+  ramiro: HUMAN({ top: "#8a7a5a", bottom: "#4a4a4a", skin: "#e8c4a4", shade: "#c9a080", hair: "#d8d8d0", hairStyle: "short", eye: "#3a2a1a", build: 0.6, glasses: true, vest: "#5a4a3a" }),
+  guardia: HUMAN({ top: "#c8102e", bottom: "#1a1a1a", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "buzz", eye: "#3a2a1a", build: 0.1 }),
   vecina: HUMAN({ female: true, top: "#3ab0c8", bottom: "#2a3a5a", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "long", eye: "#3a2a1a", build: 0.3 }),
   soldado: HUMAN({ top: "#5a5a36", bottom: "#46462a", hairStyle: "buzz", mask: true, build: 0.7 }),
   neteyam: NAVI({ beads: "#e8e2c8", build: 0.4 }),
