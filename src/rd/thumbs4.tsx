@@ -123,7 +123,7 @@ export const MiniaturaGueroTodas: React.FC = () => (
         <Figure who="vecina" x={1040} y={1500} scale={2.4} facing={-1} pose={POSES.crossed(6)} expression="focus" showName={false} />
       </svg>
     </div>
-    <div style={{ position: "absolute", left: 30, top: 30, background: "#ffe14d", color: "#121220", fontFamily: FONT, fontWeight: 700, fontSize: 40, padding: "6px 24px", borderRadius: 20, border: "6px solid #121220", rotate: "-4deg" }}>TEMPORADAS 1 · 2 · 3</div>
+    <div style={{ position: "absolute", left: 30, top: 30, background: "#ffe14d", color: "#121220", fontFamily: FONT, fontWeight: 700, fontSize: 40, padding: "6px 24px", borderRadius: 20, border: "6px solid #121220", rotate: "-4deg" }}>TEMPORADAS 1 · 2 · 3 · 4</div>
     <div style={{ position: "absolute", left: 30, top: 130, width: 640, fontFamily: FONT, fontWeight: 700, lineHeight: 0.95 }}>
       <div style={{ fontSize: 78, color: "#fff", ...stroke(14), rotate: "-3deg" }}>$200 POR UN</div>
       <div style={{ fontSize: 130, color: "#ffe14d", ...stroke(18), rotate: "-3deg" }}>CARRO</div>
