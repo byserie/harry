@@ -8,7 +8,7 @@ import { Garage } from "./world3";
 const stroke = (w: number) => ({ WebkitTextStroke: `${w}px #121220`, paintOrder: "stroke fill" as const });
 
 /** Flyer "si llegamos a 500 suscriptores… temporada 5". square = 1080x1080, si no 1080x1920. */
-export const Flyer500: React.FC<{ square?: boolean }> = ({ square = false }) => {
+export const Flyer500: React.FC<{ square?: boolean; tk?: boolean }> = ({ square = false, tk = false }) => {
   const H = square ? 1080 : 1920;
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, #ff3b3b 0%, #8a0f1f 50%, #12060c 90%)", overflow: "hidden" }}>
@@ -35,13 +35,14 @@ export const Flyer500: React.FC<{ square?: boolean }> = ({ square = false }) => 
         <div style={{ fontSize: square ? 60 : 72, color: "#fff", ...stroke(12), letterSpacing: 2 }}>🚗 EL CARRO EN LA COCHERA</div>
         <div style={{ fontSize: square ? 90 : 110, color: "#fff", ...stroke(16), marginTop: 10, rotate: "-3deg" }}>SI LLEGAMOS A</div>
         <div style={{ fontSize: square ? 300 : 360, color: "#ffe14d", lineHeight: 0.9, ...stroke(26), rotate: "-3deg", filter: "drop-shadow(0 0 30px rgba(255,225,77,0.7))" }}>500</div>
-        <div style={{ fontSize: square ? 56 : 64, whiteSpace: "nowrap", color: "#fff", background: "#ff0033", border: "8px solid #121220", borderRadius: 28, padding: "8px 36px", marginTop: 10, boxShadow: "0 12px 0 rgba(0,0,0,0.5)" }}>▶ SUSCRIPTORES EN YOUTUBE</div>
-        <div style={{ fontSize: square ? 72 : 84, whiteSpace: "nowrap", color: "#7dff4a", ...stroke(16), marginTop: square ? 26 : 34, rotate: "2deg", filter: "drop-shadow(0 0 20px rgba(125,255,74,0.6))" }}>SUBO LA TEMPORADA 5 🔥</div>
-        <div style={{ fontSize: square ? 40 : 54, color: "#1b1b2f", background: "#ffe14d", border: "7px solid #121220", borderRadius: 24, padding: "8px 28px", marginTop: square ? 16 : 30, rotate: "-2deg", boxShadow: "0 10px 0 rgba(0,0,0,0.45)" }}>{square ? "+ una SÚPER SERIE del comentario con más likes 💬" : <>+ una SÚPER SERIE del<br />comentario con más likes 💬</>}</div>
+        <div style={{ fontSize: square ? 56 : 64, whiteSpace: "nowrap", color: "#fff", background: "#ff0033", border: "8px solid #121220", borderRadius: 28, padding: "8px 36px", marginTop: 10, boxShadow: "0 12px 0 rgba(0,0,0,0.5)" }}>{tk ? "SEGUIDORES 🙌" : "▶ SUSCRIPTORES EN YOUTUBE"}</div>
+        {tk ? null : <div style={{ fontSize: square ? 72 : 84, whiteSpace: "nowrap", color: "#7dff4a", ...stroke(16), marginTop: square ? 26 : 34, rotate: "2deg", filter: "drop-shadow(0 0 20px rgba(125,255,74,0.6))" }}>SUBO LA TEMPORADA 5 🔥</div>}
+        {tk ? <div style={{ fontSize: 84, color: "#7dff4a", ...stroke(16), marginTop: 40, lineHeight: 1, rotate: "2deg", filter: "drop-shadow(0 0 20px rgba(125,255,74,0.6))" }}>HAGO UNA<br />SÚPER SERIE 🔥</div> : null}
+        <div style={{ fontSize: square ? 40 : 54, color: "#1b1b2f", background: "#ffe14d", border: "7px solid #121220", borderRadius: 24, padding: "8px 28px", marginTop: square ? 16 : 30, rotate: "-2deg", boxShadow: "0 10px 0 rgba(0,0,0,0.45)" }}>{tk ? <>con la historia del<br />comentario con más likes 💬</> : square ? "+ una SÚPER SERIE del comentario con más likes 💬" : <>+ una SÚPER SERIE del<br />comentario con más likes 💬</>}</div>
       </AbsoluteFill>
       {!square ? (
         <div style={{ position: "absolute", left: 0, right: 0, bottom: 70, textAlign: "center", fontFamily: FONT, fontWeight: 700, fontSize: 56, color: "#1b1b2f" }}>
-          <span style={{ background: "#fff", border: "7px solid #121220", borderRadius: 24, padding: "10px 30px" }}>🔔 Suscríbete y comparte</span>
+          <span style={{ background: "#fff", border: "7px solid #121220", borderRadius: 24, padding: "10px 30px" }}>{tk ? "👉 Sígueme y comparte" : "🔔 Suscríbete y comparte"}</span>
         </div>
       ) : null}
     </AbsoluteFill>

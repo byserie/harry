@@ -288,6 +288,7 @@ export const RemotionRoot: React.FC = () => {
         <Still key={c.n} id={`CardT${c.n}`} component={() => <CardTemporada n={c.n} title={c.title} />} width={1920} height={1080} />
       ))}
       <Still id="Flyer500" component={() => <Flyer500 />} width={1080} height={1920} />
+      <Still id="Flyer500TK" component={() => <Flyer500 tk />} width={1080} height={1920} />
       <Still id="Flyer500Cuadrado" component={() => <Flyer500 square />} width={1080} height={1080} />
       <Still id="BannerYT" component={BannerYT} width={2560} height={1440} />
       <Composition id="PromoGU2" component={PromoGU2} durationInFrames={promoGU2Frames} fps={30} width={1080} height={1920} />
