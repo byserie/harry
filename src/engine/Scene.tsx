@@ -201,7 +201,7 @@ export const Scene: React.FC<{ spec: SceneSpec; first?: boolean; dyn?: boolean; 
         {dyn ? <Pops spec={spec} t={t} /> : null}
         {dyn && !first && frame < 4 ? <AbsoluteFill style={{ backgroundColor: "#fff", opacity: 0.6 * (1 - frame / 4) }} /> : null}
       </AbsoluteFill>
-      {first ? null : (
+      {first || spec.quiet ? null : (
         <Sequence durationInFrames={20} layout="none">
           <Audio src={staticFile("sfx/whoosh.wav")} volume={dyn ? 0.45 : 0.25} />
         </Sequence>

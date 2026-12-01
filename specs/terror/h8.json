@@ -1,0 +1,13 @@
+{
+ "id": "h8", "hook": 2.6, "question": 3.6,
+ "scenes": [
+  {"id": "a", "text": "En mi pueblo había un solo canal local. El nueve. Noticias, misa los domingos, y caricaturas viejas en la tarde."},
+  {"id": "b", "text": "Una noche de mil novecientos noventa y siete, mi abuelo dejó la tele prendida. A las tres de la mañana, la imagen cambió."},
+  {"id": "c", "text": "Fondo azul. Música de órgano. Letras blancas. Boletín especial de Protección Civil. Se informa a la población que, a partir de esta noche, ningún familiar ha salido del pueblo."},
+  {"id": "d", "text": "Si alguien toca su puerta diciendo que regresó de viaje, no abra. Si escucha su nombre desde la calle, no conteste. Si un familiar le habla desde otro cuarto de la casa, y usted vive solo… salga por la ventana."},
+  {"id": "e", "text": "Al final, una lista de nombres empezó a subir por la pantalla. Despacio. Como los créditos de una película."},
+  {"id": "f", "text": "Mi abuelo se rió y apagó la tele. Yo alcancé a leer el último nombre de la lista. Era el mío."},
+  {"id": "g", "text": "Al día siguiente, nadie en el pueblo había visto ese boletín. El canal dijo que esa noche no transmitieron nada. Esa misma semana, tocaron la puerta. Era mi tía Rosa. Decía que regresaba de Guadalajara."},
+  {"id": "h", "text": "(pausa) Mi tía Rosa nunca se había ido a Guadalajara."}
+ ]
+}
