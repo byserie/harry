@@ -43,6 +43,15 @@ También se usan las skills del sistema para artefactos, y las del canal: `yt-sc
 - Renders largos: lanzarlos con `setsid nohup … &` y esperar un archivo/log con `FIN`, porque las tareas en segundo plano se cortan a las 2 h.
 - Si un archivo pesa más de 500 MB, entregar una copia comprimida (`ffmpeg -crf 27 -preset veryfast`).
 
+**Repos comparados (diciembre 2026):**
+| Repo | Veredicto |
+|---|---|
+| heygen-com/hyperframes | No se suma: hace lo mismo que Remotion (video con código) y cambiar implicaría rehacer todo. |
+| browser-use/video-use | Queda para cuando el dueño grabe con su voz o su cara: corta muletillas y pone subtítulos. Necesita la clave de ElevenLabs. |
+| bradautomates/claude-video (Watch) | No hace falta: la skill `watch-video` de la sesión hace lo mismo (fotos + transcripción). |
+| yt-dlp | **Instalado** (`pip install yt-dlp`). Lee títulos y metadatos de YouTube. Bajar el video en sí está bloqueado por la red del entorno (los servidores de video de Google no están permitidos). |
+| openai/whisper | Se usa `faster-whisper`, que es el mismo modelo pero más rápido. |
+
 ## 4. Cómo está organizado el código
 
 ```
