@@ -1,0 +1,14 @@
+{
+ "id": "reto10k",
+ "part": 11,
+ "style": "dyn",
+ "min": 0,
+ "minScene": 3.0,
+ "scenes": [
+  {"id": "r1", "text": "Si llegamos a diez mil seguidores…"},
+  {"id": "r2", "text": "convierto UNA de sus historias en una serie completa. Animada. Con temporadas."},
+  {"id": "r3", "text": "Como pasó con El carro en la cochera. Pero esta vez… la historia es TUYA."},
+  {"id": "r4", "text": "Comenta aquí tu historia más rara, más turbia o más increíble. La que tenga más likes… la animo."},
+  {"id": "r5", "text": "Faltan menos de dos mil. ¿Lo logramos?"}
+ ]
+}

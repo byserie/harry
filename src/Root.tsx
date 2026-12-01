@@ -23,6 +23,7 @@ import { gu3, gu3Audio } from "./rd/gu3";
 import { gu4, gu4Audio } from "./rd/gu4";
 import { BannerYT } from "./rd/banner";
 import { Flyer500 } from "./rd/flyer";
+import { PromoReto, retoFrames } from "./rd/reto";
 import { Promo500, promo500Frames } from "./rd/promo500";
 import { CARDS, CardTemporada } from "./rd/cards";
 import { PromoGU2, promoGU2Frames } from "./rd/promo-gu2";
@@ -292,6 +293,7 @@ export const RemotionRoot: React.FC = () => {
       <Still id="Flyer500TK" component={() => <Flyer500 tk />} width={1080} height={1920} />
       <Still id="Flyer500Cuadrado" component={() => <Flyer500 square />} width={1080} height={1080} />
       <Still id="BannerYT" component={BannerYT} width={2560} height={1440} />
+      <Composition id="PromoReto" component={PromoReto} durationInFrames={retoFrames} fps={30} width={1080} height={1920} />
       <Composition id="Promo500" component={Promo500} durationInFrames={promo500Frames} fps={30} width={1080} height={1920} />
       <Composition id="PromoGU2" component={PromoGU2} durationInFrames={promoGU2Frames} fps={30} width={1080} height={1920} />
       <Composition id="Guero4YT" component={GU4YT} durationInFrames={gu4Audio.durationInFrames} fps={30} width={1920} height={1080} />
