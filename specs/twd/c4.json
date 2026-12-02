@@ -7,11 +7,11 @@
  "scenes": [
   {
    "id": "a",
-   "text": "El grupo sigue el rastro de Merle hasta una cocina. Encuentran señales de que se curó la herida con fuego y que escapó por una ventana. Merle está vivo, pero solo y furioso."
+   "text": "El grupo sigue el rastro de Merle hasta una cocina. Encuentran señales de que se curó la herida con fuego y que escapó por una ventana. En el piso hay dos muertos rematados a golpes. Merle está vivo, pero solo y furioso."
   },
   {
    "id": "b",
-   "text": "Mientras buscan el bolso de armas, aparece una banda de hombres armados: los vatos. Atacan, se llevan a Glenn como rehén y piden el bolso a cambio de su vida."
+   "text": "Mientras buscan el bolso de armas, aparece una banda de hombres armados: los vatos. Atacan, se llevan a Glenn como rehén y piden el bolso a cambio de su vida. Daryl atrapa a uno de ellos para tener con qué negociar."
   },
   {
    "id": "c",
@@ -31,11 +31,11 @@
   },
   {
    "id": "g",
-   "text": "De repente, Amy se levanta para ir al baño. Y un grito rompe la noche. Los muertos salieron del bosque y entraron al campamento. Hay caos."
+   "text": "De repente, Amy se levanta para ir al baño. Y un grito rompe la noche. Los muertos salieron del bosque y entraron al campamento. Hay caos. A Amy la muerden en el brazo, y Ed, el esposo de Carol, muere en su carpa."
   },
   {
    "id": "h",
-   "text": "Justo en ese momento llegan Rick y los demás, y entre todos repelen el ataque. Pero el daño ya está hecho. Andrea abraza a su hermana en silencio. Y todos entienden por qué Jim estaba cavando."
+   "text": "Justo en ese momento llegan Rick y los demás, y entre todos repelen el ataque: Rick, Shane y Daryl disparan sin parar hasta tumbar al último. Pero el daño ya está hecho. Andrea abraza a su hermana en silencio. Y todos entienden por qué Jim estaba cavando."
   },
   {
    "id": "i",

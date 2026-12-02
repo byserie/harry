@@ -1,17 +1,53 @@
 {
- "id": "twd1", "hook": 2.6, "question": 3.6, "hookStyle": "narr",
+ "id": "twd1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
  "hookVoice": "Despertó del coma… y el mundo se había acabado.",
  "scenes": [
-  {"id": "a", "text": "Rick Grimes es ayudante del sheriff en un pueblo de Georgia. Un día normal de trabajo, con su compañero y mejor amigo Shane, persiguen a unos delincuentes. Hay un tiroteo. Rick recibe un disparo y cae."},
-  {"id": "b", "text": "Cuando despierta, está solo en una habitación de hospital. Las flores al lado de su cama están secas. No hay enfermeras, no hay médicos, no hay nadie. Camina por los pasillos en bata y encuentra una puerta encadenada con un mensaje pintado: no abrir, muertos adentro. Y del otro lado, unas manos tratan de salir por la rendija."},
-  {"id": "c", "text": "Afuera, el estacionamiento del hospital está lleno de cuerpos. Rick no entiende nada. Camina hasta su casa y la encuentra vacía. Su esposa Lori y su hijo Carl no están. Pero faltan los álbumes de fotos… y eso le da esperanza: se fueron con tiempo."},
-  {"id": "d", "text": "Ahí lo encuentran Morgan y su hijo Duane, que lo golpean con una pala porque creen que es uno de ellos. Cuando ven que no, le explican lo que pasó: los muertos se levantan. Si te muerden, te enfermás, te morís… y volvés. Y la única forma de detenerlos es un golpe en la cabeza."},
-  {"id": "e", "text": "Morgan tiene un dolor enorme: su esposa ya es una de esas criaturas, y todas las noches camina frente a la casa. Él no se anima a terminar con ella."},
-  {"id": "f", "text": "Rick y Morgan van a la comisaría, se bañan con agua caliente por primera vez en semanas y se reparten armas. Rick le deja un radio y le promete hablar cada mañana. Se rumorea que en Atlanta hay un refugio seguro, y ahí va a buscar a su familia."},
-  {"id": "g", "text": "Antes de irse del pueblo, Rick vuelve a un parque donde vio a una mujer convertida, sin piernas, arrastrándose por el pasto. Se agacha frente a ella, le pide perdón por lo que le pasó… y le da descanso. Es la primera vez que vemos quién es Rick: alguien que, incluso en el fin del mundo, sigue siendo humano."},
-  {"id": "h", "text": "Sin gasolina, Rick consigue un caballo y entra a Atlanta. La ciudad está vacía… hasta que dobla una esquina y aparecen cientos. Lo rodean, derriban el caballo, y Rick apenas alcanza a meterse debajo de un tanque abandonado y a trepar adentro."},
-  {"id": "i", "text": "Y mientras Rick está encerrado, la serie nos muestra algo que él no sabe: en un campamento a las afueras de la ciudad, Lori y Carl están vivos. Y Lori está con Shane."},
-  {"id": "j", "text": "Encerrado, sin salida y con los muertos golpeando el metal, Rick piensa que es el final. Y entonces, la radio del tanque se enciende. [[m: Eh, tú. El tonto del tanque. ¿Estás cómodo ahí adentro?]]"},
-  {"id": "k", "text": "Mi opinión: este capítulo es casi una película de terror en silencio. Casi no hay zombies al principio, y aun así da más miedo que cualquier susto: un hospital vacío, una ciudad muerta y un hombre que no sabe nada. Y el final del tanque es de los mejores cliffhangers de la serie."}
+  {
+   "id": "a",
+   "text": "Rick Grimes es ayudante del sheriff en un pueblo de Georgia. Un día normal de trabajo, con su compañero y mejor amigo Shane, persiguen a unos delincuentes. Hay un tiroteo. Rick recibe un disparo y cae. La bala le entra por el costado, justo debajo del chaleco, y Shane le aprieta la herida mientras grita pidiendo ayuda."
+  },
+  {
+   "id": "b",
+   "text": "Cuando despierta, tiene puntos en el costado y un vendaje manchado. Está solo en una habitación de hospital. Las flores al lado de su cama están secas. No hay enfermeras, no hay médicos, no hay nadie. Camina por los pasillos en bata y encuentra una puerta encadenada con un mensaje pintado: no abrir, muertos adentro. Y del otro lado, unas manos tratan de salir por la rendija."
+  },
+  {
+   "id": "c",
+   "text": "Afuera, el estacionamiento del hospital está lleno de cuerpos. Rick no entiende nada. Camina hasta su casa y la encuentra vacía. Su esposa Lori y su hijo Carl no están. Pero faltan los álbumes de fotos… y eso le da esperanza: se fueron con tiempo."
+  },
+  {
+   "id": "d",
+   "text": "Ahí lo encuentran Morgan y su hijo Duane, que lo golpean con una pala porque creen que es uno de ellos. Morgan ve la herida vendada y piensa que es una mordida. Lo ata a la cama y lo vigila con un arma hasta que le baja la fiebre. Cuando ven que no, le explican lo que pasó: los muertos se levantan. Si te muerden, te enfermás, te morís… y volvés. Y la única forma de detenerlos es un golpe en la cabeza."
+  },
+  {
+   "id": "e",
+   "text": "Morgan tiene un dolor enorme: su esposa ya es una de esas criaturas, y todas las noches camina frente a la casa. Una noche sube con un rifle, la tiene en la mira… pero no se anima a terminar con ella."
+  },
+  {
+   "id": "f",
+   "text": "Rick y Morgan van a la comisaría, se bañan con agua caliente por primera vez en semanas y se reparten armas. Rick le deja un radio y le promete hablar cada mañana. Se rumorea que en Atlanta hay un refugio seguro, y ahí va a buscar a su familia. Al salir, Rick reconoce a un compañero policía convertido en el patio, y le dispara en la cabeza."
+  },
+  {
+   "id": "g",
+   "text": "Antes de irse del pueblo, Rick vuelve a un parque donde vio a una mujer convertida, sin piernas, arrastrándose por el pasto. Se agacha frente a ella, le pide perdón por lo que le pasó… y le da descanso con su revólver. Es la primera vez que vemos quién es Rick: alguien que, incluso en el fin del mundo, sigue siendo humano."
+  },
+  {
+   "id": "h",
+   "text": "Sin gasolina, Rick consigue un caballo y entra a Atlanta. La ciudad está vacía… hasta que dobla una esquina y aparecen cientos. Lo rodean, derriban el caballo, y Rick apenas alcanza a meterse debajo de un tanque abandonado y a trepar adentro. En la huida, el bolso con todas las armas queda tirado en la calle."
+  },
+  {
+   "id": "i",
+   "text": "Y mientras Rick está encerrado, la serie nos muestra algo que él no sabe: en un campamento a las afueras de la ciudad, Lori y Carl están vivos. Y Lori está con Shane."
+  },
+  {
+   "id": "j",
+   "text": "Encerrado, sin salida y con los muertos golpeando el metal, Rick piensa que es el final. Adentro hay un soldado convertido que se le tira encima. Rick le dispara, y el estruendo dentro del metal lo deja sordo. Y entonces, la radio del tanque se enciende. [[m: Eh, tú. El tonto del tanque. ¿Estás cómodo ahí adentro?]]"
+  },
+  {
+   "id": "k",
+   "text": "Mi opinión: este capítulo es casi una película de terror en silencio. Casi no hay zombies al principio, y aun así da más miedo que cualquier susto: un hospital vacío, una ciudad muerta y un hombre que no sabe nada. Y el final del tanque es de los mejores cliffhangers de la serie."
+  }
  ]
 }

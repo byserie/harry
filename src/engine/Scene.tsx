@@ -26,7 +26,7 @@ const punchOf = (spec: SceneSpec, t: number) => {
 
 const Chars: React.FC<{ spec: SceneSpec; t: number }> = ({ spec, t }) => {
   const states = spec.chars.map((c) => ({ c, st: charState(c, t) })).filter((o) => o.st.show);
-  states.sort((a, b) => a.st.y - b.st.y);
+  states.sort((a, b) => a.st.y - b.st.y || (a.c.holding?.(t) ? 1 : 0) - (b.c.holding?.(t) ? 1 : 0));
   return (
     <>
       {states.map(({ c, st }, i) =>

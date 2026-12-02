@@ -27,6 +27,7 @@ export type Body = {
   headdress?: string;
   paint?: string; // pintura de guerra
   scar?: boolean;
+  bandage?: boolean; // vendaje con sangre en el costado (herida de bala)
   vest?: string;
   tie?: string;
   glasses?: boolean;
@@ -136,7 +137,7 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   kevin: HUMAN({ top: "#f0c030", bottom: "#3a4a6a", skin: "#e8b48f", shade: "#c99070", hair: "#2a1a10", hairStyle: "short", eye: "#3a2a1a", build: 0.1 }),
   chamarra: HUMAN({ top: "#5a4030", bottom: "#2a2a2a", skin: "#d0c0a8", shade: "#b0a088", hair: "#1a1410", hairStyle: "short", eye: "#3a2a1a", build: 0.4 }),
   rick: HUMAN({ top: "#c8a868", bottom: "#5a4030", skin: "#e8c4a4", shade: "#c9a080", hair: "#5a3a20", hairStyle: "short", eye: "#4a7aa8", build: 0.5, hat: "sheriff", hatColor: "#c8a060" }),
-  rickbata: HUMAN({ top: "#c8d8e0", bottom: "#c8d8e0", skin: "#e8c4a4", shade: "#c9a080", hair: "#5a3a20", hairStyle: "short", eye: "#4a7aa8", build: 0.4 }),
+  rickbata: HUMAN({ bandage: true, top: "#c8d8e0", bottom: "#c8d8e0", skin: "#e8c4a4", shade: "#c9a080", hair: "#5a3a20", hairStyle: "short", eye: "#4a7aa8", build: 0.4 }),
   shane: HUMAN({ top: "#5a80c8", bottom: "#2a3a6a", skin: "#e0b890", shade: "#c09870", hair: "#141418", hairStyle: "buzz", eye: "#3a2a1a", build: 0.7, hat: "cap", hatColor: "#2a3a7a" }),
   lori: HUMAN({ female: true, top: "#c84a4a", bottom: "#2a3a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#3a2414", hairStyle: "long", eye: "#4a6a5a", build: 0.2 }),
   carl: HUMAN({ top: "#7aa8e0", bottom: "#2a3a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#5a3a20", hairStyle: "short", eye: "#4a7aa8", build: 0.1, hat: "sheriff", hatColor: "#c8a060" }),
@@ -412,6 +413,12 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
           fill="rgba(0,0,0,0.14)"
         />
         {b.vest ? <path d={`M ${pt(shoulder, shW * 0.7, -1).x} ${pt(shoulder, shW * 0.7, -1).y} L ${pt(hip, hpW * 0.8, -1).x} ${pt(hip, hpW * 0.8, -1).y} L ${pt(hip, hpW * 0.8, 1).x} ${pt(hip, hpW * 0.8, 1).y} L ${pt(shoulder, shW * 0.7, 1).x} ${pt(shoulder, shW * 0.7, 1).y} Z`} fill={b.vest} stroke={INK} strokeWidth={4} opacity={0.95} /> : null}
+        {b.bandage ? (
+          <g>
+            <path d={`M ${pt(waist, waW + 3, -1).x} ${waist.y - 16} L ${pt(waist, waW + 3, 1).x} ${waist.y - 16} L ${pt(waist, waW + 3, 1).x} ${waist.y + 14} L ${pt(waist, waW + 3, -1).x} ${waist.y + 14} Z`} fill="#f4f0e8" stroke={INK} strokeWidth={4} />
+            <ellipse cx={pt(waist, waW * 0.45, 1).x} cy={waist.y - 1} rx={13} ry={10} fill="#c3121e" opacity={0.9} />
+          </g>
+        ) : null}
         {b.tie ? <path d={`M ${shoulder.x} ${shoulder.y + 4} l -7 14 l 7 60 l 7 -60 Z`} fill={b.tie} stroke={INK} strokeWidth={3} /> : null}
         {/* rayas na'vi en el pecho */}
         {navi && b.stripes && !b.top ? (
