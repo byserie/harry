@@ -57,8 +57,6 @@ const T1 = tools(a1, "h1");
 const R1 = ["1. El refrigerador del fondo se queda CERRADO. Aunque lo golpeen por dentro.", "2. Si entra un señor de sombrero gris, cóbrale lo que traiga. Aunque no traiga nada.", "3. Si alguien pide HIELO después de las 3… dile que no hay.", "4. Nunca digas tu nombre completo en voz alta dentro de la tienda."];
 const s1: Record<string, SceneSpec> = (() => {
   const { w, D } = T1;
-  const c = { uno: w("c", "uno"), golpea: w("c", "golpea"), dos: w("c", "dos") };
-  const d = { tres: w("d", "tres"), cuatro: w("d", "cuatro") };
   void R1;
   const f = { dos: w("f", "dos"), golpe: w("f", "golpe"), radio: w("f", "radio") };
   const g = { cuatro: w("g", "cuatro"), puerta: w("g", "puerta"), senora: w("g", "senora"), mira: w("g", "mira") };
@@ -73,41 +71,6 @@ const s1: Record<string, SceneSpec> = (() => {
       ],
       overlay: ({ t }) => <Hoja k={kf(t, [w("b", "reglas") - 0.3, w("b", "reglas")], [0, 1])} title="REGLAS DEL TURNO NOCTURNO" lines={["Léelas. Apréndelas.", "No preguntes."]} />,
     },
-    c: {
-      // regla 1: el refrigerador que golpean por dentro · regla 2: el señor de sombrero gris
-      bg: ({ t }) => <Tienda t={t} fridgeHit={t > c.golpea && t < c.dos - 0.2 ? 1 : 0} />,
-      chars: [
-        { who: "cajero", x: 300, y: 1560, acts: [{ t: c.golpea, expr: "surprise" }, { t: c.golpea, look: -1 }, { t: c.dos, look: null }, { t: c.dos + 1.4, expr: "focus" }] },
-        { who: "traje", x: 1500, y: 1560, facing: -1, show: false, acts: [{ t: c.dos + 1.3, show: true }, { t: c.dos + 1.3, walk: 760, dur: 2 }, { t: c.dos + 3.4, pose: "shrug", dur: 3 }] },
-      ],
-      sfx: [{ t: c.uno, s: "boom", v: 0.6 }, { t: c.golpea, s: "knock", v: 0.9 }, { t: c.golpea + 0.5, s: "knock", v: 0.9 }, { t: c.dos, s: "boom", v: 0.6 }, { t: c.dos + 1.3, s: "doorbell", v: 0.5 }],
-      shake: [[c.golpea, 0.5, 0.4], [c.golpea + 0.5, 0.5, 0.4]],
-      overlay: ({ t }) => (
-        <>
-          <RuleCard t={t} at={c.uno - 0.15} n={1} text="El refrigerador del fondo se queda CERRADO." />
-          <RuleCard t={t} at={c.dos - 0.15} n={2} text="Si entra un señor de sombrero gris, cóbrale lo que traiga." />
-          <Scare t={t} t0={c.dos + 3.4} t1={D("c") + 0.2} text="🫴 NO TRAE NADA" color="#f0e8d0" size={80} top={330} />
-        </>
-      ),
-    },
-    d: {
-      // regla 3: el hielo · regla 4: tu nombre
-      bg: ({ t }) => <Tienda t={t} fx={620} freezer={t > d.tres + 1.2 && t < d.cuatro - 0.2 ? 1 : 0} />,
-      chars: [{ who: "cajero", x: 380, y: 1560, acts: [{ t: d.cuatro + 1.3, expr: "surprise" }, { t: d.cuatro + 1.6, pose: "cower", dur: 3 }] }],
-      sfx: [{ t: d.tres, s: "boom", v: 0.6 }, { t: d.cuatro, s: "boom", v: 0.6 }],
-      overlay: ({ t }) => (
-        <>
-          <RuleCard t={t} at={d.tres - 0.15} n={3} text="Si alguien pide HIELO después de las 3… dile que no hay." />
-          <RuleCard t={t} at={d.cuatro - 0.15} n={4} text="Nunca digas tu nombre completo en voz alta." />
-          <Scare t={t} t0={d.tres + 1.4} t1={d.cuatro - 0.2} text="🧊 03:00 AM" color="#9ad8ff" size={100} top={330} />
-          {t > d.cuatro + 1.4 ? (
-            <AbsoluteFill style={{ alignItems: "center", paddingTop: 330 }}>
-              <div style={{ background: "#c8102e", color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 58, padding: "16px 34px", borderRadius: 18, border: "6px solid #fff", rotate: "-4deg" }}>HOLA, SOY ███████ 🤫</div>
-            </AbsoluteFill>
-          ) : null}
-        </>
-      ),
-    },
     e: {
       bg: ({ t }) => <Tienda t={t} />,
       chars: [
@@ -116,12 +79,45 @@ const s1: Record<string, SceneSpec> = (() => {
       ],
       sfx: [{ t: w("e", "corriendo"), s: "doorbell", v: 0.5 }],
     },
+    r1: {
+      bg: ({ t }) => <Tienda t={t} fridgeHit={t > w("r1", "golpea") ? 1 : 0} />,
+      chars: [],
+      sfx: [{ t: 0, s: "boom", v: 0.6 }, { t: w("r1", "golpea"), s: "knock", v: 0.7 }],
+      overlay: ({ t }) => <RuleCard t={t} at={0} n={1} text="El refrigerador del fondo se queda CERRADO. Aunque lo golpeen por dentro." dur={D("r1") + 0.3} />,
+    },
     f: {
       bg: ({ t }) => <Tienda t={t} fridgeHit={t > f.golpe && t < f.golpe + 0.6 ? 1 : 0} />,
       chars: [{ who: "cajero", x: 540, y: 1560, acts: [{ t: f.golpe, expr: "surprise" }, { t: f.golpe, look: -1 }, { t: f.radio, look: null }] }],
       sfx: [{ t: f.golpe, s: "knock", v: 0.9 }],
       shake: [[f.golpe, 0.4, 0.3]],
       overlay: ({ t }) => <Clock t={t} t0={f.dos - 0.2} t1={D("f")} text="02:00 AM" />,
+    },
+    r2: {
+      bg: ({ t }) => <Tienda t={t} />,
+      chars: [],
+      sfx: [{ t: 0, s: "boom", v: 0.6 }],
+      overlay: ({ t }) => <RuleCard t={t} at={0} n={2} text="Si entra un señor de sombrero gris, cóbrale lo que traiga. Aunque no traiga nada." dur={D("r2") + 0.3} />,
+    },
+    s2: {
+      bg: ({ t }) => <Tienda t={t} />,
+      chars: [
+        { who: "cajero", x: 300, y: 1560, acts: [{ t: w("s2", "vacias"), expr: "surprise" }, { t: w("s2", "cobras"), pose: "hold", dur: 1.5 }] },
+        { who: "gris", x: 1500, y: 1560, facing: -1, acts: [{ t: 0.3, walk: 760, dur: 2 }, { t: w("s2", "vacias"), pose: "shrug", dur: 2 }, { t: w("s2", "sonrie"), expr: "joy" }, { t: w("s2", "puerta") - 0.4, alpha: 0, dur: 0.8 }] },
+      ],
+      sfx: [{ t: 0.2, s: "doorbell", v: 0.5 }],
+      overlay: ({ t }) => (
+        <>
+          <Clock t={t} t0={0.2} t1={D("s2")} text="02:30 AM" />
+          <Scare t={t} t0={w("s2", "nada") - 0.1} t1={w("s2", "sonrie")} text="$0.00" color="#7dff4a" size={130} top={330} />
+          <Scare t={t} t0={w("s2", "puerta")} t1={D("s2") + 0.2} text="…SIN ABRIR LA PUERTA" color="#f0e8d0" size={80} top={330} />
+        </>
+      ),
+    },
+    r3: {
+      bg: ({ t }) => <Tienda t={t} fx={620} freezer={1} />,
+      chars: [],
+      sfx: [{ t: 0, s: "boom", v: 0.6 }],
+      overlay: ({ t }) => <RuleCard t={t} at={0} n={3} text="Si alguien pide HIELO después de las 3… dile que no hay." dur={D("r3") + 0.3} />,
     },
     g: {
       bg: ({ t }) => <Tienda t={t} wet={kf(t, [g.senora, g.mira], [0, 1])} />,

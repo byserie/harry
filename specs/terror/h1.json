@@ -12,20 +12,28 @@
    "text": "El encargado te da las llaves… y una hoja doblada en cuatro. Reglas del turno nocturno. Léelas. Apréndelas. No preguntes."
   },
   {
-   "id": "c",
-   "text": "Regla uno: el refrigerador del fondo se queda cerrado. Aunque escuches que alguien lo golpea por dentro. Regla dos: si entra un señor de sombrero gris, cóbrale lo que traiga. Aunque no traiga nada."
-  },
-  {
-   "id": "d",
-   "text": "Regla tres: si alguien pide hielo después de las tres… dile que no hay. Regla cuatro: nunca, nunca, digas tu nombre completo en voz alta dentro de la tienda."
-  },
-  {
    "id": "e",
    "text": "Te ríes. El encargado no. Se pone la chamarra, te da una palmada en el hombro y se va casi corriendo, sin voltear."
   },
   {
+   "id": "r1",
+   "text": "Regla uno: el refrigerador del fondo se queda cerrado. Aunque escuches que alguien lo golpea por dentro."
+  },
+  {
    "id": "f",
    "text": "La primera noche es tranquila. Choferes, un borracho, dos chavos comprando papitas. A las dos, desde el refrigerador del fondo, se escucha un golpe. Uno solo. Subes el volumen del radio."
+  },
+  {
+   "id": "r2",
+   "text": "Regla dos: si entra un señor de sombrero gris, cóbrale lo que traiga. Aunque no traiga nada."
+  },
+  {
+   "id": "s2",
+   "text": "A las dos y media entra un señor de sombrero gris. Pone las manos vacías sobre el mostrador. Le cobras… nada. Él sonríe, y se va sin abrir la puerta."
+  },
+  {
+   "id": "r3",
+   "text": "Regla tres: si alguien pide hielo después de las tres… dile que no hay."
   },
   {
    "id": "g",

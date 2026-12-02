@@ -113,6 +113,7 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   guardia2: HUMAN({ top: "#2a4a8a", bottom: "#1a2a4a", skin: "#e8b48f", shade: "#c99070", hair: "#141418", hairStyle: "buzz", eye: "#3a2a1a", build: 0.4 }),
   abuela: HUMAN({ female: true, top: "#6a3a5a", bottom: "#3a2a3a", skin: "#c89070", shade: "#a87050", hair: "#e8e8e0", hairStyle: "braid", eye: "#3a2a1a", build: 0.4 }),
   dueno: HUMAN({ top: "#5a5a4a", bottom: "#3a3a3a", skin: "#e0c0a0", shade: "#c0a080", hair: "#3a3a3a", hairStyle: "short", eye: "#3a2a1a", build: 0.0 }),
+  gris: HUMAN({ top: "#8a8a92", bottom: "#6a6a72", skin: "#d8d0c8", shade: "#b8b0a8", hair: "#5a5a5a", hairStyle: "bald", eye: "#0a0a0a", build: 0.3, tie: "#4a4a52" }),
   vecina: HUMAN({ female: true, top: "#3ab0c8", bottom: "#2a3a5a", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "long", eye: "#3a2a1a", build: 0.3 }),
   soldado: HUMAN({ top: "#5a5a36", bottom: "#46462a", hairStyle: "buzz", mask: true, build: 0.7 }),
   neteyam: NAVI({ beads: "#e8e2c8", build: 0.4 }),
