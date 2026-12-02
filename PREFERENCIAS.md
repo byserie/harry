@@ -46,3 +46,8 @@ Guía completa de Shorts y prompts: ver GUIA-SHORTS.md (la pasó el dueño del c
 - Tú: camisa azul y audífonos rojos (Figure `headphones`). El güero: camisa blanca. La vecina: turquesa. El flaco: verde.
 - Don Ramiro: amarillo, canas y bastón. Doña Tere: canas en chongo, lentes, rebozo violeta sobre blusa naranja.
 - Clotilde 🐔 (la gallina) aparece escondida en TODOS los videos (HorrorShort la pone sola, ~42% del video).
+
+## Recaps de series de acción/zombies (TWD)
+- Mostrar las armas que usa cada personaje en cada momento (revólver, rifle, ballesta, hacha, escopeta, granada…), con fogonazo y sonido de disparo.
+- Sangre permitida en estilo caricatura (manchas rojas, sin heridas gráficas ni vísceras).
+- Contar los detalles clave de cada capítulo (ej.: la herida de bala de Rick, por eso Morgan creyó que era una mordida).
