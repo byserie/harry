@@ -23,6 +23,7 @@ export type HorrorDef = {
   part?: string;
   /** escenas sin subtítulos (cuando el texto ya está en pantalla para leer) */
   noCaptions?: string[];
+  cta?: string;
   /** dónde se esconde Clotilde */
   clotilde?: { x: number; y: number };
 };
@@ -111,16 +112,16 @@ const PartBadge: React.FC<{ text: string }> = ({ text }) => (
   <div style={{ position: "absolute", left: 36, top: 60, background: "#c8102e", color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 50, padding: "8px 26px", borderRadius: 20, border: "5px solid #0a0a10", rotate: "-3deg", boxShadow: "0 8px 0 rgba(0,0,0,0.45)" }}>{text}</div>
 );
 
-const QuestionCard: React.FC<{ text: string }> = ({ text }) => {
+const QuestionCard: React.FC<{ text: string; cta?: string }> = ({ text, cta }) => {
   const t = useCurrentFrame() / 30;
   return (
     <AbsoluteFill style={{ alignItems: "center", paddingTop: 420, fontFamily: FONT, fontWeight: 700, textAlign: "center" }}>
       <div style={{ scale: String(pop(t, 0)), width: 980, padding: "28px 30px", borderRadius: 34, background: "rgba(8,8,14,0.9)", border: "7px solid #ffe14d", fontSize: 84, lineHeight: 1.05, color: "#ffe14d", rotate: "-2deg" }}>{text}</div>
-      <div style={{ marginTop: 40, display: "flex", gap: 40, scale: String(pop(t, 0.4)) }}>
+      <div style={{ marginTop: 40, display: text.includes("SÍ o NO") ? "flex" : "none", gap: 40, scale: String(pop(t, 0.4)) }}>
         <div style={{ fontSize: 90, color: "#fff", background: "#1faa4a", border: "7px solid #0a0a10", borderRadius: 26, padding: "6px 44px" }}>SÍ</div>
         <div style={{ fontSize: 90, color: "#fff", background: "#c8102e", border: "7px solid #0a0a10", borderRadius: 26, padding: "6px 44px" }}>NO</div>
       </div>
-      <div style={{ marginTop: 60, scale: String(pop(t, 1.0)), fontSize: 62, color: "#0a0a10", background: "#fff", border: "7px solid #0a0a10", borderRadius: 30, padding: "14px 36px" }}>Sígueme para la Parte 2 👆</div>
+      <div style={{ marginTop: 60, scale: String(pop(t, 1.0)), fontSize: 62, color: "#0a0a10", background: "#fff", border: "7px solid #0a0a10", borderRadius: 30, padding: "14px 36px" }}>{cta ?? "Sígueme para la Parte 2 👆"}</div>
     </AbsoluteFill>
   );
 };
@@ -162,7 +163,7 @@ export const HorrorShort: React.FC<{ def: HorrorDef }> = ({ def }) => {
               <Scene spec={{ ...def.scenes[last.id], overlay: undefined }} noSfx />
             </Freeze>
           </QFreeze>
-          <QuestionCard text={def.question} />
+          <QuestionCard text={def.question} cta={def.cta} />
           <Audio src={staticFile("sfx/heartbeat.wav")} volume={0.5} />
         </Sequence>
       </AbsoluteFill>

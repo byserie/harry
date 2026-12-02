@@ -161,6 +161,16 @@ export const CAST = {
   tere: { name: "Doña Tere", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 0.93, width: 0.3, extras: [] },
   kevin: { name: "Kevin", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
   chamarra: { name: "El de la chamarra", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  rick: { name: "Rick", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  rickbata: { name: "Rick", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  shane: { name: "Shane", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  lori: { name: "Lori", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  carl: { name: "Carl", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 0.75, width: 0.3, extras: [] },
+  morgan: { name: "Morgan", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  duane: { name: "Duane", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 0.75, width: 0.3, extras: [] },
+  zombi1: { name: "", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  zombi2: { name: "", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  zombi3: { name: "", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
   vecina: { name: "Vecina", color: "#3ab0c8", head: "#d9a07a", hair: "#1a1410", hairStyle: "none", height: 0.95, width: 0.1, extras: [] },
 } satisfies Record<string, CharDef>;
 

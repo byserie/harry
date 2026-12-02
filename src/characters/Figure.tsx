@@ -30,6 +30,8 @@ export type Body = {
   vest?: string;
   tie?: string;
   glasses?: boolean;
+  hat?: "sheriff" | "cap" | "bucket";
+  hatColor?: string;
   headphones?: string; // color de los audífonos (el protagonista del canal)
   build?: number; // 0 flaco … 1 ancho
   wheelchair?: boolean; // siempre sentado en silla de ruedas
@@ -133,6 +135,16 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   tere: HUMAN({ female: true, top: "#e8641a", bottom: "#2a2a34", skin: "#e0b088", shade: "#c09068", hair: "#9a9aa0", hairStyle: "bun", eye: "#3a2a1a", build: 0.8, glasses: true, vest: "#8a3ab8" }),
   kevin: HUMAN({ top: "#f0c030", bottom: "#3a4a6a", skin: "#e8b48f", shade: "#c99070", hair: "#2a1a10", hairStyle: "short", eye: "#3a2a1a", build: 0.1 }),
   chamarra: HUMAN({ top: "#5a4030", bottom: "#2a2a2a", skin: "#d0c0a8", shade: "#b0a088", hair: "#1a1410", hairStyle: "short", eye: "#3a2a1a", build: 0.4 }),
+  rick: HUMAN({ top: "#c8a868", bottom: "#5a4030", skin: "#e8c4a4", shade: "#c9a080", hair: "#5a3a20", hairStyle: "short", eye: "#4a7aa8", build: 0.5, hat: "sheriff", hatColor: "#c8a060" }),
+  rickbata: HUMAN({ top: "#c8d8e0", bottom: "#c8d8e0", skin: "#e8c4a4", shade: "#c9a080", hair: "#5a3a20", hairStyle: "short", eye: "#4a7aa8", build: 0.4 }),
+  shane: HUMAN({ top: "#5a80c8", bottom: "#2a3a6a", skin: "#e0b890", shade: "#c09870", hair: "#141418", hairStyle: "buzz", eye: "#3a2a1a", build: 0.7, hat: "cap", hatColor: "#2a3a7a" }),
+  lori: HUMAN({ female: true, top: "#c84a4a", bottom: "#2a3a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#3a2414", hairStyle: "long", eye: "#4a6a5a", build: 0.2 }),
+  carl: HUMAN({ top: "#7aa8e0", bottom: "#2a3a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#5a3a20", hairStyle: "short", eye: "#4a7aa8", build: 0.1, hat: "sheriff", hatColor: "#c8a060" }),
+  morgan: HUMAN({ vest: "#8a3a2a", top: "#e8e0d0", bottom: "#3a3a3a", skin: "#7a5038", shade: "#5a3a28", hair: "#1a1410", hairStyle: "buzz", eye: "#1a1010", build: 0.5 }),
+  duane: HUMAN({ top: "#c84a3a", bottom: "#3a3a4a", skin: "#7a5038", shade: "#5a3a28", hair: "#1a1410", hairStyle: "buzz", eye: "#1a1010", build: 0.1 }),
+  zombi1: HUMAN({ top: "#6a6a5a", bottom: "#4a4a3a", skin: "#8ab07a", shade: "#6a9060", hair: "#3a3a2a", hairStyle: "short", eye: "#f0f0d0", build: 0.4 }),
+  zombi2: HUMAN({ female: true, top: "#8a5a6a", bottom: "#4a3a3a", skin: "#90b880", shade: "#709860", hair: "#2a2a1a", hairStyle: "long", eye: "#f0f0d0", build: 0.2 }),
+  zombi3: HUMAN({ top: "#4a5a7a", bottom: "#3a3a3a", skin: "#7aa070", shade: "#5a8050", hair: "#1a1a10", hairStyle: "buzz", eye: "#f0f0d0", build: 0.6 }),
   vecina: HUMAN({ female: true, top: "#3ab0c8", bottom: "#2a3a5a", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "long", eye: "#3a2a1a", build: 0.3 }),
   soldado: HUMAN({ top: "#5a5a36", bottom: "#46462a", hairStyle: "buzz", mask: true, build: 0.7 }),
   neteyam: NAVI({ beads: "#e8e2c8", build: 0.4 }),
@@ -635,6 +647,26 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
           <rect x={fx - eyeSp - 12} y={eyeY - 10} width={24} height={20} rx={6} />
           <rect x={fx + eyeSp - 12} y={eyeY - 10} width={24} height={20} rx={6} />
           <line x1={fx - eyeSp + 12} y1={eyeY} x2={fx + eyeSp - 12} y2={eyeY} />
+        </g>
+      ) : null}
+      {b.hat ? (
+        <g stroke={INK} strokeWidth={4}>
+          {b.hat === "sheriff" ? (
+            <>
+              <ellipse cx={0} cy={-ry * 0.72} rx={rx * 1.75} ry={ry * 0.22} fill={b.hatColor ?? "#c8a060"} />
+              <path d={`M ${-rx * 0.85} ${-ry * 0.72} Q ${-rx * 0.85} ${-ry * 1.55} 0 ${-ry * 1.5} Q ${rx * 0.85} ${-ry * 1.55} ${rx * 0.85} ${-ry * 0.72} Z`} fill={b.hatColor ?? "#c8a060"} />
+              <rect x={-rx * 0.85} y={-ry * 0.95} width={rx * 1.7} height={ry * 0.16} fill="#6a4a2a" />
+            </>
+          ) : b.hat === "cap" ? (
+            <>
+              <path d={`M ${-rx * 0.95} ${-ry * 0.55} Q ${-rx} ${-ry * 1.4} 0 ${-ry * 1.38} Q ${rx} ${-ry * 1.4} ${rx * 0.95} ${-ry * 0.55} Z`} fill={b.hatColor ?? "#2a3a7a"} />
+              <path d={`M ${fx > 0 ? rx * 0.6 : -rx * 0.6} ${-ry * 0.62} L ${fx > 0 ? rx * 1.6 : -rx * 1.6} ${-ry * 0.5} L ${fx > 0 ? rx * 0.7 : -rx * 0.7} ${-ry * 0.4} Z`} fill={b.hatColor ?? "#2a3a7a"} />
+            </>
+          ) : (
+            <>
+              <path d={`M ${-rx * 1.3} ${-ry * 0.45} Q 0 ${-ry * 0.75} ${rx * 1.3} ${-ry * 0.45} L ${rx * 0.85} ${-ry * 0.8} Q 0 ${-ry * 1.55} ${-rx * 0.85} ${-ry * 0.8} Z`} fill={b.hatColor ?? "#e8e0c0"} />
+            </>
+          )}
         </g>
       ) : null}
       {b.headphones ? (
