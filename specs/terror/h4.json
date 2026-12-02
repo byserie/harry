@@ -1,13 +1,40 @@
 {
- "id": "h4", "hook": 2.6, "question": 3.6,
+ "id": "h4",
+ "hook": 2.6,
+ "question": 3.6,
  "scenes": [
-  {"id": "a", "text": "El grupo se llama Familia Ramírez. Ochenta y tres mensajes al día. Memes, cadenas, buenos días con flores."},
-  {"id": "b", "text": "El martes, el abuelo Chuy se murió. Infarto, en su silla, viendo la tele. El grupo se llenó de veladoras y descanse en paz."},
-  {"id": "c", "text": "El jueves, a las tres de la mañana, te vibra el celular. Chuy: audio, siete segundos. Te sientas en la cama. Seguro alguien tiene su celular, piensas. Alguna tía."},
-  {"id": "d", "text": "Le escribes a tu prima por privado: ¿quién tiene el celular del abuelo? Te contesta al instante: lo enterramos con él. Mi mamá se lo puso en la bolsa del saco. Estaba prendido."},
-  {"id": "e", "text": "Le das play. Es su voz. Ronca, cansada. Ya llegué, mijo. Aquí está muy oscuro."},
-  {"id": "f", "text": "Nadie contesta en el grupo. Ves que todos lo escucharon. Doble palomita azul. Nadie escribe."},
-  {"id": "g", "text": "A las tres y cinco, otro mensaje. Esta vez es una foto. Es tu cuarto. Desde la esquina. Desde arriba."},
-  {"id": "h", "text": "Y tú estás en la cama, con el celular en la mano, mirando la foto. (pausa) Debajo, un mensaje: no apagues la luz."}
- ]
+  {
+   "id": "a",
+   "text": "El grupo se llama Familia Ramírez. Ochenta y tres mensajes al día. Memes, cadenas, buenos días con flores."
+  },
+  {
+   "id": "b",
+   "text": "El martes, el abuelo Chuy se murió. Infarto, en su silla, viendo la tele. El grupo se llenó de veladoras y descanse en paz."
+  },
+  {
+   "id": "c",
+   "text": "El jueves, a las tres de la mañana, te vibra el celular. Chuy: audio, siete segundos. Te sientas en la cama. Seguro alguien tiene su celular, piensas. Alguna tía."
+  },
+  {
+   "id": "d",
+   "text": "Le escribes a tu prima por privado: ¿quién tiene el celular del abuelo? Te contesta al instante: lo enterramos con él. Mi mamá se lo puso en la bolsa del saco. Estaba prendido."
+  },
+  {
+   "id": "e",
+   "text": "Le das play. Es su voz. Ronca, cansada. Ya llegué, mijo. Aquí está muy oscuro."
+  },
+  {
+   "id": "f",
+   "text": "Nadie contesta en el grupo. Ves que todos lo escucharon. Doble palomita azul. Nadie escribe."
+  },
+  {
+   "id": "g",
+   "text": "A las tres y cinco, otro mensaje. Esta vez es una foto. Es tu cuarto. Desde la esquina. Desde arriba."
+  },
+  {
+   "id": "h",
+   "text": "Y tú estás en la cama, con el celular en la mano, mirando la foto. (pausa) Debajo, un mensaje: no apagues la luz."
+  }
+ ],
+ "hookVoice": "Mi abuelo murió el martes… y el jueves mandó un audio al grupo."
 }

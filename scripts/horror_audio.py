@@ -45,6 +45,29 @@ def drone(dur, seed=3):
     return out / (np.max(np.abs(out)) + 1e-9)
 
 
+def whisper(text):
+    """Voz del gancho: otra voz (ef_dora), lenta, más grave, susurrada y con eco."""
+    from scipy.signal import fftconvolve, resample_poly
+    old = (A.ENGINE, A.SPEED)
+    A.ENGINE, A.SPEED = "kokoro:ef_dora", 0.8
+    try:
+        x = A.tts(text, 0)
+    finally:
+        A.ENGINE, A.SPEED = old
+    y = resample_poly(x, 25, 23).astype(np.float32)  # más lento y más grave
+    win = int(0.015 * A.SR)
+    env = np.convolve(np.abs(y), np.ones(win) / win, mode="same")
+    breath = A.bp(A.noise(len(y)), 1200, 6500) * env * 2.2
+    dry = A.lp(y, 3200) * 0.5 + breath * 0.7
+    n = int(0.9 * A.SR)
+    ir = A.noise(n) * np.exp(-np.arange(n) / A.SR / 0.22)
+    wet = fftconvolve(dry, ir)[: len(dry) + n // 2]
+    out = np.zeros(len(wet), dtype=np.float32)
+    out[: len(dry)] += dry
+    out += 0.03 * wet / (np.max(np.abs(wet)) + 1e-9) * np.max(np.abs(dry)) * 8
+    return out / (np.max(np.abs(out)) + 1e-9) * 0.85
+
+
 def tts_pausa(text, idx):
     parts = [p.strip() for p in text.split("(pausa)")]
     sigs, words, t = [], [], 0.0
@@ -66,6 +89,9 @@ def main(path):
     spec = json.loads(Path(path).read_text())
     cid = spec["id"]
     hook = float(spec.get("hook", 2.6))
+    hv = whisper(spec["hookVoice"]) if spec.get("hookVoice") else None
+    if hv is not None:
+        hook = max(hook, 0.35 + len(hv) / A.SR + 0.35)
     question = float(spec.get("question", 3.6))
     scenes, words_all, lines = [], [], []
     frame = int(round(hook * FPS))
@@ -92,6 +118,8 @@ def main(path):
     n = int(dur * A.SR) + A.SR
     voice = np.zeros(n)
     mask = np.zeros(n)
+    if hv is not None:
+        A.place(voice, hv, 0.35)
     for st, sig in lines:
         A.place(voice, sig, st)
         mask[int(st * A.SR): int(st * A.SR) + len(sig)] = 1
