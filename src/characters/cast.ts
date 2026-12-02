@@ -143,6 +143,8 @@ export const CAST = {
   abuela: { name: "Abuela", color: "#6a3a5a", head: "#c89070", hair: "#e8e8e0", hairStyle: "none", height: 0.88, width: 0.4, extras: [] },
   dueno: { name: "Dueño", color: "#5a5a4a", head: "#e0c0a0", hair: "#3a3a3a", hairStyle: "none", height: 1.06, width: 0.0, extras: [] },
   gris: { name: "Señor", color: "#8a8a92", head: "#d8d0c8", hair: "#5a5a5a", hairStyle: "none", height: 1.04, width: 0.3, extras: [] },
+  licha: { name: "Licha", color: "#6a8a7a", head: "#e8c4a4", hair: "#3a2414", hairStyle: "none", height: 0.95, width: 0.1, extras: [] },
+  ivan: { name: "Iván", color: "#4a4a4a", head: "#d9a07a", hair: "#1a1410", hairStyle: "none", height: 1.08, width: 0, extras: [] },
   vecina: { name: "Vecina", color: "#3ab0c8", head: "#d9a07a", hair: "#1a1410", hairStyle: "none", height: 0.95, width: 0.1, extras: [] },
 } satisfies Record<string, CharDef>;
 

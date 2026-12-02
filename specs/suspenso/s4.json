@@ -1,0 +1,42 @@
+{
+ "id": "s4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookVoice": "Cada noche llevo comida para seis… y siempre abre un niño solo.",
+ "jump": "2 SEMANAS ANTES",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Repartidor de app. Turno de noche. Todos los días, a las diez en punto, el mismo pedido: seis hamburguesas, seis refrescos, seis papas."
+  },
+  {
+   "id": "b",
+   "text": "Misma dirección. Una casa al final de una privada, con las cortinas cerradas. Y siempre abre el mismo niño. Ocho años, pijama de dinosaurios."
+  },
+  {
+   "id": "c",
+   "text": "Recibe las bolsas, te da el dinero exacto y te dice: [[k: Gracias. Mis papás te mandan saludos.]]"
+  },
+  {
+   "id": "d",
+   "text": "Nunca has visto a sus papás. Nunca has escuchado otra voz adentro. Ni una tele. Ni un perro. Nada. Y el niño siempre trae la misma pijama. Todas las noches."
+  },
+  {
+   "id": "e",
+   "text": "La segunda semana, el niño te da propina. Un billete de doscientos, doblado en cuatro. Te subes a la moto y lo abres. Adentro hay un papelito. Letra de niño, con crayón."
+  },
+  {
+   "id": "f",
+   "text": "[[k: No somos seis. Soy yo solo. Ellos no han salido del sótano desde mayo.]]"
+  },
+  {
+   "id": "g",
+   "text": "Regresas. Tocas. Nadie abre. Te asomas por la ventana."
+  },
+  {
+   "id": "h",
+   "text": "La puerta del sótano está abierta. (pausa) Y el niño, parado junto a ella, te saluda. Despacito."
+  }
+ ],
+ "hookStyle": "whisper"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "s6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookVoice": "Mi papá murió y me dejó la llave de una casa que nadie sabía que existía.",
+ "jump": "1 SEMANA ANTES",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Tu papá era trailero. Se iba quince días, regresaba cinco. Así toda tu vida. Murió en la carretera, en Sinaloa."
+  },
+  {
+   "id": "b",
+   "text": "En la lectura del testamento, el licenciado le da a tu mamá la casa. A tu hermana, el carro. Y a ti, un sobre cerrado."
+  },
+  {
+   "id": "c",
+   "text": "Adentro, una llave y una dirección: calle Pino veintidós, Culiacán. Y una nota con su letra: perdóname. Cuídalos."
+  },
+  {
+   "id": "d",
+   "text": "Tu mamá no sabe de ninguna casa en Culiacán. Nadie sabe. Pero cuando ve la llave, se pone pálida. Y se encierra en su cuarto sin decir nada."
+  },
+  {
+   "id": "e",
+   "text": "Manejas once horas. La casa es igual a la tuya. Mismo color. Mismas macetas. Hasta el mismo tapete de bienvenida."
+  },
+  {
+   "id": "f",
+   "text": "Metes la llave. Antes de que empujes la puerta, se abre sola. Dos niños. Tienen tu cara. Tu misma cara de chiquito. [[k: Hola, hermano.]]"
+  },
+  {
+   "id": "g",
+   "text": "Detrás de ellos sale una señora. Te ve. Llora. (pausa) [[f: Tú debes ser el de Tijuana. Tu papá dijo que vendrías. Y que te iba a decir la verdad sobre tu mamá.]]"
+  }
+ ],
+ "hookStyle": "narr"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "s3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookVoice": "Compré un celular usado… y le siguen llegando mensajes al dueño anterior.",
+ "jump": "1 SEMANA ANTES",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Tu celular se rompió y no tenías para uno nuevo. En el tianguis de los domingos, un señor vendía uno casi nuevo. Ochocientos pesos. Sin caja, sin cargador."
+  },
+  {
+   "id": "b",
+   "text": "El lunes empezaron los mensajes. De un número sin foto. Para alguien llamado Rolo. ¿Ya lo enterraste? Con una carita riéndose. Contestas: número equivocado. Doble palomita azul. Nadie responde."
+  },
+  {
+   "id": "c",
+   "text": "El martes, otro: Rolo, no te hagas. El patrón quiere la pala de regreso. Y una hora después: si no contestas, vamos por ti al tianguis. Domingo, como siempre."
+  },
+  {
+   "id": "d",
+   "text": "El miércoles revisas la galería. El dueño anterior no borró todo. Hay una sola foto. Un terreno baldío, de noche. Tierra recién movida. Y una pala recargada en un árbol."
+  },
+  {
+   "id": "e",
+   "text": "El jueves vas a la policía. En la fila, te llega otro mensaje. Una foto."
+  },
+  {
+   "id": "f",
+   "text": "Eres tú. En la fila de la policía. Desde atrás. Y abajo: bonita chamarra, Rolo. ¿Ya les contaste?"
+  },
+  {
+   "id": "g",
+   "text": "Volteas. (pausa) Hay diez personas detrás de ti. Todas mirando su celular."
+  }
+ ],
+ "hookStyle": "narr"
+}

@@ -114,6 +114,8 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   abuela: HUMAN({ female: true, top: "#6a3a5a", bottom: "#3a2a3a", skin: "#c89070", shade: "#a87050", hair: "#e8e8e0", hairStyle: "braid", eye: "#3a2a1a", build: 0.4 }),
   dueno: HUMAN({ top: "#5a5a4a", bottom: "#3a3a3a", skin: "#e0c0a0", shade: "#c0a080", hair: "#3a3a3a", hairStyle: "short", eye: "#3a2a1a", build: 0.0 }),
   gris: HUMAN({ top: "#8a8a92", bottom: "#6a6a72", skin: "#d8d0c8", shade: "#b8b0a8", hair: "#5a5a5a", hairStyle: "bald", eye: "#0a0a0a", build: 0.3, tie: "#4a4a52" }),
+  licha: HUMAN({ female: true, top: "#6a8a7a", bottom: "#3a3a4a", skin: "#e8c4a4", shade: "#c9a080", hair: "#3a2414", hairStyle: "bob", eye: "#0a0a0a", build: 0.2, glasses: true }),
+  ivan: HUMAN({ top: "#4a4a4a", bottom: "#2a2a34", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "short", eye: "#0a0a0a", build: 0.0 }),
   vecina: HUMAN({ female: true, top: "#3ab0c8", bottom: "#2a3a5a", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "long", eye: "#3a2a1a", build: 0.3 }),
   soldado: HUMAN({ top: "#5a5a36", bottom: "#46462a", hairStyle: "buzz", mask: true, build: 0.7 }),
   neteyam: NAVI({ beads: "#e8e2c8", build: 0.4 }),

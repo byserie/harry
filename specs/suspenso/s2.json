@@ -1,0 +1,42 @@
+{
+ "id": "s2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookVoice": "Un pasajero me pagó cinco mil por manejar en círculos tres horas.",
+ "jump": "3 HORAS ANTES",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Último viaje de la noche. Un señor de traje, con una bolsa de papitas, se sube en la colonia Cacho. Destino: ninguno."
+  },
+  {
+   "id": "b",
+   "text": "Te enseña cinco billetes de mil. [[m: Es para ti si manejas por la ciudad tres horas. Sin parar. Sin preguntar. Si paras, te bajas tú… y me quedo con el carro.]]"
+  },
+  {
+   "id": "c",
+   "text": "Cinco mil pesos. Lo que ganas en dos semanas. Arrancas."
+  },
+  {
+   "id": "d",
+   "text": "Bulevar Agua Caliente. Vía Rápida. Otra vez Agua Caliente. Él come papitas, tranquilo, mirando por la ventana."
+  },
+  {
+   "id": "e",
+   "text": "A la hora, ves en el espejo un Jetta gris. Dos carros atrás. A la hora y media, un carro atrás. A las dos horas, pegado a tu defensa. Con las luces altas."
+  },
+  {
+   "id": "f",
+   "text": "Señor, nos vienen siguiendo. [[m: Ya sé. Por eso no puedes parar.]] Y te ofrece papitas."
+  },
+  {
+   "id": "g",
+   "text": "A las dos horas cincuenta, se prende una luz en el tablero. Reserva de gasolina. Le enseñas la aguja."
+  },
+  {
+   "id": "h",
+   "text": "Él deja de comer. Se limpia los dedos en el pantalón. (pausa) Y por primera vez en toda la noche, deja de sonreír. [[m: Entonces vamos a tener que hacer otra cosa.]]"
+  }
+ ],
+ "hookStyle": "narr"
+}

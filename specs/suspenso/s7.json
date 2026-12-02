@@ -1,0 +1,38 @@
+{
+ "id": "s7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookVoice": "En el intercambio de la oficina, mi regalo eran fotos de mí durmiendo.",
+ "jump": "ESA MAÑANA",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Intercambio navideño de la oficina. Regalo de máximo trescientos pesos. Nombres en papelitos. Tú sacaste a la de contabilidad y le compraste una taza."
+  },
+  {
+   "id": "b",
+   "text": "Te toca abrir el tuyo al final. Caja roja, moño dorado, sin tarjeta. Todos gritan: que lo abra, que lo abra."
+  },
+  {
+   "id": "c",
+   "text": "Adentro hay un sobre amarillo. Y adentro del sobre, fotos. Eres tú. Durmiendo. En tu cama. Con tu pijama gris."
+  },
+  {
+   "id": "d",
+   "text": "Una foto por noche. Lunes, martes, miércoles, jueves. La última es de anoche. Tomada desde adentro de tu cuarto. Desde la esquina. Junto al clóset."
+  },
+  {
+   "id": "e",
+   "text": "Tú vives solo. Nadie tiene llave de tu casa. Al fondo de la caja, una tarjeta. Una sola frase: esta noche sí me vas a ver."
+  },
+  {
+   "id": "f",
+   "text": "Tus compañeros siguen cantando. Nadie se da cuenta. Levantas la vista. Doce personas. Todas aplauden. Todas sonríen."
+  },
+  {
+   "id": "g",
+   "text": "Menos una. (pausa) Licha, la de recepción, no está aplaudiendo. Te está mirando. Y en su escritorio, junto al teclado, hay un llavero igual al tuyo. Con una llave igual a la tuya."
+  }
+ ],
+ "hookStyle": "narr"
+}

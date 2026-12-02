@@ -1,0 +1,38 @@
+{
+ "id": "s9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookVoice": "Trabajo en objetos perdidos. Me ofrecieron veinte mil por perder una maleta.",
+ "jump": "LA NOCHE ANTERIOR",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Trabajas en objetos perdidos del aeropuerto de Tijuana. Lo que nadie reclama en treinta días, se dona o se destruye."
+  },
+  {
+   "id": "b",
+   "text": "Hay una maleta negra que lleva veintinueve días. Sin etiqueta. Con candado. Pesada. Mañana se destruye."
+  },
+  {
+   "id": "c",
+   "text": "Esa noche, en el estacionamiento, te espera un hombre de traje. Sabe tu nombre. Sabe que tienes una hija. Te da un sobre. Veinte mil pesos."
+  },
+  {
+   "id": "d",
+   "text": "[[m: Mañana esa maleta no se destruye. Se pierde. La dejas en la puerta seis a las cinco de la mañana. Y te olvidas de que existe.]]"
+  },
+  {
+   "id": "e",
+   "text": "Aceptas. Esa noche no duermes. Cuentas los billetes tres veces. Es la renta de seis meses. A las cuatro y media, vas por ella a la bodega. La sacas del estante. Pesa más que ayer."
+  },
+  {
+   "id": "f",
+   "text": "Y empieza a vibrar. Adentro, suena un celular. La das vuelta. Por un hueco del cierre se ve la pantalla. Llamada entrante: mi amor."
+  },
+  {
+   "id": "g",
+   "text": "La llamada se corta. (pausa) Y desde adentro de la maleta, algo golpea. Dos veces. Despacito."
+  }
+ ],
+ "hookStyle": "narr"
+}

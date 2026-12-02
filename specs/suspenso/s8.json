@@ -1,0 +1,42 @@
+{
+ "id": "s8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookVoice": "Mi primo desaparecido volvió para Navidad… y mi abuela me dijo: ese no es tu primo.",
+ "jump": "ESA NOCHEBUENA",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Tu primo Iván desapareció hace diez años. Tenía quince. Salió a la tienda y nunca regresó. Tu tía nunca quitó su foto de la sala. Nunca cambió su número."
+  },
+  {
+   "id": "b",
+   "text": "Esta Nochebuena, a las once, tocaron la puerta. Era él. Más alto. Más flaco. Con barba. Pero era él."
+  },
+  {
+   "id": "c",
+   "text": "Tu tía se desmayó. Todos lloraron. Les contó que lo tuvieron trabajando en un rancho en Sonora. Que se escapó. Que solo quería pasar Navidad con su familia."
+  },
+  {
+   "id": "d",
+   "text": "Se sabía todo. Los nombres de todos. El apodo de tu abuelo. La canción que le cantaba tu tía de chiquito."
+  },
+  {
+   "id": "e",
+   "text": "A medianoche, se tomaron la foto familiar. Tu abuela te jaló del brazo. Te habló al oído."
+  },
+  {
+   "id": "f",
+   "text": "[[f: Iván tenía una cicatriz en la mano. Se la hizo con un vidrio, a los siete. Ese muchacho no tiene nada.]]"
+  },
+  {
+   "id": "g",
+   "text": "Miraste su mano. Lisa. Y él, desde el otro lado de la sala, te miró a ti. Y sonrió. Como si te hubiera escuchado."
+  },
+  {
+   "id": "h",
+   "text": "(pausa) En la foto, todos salieron mirando a la cámara. Menos él. Él salió mirándote a ti."
+  }
+ ],
+ "hookStyle": "whisper"
+}

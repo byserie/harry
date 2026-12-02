@@ -1,0 +1,42 @@
+{
+ "id": "s1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookVoice": "Me depositaron cincuenta mil por error… y me llamaron dos personas distintas.",
+ "jump": "5 DÍAS ANTES",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Debías tres meses de renta. Tenías ciento doce pesos en la cuenta."
+  },
+  {
+   "id": "b",
+   "text": "Un martes a las once de la noche te llega una notificación: depósito recibido. Cincuenta mil pesos. Concepto: lo de la camioneta."
+  },
+  {
+   "id": "c",
+   "text": "No conoces a nadie con camioneta. Recargas la app. Cincuenta mil ciento doce. Esa noche no duermes. Haces cuentas. La renta. La tarjeta. Unos tenis."
+  },
+  {
+   "id": "d",
+   "text": "Nadie reclama nada. Al tercer día, ya pagaste la renta."
+  },
+  {
+   "id": "e",
+   "text": "Al cuarto día, a las dos de la mañana, suena tu celular. Número privado. Una voz de señor, tranquila: [[v: No lo gastes. El viernes paso por él. Vives en la calle Mina, número catorce.]] Y cuelga."
+  },
+  {
+   "id": "f",
+   "text": "Te sientas en la cama, sudando. Ya gastaste trece mil."
+  },
+  {
+   "id": "g",
+   "text": "Y entonces suena el otro celular. El del trabajo. El que nadie conoce. Una voz de mujer, llorando: [[f: Ese dinero es para liberar a mi hijo. No se lo des a él. Él es el que lo tiene.]]"
+  },
+  {
+   "id": "h",
+   "text": "Los dos celulares siguen vibrando sobre la mesa. (pausa) Y tú te empiezas a reír. Porque no sabes qué más hacer."
+  }
+ ],
+ "hookStyle": "narr"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "s10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookVoice": "Cuido la casa de unos ricos que están en Europa… pero alguien sigue viviendo ahí.",
+ "jump": "DÍA 1",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Una familia de San Pedro se fue un mes a Europa. Te pagan quince mil por cuidar su casa. Regar las plantas, darle de comer a Lucas y no tocar nada."
+  },
+  {
+   "id": "b",
+   "text": "Casa enorme. Alberca. Ocho recámaras. Cámaras en cada esquina. Te dan la app para verlas desde tu celular."
+  },
+  {
+   "id": "c",
+   "text": "Día dos: en la cocina, un plato sucio en el fregadero. Tú no usaste ese plato. Revisas las cámaras. Nadie entró. Nadie salió."
+  },
+  {
+   "id": "d",
+   "text": "Día tres: dos platos. Y el refri, que llenaste el domingo, tiene la mitad de comida."
+  },
+  {
+   "id": "e",
+   "text": "Día cuatro: Lucas no quiere comer contigo. Agarra su plato con el hocico y se lo lleva arriba. A la recámara principal. Lo sigues."
+  },
+  {
+   "id": "f",
+   "text": "Lucas deja el plato frente al clóset. Y mueve la cola. Contento. Como cuando llega alguien que conoce."
+  },
+  {
+   "id": "g",
+   "text": "Desde adentro del clóset, alguien le dice, en voz bajita: [[v: Buen niño, Lucas.]] Conoces esa voz. Es la del señor de la casa."
+  },
+  {
+   "id": "h",
+   "text": "Tu celular vibra. Un mensaje. Del señor. (pausa) ¿Todo bien en la casa? Aquí en París está precioso."
+  }
+ ],
+ "hookStyle": "whisper"
+}

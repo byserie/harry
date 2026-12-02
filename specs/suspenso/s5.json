@@ -1,0 +1,42 @@
+{
+ "id": "s5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookVoice": "Mi vecino me paga mil pesos por semana para que no mire por la ventana los jueves.",
+ "jump": "2 MESES ANTES",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Don Efraín, el vecino de enfrente. Jubilado, amable, siempre regando sus rosas. El día que te mudaste, te trajo un pastel. Y una propuesta."
+  },
+  {
+   "id": "b",
+   "text": "[[v: Te doy mil pesos cada semana. Lo único que tienes que hacer es no asomarte a la ventana los jueves en la noche.]]"
+  },
+  {
+   "id": "c",
+   "text": "Te reíste. Él no. Mil pesos por no hacer nada. Aceptaste."
+  },
+  {
+   "id": "d",
+   "text": "Cada viernes, un sobre debajo de tu puerta. Ocho semanas. Ocho sobres. Ocho mil pesos."
+  },
+  {
+   "id": "e",
+   "text": "Los jueves cerrabas la cortina y subías la tele. A veces se escuchaban carros. Puertas. Una vez, algo que sonó como un grito. Pero podía ser un gato."
+  },
+  {
+   "id": "f",
+   "text": "El noveno jueves, se va la luz en toda la cuadra. Sin tele. Sin ruido."
+  },
+  {
+   "id": "g",
+   "text": "Y en el silencio, escuchas tu nombre. Desde la calle. Con la voz de tu hermana. Tu hermana vive en Monterrey."
+  },
+  {
+   "id": "h",
+   "text": "Abres la cortina. Solo un poco. (pausa) Don Efraín está en medio de la calle. Mirándote. Y mueve los labios, sin voz: esta semana no hay sobre."
+  }
+ ],
+ "hookStyle": "whisper"
+}

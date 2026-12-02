@@ -69,13 +69,56 @@ def whisper(text):
     return out / (np.max(np.abs(out)) + 1e-9) * 0.9
 
 
+VOICES = {"m": ("kokoro:em_santa", 1.0, None), "f": ("kokoro:ef_dora", 1.0, None), "k": ("kokoro:ef_dora", 1.05, (20, 23)), "v": ("kokoro:em_alex", 0.95, (25, 23))}
+
+
+def tts_voice(text, idx, who):
+    """Diálogo con otra voz: m = hombre, f = mujer, k = niño (más agudo), v = señor grave."""
+    from scipy.signal import resample_poly
+    eng, spd, rs = VOICES[who]
+    old = (A.ENGINE, A.SPEED)
+    A.ENGINE, A.SPEED = eng, spd
+    try:
+        x = A.tts(text, idx)
+    finally:
+        A.ENGINE, A.SPEED = old
+    if rs:
+        x = resample_poly(x, *rs).astype(np.float32)
+    return x
+
+
+def tts_mixed(text, idx):
+    """Texto con diálogos marcados [[m: ...]], [[f: ...]], [[k: ...]], [[v: ...]] → una sola pista."""
+    import re
+    parts = re.split(r"(\[\[[mfkv]:.*?\]\])", text)
+    sigs, words, t = [], [], 0.0
+    for p in parts:
+        p = p.strip()
+        if not p:
+            continue
+        m = re.match(r"\[\[([mfkv]):\s*(.*?)\]\]$", p)
+        if m:
+            s = tts_voice(m.group(2), idx, m.group(1))
+            txt = m.group(2)
+        else:
+            s = A.tts(p, idx)
+            txt = p
+        words += A.word_times(txt, s, t)
+        sigs.append(s)
+        t += len(s) / A.SR
+        gap = np.zeros(int(0.12 * A.SR), dtype=np.float32)
+        sigs.append(gap)
+        t += 0.12
+    return np.concatenate(sigs), words
+
+
 def tts_pausa(text, idx):
     parts = [p.strip() for p in text.split("(pausa)")]
     sigs, words, t = [], [], 0.0
     for i, p in enumerate(parts):
         if p:
-            s = A.tts(p, idx)
-            words += A.word_times(p, s, t)
+            s, ww = tts_mixed(p, idx)
+            words += [{**x, "start": round(x["start"] + t, 3), "end": round(x["end"] + t, 3)} for x in ww]
             sigs.append(s)
             t += len(s) / A.SR
         if i < len(parts) - 1:
@@ -90,12 +133,26 @@ def main(path):
     spec = json.loads(Path(path).read_text())
     cid = spec["id"]
     hook = float(spec.get("hook", 2.6))
-    hv = whisper(spec["hookVoice"]) if spec.get("hookVoice") else None
+    style = spec.get("hookStyle", "whisper")
+    if not spec.get("hookVoice"):
+        hv = None
+    elif style == "whisper":
+        hv = whisper(spec["hookVoice"])
+    elif style == "narr":
+        old = A.SPEED
+        A.SPEED = 0.92  # narrador dramático, más pausado
+        try:
+            hv = A.tts(spec["hookVoice"], 0)
+        finally:
+            A.SPEED = old
+    else:
+        hv = tts_voice(spec["hookVoice"], 0, style)
     if hv is not None:
         hook = max(hook, 0.35 + len(hv) / A.SR + 0.35)
     question = float(spec.get("question", 3.6))
+    jump = float(spec.get("jumpDur", 1.3)) if spec.get("jump") else 0.0
     scenes, words_all, lines = [], [], []
-    frame = int(round(hook * FPS))
+    frame = int(round((hook + jump) * FPS))
     cut_at = None
     for i, s in enumerate(spec["scenes"]):
         sig, wds = tts_pausa(s["text"], i)
@@ -141,7 +198,7 @@ def main(path):
     mix = mix[: int(dur * A.SR)]
     mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.9
     A.write_wav(A.ROOT / "public" / "audio" / f"{cid}.wav", np.stack([mix, mix], 1))
-    out = {"fps": FPS, "durationInFrames": total, "hookFrames": int(round(hook * FPS)), "questionFrom": q_from, "cutAt": cut_at, "scenes": scenes, "words": words_all}
+    out = {"fps": FPS, "durationInFrames": total, "hookFrames": int(round(hook * FPS)), "jumpFrames": int(round(jump * FPS)), "jump": spec.get("jump"), "questionFrom": q_from, "cutAt": cut_at, "scenes": scenes, "words": words_all}
     (A.ROOT / "src" / "data" / f"{cid}.audio.json").write_text(json.dumps(out, ensure_ascii=False))
     print(f"{cid}: {dur:.1f}s  (corte de música en {cut_at and round(cut_at, 1)}s)")
     for sc in scenes:

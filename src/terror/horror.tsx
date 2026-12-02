@@ -8,7 +8,7 @@ import { Word } from "../lib/Captions";
 import { FONT } from "../lib/font";
 import { kf } from "../lib/pose";
 
-export type HorrorAudio = { fps: number; durationInFrames: number; hookFrames: number; questionFrom: number; cutAt: number | null; scenes: { id: string; from: number; dur: number }[]; words: Word[] };
+export type HorrorAudio = { fps: number; durationInFrames: number; hookFrames: number; jumpFrames?: number; jump?: string; questionFrom: number; cutAt: number | null; scenes: { id: string; from: number; dur: number }[]; words: Word[] };
 export type HorrorDef = {
   id: string;
   audio: HorrorAudio;
@@ -90,6 +90,20 @@ const HookCard: React.FC<{ text: string }> = ({ text }) => {
   );
 };
 
+/** Corte "3 DÍAS ANTES": pantalla negra con el texto que se escribe. */
+const JumpCard: React.FC<{ text: string }> = ({ text }) => {
+  const f = useCurrentFrame();
+  const n = Math.min(text.length, Math.floor(f / 0.9));
+  return (
+    <AbsoluteFill style={{ background: "#050508", alignItems: "center", justifyContent: "center" }}>
+      <div style={{ fontFamily: "'Courier New', monospace", fontWeight: 700, fontSize: 96, color: "#fff", letterSpacing: 6, textShadow: "0 0 20px rgba(255,255,255,0.5)" }}>
+        {text.slice(0, n)}
+        <span style={{ opacity: Math.floor(f / 8) % 2 ? 1 : 0 }}>▌</span>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const PartBadge: React.FC<{ text: string }> = ({ text }) => (
   <div style={{ position: "absolute", left: 36, top: 60, background: "#c8102e", color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 50, padding: "8px 26px", borderRadius: 20, border: "5px solid #0a0a10", rotate: "-3deg", boxShadow: "0 8px 0 rgba(0,0,0,0.45)" }}>{text}</div>
 );
@@ -127,6 +141,13 @@ export const HorrorShort: React.FC<{ def: HorrorDef }> = ({ def }) => {
           <HookCard text={def.hook} />
           {def.hookSfx ? <Audio src={staticFile(`sfx/${def.hookSfx}.wav`)} volume={0.6} /> : null}
         </Sequence>
+        {a.jumpFrames && a.jump ? (
+          <Sequence from={a.hookFrames} durationInFrames={a.jumpFrames}>
+            <JumpCard text={a.jump} />
+            <Audio src={staticFile("sfx/whoosh.wav")} volume={0.5} />
+            <Audio src={staticFile("sfx/typing.wav")} volume={0.5} />
+          </Sequence>
+        ) : null}
         {a.scenes.map((s, i) => (
           <Sequence key={s.id} from={s.from} durationInFrames={s.dur} name={s.id}>
             <Scene spec={{ ...def.scenes[s.id], quiet: true }} first={i === 0} />
