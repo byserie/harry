@@ -1,0 +1,49 @@
+{
+ "id": "twd3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Encontró a su familia… con su mejor amigo.",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "El grupo llega al campamento de sobrevivientes en una cantera, afuera de Atlanta. Ahí vive Dale, un señor mayor con su casa rodante, y varias familias. Y cuando Rick baja del camión, se congela."
+  },
+  {
+   "id": "b",
+   "text": "Ahí están Lori y Carl. Vivos. Se abrazan llorando. Pero alguien más se queda mirando la escena sin poder moverse: Shane, su mejor amigo."
+  },
+  {
+   "id": "c",
+   "text": "Lo que Rick no sabe es que Shane le dijo a Lori que él había muerto en el hospital. Y en estas semanas, Shane y Lori estuvieron juntos. Ahora, con Rick de vuelta, Lori lo aleja: le dice que le mintió y que no se le acerque más."
+  },
+  {
+   "id": "d",
+   "text": "Esa misma tarde llega Daryl Dixon del bosque, con su ballesta y unas ardillas para cenar. Pregunta por su hermano Merle. Cuando le cuentan que lo dejaron esposado en una azotea, explota y se lanza contra Rick. Shane lo detiene."
+  },
+  {
+   "id": "e",
+   "text": "Rick decide volver a Atlanta por Merle. Sabe que es peligroso, pero no puede vivir con la culpa. Además, dejó un bolso lleno de armas y el radio para hablar con Morgan. Lo acompañan Daryl, Glenn y T-Dog."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, en el campamento, Ed, un hombre violento, maltrata a su esposa Carol. Shane, frustrado por todo lo de Lori, se lanza contra Ed y lo golpea hasta que lo separan. Todos se dan cuenta de que Shane está al límite."
+  },
+  {
+   "id": "g",
+   "text": "En Atlanta, el grupo sube a la azotea de la tienda. Abren la puerta. Merle no está. En la tubería solo quedan las esposas… y una sierra en el piso. Merle se liberó de la peor forma posible para escapar."
+  },
+  {
+   "id": "h",
+   "text": "Daryl, en vez de llorar, se queda mirando la tubería y sonríe un poco. Si su hermano fue capaz de eso, está vivo. Y está en algún lugar de la ciudad."
+  },
+  {
+   "id": "i",
+   "text": "Y Shane, desde afuera, mira la carpa de Rick y Lori. Le salvó la vida a Lori y a Carl cuando el mundo se cayó, y ahora tiene que verlos con el hombre al que dio por muerto."
+  },
+  {
+   "id": "j",
+   "text": "Mi opinión: acá empieza el verdadero conflicto de la temporada, y no tiene nada que ver con los zombies. Es un triángulo entre dos mejores amigos y una mujer que creyó que era viuda. Shane no es un villano todavía… pero ya se ve que algo se le está rompiendo."
+  }
+ ]
+}

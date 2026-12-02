@@ -105,7 +105,7 @@ const scenes: Record<string, SceneSpec> = {
   },
   k: {
     bg: ({ t }) => <OpinionBg t={t} />,
-    chars: [{ who: "yobz", x: 540, y: 1600, s: 1.3, acts: [{ t: 0, talk: 30 }, { t: 0, expr: "joy" }, { t: w("k", "cliffhangers"), pose: "cheer", dur: 2 }] }],
+    chars: [{ who: "yobz", x: 540, y: 1700, s: 1.9, acts: [{ t: 0, talk: 30 }, { t: 0, expr: "joy" }, { t: w("k", "cliffhangers"), pose: "cheer", dur: 2 }] }],
     overlay: ({ t }) => <Card t={t} t0={0} t1={D("k") + 0.2} text="💬 MI OPINIÓN" />,
   },
 };
@@ -121,4 +121,5 @@ export const twd1: HorrorDef = {
   question: "¿Quién está del otro lado de la radio? 👇",
   cta: "Sígueme para el Capítulo 2 👆",
   part: "T1 · CAP 1",
+  dyn: true,
 };

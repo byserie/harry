@@ -24,6 +24,8 @@ export type HorrorDef = {
   /** escenas sin subtítulos (cuando el texto ya está en pantalla para leer) */
   noCaptions?: string[];
   cta?: string;
+  /** cámara dinámica: golpes de zoom, encuadres que cambian, acercamiento lento y líneas de acción */
+  dyn?: boolean;
   /** dónde se esconde Clotilde */
   clotilde?: { x: number; y: number };
 };
@@ -126,6 +128,14 @@ const QuestionCard: React.FC<{ text: string; cta?: string }> = ({ text, cta }) =
   );
 };
 
+/** Acercamiento lento con paneo alterno durante toda la escena (efecto "Ken Burns"). */
+const Push: React.FC<{ i: number; dur: number; children: React.ReactNode }> = ({ i, dur, children }) => {
+  const f = useCurrentFrame();
+  const k = Math.min(1, f / Math.max(1, dur));
+  const dir = i % 2 ? 1 : -1;
+  return <AbsoluteFill style={{ scale: String(1.02 + 0.09 * k), translate: `${dir * (k - 0.5) * 50}px ${(k - 0.5) * -24}px` }}>{children}</AbsoluteFill>;
+};
+
 const QFreeze: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const f = useCurrentFrame();
   return <AbsoluteFill style={{ scale: String(1.04 + f * 0.0012), filter: "brightness(0.45) saturate(0.6)" }}>{children}</AbsoluteFill>;
@@ -154,7 +164,13 @@ export const HorrorShort: React.FC<{ def: HorrorDef }> = ({ def }) => {
         ) : null}
         {a.scenes.map((s, i) => (
           <Sequence key={s.id} from={s.from} durationInFrames={s.dur} name={s.id}>
-            <Scene spec={{ ...def.scenes[s.id], quiet: true }} first={i === 0} />
+            {def.dyn ? (
+              <Push i={i} dur={s.dur}>
+                <Scene spec={{ ...def.scenes[s.id], quiet: true }} first={i === 0} dyn />
+              </Push>
+            ) : (
+              <Scene spec={{ ...def.scenes[s.id], quiet: true }} first={i === 0} />
+            )}
           </Sequence>
         ))}
         <Sequence from={a.questionFrom}>

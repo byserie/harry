@@ -1,0 +1,49 @@
+{
+ "id": "twd5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Su mejor amigo le apuntó con un rifle… por la espalda.",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Amanece en el campamento. Andrea no se separa de Amy y no deja que nadie se acerque. Sabe lo que va a pasar, y quiere estar ahí."
+  },
+  {
+   "id": "b",
+   "text": "Horas después, Amy abre los ojos. Pero ya no es ella. Andrea le habla, le dice que la quiere, le da su regalo de cumpleaños… y se despide de su hermana. Es uno de los momentos más duros de la temporada."
+  },
+  {
+   "id": "c",
+   "text": "Mientras limpian el campamento, descubren que Jim fue mordido en el ataque. Se pelean sobre qué hacer. Rick propone ir al Centro de Control de Enfermedades, el CDC, donde quizás haya una cura."
+  },
+  {
+   "id": "d",
+   "text": "Shane quiere ir a una base militar. Y en una búsqueda en el bosque, Shane tiene a Rick en la mira de su rifle, por la espalda. Duda… baja el arma. Pero Dale lo vio todo desde lejos."
+  },
+  {
+   "id": "e",
+   "text": "El grupo decide ir al CDC. En el camino, Jim empeora y pide que lo dejen bajo un árbol, mirando el campo. Se despiden de él uno por uno."
+  },
+  {
+   "id": "f",
+   "text": "Llegan al CDC al atardecer. Las puertas de acero están cerradas. Golpean. Nadie abre. Los muertos empiezan a acercarse desde todos lados."
+  },
+  {
+   "id": "g",
+   "text": "Todos quieren irse. Pero Rick ve que la cámara de seguridad se mueve. Hay alguien adentro. Le grita a la cámara que tienen niños, que no tienen comida, que si no abren los está condenando."
+  },
+  {
+   "id": "h",
+   "text": "Y en el último segundo, cuando los muertos ya están encima, la puerta se abre. Una luz blanca los encandila."
+  },
+  {
+   "id": "i",
+   "text": "Detalle que quizás no viste: el regalo de cumpleaños que Andrea le da a Amy es un collar con una sirena, porque a Amy le encantaban de chica. Es un detalle chiquito que convierte esa escena en una de las más tristes de la serie."
+  },
+  {
+   "id": "j",
+   "text": "Mi opinión: la escena de Shane apuntándole a Rick en el bosque es la que define la temporada. No dispara, pero ya lo pensó. Y Dale, el más tranquilo del grupo, ahora sabe algo que nadie más sabe."
+  }
+ ]
+}

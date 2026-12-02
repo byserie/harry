@@ -1,0 +1,45 @@
+{
+ "id": "twd6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El refugio tenía cuenta regresiva… para explotar.",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Adentro los espera el doctor Edwin Jenner, el último científico del CDC. Todos los demás se fueron. Les da comida, duchas calientes y vino. Por una noche, el grupo se siente a salvo."
+  },
+  {
+   "id": "b",
+   "text": "Esa noche, Shane, borracho, se enfrenta a Lori. Le dice que Rick no la merece. Ella lo rechaza y lo empuja para escapar. Shane queda con la cara arañada y la rabia guardada."
+  },
+  {
+   "id": "c",
+   "text": "A la mañana siguiente, Jenner les muestra lo que sabe. En una pantalla gigante proyecta el escaneo del cerebro de una persona infectada: el sujeto de prueba número diecinueve. Se ven las luces del cerebro apagarse… y una chispa roja que vuelve a encender solo la parte más básica. No vuelve la persona. Vuelve el cuerpo."
+  },
+  {
+   "id": "d",
+   "text": "Ahí ven un reloj en la pared con una cuenta regresiva. Jenner admite la verdad: el generador se está quedando sin combustible. Cuando se apague, el edificio se va a descontaminar solo, con una explosión que lo arrasa todo. Y cierra las puertas."
+  },
+  {
+   "id": "e",
+   "text": "Rick le ruega que los deje ir. Jenner duda, y finalmente abre. Pero Andrea, destrozada por lo de Amy, quiere quedarse. Dale se niega a irse sin ella, y ella sale para salvarlo a él."
+  },
+  {
+   "id": "f",
+   "text": "Antes de que Rick salga, Jenner le susurra algo al oído. Rick se queda pálido. No le dice a nadie."
+  },
+  {
+   "id": "g",
+   "text": "El grupo rompe una ventana y escapa justo cuando el CDC explota en una bola de fuego. No hay cura. No hay refugio. No hay gobierno. Solo quedan ellos, la carretera… y un secreto que Rick guarda."
+  },
+  {
+   "id": "h",
+   "text": "Detalle que quizás no viste: el sujeto de prueba diecinueve no era un paciente cualquiera. Era la esposa de Jenner. Por eso, cuando cuenta los datos del escaneo, se le quiebra la voz. No está dando una clase: está viéndola otra vez."
+  },
+  {
+   "id": "i",
+   "text": "Mi opinión: es un final de temporada valiente. En vez de cerrar con un ataque de zombies, cierra con una idea: no hay cura, no hay respuestas, solo hay que seguir. Si llegamos a mil comentarios, hago la temporada dos."
+  }
+ ]
+}

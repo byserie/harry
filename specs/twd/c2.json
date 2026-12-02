@@ -1,0 +1,49 @@
+{
+ "id": "twd2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Para escapar, tuvo que disfrazarse de muerto.",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "La voz de la radio es Glenn, un repartidor de pizzas que conoce la ciudad como nadie. Le dice a Rick que salga del tanque por abajo y corra por un callejón. Rick lo hace, y Glenn lo guía hasta una tienda departamental donde se esconde su grupo."
+  },
+  {
+   "id": "b",
+   "text": "Adentro hay más sobrevivientes: Andrea, Morales, T-Dog y Jacqui. Están furiosos con Rick: el disparo que hizo en la calle atrajo a todos los muertos de la ciudad, y ahora están rodeados."
+  },
+  {
+   "id": "c",
+   "text": "En la azotea está Merle Dixon, un tipo violento y racista que dispara a la calle por diversión, haciendo todavía más ruido. Cuando T-Dog le pide que pare, Merle lo golpea y se autoproclama el jefe. Rick lo sorprende, lo esposa a una tubería del techo y le quita el arma."
+  },
+  {
+   "id": "d",
+   "text": "Ahora necesitan escapar. Rick tiene una idea asquerosa: si los muertos se guían por el olor, hay que oler como ellos. Toman a uno de los caídos y se embarran con sus restos. Rick y Glenn salen a la calle y caminan entre la multitud, lentos, sin hacer ruido. Y funciona."
+  },
+  {
+   "id": "e",
+   "text": "Hasta que empieza a llover. La lluvia lava el disfraz, los muertos empiezan a olerlos, y tienen que correr hasta un camión de carga en una obra en construcción."
+  },
+  {
+   "id": "f",
+   "text": "Glenn roba un auto deportivo con la alarma encendida para alejar a la multitud, mientras Rick lleva el camión hasta la tienda. El grupo baja corriendo y escapa justo a tiempo."
+  },
+  {
+   "id": "g",
+   "text": "Pero alguien quedó atrás. T-Dog tenía la llave de las esposas de Merle, y en el apuro, se le cayó por una alcantarilla. Merle queda solo en la azotea, esposado, gritando, mientras los muertos rompen la puerta."
+  },
+  {
+   "id": "h",
+   "text": "El grupo huye en silencio. Nadie se anima a decirlo, pero todos saben que Merle tiene un hermano en el campamento. Y que no le va a gustar nada lo que hicieron."
+  },
+  {
+   "id": "i",
+   "text": "Detalle que quizás no viste: antes de embarrarse, Rick revisa la cartera del muerto y lee su nombre en voz alta. Dice quién era, que tenía una vida. Es un momento chiquito, pero muestra algo clave en toda la serie: para Rick, los muertos fueron personas antes de ser monstruos."
+  },
+  {
+   "id": "j",
+   "text": "Mi opinión: Merle es odioso, pero dejarlo esposado en una azotea rodeada de muertos es una decisión que pesa. ¿Se lo merecía? ¿O el grupo hizo exactamente lo que no quiere convertirse?"
+  }
+ ]
+}

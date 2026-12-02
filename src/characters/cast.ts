@@ -171,6 +171,18 @@ export const CAST = {
   zombi1: { name: "", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
   zombi2: { name: "", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
   zombi3: { name: "", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  glenn: { name: "Glenn", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  daryl: { name: "Daryl", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  merle: { name: "Merle", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  andrea: { name: "Andrea", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  amy: { name: "Amy", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 0.92, width: 0.3, extras: [] },
+  dale: { name: "Dale", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  jenner: { name: "Jenner", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  tdog: { name: "T-Dog", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  jim: { name: "Jim", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  carol: { name: "Carol", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  ed: { name: "Ed", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  vato: { name: "Guillermo", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
   vecina: { name: "Vecina", color: "#3ab0c8", head: "#d9a07a", hair: "#1a1410", hairStyle: "none", height: 0.95, width: 0.1, extras: [] },
 } satisfies Record<string, CharDef>;
 
