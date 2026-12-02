@@ -115,3 +115,31 @@ export const Blanco: React.FC<{ t: number; t0: number; d?: number }> = ({ t, t0,
   if (t < t0 || t > t0 + d) return null;
   return <AbsoluteFill style={{ background: "#fff", opacity: 1 - (t - t0) / d, pointerEvents: "none" }} />;
 };
+
+export const Bate: React.FC<W> = () => (
+  <g stroke={INK} strokeWidth={3}>
+    <path d="M -4 20 L -10 -130 Q -2 -150 10 -130 L 6 20 Z" fill="#c8a060" />
+    <rect x={-7} y={10} width={14} height={20} rx={4} fill="#3a3a42" />
+  </g>
+);
+export const Arpon: React.FC<W> = () => (
+  <g stroke={INK} strokeWidth={3}>
+    <rect x={-50} y={-5} width={150} height={10} rx={3} fill="#8a6a3a" />
+    <path d="M 100 -14 L 136 0 L 100 14 L 110 0 Z" fill="#c8c8d0" />
+    <rect x={-60} y={-12} width={30} height={24} rx={6} fill="#3a3a42" />
+  </g>
+);
+export const Cubeta: React.FC<W> = () => (
+  <g stroke={INK} strokeWidth={3}>
+    <path d="M -10 -20 Q 20 -50 50 -20" fill="none" strokeWidth={4} />
+    <path d="M -14 -16 L 54 -16 L 46 40 L -6 40 Z" fill="#8a8a96" />
+    <path d="M 0 -18 L 14 -30 L 28 -18" fill="#7ab0d8" />
+  </g>
+);
+export const Bolsa: React.FC<W> = () => (
+  <g stroke={INK} strokeWidth={3}>
+    <path d="M -20 0 L 50 0 L 56 80 L -26 80 Z" fill="#f0ece0" />
+    <path d="M -6 0 Q 15 -30 36 0" fill="none" strokeWidth={4} />
+    <rect x={-10} y={-24} width={18} height={30} fill="#e8a838" />
+  </g>
+);

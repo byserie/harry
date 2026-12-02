@@ -1,0 +1,30 @@
+{
+ "id": "p1metro",
+ "hook": 2.6,
+ "question": 4.2,
+ "hookStyle": "narr",
+ "hookVoice": "Lo mordieron en el Metro… y le quedaban seis horas de ser humano.",
+ "minSec": 61.5,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Siete de la mañana, línea dos del Metro. Óscar iba al trabajo cuando un señor se desmayó en el vagón. Lo quiso ayudar. El señor despertó… y lo mordió. Nadie más en el vagón se dio cuenta. Óscar se tapó la herida con la manga y se bajó en la siguiente estación."
+  },
+  {
+   "id": "b",
+   "text": "En la radio dicen que la infección tarda seis horas. Que no hay cura. Que los mordidos deben entregarse. Óscar se mira el brazo. La mordida ya se está poniendo morada."
+  },
+  {
+   "id": "c",
+   "text": "Óscar no se entrega. Tiene seis horas y una sola cosa en la cabeza: llegar con su hija, que está en la guardería al otro lado de la ciudad, para verla una última vez. Pero la guardería está a dos horas, y el Metro ya empezó a cerrar estaciones."
+  },
+  {
+   "id": "d",
+   "text": "En el andén, una chava lo ve tapándose el brazo. En vez de gritar, se le acerca. Se llama Ximena. Es estudiante de medicina. [[f: Sé de alguien que podría ayudarte. Pero está en la dirección contraria.]]"
+  },
+  {
+   "id": "e",
+   "text": "El cronómetro marca cinco horas y media. ¿Qué hace Óscar? Comenten A o B."
+  }
+ ]
+}

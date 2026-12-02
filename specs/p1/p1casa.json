@@ -1,0 +1,34 @@
+{
+ "id": "p1casa",
+ "hook": 2.6,
+ "question": 4.2,
+ "hookStyle": "whisper",
+ "hookVoice": "Diez millones por treinta días… y una sola regla.",
+ "minSec": 61.5,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "A Mateo le llegó un mensaje: felicidades. Fue seleccionado para un experimento. Diez millones de pesos por vivir treinta días en una casa. Pensó que era una estafa. Hasta que le depositaron mil pesos de adelanto."
+  },
+  {
+   "id": "b",
+   "text": "Un señor amable le explicó la regla: [[m: No puede abrir ninguna ventana. Pase lo que pase. Escuche lo que escuche.]] Mateo firmó."
+  },
+  {
+   "id": "c",
+   "text": "La casa tenía de todo: comida, videojuegos, alberca techada. Había otra concursante, Valeria. Los primeros días, nada raro. Valeria le contó que había ido porque su mamá estaba enferma y necesitaba el dinero. Se hicieron amigos rápido."
+  },
+  {
+   "id": "d",
+   "text": "Hasta que la noche cinco, alguien tocó una ventana. Y dijo el nombre de Mateo. [[f: Mateo, hijo, ábreme.]] Con la voz de su mamá. Mateo se quedó helado. Su mamá vivía a tres horas de ahí. Y no sabía dónde estaba él."
+  },
+  {
+   "id": "e",
+   "text": "A la mañana siguiente, Valeria no estaba. Su cuarto estaba vacío. (pausa) Y su ventana… abierta."
+  },
+  {
+   "id": "f",
+   "text": "Esa noche, volvieron a tocar. Esta vez, con la voz de Valeria. [[f: Mateo, abre. Afuera no es lo que crees.]] ¿Qué hace Mateo? Comenten A o B."
+  }
+ ]
+}

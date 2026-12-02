@@ -42,6 +42,7 @@ const Chars: React.FC<{ spec: SceneSpec; t: number }> = ({ spec, t }) => {
             expression={st.expr}
             rotate={st.rot}
             showName={c.name ?? true}
+            label={c.label}
             opacity={(c.opacity ?? 1) * st.alpha}
             holding={c.holding?.(t)}
             stone={st.stone}

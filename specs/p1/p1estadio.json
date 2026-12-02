@@ -1,0 +1,30 @@
+{
+ "id": "p1estadio",
+ "hook": 2.6,
+ "question": 4.2,
+ "hookStyle": "narr",
+ "hookVoice": "La zona segura parecía segura… hasta que vimos que nadie salía.",
+ "minSec": 61.5,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "La alerta llegó a todos los celulares: zona segura, Estadio Azteca, cupo limitado. Iván y el Chino caminaron doce horas para llegar. En el camino vieron carros abandonados, tiendas saqueadas y ni una sola persona viva."
+  },
+  {
+   "id": "b",
+   "text": "Adentro había comida, catres, médicos y soldados. Les dieron una pulsera verde. [[m: Verde es sano. Rojo es otra cosa]], les dijo el soldado Ruiz. Iván notó algo raro: había miles de personas en las gradas, pero nadie hablaba fuerte. Nadie se reía."
+  },
+  {
+   "id": "c",
+   "text": "Todo parecía perfecto. Pero cada doce horas había revisión médica. Y cada vez, alguien de su fila no volvía. [[m: Lo pasaron a la otra zona]], decían. Iván empezó a contar. El primer día faltaban tres. El segundo, siete."
+  },
+  {
+   "id": "d",
+   "text": "La tercera noche, el Chino despertó a Iván. Le mostró su pulsera: se había puesto roja. Sin ningún síntoma. Sin ninguna mordida. El Chino temblaba. Le dijo que la pulsera se había puesto roja justo después de la revisión de la tarde."
+  },
+  {
+   "id": "e",
+   "text": "En una hora era la próxima revisión. ¿Qué hacen? Comenten A o B."
+  }
+ ]
+}

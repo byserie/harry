@@ -1,0 +1,30 @@
+{
+ "id": "p1rancho",
+ "hook": 2.6,
+ "question": 4.2,
+ "hookStyle": "whisper",
+ "hookVoice": "El rancho parecía seguro… hasta que algo subió del pozo.",
+ "minSec": 61.5,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Cuando empezó el brote, Nico manejó seis horas hasta el rancho de su abuela Cata, en la sierra de Durango. Lejos de todo. Sin vecinos. La abuela lo recibió con café de olla y le dijo que ahí nunca pasaba nada."
+  },
+  {
+   "id": "b",
+   "text": "El rancho tenía gallinas, maíz, un pozo de agua y la escopeta del abuelo. La abuela tenía una sola regla: [[f: Nunca te asomes al pozo de noche.]]"
+  },
+  {
+   "id": "c",
+   "text": "Llegó también el primo Toño, asustado, con la ropa rota. Dijo que había caminado desde el pueblo. Los primeros días fueron buenos. Hasta que las gallinas empezaron a desaparecer, una por noche. Toño casi no hablaba. Comía poco. Y en las noches, se quedaba mirando el pozo desde el corral."
+  },
+  {
+   "id": "d",
+   "text": "La cuarta noche, Nico escuchó la cubeta del pozo moviéndose. Sola. Se asomó por la ventana. (pausa) Y vio a Toño… bajando por la cuerda. Nico agarró la escopeta del abuelo con las manos temblando."
+  },
+  {
+   "id": "e",
+   "text": "La abuela le puso la mano en el hombro. [[f: Ahora ya sabes por qué no hay que asomarse.]] ¿Qué hace Nico? Comenten A o B."
+  }
+ ]
+}

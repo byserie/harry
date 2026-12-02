@@ -1,0 +1,34 @@
+{
+ "id": "p1oxxo",
+ "hook": 2.6,
+ "question": 4.2,
+ "hookStyle": "whisper",
+ "hookVoice": "El OXXO parecía seguro… hasta que alguien tocó desde adentro.",
+ "minSec": 61.5,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Beto trabajaba el turno noche en un OXXO de Tijuana. A las tres de la mañana, la radio dijo que no saliera nadie. Bajó la cortina. Y se quedó adentro. Apagó las luces del letrero para que nadie supiera que había alguien."
+  },
+  {
+   "id": "b",
+   "text": "Tenía todo: papitas, refrescos, agua, cien sopas instantáneas y un baño. Podía aguantar meses. El problema era la luz: el generador tenía gasolina para tres días. Hizo una lista en una caja de cartón y se prometió no comer más de una sopa al día."
+  },
+  {
+   "id": "c",
+   "text": "La primera noche fue tranquila. Afuera, los gemidos. Adentro, el zumbido de los refris. Beto se acostó sobre unos cartones, detrás del mostrador, con un trapeador en la mano por si acaso. Del otro lado de la cortina, algo arañaba el metal."
+  },
+  {
+   "id": "d",
+   "text": "A las dos de la mañana, Beto escuchó algo. (pausa) No venía de la calle. Venía de la bodega."
+  },
+  {
+   "id": "e",
+   "text": "Abrió la puerta despacio. Adentro, escondida entre las cajas de cerveza, había una señora. Doña Chayo. Llevaba ahí desde la tarde. Y tenía una mordida en el brazo. Se tapaba con un rebozo y temblaba."
+  },
+  {
+   "id": "f",
+   "text": "Doña Chayo le pidió que no la echara. [[f: Solo quiero esperar a mi hijo.]] ¿Qué hace Beto? Comenten A o B."
+  }
+ ]
+}

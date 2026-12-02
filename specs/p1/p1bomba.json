@@ -1,0 +1,30 @@
+{
+ "id": "p1bomba",
+ "hook": 2.6,
+ "question": 4.2,
+ "hookStyle": "narr",
+ "hookVoice": "Suena la alarma nuclear… y tienes quince minutos. ¿Qué haces?",
+ "minSec": 61.5,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Martes, cuatro de la tarde. Todos los celulares de Tijuana suenan al mismo tiempo. Alerta nuclear. Busque refugio inmediatamente. La tele se corta. En la calle, los perros empiezan a ladrar todos juntos. Y el cielo se pone naranja."
+  },
+  {
+   "id": "b",
+   "text": "Dani tiene quince minutos. Su casa no tiene sótano. Su mamá no puede correr. Y su hermano está en la escuela, a veinte minutos. Su mamá le agarra la mano y le dice que se vaya sin ella. Dani no la escucha."
+  },
+  {
+   "id": "c",
+   "text": "Opciones: quedarse en el baño, lejos de las ventanas. Correr al estacionamiento subterráneo del centro comercial, a ocho minutos. O ir por el hermano y no llegar a ningún lado. Cada segundo cuenta. Y cualquier opción tiene un costo."
+  },
+  {
+   "id": "d",
+   "text": "Dani carga a su mamá al carro. Arranca. En la esquina, el tráfico ya está parado. Y el celular vibra: un mensaje de su hermano. [[k: Estoy bien. Hay un señor que nos va a llevar a su sótano. No vengas.]]"
+  },
+  {
+   "id": "e",
+   "text": "Dani no conoce a ningún señor con sótano cerca de la escuela. ¿Qué hace Dani? Comenten A o B."
+  }
+ ]
+}

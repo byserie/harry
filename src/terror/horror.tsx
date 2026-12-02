@@ -24,6 +24,8 @@ export type HorrorDef = {
   /** escenas sin subtítulos (cuando el texto ya está en pantalla para leer) */
   noCaptions?: string[];
   cta?: string;
+  /** votación A/B en la tarjeta final */
+  vote?: [string, string];
   /** cámara dinámica: golpes de zoom, encuadres que cambian, acercamiento lento y líneas de acción */
   dyn?: boolean;
   /** dónde se esconde Clotilde */
@@ -114,7 +116,7 @@ const PartBadge: React.FC<{ text: string }> = ({ text }) => (
   <div style={{ position: "absolute", left: 36, top: 60, background: "#c8102e", color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 50, padding: "8px 26px", borderRadius: 20, border: "5px solid #0a0a10", rotate: "-3deg", boxShadow: "0 8px 0 rgba(0,0,0,0.45)" }}>{text}</div>
 );
 
-const QuestionCard: React.FC<{ text: string; cta?: string }> = ({ text, cta }) => {
+const QuestionCard: React.FC<{ text: string; cta?: string; vote?: [string, string] }> = ({ text, cta, vote }) => {
   const t = useCurrentFrame() / 30;
   return (
     <AbsoluteFill style={{ alignItems: "center", paddingTop: 420, fontFamily: FONT, fontWeight: 700, textAlign: "center" }}>
@@ -123,6 +125,16 @@ const QuestionCard: React.FC<{ text: string; cta?: string }> = ({ text, cta }) =
         <div style={{ fontSize: 90, color: "#fff", background: "#1faa4a", border: "7px solid #0a0a10", borderRadius: 26, padding: "6px 44px" }}>SÍ</div>
         <div style={{ fontSize: 90, color: "#fff", background: "#c8102e", border: "7px solid #0a0a10", borderRadius: 26, padding: "6px 44px" }}>NO</div>
       </div>
+      {vote ? (
+        <div style={{ marginTop: 36, display: "flex", flexDirection: "column", gap: 26, width: 940 }}>
+          {vote.map((v, i) => (
+            <div key={i} style={{ scale: String(pop(t, 0.35 + i * 0.25)), display: "flex", alignItems: "center", gap: 22, fontSize: 60, lineHeight: 1.05, color: "#fff", background: i ? "#c8102e" : "#1f6ad8", border: "7px solid #0a0a10", borderRadius: 28, padding: "14px 28px", textAlign: "left", rotate: i ? "1.5deg" : "-1.5deg" }}>
+              <span style={{ fontSize: 96, color: "#ffe14d", ...stroke(10) }}>{i ? "B" : "A"}</span>
+              <span>{v}</span>
+            </div>
+          ))}
+        </div>
+      ) : null}
       <div style={{ marginTop: 60, scale: String(pop(t, 1.0)), fontSize: 62, color: "#0a0a10", background: "#fff", border: "7px solid #0a0a10", borderRadius: 30, padding: "14px 36px" }}>{cta ?? "Sígueme para la Parte 2 👆"}</div>
     </AbsoluteFill>
   );
@@ -179,7 +191,7 @@ export const HorrorShort: React.FC<{ def: HorrorDef }> = ({ def }) => {
               <Scene spec={{ ...def.scenes[last.id], overlay: undefined }} noSfx />
             </Freeze>
           </QFreeze>
-          <QuestionCard text={def.question} cta={def.cta} />
+          <QuestionCard text={def.question} cta={def.cta} vote={def.vote} />
           <Audio src={staticFile("sfx/heartbeat.wav")} volume={0.5} />
         </Sequence>
       </AbsoluteFill>

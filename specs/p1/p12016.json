@@ -1,0 +1,30 @@
+{
+ "id": "p12016",
+ "hook": 2.6,
+ "question": 4.2,
+ "hookStyle": "narr",
+ "hookVoice": "Despertó en el dos mil dieciséis… y recuerda todo.",
+ "minSec": 61.5,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Rodrigo se durmió en el dos mil veintiséis. Despertó en su cuarto de cuando tenía quince años. Con su celular viejo. En el dos mil dieciséis. Sus pósters de cuando era adolescente seguían pegados en la pared. Y su mamá le gritaba desde la cocina que se le hacía tarde para la escuela."
+  },
+  {
+   "id": "b",
+   "text": "Sabe todo lo que viene: quién gana cada mundial, qué criptomonedas suben, qué pasa en el dos mil veinte. Puede volverse millonario. Sabe incluso qué amigos lo van a traicionar y qué chica le va a romper el corazón."
+  },
+  {
+   "id": "c",
+   "text": "Empieza con poco: apuesta sus ahorros a un partido. Gana. Compra criptomonedas con todo lo que tiene. Su mamá cree que se volvió loco. En un mes, tiene más dinero que su papá en toda su vida. Y empieza a cambiar cosas pequeñas. Salva a un perro de ser atropellado. Evita una pelea en la escuela."
+  },
+  {
+   "id": "d",
+   "text": "Una tarde, sale de la escuela y un hombre rubio lo espera en la esquina. [[m: Tú también lo recuerdas, ¿verdad? Si cambias demasiado las cosas, vienen por ti.]]"
+  },
+  {
+   "id": "e",
+   "text": "Esa noche, en las noticias, pasa algo que en el dos mil dieciséis original nunca pasó. ¿Qué hace Rodrigo? Comenten A o B."
+  }
+ ]
+}

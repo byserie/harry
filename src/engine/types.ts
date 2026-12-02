@@ -34,6 +34,8 @@ export type CharTrack = {
   name?: boolean;
   opacity?: number;
   holding?: (t: number) => React.ReactNode;
+  /** nombre que se muestra en la etiqueta (por defecto, el del elenco) */
+  label?: string;
   mask?: boolean; // máscara de oxígeno (Avatar)
   acts?: Act[];
 };

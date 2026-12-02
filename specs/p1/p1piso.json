@@ -1,0 +1,30 @@
+{
+ "id": "p1piso",
+ "hook": 2.6,
+ "question": 4.2,
+ "hookStyle": "narr",
+ "hookVoice": "El piso catorce parecía seguro… hasta que el elevador empezó a subir.",
+ "minSec": 61.5,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Leo vivía en el último piso de un edificio en Guadalajara. Cuando empezó todo, bloqueó las escaleras con muebles. Ahí arriba nadie podía llegar. Subió agua, comida y un bate de béisbol. Y se prometió no bajar nunca."
+  },
+  {
+   "id": "b",
+   "text": "Tenía la azotea con tinacos de agua, la despensa de cuatro departamentos vacíos y una vecina: Karla, enfermera, que no hablaba mucho. Karla tenía una regla: no abrirle a nadie. Ni aunque llorara."
+  },
+  {
+   "id": "c",
+   "text": "Pero había un problema: el elevador. Sin luz, no debía funcionar. Y la primera noche, a las tres de la mañana, se escuchó el motor. (pausa) El elevador estaba subiendo. Los números del tablero se encendieron uno por uno. Once. Doce. Trece."
+  },
+  {
+   "id": "d",
+   "text": "Se abrieron las puertas en el piso catorce. Adentro estaba Don Arturo, el portero. Sonriendo. Con una bolsa del súper. [[m: Les traje comida, muchachos.]] Detrás de él, en el elevador, había una mano verde que se movía."
+  },
+  {
+   "id": "e",
+   "text": "Karla le apuntó con el bate. Leo dudó. ¿Qué hacen? Comenten A o B."
+  }
+ ]
+}

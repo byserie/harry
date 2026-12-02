@@ -225,6 +225,7 @@ type Props = {
   pose: Pose;
   expression?: Expression;
   showName?: boolean;
+  label?: string;
   opacity?: number;
   rotate?: number;
   holding?: React.ReactNode;
@@ -235,7 +236,7 @@ type Props = {
   sayK?: number;
 };
 
-export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose: pose0, expression = "neutral", showName = true, opacity = 1, rotate = 0, holding, stone = false, talking = false, mask, say = null, sayK = 0 }) => {
+export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose: pose0, expression = "neutral", showName = true, label, opacity = 1, rotate = 0, holding, stone = false, talking = false, mask, say = null, sayK = 0 }) => {
   const frame = useCurrentFrame();
   const c = CAST[who];
   const b0 = FIGS[who]!;
@@ -456,7 +457,7 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
         {arm(shR, elbR, handR, false)}
         {holding ? <g transform={`translate(${handR.x} ${handR.y})`}>{holding}</g> : null}
       </g>
-      {showName && !say ? <Tag x={labelX} y={labelY} name={c.name} color={c.color} /> : null}
+      {showName && !say ? <Tag x={labelX} y={labelY} name={label ?? c.name} color={c.color} /> : null}
       {say ? <Bubble x={labelX} y={labelY + 20} text={say} k={sayK} color={c.color} name={c.name} /> : null}
     </svg>
   );

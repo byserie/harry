@@ -1,0 +1,30 @@
+{
+ "id": "p1ruta",
+ "hook": 2.6,
+ "question": 4.2,
+ "hookStyle": "narr",
+ "hookVoice": "El camión parecía seguro… hasta que el de la chamarra empezó a toser.",
+ "minSec": 61.5,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Martes. Siete y cuarenta. Te subiste a la ruta ocho con los audífonos al cien. No viste nada. No escuchaste nada. Ibas tarde, como siempre, y te quedaste dormido contra la ventana."
+  },
+  {
+   "id": "b",
+   "text": "Cuando te los quitaste, el camión estaba cerrado. Don Pancho, el chofer, había bloqueado la puerta. Adentro: ocho pasajeros, una señora con una gallina viva, y medio tanque de diésel."
+  },
+  {
+   "id": "c",
+   "text": "Don Pancho arranca y atraviesa el bulevar. Afuera, todo es caos. Las alertas del celular no paran: no ayude a personas con mordidas. Un carro chocado echa humo en la esquina. Una patrulla está volcada. Y alguien camina raro junto a ella."
+  },
+  {
+   "id": "d",
+   "text": "Y entonces, el de la chamarra, sentado enfrente tuyo, empieza a toser. Se tapa el brazo. Por debajo de la manga, una venda. La gallina no deja de mirarlo. Suda. Respira fuerte. Y cada vez que tose, se le ponen los ojos más rojos."
+  },
+  {
+   "id": "e",
+   "text": "Todos lo vieron. (pausa) Y todos te miran a ti. ¿Qué hacen? Comenten A o B."
+  }
+ ]
+}

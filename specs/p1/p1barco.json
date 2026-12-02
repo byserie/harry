@@ -1,0 +1,30 @@
+{
+ "id": "p1barco",
+ "hook": 2.6,
+ "question": 4.2,
+ "hookStyle": "whisper",
+ "hookVoice": "El mar parecía seguro… hasta que subimos la red.",
+ "minSec": 61.5,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Cuando la ciudad cayó, Santi corrió al muelle de Ensenada. El capitán Chuy salía con su barco pesquero. Lo dejó subir a cambio de trabajar. Atrás quedaba la ciudad en llamas y la gente gritando en el muelle."
+  },
+  {
+   "id": "b",
+   "text": "En el mar no había zombies. Tenían pescado, agua para una semana y diésel para llegar a una isla que el capitán conocía. El capitán tenía una sola condición: nadie baja a la bodega."
+  },
+  {
+   "id": "c",
+   "text": "Los primeros días fueron tranquilos. El capitán no hablaba mucho. Doña Lupe cocinaba. Pero cada noche, el capitán bajaba a la bodega con una cubeta de pescado. Y volvía sin ella. A veces, en silencio, Santi escuchaba algo moverse ahí abajo. Como si alguien caminara arrastrando cadenas."
+  },
+  {
+   "id": "d",
+   "text": "La cuarta noche, Santi bajó a escondidas. En la bodega, encadenada, estaba una mujer convertida. Con el vestido de novia puesto. (pausa) Era la esposa del capitán."
+  },
+  {
+   "id": "e",
+   "text": "El capitán le apuntó con un arpón. [[m: No le digas a nadie.]] ¿Qué hace Santi? Comenten A o B."
+  }
+ ]
+}
