@@ -46,26 +46,27 @@ def drone(dur, seed=3):
 
 
 def whisper(text):
-    """Voz del gancho: otra voz (ef_dora), lenta, más grave, susurrada y con eco."""
+    """Voz del gancho: otra voz (ef_dora), pausada e íntima, con un poco de aire y eco corto. Tiene que entenderse."""
     from scipy.signal import fftconvolve, resample_poly
     old = (A.ENGINE, A.SPEED)
-    A.ENGINE, A.SPEED = "kokoro:ef_dora", 0.8
+    A.ENGINE, A.SPEED = "kokoro:ef_dora", 0.88
     try:
         x = A.tts(text, 0)
     finally:
         A.ENGINE, A.SPEED = old
-    y = resample_poly(x, 25, 23).astype(np.float32)  # más lento y más grave
+    y = resample_poly(x, 21, 20).astype(np.float32)  # apenas más grave
     win = int(0.015 * A.SR)
     env = np.convolve(np.abs(y), np.ones(win) / win, mode="same")
-    breath = A.bp(A.noise(len(y)), 1200, 6500) * env * 2.2
-    dry = A.lp(y, 3200) * 0.5 + breath * 0.7
-    n = int(0.9 * A.SR)
-    ir = A.noise(n) * np.exp(-np.arange(n) / A.SR / 0.22)
+    breath = A.bp(A.noise(len(y)), 2500, 7000) * env * 0.5
+    dry = y * 0.9 + breath * 0.35
+    n = int(0.45 * A.SR)
+    ir = A.noise(n) * np.exp(-np.arange(n) / A.SR / 0.09)
     wet = fftconvolve(dry, ir)[: len(dry) + n // 2]
+    wet = wet / (np.max(np.abs(wet)) + 1e-9) * np.max(np.abs(dry))
     out = np.zeros(len(wet), dtype=np.float32)
     out[: len(dry)] += dry
-    out += 0.03 * wet / (np.max(np.abs(wet)) + 1e-9) * np.max(np.abs(dry)) * 8
-    return out / (np.max(np.abs(out)) + 1e-9) * 0.85
+    out += 0.18 * wet
+    return out / (np.max(np.abs(out)) + 1e-9) * 0.9
 
 
 def tts_pausa(text, idx):
@@ -127,6 +128,10 @@ def main(path):
     m = min(len(voice), len(mus))
     duck = A.smooth_gate(mask[:m])
     gain = 0.30 * (1 - duck) + 0.13 * duck
+    if hv is not None:
+        hs = int(0.3 * A.SR)
+        he = int((0.35 * A.SR) + len(hv))
+        gain[hs:he] = np.minimum(gain[hs:he], 0.08)
     if cut_at is not None:
         a, b = int(cut_at * A.SR), int((q_from / FPS) * A.SR)
         ramp = int(0.08 * A.SR)
