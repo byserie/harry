@@ -1,0 +1,43 @@
+{
+ "id": "h1",
+ "hook": 2.6,
+ "question": 3.6,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Necesitabas el trabajo. El turno de noche en un OXXO en la salida a Ensenada. Pagaban el doble."
+  },
+  {
+   "id": "b",
+   "text": "El encargado te da las llaves… y una hoja doblada en cuatro. Reglas del turno nocturno. Léelas. Apréndelas. No preguntes."
+  },
+  {
+   "id": "c",
+   "text": "Regla uno: el refrigerador del fondo se queda cerrado. Aunque escuches que alguien lo golpea por dentro. Regla dos: si entra un señor de sombrero gris, cóbrale lo que traiga. Aunque no traiga nada."
+  },
+  {
+   "id": "d",
+   "text": "Regla tres: si alguien pide hielo después de las tres… dile que no hay. Regla cuatro: nunca, nunca, digas tu nombre completo en voz alta dentro de la tienda."
+  },
+  {
+   "id": "e",
+   "text": "Te ríes. El encargado no. Se pone la chamarra, te da una palmada en el hombro y se va casi corriendo, sin voltear."
+  },
+  {
+   "id": "f",
+   "text": "La primera noche es tranquila. Choferes, un borracho, dos chavos comprando papitas. A las dos, desde el refrigerador del fondo, se escucha un golpe. Uno solo. Subes el volumen del radio."
+  },
+  {
+   "id": "g",
+   "text": "A las tres y cuatro minutos, se abre la puerta. Una señora, descalza, con el cabello mojado. Se para frente al mostrador y te mira."
+  },
+  {
+   "id": "h",
+   "text": "¿Tienes hielo, mijo?"
+  },
+  {
+   "id": "i",
+   "text": "Atrás de ti, el congelador está lleno. Bolsas y bolsas. (pausa) Y la señora sonríe… como si supiera que lo estás pensando."
+  }
+ ]
+}

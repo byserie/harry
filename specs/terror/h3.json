@@ -1,0 +1,35 @@
+{
+ "id": "h3",
+ "hook": 2.6,
+ "question": 3.6,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Llevas once años manejando tráiler. Has visto de todo en la carretera quince. Pero nunca le das aventón a nadie. Es la regla número uno de cualquier trailero."
+  },
+  {
+   "id": "b",
+   "text": "Esa noche, saliendo de Culiacán, lo ves. Un señor de chamarra café, parado en el acotamiento, con el dedo levantado. Sigues de largo."
+  },
+  {
+   "id": "c",
+   "text": "Tres horas después, entrando a Sonora… el mismo señor. La misma chamarra. El mismo lugar en el acotamiento. Imposible. Ibas a ciento diez. Nadie te rebasó."
+  },
+  {
+   "id": "d",
+   "text": "Sigues de largo. Te tiemblan las manos. Le hablas por radio a tu compadre, que viene dos horas atrás. ¿Viste a un señor de chamarra café pidiendo aventón? Silencio. Y luego: compa… ese señor me pidió aventón a mí también. Hace diez años. En otra carretera."
+  },
+  {
+   "id": "e",
+   "text": "Al amanecer, en una gasolinera de Hermosillo, te bajas a cargar diésel. Cuando regresas a la cabina, la puerta del copiloto está abierta."
+  },
+  {
+   "id": "f",
+   "text": "Y en el asiento hay una chamarra café. Todavía tibia."
+  },
+  {
+   "id": "g",
+   "text": "El radio se prende solo. (pausa) Una voz de señor, tranquila, te dice: gracias por el aventón, compa. Faltan cuatrocientos kilómetros."
+  }
+ ]
+}

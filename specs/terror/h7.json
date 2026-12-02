@@ -1,0 +1,35 @@
+{
+ "id": "h7",
+ "hook": 2.6,
+ "question": 3.6,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Guardia nocturno en una bodega de electrónicos. Doce cámaras, un monitor, una silla que rechina. Tu trabajo es fácil: una ronda cada hora y revisar las cámaras."
+  },
+  {
+   "id": "b",
+   "text": "A las dos haces tu ronda. Pasillo A, pasillo B, el depósito del fondo. Todo cerrado. Regresas al monitor. Te sirves café."
+  },
+  {
+   "id": "c",
+   "text": "A las tres y siete, algo se mueve en la cámara cuatro. El depósito. Un guardia. Con tu uniforme. Con tu linterna. Caminando el mismo recorrido que tú hiciste."
+  },
+  {
+   "id": "d",
+   "text": "Le haces zoom. Tiene tu cara. Tiene hasta la mancha de café que te hiciste en la camisa hace una hora. Te miras la camisa. La mancha sigue ahí."
+  },
+  {
+   "id": "e",
+   "text": "Revisas la hora de la grabación. No es una repetición. Es en vivo. El otro guardia se detiene frente a la cámara. Levanta la vista. Te mira."
+  },
+  {
+   "id": "f",
+   "text": "Y te saluda con la mano."
+  },
+  {
+   "id": "g",
+   "text": "Agarras el radio para pedir ayuda. Antes de que hables, se escucha una voz por el radio. (pausa) Tu voz. Base, aquí guardia nocturno. Todo en orden. Ya voy para el monitor."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "h10",
+ "hook": 2.6,
+ "question": 5.4,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Un departamento en el centro, dos recámaras, a un tercio de lo que cuesta cualquier otro."
+  },
+  {
+   "id": "b",
+   "text": "El dueño te da las llaves sin pedir aval. Solo te hace firmar una hoja extra del contrato. Cláusula catorce: el inquilino no podrá abrir el clóset del pasillo. Bajo ninguna circunstancia."
+  },
+  {
+   "id": "c",
+   "text": "El clóset tiene un candado viejo, oxidado. Y la puerta está pintada del mismo color que la pared, como si quisieran que nadie la viera."
+  },
+  {
+   "id": "d",
+   "text": "La primera semana, nada. Vecinos tranquilos. Buena luz. La segunda semana, empiezas a escuchar algo en la madrugada. Desde el pasillo."
+  },
+  {
+   "id": "e",
+   "text": "No son golpes. No son voces. Es alguien rascando. Despacio. Desde adentro del clóset."
+  },
+  {
+   "id": "f",
+   "text": "El viernes, el ruido para. Y en su lugar, debajo de la puerta del clóset, aparece un papel doblado."
+  },
+  {
+   "id": "g",
+   "text": "Lo abres. Es tu letra. Tu firma."
+  },
+  {
+   "id": "h",
+   "text": "(pausa) Y dice: ya puedes abrir. Ahora te toca a ti cuidar la casa."
+  }
+ ]
+}

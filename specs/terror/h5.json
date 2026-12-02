@@ -1,0 +1,39 @@
+{
+ "id": "h5",
+ "hook": 2.6,
+ "question": 3.6,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Motel Las Palmas, kilómetro noventa y dos. Ocho cuartos, un estacionamiento y una recepción con vidrio blindado."
+  },
+  {
+   "id": "b",
+   "text": "La dueña te contrató sin entrevista. Solo te pidió una cosa: si alguien pide la habitación nueve, dale la ocho. Y no lo veas a los ojos."
+  },
+  {
+   "id": "c",
+   "text": "Contaste las puertas tres veces. Uno, dos, tres… ocho. No hay nueve. La primera semana, nada raro. Parejas, traileros, un vendedor de seguros que siempre paga en monedas."
+  },
+  {
+   "id": "d",
+   "text": "El viernes, a las dos y veinte, suena el timbre. Un hombre de traje negro, empapado, aunque no está lloviendo. La nueve, por favor. Ya la conozco."
+  },
+  {
+   "id": "e",
+   "text": "Bajas la mirada. Le das la llave de la ocho. En el libro de registro, donde él firmó, la tinta está fresca. Pero la firma tiene fecha de mil novecientos ochenta y nueve."
+  },
+  {
+   "id": "f",
+   "text": "Él la toma sin decir nada y se va al estacionamiento. Esperas oír la puerta de la ocho."
+  },
+  {
+   "id": "g",
+   "text": "Pero lo que se oye… es una puerta que se abre al final del pasillo. (pausa) Donde solo hay pared."
+  },
+  {
+   "id": "h",
+   "text": "A la mañana siguiente, la llave de la ocho está en el mostrador. Mojada."
+  }
+ ]
+}

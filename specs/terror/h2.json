@@ -1,0 +1,35 @@
+{
+ "id": "h2",
+ "hook": 2.6,
+ "question": 3.6,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Caseta siete de la autopista Tijuana Ensenada. Turno de diez de la noche a seis de la mañana."
+  },
+  {
+   "id": "b",
+   "text": "El compañero que te entrega el turno tiene ojeras de semanas. Te dice una sola cosa antes de irse: si pasa un Tsuru blanco sin nadie adentro, levanta la pluma. No le cobres. No lo mires."
+  },
+  {
+   "id": "c",
+   "text": "Piensas que es una broma de novatos. Le preguntas qué pasa si le cobras. Él se queda callado. Te señala una foto vieja pegada en la pared de la caseta: un muchacho sonriendo, con tu mismo uniforme. Ese le cobró, te dice. Y se va."
+  },
+  {
+   "id": "d",
+   "text": "A la una, todo normal. Camiones, familias, un taxi. A las dos y media, la autopista se queda vacía. Ni un carro. Ni un ruido. Solo la luz de la caseta."
+  },
+  {
+   "id": "e",
+   "text": "Y entonces lo ves. Un Tsuru blanco, despacito, con las luces apagadas. Se detiene frente a tu ventanilla. No hay nadie al volante. Nadie atrás."
+  },
+  {
+   "id": "f",
+   "text": "Pero la ventanilla del chofer… se baja sola. Y adentro, en el asiento, hay un billete. Doblado. Esperando que lo tomes."
+  },
+  {
+   "id": "g",
+   "text": "Tu mano ya está saliendo por la ventanilla cuando te acuerdas: (pausa) no le cobres."
+  }
+ ]
+}

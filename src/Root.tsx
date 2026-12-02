@@ -25,6 +25,7 @@ import { BannerYT } from "./rd/banner";
 import { HorrorShort } from "./terror/horror";
 import { h4 } from "./terror/h4";
 import { h8 } from "./terror/h8";
+import { h1, h2, h3, h5, h6, h7, h9, h10 } from "./terror/stories";
 import { Flyer500 } from "./rd/flyer";
 import { PromoReto, retoFrames } from "./rd/reto";
 import { Promo500, promo500Frames } from "./rd/promo500";
@@ -296,7 +297,7 @@ export const RemotionRoot: React.FC = () => {
       <Still id="Flyer500TK" component={() => <Flyer500 tk />} width={1080} height={1920} />
       <Still id="Flyer500Cuadrado" component={() => <Flyer500 square />} width={1080} height={1080} />
       <Still id="BannerYT" component={BannerYT} width={2560} height={1440} />
-      {[h4, h8].map((d) => (
+      {[h1, h2, h3, h4, h5, h6, h7, h8, h9, h10].map((d) => (
         <Composition key={d.id} id={`Terror-${d.id}`} component={() => <HorrorShort def={d} />} durationInFrames={d.audio.durationInFrames} fps={30} width={1080} height={1920} />
       ))}
       <Composition id="PromoReto" component={PromoReto} durationInFrames={retoFrames} fps={30} width={1080} height={1920} />

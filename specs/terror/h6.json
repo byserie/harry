@@ -1,0 +1,35 @@
+{
+ "id": "h6",
+ "hook": 2.6,
+ "question": 3.6,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Velador de obra. Un edificio de seis pisos, sin ventanas, sin luz, en plena colonia Otay. Te pagan el triple que en cualquier otra obra."
+  },
+  {
+   "id": "b",
+   "text": "El ingeniero te explica por qué: puedes caminar por donde quieras. Menos el quinto piso. Aunque escuches a los albañiles trabajando ahí arriba. ¿Trabajan de noche?, le preguntas. No, te dice. Nadie trabaja de noche."
+  },
+  {
+   "id": "c",
+   "text": "Primera noche. Linterna, termo de café, radio. Todo en silencio. A la una, desde arriba, un ruido. Un martillo. Tac. Tac. Tac."
+  },
+  {
+   "id": "d",
+   "text": "A las dos, risas. Voces de hombres. Alguien silbando una canción. Te quedas en la planta baja, con la linterna apagada. Por el hueco del elevador, sin terminar, cae polvo de cemento. Fresco. Como si alguien acabara de mezclar."
+  },
+  {
+   "id": "e",
+   "text": "A las tres, la radio hace ruido. Una voz: oye, compa, ¿no subes? Te guardamos una cerveza. Es la voz de don Beto. El albañil que te enseñó la obra en la mañana."
+  },
+  {
+   "id": "f",
+   "text": "Le llamas a su celular. Contesta su esposa, llorando."
+  },
+  {
+   "id": "g",
+   "text": "(pausa) Don Beto se cayó del quinto piso esta tarde."
+  }
+ ]
+}

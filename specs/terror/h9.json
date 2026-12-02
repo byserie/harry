@@ -1,0 +1,39 @@
+{
+ "id": "h9",
+ "hook": 2.6,
+ "question": 3.6,
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Todos los veranos íbamos al rancho de mi abuela, en la sierra de Durango."
+  },
+  {
+   "id": "b",
+   "text": "Y todas las noches, a las once en punto, mi abuela hacía lo mismo: servía un plato de frijoles con tortillas y lo dejaba afuera, en el último escalón."
+  },
+  {
+   "id": "c",
+   "text": "¿Para el perro?, le pregunté una vez. No, mijo. Para el que viene del monte. Y no se te ocurra asomarte."
+  },
+  {
+   "id": "d",
+   "text": "En la mañana, el plato siempre estaba limpio. Brillante. Como lavado."
+  },
+  {
+   "id": "e",
+   "text": "El verano que cumplí doce, mi abuela se enfermó. Esa noche se durmió temprano. Nadie sacó el plato. Yo me acordé a las once y media. Pensé en sacarlo yo. Pero la cocina estaba oscura, y desde la ventana se veía el monte, negro, quieto. Me dio miedo. Me tapé con la cobija."
+  },
+  {
+   "id": "f",
+   "text": "A las doce, los perros dejaron de ladrar. Todos al mismo tiempo."
+  },
+  {
+   "id": "g",
+   "text": "A la una, alguien tocó la puerta. Tres veces. Despacio. Y una voz, desde afuera, dijo mi nombre. Con la voz de mi abuela. Mijo… se me olvidó tu plato. Ábreme."
+  },
+  {
+   "id": "h",
+   "text": "(pausa) Mi abuela estaba dormida en el cuarto de al lado. La oía roncar."
+  }
+ ]
+}
