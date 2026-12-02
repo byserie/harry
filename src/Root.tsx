@@ -30,7 +30,7 @@ import { s7def, s8def } from "./terror/stories2";
 import { bz1 } from "./brote/c1";
 import { twd1 } from "./twd/c1";
 import { twd2, twd3, twd4, twd5, twd6 } from "./twd/chapters";
-import { MiniaturaTWDT1, PortadaTWD, TWD_COVERS } from "./twd/thumbs";
+import { MiniaturaTWDT1, PortadaTWD, TarjetaCapTWD, TWD_COVERS } from "./twd/thumbs";
 import { s1def, s2def, s3def, s4def, s5def, s6def, s9def, s10def } from "./terror/stories3";
 import { Flyer500 } from "./rd/flyer";
 import { PromoReto, retoFrames } from "./rd/reto";
@@ -303,6 +303,7 @@ export const RemotionRoot: React.FC = () => {
       <Still id="Flyer500TK" component={() => <Flyer500 tk />} width={1080} height={1920} />
       <Still id="Flyer500Cuadrado" component={() => <Flyer500 square />} width={1080} height={1080} />
       <Still id="MiniaturaTWDT1" component={MiniaturaTWDT1} width={1280} height={720} />
+      {[0, 1, 2, 3, 4, 5].map((i) => <Still key={`tc${i}`} id={`TarjetaTWD${i + 1}`} component={() => <TarjetaCapTWD i={i} />} width={2560} height={1440} />)}
       {TWD_COVERS.map((d, i) => (
         <Still key={`twd${i}`} id={`PortadaTWD${i + 1}`} component={() => <PortadaTWD d={d} />} width={1080} height={1920} />
       ))}

@@ -80,3 +80,21 @@ export const MiniaturaTWDT1: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+/** Tarjeta de capítulo 2560x1440 para el video largo de la temporada. */
+const CAP_TITLES = ["Despertó en el fin del mundo", "Disfrazados de muertos", "La mano en la azotea", "Los vatos", "Fuego", "TS-19"];
+export const TarjetaCapTWD: React.FC<{ i: number }> = ({ i }) => {
+  const Bg = BG[TWD_COVERS[i].bg];
+  return (
+    <AbsoluteFill style={{ background: "#0a0a10", overflow: "hidden" }}>
+      <div style={{ position: "absolute", left: 0, top: -1400, width: 1080, height: 1920, scale: "2.4", transformOrigin: "0 0", filter: "blur(6px) brightness(0.45) saturate(1.1)" }}>
+        <Bg />
+      </div>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", fontFamily: FONT, fontWeight: 700, textAlign: "center" }}>
+        <div style={{ fontSize: 90, color: "#e8e8e8", ...stroke(16), letterSpacing: 6 }}>THE WALKING DEAD · TEMPORADA 1</div>
+        <div style={{ marginTop: 30, fontSize: 300, lineHeight: 1, color: "#ff3a3a", ...stroke(30), rotate: "-3deg" }}>CAPÍTULO {i + 1}</div>
+        <div style={{ marginTop: 50, display: "inline-block", fontSize: 120, color: "#0a0a10", background: "#ffe14d", border: "12px solid #0a0a10", borderRadius: 50, padding: "14px 60px", rotate: "2deg" }}>{CAP_TITLES[i]}</div>
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
