@@ -25,7 +25,7 @@ const Glow = () => (
 const flicker = (t: number, k = "f") => (rnd(`${k}${Math.floor(t * 12)}`) < 0.08 ? 0.35 : 1);
 
 // ---------------------------------------------------------------- #1 tienda 24 horas
-export const Tienda: React.FC<{ t: number; fridgeHit?: number; wet?: number; freezer?: number }> = ({ t, fridgeHit = 0, wet = 0, freezer = 0 }) => {
+export const Tienda: React.FC<{ t: number; fridgeHit?: number; wet?: number; freezer?: number; fx?: number }> = ({ t, fridgeHit = 0, wet = 0, freezer = 0, fx = 1080 }) => {
   const fl = flicker(t);
   return (
     <Svg>
@@ -56,7 +56,7 @@ export const Tienda: React.FC<{ t: number; fridgeHit?: number; wet?: number; fre
       </g>
       {/* congelador de hielo */}
       {freezer > 0 ? (
-        <g stroke={INK} strokeWidth={6} opacity={freezer}>
+        <g stroke={INK} strokeWidth={6} opacity={freezer} transform={`translate(${fx - 1080} 0)`}>
           <rect x={1080} y={900} width={380} height={350} fill="#c8e0f0" />
           {Array.from({ length: 9 }).map((_, i) => (
             <rect key={i} x={1100 + (i % 3) * 115} y={930 + Math.floor(i / 3) * 100} width={100} height={80} rx={14} fill="#f0f8ff" />
