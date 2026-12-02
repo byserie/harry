@@ -1,0 +1,46 @@
+{
+ "id": "bz1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Me subí al camión con audífonos… y cuando me los quité, el mundo se había acabado.",
+ "jump": "7:40 AM",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Martes. Siete y cuarenta de la mañana. Llegas tarde al trabajo, como siempre. Te pones los audífonos y le subes todo."
+  },
+  {
+   "id": "b",
+   "text": "Se para la ruta ocho. Don Pancho, el chofer, te saluda con la mano. Pagas, te sientas atrás, cierras los ojos."
+  },
+  {
+   "id": "c",
+   "text": "No escuchas las sirenas. No escuchas la primera alerta del celular, que vibra en tu bolsillo."
+  },
+  {
+   "id": "d",
+   "text": "El camión se llena. Una enfermera con uniforme. Un policía sin uniforme. Una señora con bolsas del mercado… y una gallina viva. Un chavo grabando todo con el celular."
+  },
+  {
+   "id": "e",
+   "text": "En la siguiente parada, sube un hombre de chamarra. Tapándose el brazo con la mano. Sudando. Se sienta justo enfrente de ti."
+  },
+  {
+   "id": "f",
+   "text": "Tu celular vibra otra vez. Y otra. Y otra. No lo sacas. Piensas que es el grupo de la familia mandando buenos días."
+  },
+  {
+   "id": "g",
+   "text": "Afuera, el camión pasa al lado de una patrulla volcada. Nadie dice nada. Todos miran por la ventana. Menos tú."
+  },
+  {
+   "id": "h",
+   "text": "Termina tu canción. Te quitas los audífonos. (pausa) Y el camión está en silencio total. Todos te están mirando."
+  },
+  {
+   "id": "i",
+   "text": "Don Pancho cierra la puerta de golpe. Te mira por el espejo. [[v: Nadie se baja.]]"
+  }
+ ]
+}

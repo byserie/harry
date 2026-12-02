@@ -41,3 +41,8 @@ Guía completa de Shorts y prompts: ver GUIA-SHORTS.md (la pasó el dueño del c
 - No mencionar ni promocionar otros canales. Contar la historia con palabras propias.
 - Títulos de YouTube: máximo 100 caracteres.
 - Archivos de más de 500 MB: entregar una copia comprimida.
+
+## Elenco fijo del canal (Historias en 5 Min)
+- Tú: camisa azul y audífonos rojos (Figure `headphones`). El güero: camisa blanca. La vecina: turquesa. El flaco: verde.
+- Don Ramiro: amarillo, canas y bastón. Doña Tere: canas en chongo, lentes, rebozo violeta sobre blusa naranja.
+- Clotilde 🐔 (la gallina) aparece escondida en TODOS los videos (HorrorShort la pone sola, ~42% del video).

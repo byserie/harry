@@ -43,7 +43,7 @@ export type Cam = { t: number; z: number; x?: number; y?: number };
 export type SfxName =
   | "whoosh" | "sparkle" | "step" | "pop" | "boom" | "paper" | "thunder" | "splash" | "chime" | "hiss" | "roar"
   | "fire" | "flutter" | "fanfare" | "crash" | "zap" | "coins" | "whistle" | "rumble" | "cheer" | "knock"
-  | "hum" | "static" | "scratch" | "wind" | "creak" | "heartbeat" | "vibrate" | "clank" | "typing" | "notify" | "engine" | "organ" | "crickets" | "doorbell";
+  | "siren" | "cluck" | "hum" | "static" | "scratch" | "wind" | "creak" | "heartbeat" | "vibrate" | "clank" | "typing" | "notify" | "engine" | "organ" | "crickets" | "doorbell";
 
 export type Trans = "fade" | "wipe" | "circle" | "slide" | "zoom";
 

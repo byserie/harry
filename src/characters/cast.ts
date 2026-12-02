@@ -154,6 +154,13 @@ export const CAST = {
   gemelo: { name: "Niño", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 0.72, width: 0.2, extras: [] },
   aerop: { name: "Tú", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.2, extras: [] },
   trajeo: { name: "Hombre", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.2, extras: [] },
+  yobz: { name: "Tú", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  pancho: { name: "Don Pancho", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  mayra: { name: "Mayra", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  ramos: { name: "El Güero Ramos", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  tere: { name: "Doña Tere", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 0.93, width: 0.3, extras: [] },
+  kevin: { name: "Kevin", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  chamarra: { name: "El de la chamarra", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
   vecina: { name: "Vecina", color: "#3ab0c8", head: "#d9a07a", hair: "#1a1410", hairStyle: "none", height: 0.95, width: 0.1, extras: [] },
 } satisfies Record<string, CharDef>;
 

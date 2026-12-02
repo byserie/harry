@@ -7,6 +7,7 @@ import { CaptionsDyn } from "../lib/CaptionsDyn";
 import { Word } from "../lib/Captions";
 import { FONT } from "../lib/font";
 import { kf } from "../lib/pose";
+import { Gallina } from "../brote/sets";
 
 export type HorrorAudio = { fps: number; durationInFrames: number; hookFrames: number; jumpFrames?: number; jump?: string; questionFrom: number; cutAt: number | null; scenes: { id: string; from: number; dur: number }[]; words: Word[] };
 export type HorrorDef = {
@@ -22,6 +23,8 @@ export type HorrorDef = {
   part?: string;
   /** escenas sin subtítulos (cuando el texto ya está en pantalla para leer) */
   noCaptions?: string[];
+  /** dónde se esconde Clotilde */
+  clotilde?: { x: number; y: number };
 };
 
 const stroke = (w: number) => ({ WebkitTextStroke: `${w}px #0a0a10`, paintOrder: "stroke fill" as const });
@@ -163,6 +166,12 @@ export const HorrorShort: React.FC<{ def: HorrorDef }> = ({ def }) => {
           <Audio src={staticFile("sfx/heartbeat.wav")} volume={0.5} />
         </Sequence>
       </AbsoluteFill>
+      {/* Clotilde: aparece escondida en todos los videos */}
+      <Sequence from={Math.round(a.durationInFrames * 0.42)} durationInFrames={75} layout="none">
+        <AbsoluteFill style={{ pointerEvents: "none", opacity: 0.9 }}>
+          <Gallina x={def.clotilde?.x ?? 70} y={def.clotilde?.y ?? 1450} t={0} s={0.55} look={1} />
+        </AbsoluteFill>
+      </Sequence>
       <HorrorLook />
       <CaptionsDyn words={a.words.filter((w) => !(def.noCaptions ?? []).some((id) => { const s = a.scenes.find((x) => x.id === id)!; return w.start * 30 >= s.from && w.start * 30 < s.from + s.dur; }))} />
       <PartBadge text={def.part ?? "PARTE 1"} />

@@ -30,6 +30,7 @@ export type Body = {
   vest?: string;
   tie?: string;
   glasses?: boolean;
+  headphones?: string; // color de los audífonos (el protagonista del canal)
   build?: number; // 0 flaco … 1 ancho
   wheelchair?: boolean; // siempre sentado en silla de ruedas
 };
@@ -92,7 +93,7 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   flaco: HUMAN({ top: "#4a9a5a", bottom: "#4a4a5a", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "buzz", eye: "#3a2a1a", build: 0.1 }),
   lic: HUMAN({ female: true, top: "#5a5a64", bottom: "#4a4a54", skin: "#f0c8a8", shade: "#d0a080", hair: "#2a1a14", hairStyle: "bun", eye: "#3a2a1a", build: 0.3, tie: "#f0f0f0" }),
   jefe: HUMAN({ top: "#d8c060", bottom: "#3a3a3a", skin: "#d9a07a", shade: "#b87e58", hair: "#2a2a2a", hairStyle: "bald", eye: "#3a2a1a", build: 1 }),
-  ramiro: HUMAN({ top: "#8a7a5a", bottom: "#4a4a4a", skin: "#e8c4a4", shade: "#c9a080", hair: "#d8d8d0", hairStyle: "short", eye: "#3a2a1a", build: 0.6, glasses: true, vest: "#5a4a3a" }),
+  ramiro: HUMAN({ top: "#c8a030", bottom: "#4a4a4a", skin: "#e8c4a4", shade: "#c9a080", hair: "#d8d8d0", hairStyle: "short", eye: "#3a2a1a", build: 0.6, glasses: true, vest: "#5a4a3a" }),
   guardia: HUMAN({ top: "#c8102e", bottom: "#1a1a1a", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "buzz", eye: "#3a2a1a", build: 0.1 }),
   abuelo: HUMAN({ top: "#d8d0c0", bottom: "#4a3a2a", skin: "#e0b090", shade: "#c09070", hair: "#e8e8e0", hairStyle: "short", eye: "#3a2a1a", build: 0.6, vest: "#6a5a4a" }),
   tiarosa: HUMAN({ female: true, top: "#c8507a", bottom: "#3a2a3a", skin: "#f0c8a8", shade: "#d0a080", hair: "#2a1a14", hairStyle: "bun", eye: "#1a1010", build: 0.4 }),
@@ -125,6 +126,13 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   gemelo: HUMAN({ top: "#2f6fc0", bottom: "#3a4a6a", skin: "#e8b48f", shade: "#c99070", hair: "#141418", hairStyle: "short", eye: "#0a0a0a", build: 0.1 }),
   aerop: HUMAN({ top: "#1a5a8a", bottom: "#2a2a34", skin: "#e8b48f", shade: "#c99070", hair: "#141418", hairStyle: "short", eye: "#3a2a1a", build: 0.4, vest: "#e8d020" }),
   trajeo: HUMAN({ top: "#141418", bottom: "#141418", skin: "#d9b090", shade: "#b89070", hair: "#0a0a0a", hairStyle: "buzz", eye: "#000000", build: 0.6, glasses: true, tie: "#2a2a2a" }),
+  yobz: HUMAN({ top: "#3a7ad8", bottom: "#2a2a34", skin: "#e8b48f", shade: "#c99070", hair: "#141418", hairStyle: "short", eye: "#3a2a1a", build: 0.4, headphones: "#e8302e" }),
+  pancho: HUMAN({ top: "#3a6a9a", bottom: "#2a2a34", skin: "#c89070", shade: "#a87050", hair: "#d0d0c8", hairStyle: "short", eye: "#3a2a1a", build: 0.8 }),
+  mayra: HUMAN({ female: true, top: "#5ac8c0", bottom: "#5ac8c0", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "bun", eye: "#3a2a1a", build: 0.3 }),
+  ramos: HUMAN({ top: "#6a6a5a", bottom: "#2a2a34", skin: "#f0d0b0", shade: "#d0b090", hair: "#e8c860", hairStyle: "buzz", eye: "#4a6a9a", build: 0.6 }),
+  tere: HUMAN({ female: true, top: "#e8641a", bottom: "#2a2a34", skin: "#e0b088", shade: "#c09068", hair: "#9a9aa0", hairStyle: "bun", eye: "#3a2a1a", build: 0.8, glasses: true, vest: "#8a3ab8" }),
+  kevin: HUMAN({ top: "#f0c030", bottom: "#3a4a6a", skin: "#e8b48f", shade: "#c99070", hair: "#2a1a10", hairStyle: "short", eye: "#3a2a1a", build: 0.1 }),
+  chamarra: HUMAN({ top: "#5a4030", bottom: "#2a2a2a", skin: "#d0c0a8", shade: "#b0a088", hair: "#1a1410", hairStyle: "short", eye: "#3a2a1a", build: 0.4 }),
   vecina: HUMAN({ female: true, top: "#3ab0c8", bottom: "#2a3a5a", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "long", eye: "#3a2a1a", build: 0.3 }),
   soldado: HUMAN({ top: "#5a5a36", bottom: "#46462a", hairStyle: "buzz", mask: true, build: 0.7 }),
   neteyam: NAVI({ beads: "#e8e2c8", build: 0.4 }),
@@ -627,6 +635,13 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
           <rect x={fx - eyeSp - 12} y={eyeY - 10} width={24} height={20} rx={6} />
           <rect x={fx + eyeSp - 12} y={eyeY - 10} width={24} height={20} rx={6} />
           <line x1={fx - eyeSp + 12} y1={eyeY} x2={fx + eyeSp - 12} y2={eyeY} />
+        </g>
+      ) : null}
+      {b.headphones ? (
+        <g stroke={INK} strokeWidth={4}>
+          <path d={`M ${-rx * 0.92} ${-4} Q ${-rx * 0.9} ${-ry * 1.25} 0 ${-ry * 1.22} Q ${rx * 0.9} ${-ry * 1.25} ${rx * 0.92} ${-4}`} fill="none" stroke={INK} strokeWidth={9} />
+          <rect x={-rx - 9} y={-16} width={18} height={34} rx={7} fill={b.headphones} />
+          <rect x={rx - 9} y={-16} width={18} height={34} rx={7} fill={b.headphones} />
         </g>
       ) : null}
       {b.mask ? (
