@@ -129,3 +129,26 @@ export const TWD2_COVERS: TwdCover[] = [
   { s: "T2", cap: "CAP 12", l1: "RICK MATÓ", l2: "a su MEJOR amigo 🔪", c1: "#ff4a4a", bg: "campoVacio", a: { who: "rick", pose: "point", expr: "anger" }, b: { who: "shaneb", pose: "surprised", expr: "surprise" } },
   { s: "T2", cap: "CAP 13", l1: "LA HORDA", l2: "invadió la granja 🔥", c1: "#ffb03a", bg: "fuego", a: { who: "andrea", pose: "hold", expr: "surprise" }, b: { who: "michonne", pose: "hold", expr: "focus" } },
 ];
+
+/** Miniatura 1280x720 del video largo con toda la temporada 2. */
+export const MiniaturaTWDT2: React.FC = () => (
+  <AbsoluteFill style={{ background: "#0a0a10", overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: -200, top: -620, width: 1080, height: 1920, scale: "1.3", transformOrigin: "0 0", filter: "saturate(1.15) contrast(1.1)" }}>
+      <Granja t={1} night walkers={1} fire={1} />
+    </div>
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(10,10,16,0.95) 0%, rgba(10,10,16,0.6) 45%, rgba(10,10,16,0) 75%)" }} />
+    <div style={{ position: "absolute", left: 520, top: -360, width: 1080, height: 1920, scale: "0.72", transformOrigin: "0 0" }}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <Figure who="shaneb" x={300} y={1500} scale={2.3} facing={1} pose={POSES.angry(4)} expression="anger" showName={false} bleed />
+        <Figure who="rick" x={620} y={1500} scale={2.6} facing={-1} pose={POSES.point(8)} expression="anger" showName={false} />
+        <Figure who="zsophia" x={930} y={1500} scale={2.3} facing={-1} pose={POSES.point(12)} expression="anger" showName={false} />
+      </svg>
+    </div>
+    <div style={{ position: "absolute", left: 30, top: 34, fontFamily: FONT, fontWeight: 700, lineHeight: 0.92 }}>
+      <div style={{ fontSize: 58, color: "#e8e8e8", ...stroke(12), letterSpacing: 3 }}>THE WALKING DEAD</div>
+      <div style={{ fontSize: 150, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 2</div>
+      <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
+      <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>de principio a fin 🧟</div>
+    </div>
+  </AbsoluteFill>
+);
