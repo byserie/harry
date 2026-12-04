@@ -4,6 +4,7 @@ import { Avatar, Banner } from "./Brand";
 import { p2full, p2fullAudio } from "./peli2d/full";
 import { p1full, p1fullAudio } from "./peli1d/full";
 import { LandCtx, WideCtx } from "./engine/layout";
+import { TWD2X } from "./twd/s2extra";
 import { p3full, p3fullAudio } from "./peli3/full";
 import { p4full, p4fullAudio } from "./peli4/full";
 import { p5full, p5fullAudio } from "./peli5/full";
@@ -332,6 +333,9 @@ export const RemotionRoot: React.FC = () => {
       ))}
       {[twd1, twd2, twd3, twd4, twd5, twd6, w2c1, w2c2, w2c3, w2c4, w2c5, w2c6, w2c7, w2c8, w2c9, w2c10, w2c11, w2c12, w2c13].map((d) => (
         <Composition key={`L${d.id}`} id={`TerrorL-${d.id}`} component={() => <HorrorShort def={d} noBadge />} durationInFrames={d.audio.durationInFrames} fps={30} width={1080} height={1920} />
+      ))}
+      {[w2c1, w2c2, w2c3, w2c4, w2c5, w2c6, w2c7, w2c8, w2c9, w2c10, w2c11, w2c12, w2c13, ...TWD2X].map((d) => (
+        <Composition key={`W${d.id}`} id={`TerrorW-${d.id}`} component={() => <LandCtx.Provider value><WideCtx.Provider value><HorrorShort def={d} noBadge /></WideCtx.Provider></LandCtx.Provider>} durationInFrames={d.audio.durationInFrames} fps={30} width={1920} height={1080} />
       ))}
       <Composition id="PromoReto" component={PromoReto} durationInFrames={retoFrames} fps={30} width={1080} height={1920} />
       <Composition id="Promo500" component={Promo500} durationInFrames={promo500Frames} fps={30} width={1080} height={1920} />

@@ -24,7 +24,7 @@ const frameAt = (spec: SceneSpec, t: number) => {
     if (st.x < -380 || st.x > 1460) continue;
     x0 = Math.min(x0, st.x - w / 2);
     x1 = Math.max(x1, st.x + w / 2);
-    y0 = Math.min(y0, st.y - h - 140);
+    y0 = Math.min(y0, st.y - h - 230);
     y1 = Math.max(y1, st.y + 30);
     if (st.talking) {
       sx += st.x;

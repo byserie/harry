@@ -1,3 +1,4 @@
+import { LandCtx } from "../engine/layout";
 import React from "react";
 import { AbsoluteFill } from "remotion";
 import { INK } from "../characters/cast";
@@ -18,9 +19,10 @@ const { w, D } = T;
 /** Cartel arriba (amarillo, rojo para heridas). */
 export const Card: React.FC<{ t: number; t0: number; t1: number; text: string; color?: string; size?: number }> = ({ t, t0, t1, text, color = "#ffe14d", size = 72 }) => {
   const k = kf(t, [t0, t0 + 0.25, t1 - 0.2, t1], [0, 1, 1, 0]);
+  const land = React.useContext(LandCtx);
   if (k <= 0) return null;
   return (
-    <AbsoluteFill style={{ alignItems: "center", paddingTop: 280, pointerEvents: "none" }}>
+    <AbsoluteFill style={{ alignItems: "center", paddingTop: land ? 34 : 280, pointerEvents: "none", scale: land ? "0.78" : undefined, transformOrigin: "50% 0%" }}>
       <div style={{ opacity: k, scale: String(0.7 + 0.3 * k), maxWidth: 980, textAlign: "center", whiteSpace: "pre-line", background: color, color: "#1b1b2f", fontFamily: FONT, fontWeight: 700, fontSize: size, lineHeight: 1.05, padding: "12px 40px", borderRadius: 26, border: "8px solid #1b1b2f", rotate: "-3deg", boxShadow: "0 12px 0 rgba(0,0,0,0.4)" }}>{text}</div>
     </AbsoluteFill>
   );
