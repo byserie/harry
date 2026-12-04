@@ -30,7 +30,7 @@ const Chars: React.FC<{ spec: SceneSpec; t: number }> = ({ spec, t }) => {
   return (
     <>
       {states.map(({ c, st }, i) =>
-        FIGS[c.who] ? (
+        c.ghost ? null : FIGS[c.who] ? (
           <Figure
             key={`${c.who}-${i}`}
             who={c.who}

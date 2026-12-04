@@ -1,0 +1,25 @@
+{
+ "id": "w2c1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Un disparo… y Carl cayó al piso.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, el CDC explotó y el grupo escapó sin cura y sin refugio. Ahora van por la autopista rumbo a una base militar. Rick va adelante, Dale maneja la casa rodante y Daryl va en la moto de su hermano Merle."},
+  {"id": "b", "text": "Pero la autopista está bloqueada por cientos de autos abandonados, con cadáveres adentro. Y la manguera del radiador de la casa rodante revienta. Sale vapor por todos lados. Se tienen que frenar en medio de ese cementerio de autos."},
+  {"id": "c", "text": "Mientras juntan agua y combustible de los autos, Dale ve algo desde el techo. Una horda gigante viene caminando por la autopista. Cientos de muertos. Rick les hace señas a todos: abajo, debajo de los autos."},
+  {"id": "d", "text": "T-Dog corre a esconderse, pero se corta el brazo con el metal oxidado de una puerta. Un tajo profundo. Empieza a sangrar mucho, y un muerto huele la sangre y va directo hacia él."},
+  {"id": "e", "text": "Daryl aparece por detrás, le clava un cuchillo en la cabeza al muerto y lo tira encima de T-Dog para taparlo. Después se cubre él mismo con otro cadáver. Los dos quedan quietos, bajo los cuerpos, mientras la horda pasa al lado."},
+  {"id": "f", "text": "Debajo de los autos, Lori y Carl contienen la respiración. Ven pasar cientos de pies arrastrándose a centímetros de sus caras."},
+  {"id": "g", "text": "Sophia, la hija de Carol, está escondida debajo de otro auto. Pero dos muertos se agachan y la ven. Ella sale corriendo hacia el bosque, y los dos muertos la persiguen."},
+  {"id": "h", "text": "Rick salta la baranda y corre detrás de ella. La alcanza en un arroyo y la esconde en un hueco del barranco, entre las raíces. Le dice: si no vuelvo, corré a la autopista con el sol a tu izquierda."},
+  {"id": "i", "text": "Rick atrae a los dos muertos lejos de ella. Pelean en el agua. A uno le parte la cabeza con una piedra y al otro lo apuñala en el ojo. Pero cuando vuelve al arroyo… Sophia ya no está."},
+  {"id": "j", "text": "Empieza la búsqueda. Daryl sigue las huellas por el bosque. Encuentran un muerto con la boca manchada. Rick y Daryl le abren el estómago con un cuchillo para saber si se comió a la nena. Adentro solo hay una marmota. Alivio… y asco."},
+  {"id": "k", "text": "Llegan a una iglesia vacía en el bosque. Al abrir la puerta, tres muertos están sentados en los bancos, como esperando la misa. Rick, Shane y Daryl los matan con un machete y un hacha."},
+  {"id": "l", "text": "De pronto suenan las campanas. Creen que es Sophia. Corren al campanario, pero es solo un reloj automático. Shane arranca los cables, furioso."},
+  {"id": "m", "text": "Rick se queda solo frente a la estatua de Jesús, con la cara manchada de sangre, y le habla. Le pide una señal. Cualquier cosa que le diga que va por buen camino."},
+  {"id": "n", "text": "En la autopista, Shane le dice a Lori que se va a ir del grupo. Y Lori, en secreto, se siente mareada. Algo le pasa, y no se lo cuenta a nadie."},
+  {"id": "o", "text": "Rick, Shane y Carl siguen buscando por el bosque. En un claro aparece un ciervo. Carl se acerca despacio, fascinado. El ciervo lo mira, a un metro. Rick y Shane sonríen."},
+  {"id": "p", "text": "Y de pronto, un disparo. La bala atraviesa al ciervo y le da a Carl en el pecho. Carl cae de espaldas al pasto. Rick corre gritando su nombre, mientras la sangre le mancha la remera."}
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "w2c2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Carl tenía seis pedazos de bala adentro.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, una bala atravesó a un ciervo y le dio a Carl en el pecho. Del bosque sale un hombre gordo con un rifle: Otis. Era cazador. Le había disparado al ciervo y no vio al nene detrás."},
+  {"id": "b", "text": "Otis grita: hay una granja cerca, tienen un médico. Rick levanta a Carl en brazos, que no reacciona, y corre por el bosque con la remera empapada de sangre. Shane y Otis corren detrás."},
+  {"id": "c", "text": "Llegan a una granja enorme, con una casa blanca y un granero rojo. En el porche está Hershel, el dueño, con su familia. Hershel les dice que pasen. Pero hay un detalle: no es médico. Es veterinario."},
+  {"id": "d", "text": "Acuestan a Carl en una cama. Hershel le abre la herida y encuentra que la bala se partió en seis pedazos adentro del cuerpo. Saca el primero con una pinza. Carl grita del dolor, y la sangre mancha toda la sábana."},
+  {"id": "e", "text": "Carl perdió demasiada sangre. Rick tiene el mismo tipo, así que le sacan sangre del brazo con una manguera directo al cuerpo de su hijo. Rick dona tanto que se marea y cae desmayado al piso."},
+  {"id": "f", "text": "Mientras tanto, Maggie, la hija de Hershel, sale a caballo a buscar a Lori a la autopista. Justo cuando llega, un muerto se tira encima de Lori. Maggie lo golpea con un bate en la cabeza desde el caballo."},
+  {"id": "g", "text": "Lori sube al caballo con Maggie, que ni siquiera conocía, y galopan hasta la granja. Cuando ve a su hijo inconsciente, lleno de vendas, se rompe en llanto."},
+  {"id": "h", "text": "Carl se despierta un segundo. Sonríe y le cuenta a su mamá lo lindo que era el ciervo. Pero de golpe empieza a convulsionar. Se sacude en la cama, con los ojos en blanco. Hershel lo tiene que sujetar."},
+  {"id": "i", "text": "Hershel es claro: para sacar los otros pedazos necesita un respirador y herramientas de cirugía. Y lo único que queda cerca es una escuela que el gobierno usaba como refugio. Ahora está tomada por los muertos."},
+  {"id": "j", "text": "Shane se ofrece a ir. Otis, que se siente culpable por el disparo, va con él. Cargan una escopeta y un rifle y salen en la camioneta de noche."},
+  {"id": "k", "text": "En la autopista, T-Dog está ardiendo de fiebre. El corte del brazo se le infectó y está empezando a delirar. Daryl revisa la moto de su hermano Merle y encuentra una bolsa llena de drogas. Entre ellas, antibióticos."},
+  {"id": "l", "text": "Llegan a la escuela. El estacionamiento está lleno de carpas del ejército, camillas y cientos de muertos dando vueltas. Otis tira bengalas para distraerlos y se meten por atrás."},
+  {"id": "m", "text": "Adentro de un camión médico encuentran todo: el respirador, la caja de cirugía. Pero al salir, las bengalas se apagan, y los muertos se dan vuelta hacia ellos."},
+  {"id": "n", "text": "Shane y Otis corren disparando. Shane le vuela la cabeza a uno con la escopeta. Otis tira con el rifle, uno, dos, tres. Pero son demasiados, y cada tiro atrae a más."},
+  {"id": "o", "text": "Se meten en un gimnasio y trancan la puerta. Las manos golpean el vidrio. Están atrapados, con las mochilas llenas, pocas balas y una horda que no deja de crecer."},
+  {"id": "p", "text": "Y en la granja, Hershel mira el reloj. Si no vuelven antes de la mañana, Carl se muere."}
+ ]
+}

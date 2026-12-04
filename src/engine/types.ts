@@ -36,6 +36,8 @@ export type CharTrack = {
   holding?: (t: number) => React.ReactNode;
   /** nombre que se muestra en la etiqueta (por defecto, el del elenco) */
   label?: string;
+  /** invisible, pero la cámara automática lo encuadra (para props grandes como un ciervo) */
+  ghost?: boolean;
   mask?: boolean; // máscara de oxígeno (Avatar)
   acts?: Act[];
 };

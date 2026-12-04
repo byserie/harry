@@ -143,3 +143,37 @@ export const Bolsa: React.FC<W> = () => (
     <rect x={-10} y={-24} width={18} height={30} fill="#e8a838" />
   </g>
 );
+export const Cuchillo: React.FC<W> = () => (
+  <g stroke={INK} strokeWidth={3}>
+    <rect x={-8} y={-6} width={22} height={12} rx={3} fill="#3a2a1a" />
+    <path d="M 14 -6 L 58 -2 L 14 8 Z" fill="#d8d8e0" />
+  </g>
+);
+export const Machete: React.FC<W> = () => (
+  <g stroke={INK} strokeWidth={3}>
+    <rect x={-6} y={-10} width={12} height={34} rx={3} fill="#2a2a2a" />
+    <path d="M -6 -10 L -10 -120 Q 4 -134 16 -116 L 6 -10 Z" fill="#c8c8d0" />
+  </g>
+);
+export const Piedra: React.FC<W> = () => (
+  <g stroke={INK} strokeWidth={3}>
+    <path d="M -14 -30 L 22 -36 L 36 -10 L 26 14 L -10 16 L -22 -8 Z" fill="#8a8a8a" />
+  </g>
+);
+/** Herida que queda marcada (mancha fija con goteo), dentro de `fx`. */
+export const Herida: React.FC<{ t: number; t0: number; x: number; y: number; s?: number; until?: number }> = ({ t, t0, x, y, s = 1, until = 1e9 }) => {
+  if (t < t0 || t > until) return null;
+  const e = Math.min(1, (t - t0) / 0.3);
+  const drip = Math.min(60, (t - t0) * 25);
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <g transform={`translate(${x} ${y}) scale(${s})`}>
+          <ellipse cx={0} cy={0} rx={26 * e} ry={18 * e} fill="#b3101c" stroke="#5a0008" strokeWidth={3} />
+          <path d={`M -6 8 L -6 ${8 + drip} Q 0 ${16 + drip} 6 ${8 + drip} L 6 8 Z`} fill="#b3101c" stroke="#5a0008" strokeWidth={2} />
+          <path d={`M 14 4 L 14 ${4 + drip * 0.6} Q 18 ${10 + drip * 0.6} 22 ${4 + drip * 0.6} L 22 4 Z`} fill="#b3101c" />
+        </g>
+      </svg>
+    </AbsoluteFill>
+  );
+};

@@ -158,6 +158,21 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   carol: HUMAN({ female: true, top: "#8a9ab0", bottom: "#4a4a5a", skin: "#f0d0b0", shade: "#d0b090", hair: "#9a9aa0", hairStyle: "buzz", eye: "#4a7aa8", build: 0.2 }),
   ed: HUMAN({ top: "#6a5a4a", bottom: "#3a3a3a", skin: "#e8b48f", shade: "#c99070", hair: "#5a4a3a", hairStyle: "short", eye: "#3a2a1a", build: 0.8 }),
   vato: HUMAN({ top: "#f4f4f4", bottom: "#2a2a34", skin: "#c89070", shade: "#a87050", hair: "#141418", hairStyle: "buzz", eye: "#1a1010", build: 0.5 }),
+  sophia: HUMAN({ female: true, top: "#6aa8e0", bottom: "#4a5a8a", skin: "#f0d0b0", shade: "#d0b090", hair: "#d8b878", hairStyle: "long", eye: "#4a7aa8", build: 0.05 }),
+  otis: HUMAN({ top: "#8a7a5a", bottom: "#3a3a3a", skin: "#e8c4a4", shade: "#c9a080", hair: "#5a4a3a", hairStyle: "short", eye: "#3a2a1a", build: 1, hat: "cap", hatColor: "#c8b080" }),
+  hershel: HUMAN({ top: "#e8e8e0", bottom: "#4a4a4a", skin: "#f0d0b0", shade: "#d0b090", hair: "#f4f4f4", hairStyle: "short", eye: "#4a7aa8", build: 0.4, vest: "#6a5a4a" }),
+  maggie: HUMAN({ female: true, top: "#5a8a4a", bottom: "#2a3a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#5a3a20", hairStyle: "bob", eye: "#4a8a5a", build: 0.2 }),
+  patricia: HUMAN({ female: true, top: "#c8a0b8", bottom: "#4a4a5a", skin: "#f0d0b0", shade: "#d0b090", hair: "#8a6a4a", hairStyle: "bun", eye: "#3a2a1a", build: 0.5 }),
+  jimmy: HUMAN({ top: "#e0d040", bottom: "#3a4a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#c8a060", hairStyle: "short", eye: "#4a7aa8", build: 0.1 }),
+  beth: HUMAN({ female: true, top: "#f0e0a0", bottom: "#4a5a8a", skin: "#f0d0b0", shade: "#d0b090", hair: "#e8d080", hairStyle: "braid", eye: "#4a7aa8", build: 0.1 }),
+  randall: HUMAN({ top: "#8a8a6a", bottom: "#3a3a4a", skin: "#f0d0b0", shade: "#d0b090", hair: "#3a2a1a", hairStyle: "short", eye: "#3a2a1a", build: 0.2 }),
+  shaneb: HUMAN({ top: "#4a4a4a", bottom: "#2a3a6a", skin: "#e0b890", shade: "#c09870", hair: "#d0a888", hairStyle: "bald", eye: "#3a2a1a", build: 0.7 }),
+  michonne: HUMAN({ female: true, top: "#5a5040", bottom: "#3a3a2a", skin: "#5a3a28", shade: "#3a2418", hair: "#141010", hairStyle: "braid", eye: "#1a1010", build: 0.3, vest: "#3a3428" }),
+  zsophia: HUMAN({ female: true, top: "#5a7890", bottom: "#3a4a5a", skin: "#90b880", shade: "#709860", hair: "#a89060", hairStyle: "long", eye: "#f0f0d0", build: 0.05 }),
+  dave: HUMAN({ top: "#a83a2a", bottom: "#2a2a34", skin: "#e8c4a4", shade: "#c9a080", hair: "#2a2018", hairStyle: "short", eye: "#3a2a1a", build: 0.5 }),
+  tony: HUMAN({ top: "#3a3a3a", bottom: "#2a2a34", skin: "#e8b48f", shade: "#c99070", hair: "#141418", hairStyle: "buzz", eye: "#3a2a1a", build: 0.8 }),
+  zombi4: HUMAN({ top: "#7a6a4a", bottom: "#4a3a2a", skin: "#88a878", shade: "#688858", hair: "#4a3a2a", hairStyle: "bald", eye: "#f0f0d0", build: 1 }),
+  zombi5: HUMAN({ female: true, top: "#5a6a4a", bottom: "#3a3a3a", skin: "#8ab07a", shade: "#6a9060", hair: "#6a5a3a", hairStyle: "bun", eye: "#f0f0d0", build: 0.3 }),
   vecina: HUMAN({ female: true, top: "#3ab0c8", bottom: "#2a3a5a", skin: "#d9a07a", shade: "#b87e58", hair: "#1a1410", hairStyle: "long", eye: "#3a2a1a", build: 0.3 }),
   soldado: HUMAN({ top: "#5a5a36", bottom: "#46462a", hairStyle: "buzz", mask: true, build: 0.7 }),
   neteyam: NAVI({ beads: "#e8e2c8", build: 0.4 }),
@@ -363,7 +378,7 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
   return (
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", left: 0, top: 0, overflow: "visible", opacity, filter: stone ? "grayscale(1) brightness(1.15)" : undefined }}>
       <ellipse cx={x} cy={y + 4} rx={62 * s} ry={11 * s} fill="rgba(0,0,0,0.25)" />
-      <g transform={`translate(${x} ${y}) scale(${facing * s} ${s}) rotate(${rotate} 0 ${-(TH + SH)})`}>
+      <g transform={`translate(${x} ${y}) scale(${facing * s} ${s}) translate(0 ${(TH + SH - 24) * Math.abs(Math.sin((rotate * Math.PI) / 180))}) rotate(${rotate} 0 ${-(TH + SH)})`}>
         {chair ? (
           <g>
             {/* respaldo y rueda grande (detrás del cuerpo) */}

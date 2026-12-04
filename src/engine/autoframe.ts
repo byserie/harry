@@ -15,7 +15,7 @@ const frameAt = (spec: SceneSpec, t: number) => {
   let sx = 0, sy = 0, sn = 0;
   for (const c of spec.chars) {
     const st = charState(c, t);
-    if (!st.show || st.alpha < 0.35 || (c.opacity ?? 1) < 0.35) continue;
+    if (!st.show || st.alpha < 0.35 || ((c.opacity ?? 1) < 0.35 && !c.ghost)) continue;
     const body = FIGS[c.who];
     const local = body ? (body.kind === "navi" ? 470 : 410) : 380;
     const h = local * st.s * CAST[c.who].height * (body ? 0.76 : 1) * (Math.abs(st.rot) > 45 ? 0.45 : 1);

@@ -1,0 +1,23 @@
+{
+ "id": "w2c3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Shane le disparó a Otis… para salvarse él.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, Shane y Otis consiguieron el respirador, pero quedaron encerrados en un gimnasio rodeados de muertos. Ahora rompen una ventana y saltan. Shane cae mal y se tuerce el tobillo."},
+  {"id": "b", "text": "Corren rengueando por la calle, con las mochilas en la espalda. Los muertos los siguen de cerca. Otis le da cobertura con el rifle: dispara, recarga, dispara otra vez."},
+  {"id": "c", "text": "Llegan a un portón con rejas. Shane revisa el cargador de su escopeta: quedan dos balas. Otis está agotado, sin aire, y apenas puede correr."},
+  {"id": "d", "text": "Shane mira a Otis. Mira a los muertos que vienen. Y toma una decisión. Le pega un tiro en la pierna. Otis cae al piso, sangrando, sin entender nada."},
+  {"id": "e", "text": "Otis lo agarra del pelo para no soltarlo, y le arranca un mechón. Shane le pega con la culata en la cara, le saca la mochila y sale corriendo."},
+  {"id": "f", "text": "Los muertos alcanzan a Otis. Se le tiran encima, le muerden el cuello y los brazos. Sus gritos le dan a Shane el tiempo justo para escapar."},
+  {"id": "g", "text": "Mientras tanto, Andrea y Daryl buscan a Sophia de noche en el bosque. Encuentran a un hombre que se ahorcó en un árbol. Se convirtió, y ahora cuelga de la soga, sin piernas, gruñendo."},
+  {"id": "h", "text": "Andrea pregunta por qué matarlo, si no puede hacer daño. Daryl le apunta con la ballesta y le clava una flecha en la cabeza: no puede dejarlo así."},
+  {"id": "i", "text": "En la granja, Glenn y T-Dog llegan con los antibióticos. Maggie conoce a Glenn por primera vez, y él no puede dejar de mirarla."},
+  {"id": "j", "text": "Lori está sentada al lado de la cama. Duda en voz alta: ¿para qué salvar a Carl, si el mundo que le espera es este? Rick le dice que no se rinda."},
+  {"id": "k", "text": "De madrugada, unas luces aparecen en el camino. Es la camioneta. Pero de ella baja solo Shane, rengueando, cubierto de sangre, con las dos mochilas."},
+  {"id": "l", "text": "Patricia, la esposa de Otis, pregunta por su marido. Shane miente. Dice que Otis lo cubrió, que se sacrificó para que él pudiera traer todo. Patricia se derrumba."},
+  {"id": "m", "text": "Con el respirador, Hershel opera a Carl toda la noche. Saca los últimos pedazos de bala uno por uno, y la operación sale bien. Carl va a vivir."},
+  {"id": "n", "text": "Shane entra al baño y se mira al espejo. Ve la parte donde Otis le arrancó el pelo. Agarra la máquina, y se rapa toda la cabeza, con la mirada vacía. Ya no es el mismo."}
+ ]
+}
