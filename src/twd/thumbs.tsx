@@ -7,6 +7,7 @@ import type { CharId } from "../characters/cast";
 import type { Expression } from "../characters/Stickman";
 import { Atlanta, Campamento, HospitalPasillo, Tanque } from "./sets";
 import { Asilo, Azotea, Bosque, CDCFuera, Explosion, Horda, Laboratorio } from "./sets2";
+import { Atasco, Bar, Barranco, CalleBar, CampoNoche, EstacionBus, Granja, GraneroFrente, Iglesia, PozoDia, Ruta } from "./sets3";
 
 const stroke = (w: number) => ({ WebkitTextStroke: `${w}px #0a0a10`, paintOrder: "stroke fill" as const });
 type Who = { who: CharId; pose: PoseName; expr: Expression };
@@ -21,10 +22,24 @@ const BG: Record<string, React.FC> = {
   lab: () => <Laboratorio t={1} brain={1} spark={1} />,
   boom: () => <Explosion t={1} k={1} />,
   tanqueIn: () => <Tanque t={1} radio={1} />,
+  atasco: () => <Atasco t={1} />,
+  iglesia: () => <Iglesia t={1} />,
+  granja: () => <Granja t={1} />,
+  granjaNoche: () => <Granja t={1} night />,
+  pozo: () => <PozoDia t={1} />,
+  barranco: () => <Barranco t={1} />,
+  granero: () => <GraneroFrente t={1} />,
+  bar: () => <Bar t={1} />,
+  callebar: () => <CalleBar t={1} walkers={1} truck={2000} />,
+  estacion: () => <EstacionBus t={1} glass={1} walkers={1} />,
+  campo: () => <CampoNoche t={1} />,
+  campoVacio: () => <CampoNoche t={1} cow={false} />,
+  fuego: () => <Granja t={1} night walkers={1} fire={1} />,
+  ruta: () => <Ruta t={1} />,
 };
 void Horda;
 
-export type TwdCover = { cap: string; l1: string; l2: string; c1?: string; emoji?: string; bg: keyof typeof BG; a: Who; b: Who };
+export type TwdCover = { s?: string; cap: string; l1: string; l2: string; c1?: string; emoji?: string; bg: keyof typeof BG; a: Who; b: Who };
 
 export const PortadaTWD: React.FC<{ d: TwdCover }> = ({ d }) => {
   const Bg = BG[d.bg];
@@ -38,7 +53,7 @@ export const PortadaTWD: React.FC<{ d: TwdCover }> = ({ d }) => {
         <Figure who={d.a.who} x={330} y={1720} scale={2.8} facing={1} pose={POSES[d.a.pose](8)} expression={d.a.expr} showName={false} />
         <Figure who={d.b.who} x={770} y={1720} scale={2.8} facing={-1} pose={POSES[d.b.pose](14)} expression={d.b.expr} showName={false} />
       </svg>
-      <div style={{ position: "absolute", left: 40, top: 60, background: "#c8102e", color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 56, padding: "10px 30px", borderRadius: 24, border: "6px solid #0a0a10", rotate: "-4deg" }}>T1 · {d.cap}</div>
+      <div style={{ position: "absolute", left: 40, top: 60, background: "#c8102e", color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 56, padding: "10px 30px", borderRadius: 24, border: "6px solid #0a0a10", rotate: "-4deg" }}>{d.s ?? "T1"} · {d.cap}</div>
       <div style={{ position: "absolute", right: 40, top: 76, color: "#e8e8e8", fontFamily: FONT, fontWeight: 700, fontSize: 40, ...stroke(10), letterSpacing: 2 }}>THE WALKING DEAD</div>
       <div style={{ position: "absolute", left: 0, right: 0, top: 240, textAlign: "center", fontFamily: FONT, fontWeight: 700, lineHeight: 0.98, padding: "0 50px" }}>
         <div style={{ fontSize: 112, color: d.c1 ?? "#ffe14d", ...stroke(16), rotate: "-3deg" }}>{d.l1}</div>
@@ -98,3 +113,19 @@ export const TarjetaCapTWD: React.FC<{ i: number }> = ({ i }) => {
     </AbsoluteFill>
   );
 };
+
+export const TWD2_COVERS: TwdCover[] = [
+  { s: "T2", cap: "CAP 1", l1: "LE DISPARARON A CARL", l2: "por un ciervo 🦌", c1: "#ff4a4a", bg: "atasco", a: { who: "rick", pose: "surprised", expr: "surprise" }, b: { who: "carl", pose: "sad", expr: "sadness" } },
+  { s: "T2", cap: "CAP 2", l1: "LE DIO SU SANGRE", l2: "para salvar a Carl 🩸", c1: "#ff4a4a", bg: "granja", a: { who: "rick", pose: "sad", expr: "sadness" }, b: { who: "hershel", pose: "hold", expr: "focus" } },
+  { s: "T2", cap: "CAP 3", l1: "SHANE LO DEJÓ", l2: "para los zombis 🧟", c1: "#ff4a4a", bg: "estacion", a: { who: "shaneb", pose: "hold", expr: "anger" }, b: { who: "otis", pose: "cower", expr: "surprise" } },
+  { s: "T2", cap: "CAP 4", l1: "LO PARTIERON", l2: "a la mitad en el pozo 😱", c1: "#7dff9a", bg: "pozo", a: { who: "glenn", pose: "cower", expr: "surprise" }, b: { who: "zombi4", pose: "point", expr: "anger" } },
+  { s: "T2", cap: "CAP 5", l1: "SE CLAVÓ SU", l2: "PROPIA flecha 🏹", c1: "#ffb03a", bg: "barranco", a: { who: "daryl", pose: "sad", expr: "anger" }, b: { who: "merle", pose: "point", expr: "joy" } },
+  { s: "T2", cap: "CAP 6", l1: "EL GRANERO", l2: "está LLENO de zombis 🧟", c1: "#ff4a4a", bg: "granero", a: { who: "glenn", pose: "surprised", expr: "surprise" }, b: { who: "zombi1", pose: "point", expr: "anger" } },
+  { s: "T2", cap: "CAP 7", l1: "SOPHIA SALIÓ", l2: "del granero… CONVERTIDA 💔", c1: "#ff7ab0", bg: "granero", a: { who: "rick", pose: "hold", expr: "sadness" }, b: { who: "zsophia", pose: "point", expr: "anger" } },
+  { s: "T2", cap: "CAP 8", l1: "RICK DISPARÓ", l2: "PRIMERO en el bar 🔫", c1: "#ffb03a", bg: "bar", a: { who: "rick", pose: "hold", expr: "anger" }, b: { who: "dave", pose: "point", expr: "surprise" } },
+  { s: "T2", cap: "CAP 9", l1: "CLAVADO", l2: "en una reja de hierro 🩸", c1: "#ff4a4a", bg: "callebar", a: { who: "rick", pose: "armsUp", expr: "surprise" }, b: { who: "randall", pose: "sad", expr: "anger" } },
+  { s: "T2", cap: "CAP 10", l1: "PELEA A MUERTE", l2: "entre mejores amigos 👊", c1: "#ff4a4a", bg: "estacion", a: { who: "rick", pose: "angry", expr: "anger" }, b: { who: "shaneb", pose: "angry", expr: "anger" } },
+  { s: "T2", cap: "CAP 11", l1: "LE ABRIERON", l2: "la PANZA a Dale 💔", c1: "#ff4a4a", bg: "campo", a: { who: "dale", pose: "cower", expr: "surprise" }, b: { who: "zombi4", pose: "point", expr: "anger" } },
+  { s: "T2", cap: "CAP 12", l1: "RICK MATÓ", l2: "a su MEJOR amigo 🔪", c1: "#ff4a4a", bg: "campoVacio", a: { who: "rick", pose: "point", expr: "anger" }, b: { who: "shaneb", pose: "surprised", expr: "surprise" } },
+  { s: "T2", cap: "CAP 13", l1: "LA HORDA", l2: "invadió la granja 🔥", c1: "#ffb03a", bg: "fuego", a: { who: "andrea", pose: "hold", expr: "surprise" }, b: { who: "michonne", pose: "hold", expr: "focus" } },
+];
