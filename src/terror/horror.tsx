@@ -153,7 +153,7 @@ const QFreeze: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   return <AbsoluteFill style={{ scale: String(1.04 + f * 0.0012), filter: "brightness(0.45) saturate(0.6)" }}>{children}</AbsoluteFill>;
 };
 
-export const HorrorShort: React.FC<{ def: HorrorDef }> = ({ def }) => {
+export const HorrorShort: React.FC<{ def: HorrorDef; noBadge?: boolean }> = ({ def, noBadge = false }) => {
   const a = def.audio;
   const last = a.scenes[a.scenes.length - 1];
   return (
@@ -203,7 +203,7 @@ export const HorrorShort: React.FC<{ def: HorrorDef }> = ({ def }) => {
       </Sequence>
       <HorrorLook />
       <CaptionsDyn words={a.words.filter((w) => !(def.noCaptions ?? []).some((id) => { const s = a.scenes.find((x) => x.id === id)!; return w.start * 30 >= s.from && w.start * 30 < s.from + s.dur; }))} />
-      <PartBadge text={def.part ?? "PARTE 1"} />
+      {noBadge ? null : <PartBadge text={def.part ?? "PARTE 1"} />}
       <Audio src={staticFile(`audio/${def.id}.wav`)} />
     </AbsoluteFill>
   );
