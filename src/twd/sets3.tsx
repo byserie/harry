@@ -799,3 +799,71 @@ export const CalleBar: React.FC<{ t: number; truck?: number; walkers?: number }>
     {walkers > 0 ? Array.from({ length: Math.round(12 * walkers) }).map((_, i) => <MiniZ key={i} x={L + 100 + ((i * 160 + t * 25) % WW)} y={1330 + (i % 3) * 40} t={t} i={i} s={0.85} />) : null}
   </Svg>
 );
+
+/** Granero por dentro (de día, rayos de luz). post: poste para atar. */
+export const GraneroAdentro: React.FC<{ t: number; post?: boolean }> = ({ t, post = true }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#7a4a2a" />
+    {Array.from({ length: 14 }).map((_, i) => <rect key={i} x={L + i * 150} y={0} width={10} height={1300} fill="#5a3218" />)}
+    <path d="M -460 300 L 540 40 L 1540 300" stroke="#4a2a14" strokeWidth={40} fill="none" />
+    {[0, 1, 2].map((i) => <path key={i} d={`M ${200 + i * 260} 120 L ${120 + i * 260 + Math.sin(t + i) * 10} 1300 L ${200 + i * 260 + 70} 1300 L ${240 + i * 260} 120 Z`} fill="#fff4c0" opacity={0.18} />)}
+    <rect x={L} y={1300} width={WW} height={H - 1300} fill="#b89058" />
+    {Array.from({ length: 10 }).map((_, i) => <path key={i} d={`M ${L + i * 220 + 40} ${1360 + (i % 3) * 140} l 40 -14 l 30 18`} stroke="#d8b878" strokeWidth={6} fill="none" />)}
+    <g stroke={INK} strokeWidth={6}>
+      <rect x={-300} y={1080} width={220} height={240} fill="#e8c860" />
+      <rect x={1100} y={1120} width={240} height={200} fill="#e8c860" />
+      {post ? <rect x={520} y={300} width={50} height={1340} fill="#6a4020" /> : null}
+    </g>
+  </Svg>
+);
+
+/** Estación de policía abandonada con un autobús escolar y una reja. glass: el vidrio del bus roto (0-1). */
+export const EstacionBus: React.FC<{ t: number; glass?: number; walkers?: number; door?: number }> = ({ t, glass = 0, walkers = 0, door = 0 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#d8e4ec" />
+    <g stroke={INK} strokeWidth={6}>
+      <rect x={-420} y={420} width={900} height={860} fill="#b8a888" />
+      <rect x={-420} y={380} width={940} height={60} fill="#8a7a62" />
+      {[0, 1, 2].map((i) => <rect key={i} x={-360 + i * 260} y={560} width={170} height={200} fill="#4a5a6a" />)}
+      <rect x={260} y={900} width={160} height={380} fill={door > 0 ? "#1a1a1e" : "#6a5a4a"} />
+    </g>
+    <text x={30} y={425} fontSize={46} fontWeight={800} fill="#2a3a5a" textAnchor="middle">POLICÍA</text>
+    <rect x={L} y={1280} width={WW} height={H - 1280} fill="#9a9a90" />
+    {Array.from({ length: 8 }).map((_, i) => <path key={i} d={`M ${L + i * 260} ${1500 + (i % 2) * 120} l 80 20`} stroke="#7a7a72" strokeWidth={6} />)}
+    {/* autobús escolar */}
+    <g transform="translate(560 1290)" stroke={INK} strokeWidth={6}>
+      <rect x={0} y={-330} width={860} height={300} rx={26} fill="#f0b820" />
+      <rect x={0} y={-130} width={860} height={22} fill="#2a2a2e" />
+      {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={40 + i * 150} y={-300} width={120} height={120} fill={i === 1 && glass > 0 ? "#1a1a22" : "#a8c8d8"} />)}
+      {glass > 0 ? <path d="M 190 -300 l 30 50 l -20 30 l 40 40" stroke="#e8f4f8" strokeWidth={5} fill="none" /> : null}
+      <circle cx={160} cy={-30} r={50} fill="#2a2a2e" />
+      <circle cx={700} cy={-30} r={50} fill="#2a2a2e" />
+      <text x={430} y={-150} fontSize={34} fontWeight={800} fill={INK} textAnchor="middle" stroke="none">ESCOLAR</text>
+    </g>
+    {/* reja */}
+    <g stroke="#4a4a52" strokeWidth={5}>
+      {Array.from({ length: 24 }).map((_, i) => <line key={i} x1={L + i * 90} y1={1060} x2={L + i * 90 + 90} y2={1280} />)}
+      {Array.from({ length: 24 }).map((_, i) => <line key={`b${i}`} x1={L + i * 90 + 90} y1={1060} x2={L + i * 90} y2={1280} />)}
+    </g>
+    {walkers > 0 ? Array.from({ length: Math.round(10 * walkers) }).map((_, i) => <MiniZ key={i} x={L + 120 + ((i * 190 + t * 30) % WW)} y={1330 + (i % 3) * 40} t={t} i={i} s={0.85} />) : null}
+  </Svg>
+);
+
+/** Adentro del autobús: asientos, ventanas con manos. */
+export const BusAdentro: React.FC<{ t: number; hands?: number; broken?: number }> = ({ t, hands = 0, broken = 0 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#d8c070" />
+    <g stroke={INK} strokeWidth={6}>
+      {[0, 1, 2, 3].map((i) => (
+        <g key={i}>
+          <rect x={-340 + i * 380} y={400} width={300} height={360} fill={broken && i === 2 ? "#1a1a22" : "#a8c8d8"} />
+          {hands > 0 ? <g opacity={hands}><circle cx={-280 + i * 380 + Math.sin(t * 6 + i) * 20} cy={720} r={30} fill="#8aa868" /><circle cx={-160 + i * 380 + Math.cos(t * 5 + i) * 20} cy={700} r={30} fill="#8aa868" /></g> : null}
+        </g>
+      ))}
+    </g>
+    <rect x={L} y={1300} width={WW} height={H - 1300} fill="#4a4a52" />
+    <g stroke={INK} strokeWidth={6}>
+      {[0, 1, 2, 3].map((i) => <g key={i}><rect x={-400 + i * 400} y={1000} width={200} height={300} rx={20} fill="#3a6a9a" /><rect x={-400 + i * 400} y={1200} width={260} height={60} rx={14} fill="#2a5a8a" /></g>)}
+    </g>
+  </Svg>
+);

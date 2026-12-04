@@ -48,6 +48,8 @@ const Chars: React.FC<{ spec: SceneSpec; t: number }> = ({ spec, t }) => {
             stone={st.stone}
             talking={st.talking}
             mask={c.mask}
+            blind={c.blind}
+            bleed={c.bleed}
             say={st.say}
             sayK={st.sayK}
           />

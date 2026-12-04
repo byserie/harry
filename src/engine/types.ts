@@ -38,6 +38,8 @@ export type CharTrack = {
   label?: string;
   /** invisible, pero la cámara automática lo encuadra (para props grandes como un ciervo) */
   ghost?: boolean;
+  blind?: boolean; // venda en los ojos
+  bleed?: boolean; // sangre en la nariz
   mask?: boolean; // máscara de oxígeno (Avatar)
   acts?: Act[];
 };

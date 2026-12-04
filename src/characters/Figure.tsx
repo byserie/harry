@@ -22,6 +22,8 @@ export type Body = {
   eye: string;
   female?: boolean;
   mask?: boolean;
+  blind?: boolean;
+  bleed?: boolean;
   stripes?: string;
   beads?: string;
   headdress?: string;
@@ -247,15 +249,17 @@ type Props = {
   stone?: boolean;
   talking?: boolean;
   mask?: boolean;
+  blind?: boolean;
+  bleed?: boolean;
   say?: string | null;
   sayK?: number;
 };
 
-export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose: pose0, expression = "neutral", showName = true, label, opacity = 1, rotate = 0, holding, stone = false, talking = false, mask, say = null, sayK = 0 }) => {
+export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose: pose0, expression = "neutral", showName = true, label, opacity = 1, rotate = 0, holding, stone = false, talking = false, mask, blind, bleed, say = null, sayK = 0 }) => {
   const frame = useCurrentFrame();
   const c = CAST[who];
   const b0 = FIGS[who]!;
-  const b = mask === undefined ? b0 : { ...b0, mask };
+  const b = { ...b0, ...(mask === undefined ? {} : { mask }), ...(blind ? { blind } : {}), ...(bleed ? { bleed } : {}) };
   const chair = !!b.wheelchair;
   // en silla: muslos hacia adelante, rodillas dobladas, sin caminar ni saltar
   const seed0 = who.length * 13 + (c.name.charCodeAt(0) || 7);
@@ -711,6 +715,8 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
           <rect x={rx - 9} y={-16} width={18} height={34} rx={7} fill={b.headphones} />
         </g>
       ) : null}
+      {b.blind ? <rect x={-rx * 1.02} y={-ry * 0.42} width={rx * 2.04} height={ry * 0.42} rx={6} fill="#f4f2ea" stroke={INK} strokeWidth={4} /> : null}
+      {b.bleed ? <path d={`M ${fx - 6} ${ry * 0.22} q -4 22 2 40 q 8 -16 6 -40 Z M ${fx + 10} ${ry * 0.24} q -2 16 3 28`} fill="#c3121e" stroke="#c3121e" strokeWidth={5} strokeLinecap="round" /> : null}
       {b.mask ? (
         <g>
           <path d={`M ${fx - rx * 0.85} ${-2} Q ${fx} ${-12} ${fx + rx * 0.85} ${-2} L ${fx + rx * 0.7} ${ry * 0.75} Q ${fx} ${ry * 1.05} ${fx - rx * 0.7} ${ry * 0.75} Z`} fill="rgba(190,230,255,0.35)" stroke={INK} strokeWidth={4} />

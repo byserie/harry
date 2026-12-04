@@ -1,0 +1,21 @@
+{
+ "id": "w2c10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick y Shane se pelearon a muerte… rodeados de zombis.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, Randall quedó clavado en una reja y Rick lo trajo a la granja. Ahora, Hershel le cose la pierna, y lo encierran en el granero con las manos atadas."},
+  {"id": "b", "text": "Rick decide dejarlo lejos, en el medio de la nada. Lo suben vendado al auto, y Shane maneja. Ninguno de los dos habla en todo el camino."},
+  {"id": "c", "text": "Llegan a una estación de policía abandonada. Rick baja a Randall y le tira un cuchillo al piso para que pueda soltarse solo."},
+  {"id": "d", "text": "Pero Randall grita que conoce a Maggie, que fueron a la misma escuela. Shane saca el arma: ahora sabe dónde está la granja, y puede traer a su grupo."},
+  {"id": "e", "text": "Rick lo frena. Shane le apunta, y empieza la pelea. Se dan piñas en el piso, se revuelcan, y Rick le parte la nariz de un golpe."},
+  {"id": "f", "text": "Shane agarra una llave inglesa y la tira con fuerza. Rick la esquiva, y la llave rompe el vidrio de un autobús escolar."},
+  {"id": "g", "text": "El ruido despierta a los muertos. Salen del autobús y del edificio, uno detrás de otro, con la piel podrida y las bocas abiertas."},
+  {"id": "h", "text": "Shane queda tirado, aturdido. Un muerto se le tira encima. Shane lo empuja y le dispara en la cabeza. Corre adentro del edificio y se encierra en un autobús."},
+  {"id": "i", "text": "Rick queda afuera, rodeado. Un policía muerto le salta encima. Rick le clava el cuchillo en la cabeza y le saca la pistola del cinturón."},
+  {"id": "j", "text": "Mientras tanto, Randall se arrastra con las manos atadas, agarra el cuchillo y se corta las sogas. Un muerto viene hacia él, y lo patea para escapar."},
+  {"id": "k", "text": "Shane dispara por la ventana del autobús. Afuera, Rick pasa con el auto, Shane salta a través del vidrio y cae en el asiento. Randall corre atrás y le ruega que no lo dejen."},
+  {"id": "l", "text": "Rick lo mira. Lo sube al auto otra vez, vendado. Y Shane, con la cara rota, no puede creer que Rick volvió a buscarlo."}
+ ]
+}
