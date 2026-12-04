@@ -38,7 +38,7 @@ import { PromoReto, retoFrames } from "./rd/reto";
 import { Promo500, promo500Frames } from "./rd/promo500";
 import { CARDS, CardTemporada } from "./rd/cards";
 import { PromoGU2, promoGU2Frames } from "./rd/promo-gu2";
-import { MiniaturaGueroTodas2, GUERO4_COVERS, MiniaturaGuero4, PortadaGuero4, GUERO3C_COVERS, GUERO2C_COVERS, GUERO2B_COVERS, MiniaturaGuero2b, GUERO_COVERS, GUERO3_COVERS, MiniaturaGuero2, MiniaturaGuero3, MiniaturaGueroTodas, PortadaGuero, PortadaGuero3 } from "./rd/thumbs4";
+import { PortadaGueroTodasTK, MiniaturaGueroTodas2, GUERO4_COVERS, MiniaturaGuero4, PortadaGuero4, GUERO3C_COVERS, GUERO2C_COVERS, GUERO2B_COVERS, MiniaturaGuero2b, GUERO_COVERS, GUERO3_COVERS, MiniaturaGuero2, MiniaturaGuero3, MiniaturaGueroTodas, PortadaGuero, PortadaGuero3 } from "./rd/thumbs4";
 import { COVERS, MiniaturaMarines, PortadaShort } from "./rd/world";
 import { MITAD_COVERS, MiniaturaMitad, PortadaMitad } from "./rd/thumbs3";
 import { TestScene } from "./scenes/TestScene";
@@ -276,6 +276,7 @@ export const RemotionRoot: React.FC = () => {
         <Still key={`g3c${i}`} id={`PortadaG3c${i + 1}`} component={() => <PortadaGuero3 d={d} />} width={1080} height={1920} />
       ))}
       <Still id="MiniaturaGueroTodas2" component={MiniaturaGueroTodas2} width={1280} height={720} />
+      <Still id="PortadaGueroTodasTK" component={PortadaGueroTodasTK} width={1080} height={1920} />
       <Still id="MiniaturaGuero4" component={MiniaturaGuero4} width={1280} height={720} />
       {GUERO4_COVERS.map((d, i) => (
         <Still key={`g4${i}`} id={`PortadaG4${i + 1}`} component={() => <PortadaGuero4 d={d} />} width={1080} height={1920} />

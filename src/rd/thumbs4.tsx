@@ -314,3 +314,32 @@ export const MiniaturaGueroTodas2: React.FC = () => (
     <div style={{ position: "absolute", right: 24, bottom: 24, background: "#ffffff", color: "#121220", fontFamily: FONT, fontWeight: 700, fontSize: 40, padding: "8px 22px", borderRadius: 18, border: "6px solid #121220", rotate: "-3deg", boxShadow: "0 8px 0 rgba(0,0,0,0.5)" }}>HISTORIA COMPLETA · T1–T4</div>
   </AbsoluteFill>
 );
+
+/** Portada vertical 1080x1920 (TikTok) del video con todas las temporadas. */
+export const PortadaGueroTodasTK: React.FC = () => (
+  <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 62%, #ff3b3b 0%, #8a0f1f 45%, #12060c 85%)", overflow: "hidden" }}>
+    <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+      {Array.from({ length: 20 }).map((_, i) => {
+        const a = (i / 20) * Math.PI * 2;
+        return <path key={i} d={`M 540 1200 L ${540 + Math.cos(a) * 2200} ${1200 + Math.sin(a) * 2200} L ${540 + Math.cos(a + 0.12) * 2200} ${1200 + Math.sin(a + 0.12) * 2200} Z`} fill="#ffffff" opacity={0.06} />;
+      })}
+    </svg>
+    <div style={{ position: "absolute", left: 60, top: 1000, width: 1920, height: 1080, scale: "0.5", transformOrigin: "0 0", rotate: "5deg", opacity: 0.95 }}>
+      <MapaCocheras t={1} k={1} dots={900} zoom={1} label="🔴 MILES DE COCHERAS" />
+    </div>
+    <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+      <Figure who="guero" x={790} y={2020} scale={2.9} facing={-1} pose={POSES.hold(4)} expression="joy" showName={false} />
+      <Figure who="prota" x={320} y={2040} scale={3.2} facing={1} pose={POSES.surprised(10)} expression="surprise" showName={false} />
+    </svg>
+    <div style={{ position: "absolute", left: 880, top: 1300, fontSize: 150, rotate: "18deg", filter: "drop-shadow(0 0 18px #ffe14d)" }}>🔑</div>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 110, textAlign: "center", fontFamily: FONT, fontWeight: 700, lineHeight: 0.9 }}>
+      <div style={{ fontSize: 290, color: "#7dff4a", ...stroke(26), rotate: "-5deg", filter: "drop-shadow(0 0 28px rgba(125,255,74,0.7))" }}>$200</div>
+      <div style={{ fontSize: 84, color: "#fff", ...stroke(16), rotate: "-3deg", marginTop: 10 }}>POR GUARDAR UN CARRO</div>
+      <div style={{ fontSize: 190, color: "#ffe14d", ...stroke(24), rotate: "-3deg", marginTop: 20, filter: "drop-shadow(0 0 22px rgba(255,225,77,0.6))" }}>¡ERA LA</div>
+      <div style={{ fontSize: 210, color: "#ffe14d", ...stroke(24), rotate: "-3deg", filter: "drop-shadow(0 0 22px rgba(255,225,77,0.6))" }}>MAFIA!</div>
+    </div>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 1010, textAlign: "center" }}>
+      <span style={{ display: "inline-block", background: "#ffffff", color: "#121220", fontFamily: FONT, fontWeight: 700, fontSize: 58, padding: "10px 34px", borderRadius: 24, border: "7px solid #121220", rotate: "2deg", boxShadow: "0 10px 0 rgba(0,0,0,0.5)" }}>HISTORIA COMPLETA · T1–T4</span>
+    </div>
+  </AbsoluteFill>
+);
