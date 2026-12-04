@@ -329,7 +329,7 @@ export const RemotionRoot: React.FC = () => {
       {[h1, h2, h3, h4, h5, h6, h7, h8, h9, h10, s1def, s2def, s3def, s4def, s5def, s6def, s7def, s8def, s9def, s10def, bz1, twd1, twd2, twd3, twd4, twd5, twd6, w2c1, w2c2, w2c3, w2c4, w2c5, w2c6, w2c7, w2c8, w2c9, w2c10, w2c11, w2c12, w2c13, ...PARTE1].map((d) => (
         <Composition key={d.id} id={`Terror-${d.id}`} component={() => <HorrorShort def={d} />} durationInFrames={d.audio.durationInFrames} fps={30} width={1080} height={1920} />
       ))}
-      {[twd1, twd2, twd3, twd4, twd5, twd6].map((d) => (
+      {[twd1, twd2, twd3, twd4, twd5, twd6, w2c1, w2c2, w2c3, w2c4, w2c5, w2c6, w2c7, w2c8, w2c9, w2c10, w2c11, w2c12, w2c13].map((d) => (
         <Composition key={`L${d.id}`} id={`TerrorL-${d.id}`} component={() => <HorrorShort def={d} noBadge />} durationInFrames={d.audio.durationInFrames} fps={30} width={1080} height={1920} />
       ))}
       <Composition id="PromoReto" component={PromoReto} durationInFrames={retoFrames} fps={30} width={1080} height={1920} />
