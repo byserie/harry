@@ -1,0 +1,20 @@
+{
+ "id": "w2c4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El muerto del pozo se partió en dos.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, Shane dejó a Otis para los muertos y volvió solo con el respirador. Carl se salvó. Ahora, en la granja, entierran a Otis. Como no hay cuerpo, Patricia pone una piedra en su lugar."},
+  {"id": "b", "text": "Hershel le pide a Shane que cuente cómo murió Otis. Shane, con la cabeza rapada, inventa una historia heroica. Pero mientras habla, la cámara muestra su mano temblando."},
+  {"id": "c", "text": "Hershel le pone una condición a Rick: pueden quedarse hasta que Carl se recupere. Después, se tienen que ir. Y nada de armas en la granja."},
+  {"id": "d", "text": "El grupo llega a la granja y busca agua en un pozo. Pero adentro hay un muerto. Lleva semanas en el agua, y está hinchado, verde, del doble de su tamaño."},
+  {"id": "e", "text": "No pueden dispararle: si la sangre cae al agua, la contamina. Así que atan a Glenn con una soga, le dan una lata de comida como carnada, y lo bajan al pozo cabeza abajo."},
+  {"id": "f", "text": "El muerto se despierta y lo agarra con las manos podridas. Glenn grita. Arriba, todos tiran de la soga con fuerza. Glenn sale justo, con la cara a centímetros de los dientes."},
+  {"id": "g", "text": "Atan al muerto con la soga por el pecho y lo suben entre todos. Pero está tan podrido que, al llegar arriba, se parte en dos. La mitad de abajo cae al pozo, y toda el agua queda contaminada."},
+  {"id": "h", "text": "Mientras tanto, Daryl sigue buscando a Sophia solo. En una casa abandonada encuentra una flor blanca: una rosa cheroquí. Se la lleva a Carol y le cuenta la leyenda: crecía donde caían las lágrimas de las madres que perdían a sus hijos."},
+  {"id": "i", "text": "Glenn y Maggie van a la farmacia del pueblo. Lori le pidió a Glenn algo en secreto. Mientras Glenn lo busca, encuentra preservativos, y Maggie le pregunta sin vueltas si quiere estar con ella. Glenn se queda helado, y después dice que sí."},
+  {"id": "j", "text": "De vuelta en la granja, Glenn le da a Lori lo que le pidió: una prueba de embarazo. Lori se encierra, se la hace, y espera."},
+  {"id": "k", "text": "Dos rayas. Lori está embarazada. Se queda mirándola sin decir nada. Y la pregunta es inevitable: ¿el bebé es de Rick… o de Shane?"}
+ ]
+}

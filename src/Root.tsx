@@ -31,6 +31,11 @@ import { bz1 } from "./brote/c1";
 import { twd1 } from "./twd/c1";
 import { w2c1 } from "./twd/s2c1";
 import { w2c2 } from "./twd/s2c2";
+import { w2c3 } from "./twd/s2c3";
+import { w2c4 } from "./twd/s2c4";
+import { w2c5 } from "./twd/s2c5";
+import { w2c6 } from "./twd/s2c6";
+import { w2c7 } from "./twd/s2c7";
 import { twd2, twd3, twd4, twd5, twd6 } from "./twd/chapters";
 import { PARTE1 } from "./parte1/stories";
 import { MiniaturaTWDT1, PortadaTWD, TarjetaCapTWD, TWD_COVERS } from "./twd/thumbs";
@@ -312,7 +317,7 @@ export const RemotionRoot: React.FC = () => {
         <Still key={`twd${i}`} id={`PortadaTWD${i + 1}`} component={() => <PortadaTWD d={d} />} width={1080} height={1920} />
       ))}
       <Still id="BannerYT" component={BannerYT} width={2560} height={1440} />
-      {[h1, h2, h3, h4, h5, h6, h7, h8, h9, h10, s1def, s2def, s3def, s4def, s5def, s6def, s7def, s8def, s9def, s10def, bz1, twd1, twd2, twd3, twd4, twd5, twd6, w2c1, w2c2, ...PARTE1].map((d) => (
+      {[h1, h2, h3, h4, h5, h6, h7, h8, h9, h10, s1def, s2def, s3def, s4def, s5def, s6def, s7def, s8def, s9def, s10def, bz1, twd1, twd2, twd3, twd4, twd5, twd6, w2c1, w2c2, w2c3, w2c4, w2c5, w2c6, w2c7, ...PARTE1].map((d) => (
         <Composition key={d.id} id={`Terror-${d.id}`} component={() => <HorrorShort def={d} />} durationInFrames={d.audio.durationInFrames} fps={30} width={1080} height={1920} />
       ))}
       <Composition id="PromoReto" component={PromoReto} durationInFrames={retoFrames} fps={30} width={1080} height={1920} />

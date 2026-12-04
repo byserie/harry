@@ -258,7 +258,7 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
   const b = mask === undefined ? b0 : { ...b0, mask };
   const chair = !!b.wheelchair;
   // en silla: muslos hacia adelante, rodillas dobladas, sin caminar ni saltar
-  const seed0 = who.length * 13 + c.name.charCodeAt(0);
+  const seed0 = who.length * 13 + (c.name.charCodeAt(0) || 7);
   // vida: respiración, balanceo de brazos, cabeza que se mueve; al hablar, gestos y cabeceo
   const f0 = frame + seed0 * 11;
   const still = Math.abs(pose0.rHip) < 25 && Math.abs(pose0.lHip) < 25;
@@ -276,7 +276,7 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
   const pose = chair ? { ...live, rHip: 88, rKn: 88, lHip: 84, lKn: 86, lean: Math.max(-4, Math.min(6, live.lean)), bob: 0 } : live;
   const navi = b.kind === "navi";
   const s = scale * c.height * 0.76;
-  const seed = who.length * 13 + c.name.charCodeAt(0);
+  const seed = who.length * 13 + (c.name.charCodeAt(0) || 7);
   const build = b.build ?? 0.3;
 
   // proporciones: los na'vi son más estilizados (piernas largas, cuello largo, cabeza chica)
@@ -472,7 +472,7 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
         {arm(shR, elbR, handR, false)}
         {holding ? <g transform={`translate(${handR.x} ${handR.y})`}>{holding}</g> : null}
       </g>
-      {showName && !say ? <Tag x={labelX} y={labelY} name={label ?? c.name} color={c.color} /> : null}
+      {showName && !say && (label ?? c.name) ? <Tag x={labelX} y={labelY} name={label ?? c.name} color={c.color} /> : null}
       {say ? <Bubble x={labelX} y={labelY + 20} text={say} k={sayK} color={c.color} name={c.name} /> : null}
     </svg>
   );

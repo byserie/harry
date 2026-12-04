@@ -1,0 +1,19 @@
+{
+ "id": "w2c6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick le preguntó a Lori… si estuvo con Shane.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, Glenn descubrió que el granero de Hershel está lleno de muertos. Ahora no puede guardar el secreto y se lo cuenta a Dale, temblando. Y de paso, se le escapa otro: Lori está embarazada."},
+  {"id": "b", "text": "Esa mañana ven a Patricia caminando hacia el granero con un balde. Adentro hay gallinas vivas. Les rompe las patas y se las tira a los muertos por una ventana. Los alimenta como si fueran mascotas."},
+  {"id": "c", "text": "Shane le enseña a disparar al grupo. Pone latas sobre una cerca. Andrea falla una y otra vez, hasta que Shane le dice: respirá, no pienses. Y Andrea le pega a todas, una tras otra."},
+  {"id": "d", "text": "Shane y Andrea salen a buscar a Sophia en un barrio abandonado. Los muertos salen de las casas. Andrea, tranquila, apunta y le vuela la cabeza a uno, a dos, a tres. Shane la mira impresionado."},
+  {"id": "e", "text": "Lori, desesperada, le pide a Glenn pastillas para no seguir con el embarazo. Se las traga en el campo, de a una. Pero a los pocos minutos se arrodilla y las vomita todas."},
+  {"id": "f", "text": "Rick encuentra la caja de pastillas vacía en la basura. Va directo a Lori y le pregunta. Ella confiesa: está embarazada, y no quería traer un bebé a este mundo."},
+  {"id": "g", "text": "Y entonces Rick, en voz baja, le hace la pregunta. ¿Estuviste con Shane? Lori le dice la verdad: sí, cuando creía que él estaba muerto. Rick se queda callado. Dice que ya lo sabía."},
+  {"id": "h", "text": "Dale encara a Shane solo, en el campo. Le dice que sabe lo que pasó con Otis. Que vio su cara cuando volvió. Shane se le acerca, con el rifle en la mano, y le dice: si yo fuera capaz de eso, ¿qué te haría a vos?"},
+  {"id": "i", "text": "Maggie se entera de que Glenn contó lo del granero y se enfurece. Le grita que confió en él. Glenn baja la cabeza, sin saber qué decir."},
+  {"id": "j", "text": "Al final del día, Rick va a hablar con Hershel. Le pide quedarse en la granja para siempre, por el bebé. Hershel no responde. Y a unos metros, el granero se sacude con los golpes de adentro."}
+ ]
+}

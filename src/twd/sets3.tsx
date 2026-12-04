@@ -445,3 +445,267 @@ export const Bengala: React.FC<{ t: number; lit?: boolean }> = ({ t, lit = true 
     {lit ? <circle cx={1} cy={-66} r={14 + Math.sin(t * 30) * 4} fill="#ffe0a0" stroke="#ff4a2a" strokeWidth={5} /> : null}
   </g>
 );
+
+/** Bosque de noche con linterna y el ahorcado convertido colgando del árbol (hang 0..1, arrow = flecha clavada). */
+export const BosqueNoche: React.FC<{ t: number; hang?: number; arrow?: number }> = ({ t, hang = 0, arrow = 0 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#0e1a24" />
+    {Array.from({ length: 14 }).map((_, i) => (
+      <g key={i}>
+        <rect x={L + i * 150} y={300} width={44} height={1100} fill="#1e1a14" />
+        <circle cx={L + 22 + i * 150} cy={300} r={140} fill="#14261a" />
+      </g>
+    ))}
+    <rect x={L} y={1380} width={WW} height={H - 1380} fill="#1e2416" />
+    <path d={`M 120 1700 L 560 760 L 900 760 L 900 1700 Z`} fill="#fff8c0" opacity={0.08 + 0.02 * Math.sin(t * 7)} />
+    {hang > 0 ? (
+      <g opacity={hang} transform={`rotate(${Math.sin(t * 1.5) * 5} 720 420)`} stroke={INK} strokeWidth={5}>
+        <rect x={420} y={400} width={500} height={30} rx={14} fill="#3a2a1a" />
+        <line x1={720} y1={420} x2={720} y2={760} stroke="#c8a878" strokeWidth={8} />
+        <circle cx={720} cy={800} r={48} fill="#8ab07a" />
+        <circle cx={704} cy={792} r={6} fill="#f0f0d0" />
+        <circle cx={736} cy={792} r={6} fill="#f0f0d0" />
+        <path d={`M 700 ${822 + Math.abs(Math.sin(t * 6)) * 8} q 20 10 40 0`} fill="none" />
+        <rect x={680} y={850} width={80} height={170} rx={12} fill="#5a6a5a" />
+        <path d="M 680 1010 l 10 30 l 20 -20 l 20 30 l 20 -20 l 10 20" fill="#c3121e" stroke="#5a0008" />
+        <rect x={650} y={870} width={24} height={110} rx={8} fill="#8ab07a" transform={`rotate(${20 + Math.sin(t * 4) * 15} 662 870)`} />
+        <rect x={766} y={870} width={24} height={110} rx={8} fill="#8ab07a" transform={`rotate(${-20 - Math.sin(t * 4) * 15} 778 870)`} />
+        {arrow > 0 ? <line x1={720} y1={770} x2={660} y2={770} stroke="#8a6a3a" strokeWidth={6} /> : null}
+      </g>
+    ) : null}
+  </Svg>
+);
+
+/** Baño con espejo. hair 0..1 = cuánto pelo cortado cae en la pileta. */
+export const Bano: React.FC<{ t: number; hair?: number }> = ({ t, hair = 0 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#cfe0d8" />
+    {Array.from({ length: 20 }).map((_, i) => <line key={i} x1={L} y1={i * 80} x2={1540} y2={i * 80} stroke="#b8ccc4" strokeWidth={3} />)}
+    {Array.from({ length: 24 }).map((_, i) => <line key={`v${i}`} x1={L + i * 80} y1={0} x2={L + i * 80} y2={1300} stroke="#b8ccc4" strokeWidth={3} />)}
+    <rect x={L} y={1300} width={WW} height={H - 1300} fill="#8a9a94" />
+    <rect x={500} y={440} width={460} height={560} rx={20} fill="#a8c8d8" stroke={INK} strokeWidth={10} />
+    <path d="M 540 500 L 640 480 M 560 560 L 700 520" stroke="#e8f4f8" strokeWidth={8} />
+    <g stroke={INK} strokeWidth={6}>
+      <path d="M 480 1060 L 980 1060 L 940 1160 L 520 1160 Z" fill="#f4f4f0" />
+      <rect x={690} y={1160} width={80} height={240} fill="#e8e8e0" />
+      <rect x={710} y={1020} width={14} height={40} fill="#a8a8b0" />
+    </g>
+    {Array.from({ length: Math.round(20 * hair) }).map((_, i) => (
+      <path key={i} d={`M ${560 + (i * 37) % 360} ${1080 + (i * 13) % 40} l 20 ${-6 + (i % 3) * 4}`} stroke="#141418" strokeWidth={5} />
+    ))}
+    {void t}
+  </Svg>
+);
+
+/** Portón con rejas (frente). */
+export const Porton: React.FC<{ x: number; y: number }> = ({ x, y }) => (
+  <g transform={`translate(${x} ${y})`} stroke={INK} strokeWidth={6}>
+    <rect x={-260} y={-420} width={520} height={20} fill="#5a5a62" />
+    {Array.from({ length: 11 }).map((_, i) => <rect key={i} x={-250 + i * 50} y={-420} width={10} height={420} fill="#6a6a72" />)}
+    <rect x={-280} y={-440} width={30} height={440} fill="#4a4a52" />
+    <rect x={250} y={-440} width={30} height={440} fill="#4a4a52" />
+  </g>
+);
+
+/** Pozo de día en la granja (rope = soga tensa bajando, 0..1). */
+export const PozoDia: React.FC<{ t: number; rope?: number }> = ({ t, rope = 0 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#a8d8f0" />
+    <circle cx={1150} cy={260} r={90} fill="#ffe890" />
+    <rect x={L} y={1000} width={WW} height={H - 1000} fill="#8ac060" />
+    <g stroke={INK} strokeWidth={8}>
+      <rect x={340} y={760} width={20} height={480} fill="#5a3a20" />
+      <rect x={720} y={760} width={20} height={480} fill="#5a3a20" />
+      <path d="M 300 780 L 540 640 L 780 780 Z" fill="#6a3a2a" />
+      <rect x={350} y={870} width={380} height={18} fill="#7a5a3a" />
+      {rope > 0 ? <line x1={540} y1={888} x2={540} y2={888 + 360 * rope} stroke="#c8b080" strokeWidth={8} /> : null}
+      <ellipse cx={540} cy={1240} rx={300} ry={70} fill="#2a2a30" />
+      <path d="M 240 1240 L 240 1460 Q 540 1540 840 1460 L 840 1240" fill="#9a9aa0" />
+      {[0, 1, 2, 3].map((i) => <line key={i} x1={240} y1={1290 + i * 50} x2={840} y2={1290 + i * 50} stroke="#6a6a70" strokeWidth={4} />)}
+    </g>
+    <ellipse cx={540} cy={1240} rx={260} ry={50} fill="#05050a" opacity={0.9} />
+    {void t}
+  </Svg>
+);
+
+/** Muerto hinchado (verde, el doble de tamaño). half = partido (solo mitad de arriba, con tripas). */
+export const Hinchado: React.FC<{ x: number; y: number; t: number; s?: number; half?: boolean; reach?: number; rot?: number }> = ({ x, y, t, s = 1, half = false, reach = 0, rot = 0 }) => (
+  <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`} stroke={INK} strokeWidth={5}>
+    <ellipse cx={0} cy={0} rx={130} ry={half ? 90 : 150} fill="#8aa868" />
+    <ellipse cx={-30} cy={-20} rx={40} ry={26} fill="#a8c088" stroke="none" />
+    {half ? (
+      <g>
+        <path d="M -120 60 Q 0 120 120 60 L 110 90 Q 0 150 -110 90 Z" fill="#8a1a1a" />
+        {[-60, -10, 40].map((dx, i) => <path key={i} d={`M ${dx} 100 q ${10 + i * 6} ${50 + Math.sin(t * 3 + i) * 10} ${-10} ${110}`} stroke="#b84a4a" strokeWidth={14} fill="none" />)}
+      </g>
+    ) : (
+      <g>
+        <rect x={-70} y={130} width={50} height={110} rx={20} fill="#7a9858" />
+        <rect x={20} y={130} width={50} height={110} rx={20} fill="#7a9858" />
+      </g>
+    )}
+    <circle cx={0} cy={-200} r={80} fill="#9ab878" />
+    <circle cx={-26} cy={-210} r={12} fill="#f0f0d0" />
+    <circle cx={28} cy={-210} r={12} fill="#f0f0d0" />
+    <path d={`M -36 ${-168 + Math.abs(Math.sin(t * 7)) * 10} L 36 -168`} strokeWidth={6} />
+    {[-30, -15, 0, 15, 30].map((d) => <rect key={d} x={d - 5} y={-174} width={10} height={14} fill="#f0e8c0" strokeWidth={2} />)}
+    <rect x={-210} y={-80} width={90} height={40} rx={18} fill="#8aa868" transform={`rotate(${-30 - reach * 60} -120 -60)`} />
+    <rect x={120} y={-80} width={90} height={40} rx={18} fill="#8aa868" transform={`rotate(${30 + reach * 60} 120 -60)`} />
+  </g>
+);
+
+/** Adentro del pozo: paredes de ladrillo y agua al fondo. */
+export const PozoAdentro: React.FC<{ t: number; dirty?: number }> = ({ t, dirty = 0 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#3a3a40" />
+    {Array.from({ length: 26 }).map((_, r) =>
+      Array.from({ length: 12 }).map((_, c) => <rect key={`${r}-${c}`} x={L + c * 170 + (r % 2) * 85} y={r * 80} width={160} height={70} fill={(r + c) % 3 ? "#4a4248" : "#524a50"} />),
+    )}
+    <rect x={L} y={0} width={WW} height={300} fill="#a8d8f0" opacity={0.6} />
+    <rect x={L} y={1500} width={WW} height={H - 1500} fill={dirty > 0 ? "#5a6a3a" : "#2a4a6a"} />
+    {Array.from({ length: 8 }).map((_, i) => <path key={i} d={`M ${L + ((t * 40 + i * 260) % WW)} ${1540 + (i % 3) * 100} q 30 -12 60 0`} stroke="#8ab0c8" strokeWidth={5} fill="none" />)}
+  </Svg>
+);
+
+/** Tumba con montículo y piedra (en lugar del cuerpo). */
+export const Tumba: React.FC<{ x: number; y: number; stone?: number }> = ({ x, y, stone = 1 }) => (
+  <g transform={`translate(${x} ${y})`} stroke={INK} strokeWidth={5}>
+    <ellipse cx={0} cy={0} rx={200} ry={46} fill="#6a4a2a" />
+    <rect x={-14} y={-200} width={28} height={200} fill="#8a6a3a" />
+    <rect x={-70} y={-160} width={140} height={26} fill="#8a6a3a" />
+    {stone > 0 ? <path d={`M -50 ${-20 - (1 - stone) * 200} L 40 ${-30 - (1 - stone) * 200} L 60 ${0 - (1 - stone) * 200} L -40 ${10 - (1 - stone) * 200} Z`} fill="#9a9aa0" /> : null}
+  </g>
+);
+
+/** Farmacia del pueblo: estantes, cartel y mostrador. */
+export const Farmacia: React.FC<{ t: number }> = ({ t }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#e8f0e8" />
+    <rect x={L} y={1250} width={WW} height={H - 1250} fill="#c8c8b8" />
+    {Array.from({ length: 10 }).map((_, i) => <rect key={i} x={L + i * 200} y={1250} width={196} height={H} fill={i % 2 ? "#d8d8c8" : "#c8c8b8"} />)}
+    {[520, 720, 920, 1120].map((y) => <rect key={y} x={-300} y={y} width={1700} height={20} fill="#9aa0a8" stroke={INK} strokeWidth={4} />)}
+    {Array.from({ length: 40 }).map((_, i) => <rect key={i} x={-280 + (i % 10) * 165} y={[460, 660, 860, 1060][Math.floor(i / 10)]} width={60 + (i % 3) * 20} height={60} rx={6} fill={["#e85a5a", "#5a9ae8", "#f0d040", "#6ac06a", "#f0f0f0"][i % 5]} stroke={INK} strokeWidth={3} />)}
+    <g transform="translate(540 260)" stroke={INK} strokeWidth={6}>
+      <rect x={-260} y={-80} width={520} height={130} rx={20} fill="#2a8a5a" />
+      <path d="M -200 -40 h 30 v -30 h 30 v 30 h 30 v 30 h -30 v 30 h -30 v -30 h -30 Z" fill="#fff" />
+    </g>
+    <text x={600} y={290} fontSize={70} fontWeight={700} fill="#fff" textAnchor="middle">FARMACIA</text>
+    {void t}
+  </Svg>
+);
+
+/** Rosa cheroquí (blanca, centro amarillo). */
+export const Rosa: React.FC<{ x: number; y: number; s?: number; k?: number }> = ({ x, y, s = 1, k = 1 }) =>
+  k > 0 ? (
+    <g transform={`translate(${x} ${y}) scale(${s * k})`} stroke={INK} strokeWidth={4}>
+      <line x1={0} y1={0} x2={0} y2={120} stroke="#3a7a3a" strokeWidth={8} />
+      {[0, 72, 144, 216, 288].map((a) => <ellipse key={a} cx={0} cy={-34} rx={26} ry={38} fill="#fafaf4" transform={`rotate(${a})`} />)}
+      <circle cx={0} cy={0} r={18} fill="#f0d040" />
+    </g>
+  ) : null;
+
+/** Prueba de embarazo (lines 0,1,2). */
+export const Prueba: React.FC<{ x: number; y: number; s?: number; lines?: number }> = ({ x, y, s = 1, lines = 0 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={5}>
+    <rect x={-40} y={-200} width={80} height={400} rx={36} fill="#f4f4f8" />
+    <rect x={-24} y={-80} width={48} height={110} rx={8} fill="#e8e8f0" />
+    {lines >= 1 ? <rect x={-16} y={-60} width={32} height={12} fill="#e8306a" stroke="none" /> : null}
+    {lines >= 2 ? <rect x={-16} y={0} width={32} height={12} fill="#e8306a" stroke="none" /> : null}
+    <rect x={-40} y={100} width={80} height={100} rx={30} fill="#7ab0e8" />
+  </g>
+);
+
+/** Barranco: pendiente de tierra a la izquierda bajando al río; roca abajo. */
+export const Barranco: React.FC<{ t: number; snake?: number }> = ({ t, snake = 0 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#b8d8c0" />
+    {Array.from({ length: 10 }).map((_, i) => <circle key={i} cx={L + 600 + i * 150} cy={380} r={120} fill={i % 2 ? "#3a6a3a" : "#4a7a3a"} />)}
+    <path d={`M ${L} 300 L 260 300 Q 420 900 760 1400 L ${L} 1400 Z`} fill="#8a6a42" stroke={INK} strokeWidth={6} />
+    {Array.from({ length: 8 }).map((_, i) => <path key={i} d={`M ${-200 + i * 60} ${500 + i * 110} l 50 20`} stroke="#6a4a2a" strokeWidth={6} />)}
+    <rect x={L} y={1400} width={WW} height={H - 1400} fill="#4a8ab8" />
+    {Array.from({ length: 10 }).map((_, i) => <path key={i} d={`M ${L + ((t * 90 + i * 220) % WW)} ${1460 + (i % 4) * 100} q 30 -14 60 0`} stroke="#c8e8f8" strokeWidth={6} fill="none" />)}
+    <path d="M 840 1440 L 900 1360 L 1020 1350 L 1080 1440 Z" fill="#8a8a8a" stroke={INK} strokeWidth={5} />
+    {snake > 0 ? <path d={`M 330 1010 q 30 -30 60 0 t 60 0 t 60 0`} stroke="#4a8a2a" strokeWidth={14} fill="none" opacity={snake} /> : null}
+  </Svg>
+);
+
+/** Rendija del granero: oscuridad con decenas de ojos y siluetas (k 0..1). */
+export const GraneroRendija: React.FC<{ t: number; k?: number }> = ({ t, k = 1 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#0a0a10" />
+    <rect x={-200} y={500} width={1500} height={1000} fill="#1a1416" />
+    {Array.from({ length: Math.round(28 * k) }).map((_, i) => (
+      <g key={i} transform={`translate(${-150 + (i % 7) * 210 + Math.sin(t * 2 + i) * 14} ${700 + Math.floor(i / 7) * 190})`}>
+        <ellipse cx={0} cy={0} rx={50} ry={60} fill="#3a4a34" />
+        <circle cx={-14} cy={-6} r={8} fill="#f0f0a0" />
+        <circle cx={14} cy={-6} r={8} fill="#f0f0a0" />
+      </g>
+    ))}
+    {Array.from({ length: 12 }).map((_, i) => <rect key={i} x={L + i * 170} y={0} width={150} height={H} fill="#5a2a1a" opacity={i === 5 || i === 6 ? 0 : 1} />)}
+    <rect x={390} y={0} width={20} height={H} fill="#3a1a10" />
+  </Svg>
+);
+
+/** Barrio abandonado: casas con puertas rotas, pasto alto y un auto. */
+export const Barrio: React.FC<{ t: number }> = ({ t }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#c8d8e0" />
+    <rect x={L} y={1150} width={WW} height={H - 1150} fill="#8aa868" />
+    <rect x={L} y={1460} width={WW} height={260} fill="#7a7a80" />
+    {[-300, 200, 700, 1200].map((x, i) => (
+      <g key={x} transform={`translate(${x} 1180)`} stroke={INK} strokeWidth={6}>
+        <rect x={-180} y={-360} width={360} height={360} fill={["#e8d8b8", "#c8d8e8", "#e8c8c8", "#d8e8c8"][i]} />
+        <path d="M -210 -360 L 0 -520 L 210 -360 Z" fill={["#8a5a3a", "#5a5a6a", "#6a3a3a", "#4a5a3a"][i]} />
+        <rect x={-40} y={-170} width={80} height={170} fill="#2a1a10" />
+        <path d="M -40 -170 L 30 -140 L 30 0 L -40 -10 Z" fill="#7a4a2a" />
+        <rect x={-150} y={-300} width={80} height={80} fill="#2a2a3a" />
+        <rect x={70} y={-300} width={80} height={80} fill="#2a2a3a" />
+        <path d="M 80 -290 L 140 -230 M 140 -290 L 80 -230" stroke="#c8c8d0" strokeWidth={4} />
+      </g>
+    ))}
+    {Array.from({ length: 24 }).map((_, i) => <path key={i} d={`M ${L + i * 85} 1180 l 8 -40 l 8 40`} stroke="#5a7a3a" strokeWidth={5} fill="none" />)}
+    {void t}
+  </Svg>
+);
+
+/** Pantano: agua verde, juncos y árboles con musgo. */
+export const Pantano: React.FC<{ t: number }> = ({ t }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#a8c0a0" />
+    {Array.from({ length: 12 }).map((_, i) => (
+      <g key={i}>
+        <rect x={L + i * 170} y={360} width={50} height={1100} fill="#4a3a2a" />
+        <circle cx={L + 25 + i * 170} cy={360} r={150} fill={i % 2 ? "#4a6a3a" : "#5a7a42"} />
+        <path d={`M ${L + i * 170 - 40} 420 q 10 120 -10 220 M ${L + i * 170 + 80} 430 q -10 100 10 180`} stroke="#7a9a5a" strokeWidth={8} fill="none" />
+      </g>
+    ))}
+    <rect x={L} y={1360} width={WW} height={H - 1360} fill="#5a6a3a" />
+    <rect x={L} y={1500} width={WW} height={H - 1500} fill="#4a6a4a" opacity={0.8} />
+    {Array.from({ length: 30 }).map((_, i) => <path key={i} d={`M ${L + i * 70} 1500 l ${4 + (i % 3) * 3} -90`} stroke="#6a8a3a" strokeWidth={6} />)}
+    {Array.from({ length: 8 }).map((_, i) => <ellipse key={i} cx={L + ((t * 20 + i * 260) % WW)} cy={1600 + (i % 3) * 90} rx={40} ry={8} fill="#7a9a6a" opacity={0.6} />)}
+  </Svg>
+);
+
+/** Frente del granero: puertas (open 0..1) y oscuridad adentro. */
+export const GraneroFrente: React.FC<{ t: number; open?: number; lock?: boolean }> = ({ t, open = 0, lock = true }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#a8d8f0" />
+    <rect x={L} y={1200} width={WW} height={H - 1200} fill="#8ac060" />
+    <g stroke={INK} strokeWidth={8}>
+      <rect x={60} y={360} width={960} height={900} fill="#b8302a" />
+      <path d="M 0 360 L 220 120 L 860 120 L 1080 360 Z" fill="#8a2420" />
+      <rect x={440} y={170} width={200} height={130} fill="#f4f0e8" />
+      <rect x={220} y={620} width={640} height={640} fill="#0a0808" />
+      <g transform={`translate(220 620) scale(${1 - open * 0.85} 1)`}>
+        <rect x={0} y={0} width={320} height={640} fill="#8a2420" />
+        <path d="M 0 0 L 320 640 M 320 0 L 0 640" stroke="#f4f0e8" strokeWidth={14} />
+      </g>
+      <g transform={`translate(860 620) scale(${-(1 - open * 0.85)} 1)`}>
+        <rect x={0} y={0} width={320} height={640} fill="#8a2420" />
+        <path d="M 0 0 L 320 640 M 320 0 L 0 640" stroke="#f4f0e8" strokeWidth={14} />
+      </g>
+      {lock && open === 0 ? <g><rect x={500} y={880} width={80} height={30} fill="#5a5a62" /><rect x={520} y={900} width={40} height={50} rx={6} fill="#c8a040" /></g> : null}
+    </g>
+    {void t}
+  </Svg>
+);

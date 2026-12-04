@@ -1,0 +1,20 @@
+{
+ "id": "w2c7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Sophia salió del granero… convertida.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, Lori le confesó a Rick lo de Shane, y el granero se sacudía de golpes. Ahora Shane ya sabe lo que hay adentro, y está furioso: cree que Hershel los está poniendo en peligro."},
+  {"id": "b", "text": "Dale, que le tiene miedo a Shane, esconde todas las armas del grupo en un pantano. Pero Shane lo sigue, lo encara y le arrebata la bolsa con las armas."},
+  {"id": "c", "text": "Mientras tanto, Hershel le pide ayuda a Rick. Para él los muertos son personas enfermas, como su esposa y su hijastro. Atrapan a dos muertos del pantano con unos palos de lazo, y los llevan de la correa hacia el granero."},
+  {"id": "d", "text": "Pero cuando llegan, Shane está repartiendo las armas. Le da una pistola a cada uno. Grita que esos no son personas, que están muertos. Y para probarlo, le pega tres tiros en el pecho a uno de los muertos que lleva Hershel."},
+  {"id": "e", "text": "El muerto sigue caminando, con tres agujeros en el pecho. Shane le dice: ¿una persona viva aguanta eso? Y le dispara en la cabeza."},
+  {"id": "f", "text": "Shane corre al granero y rompe el candado con un pico. Las puertas se abren. Y los muertos empiezan a salir, uno detrás de otro."},
+  {"id": "g", "text": "Shane, Andrea, T-Dog, Glenn y Daryl se ponen en fila y disparan. Los muertos caen frente al granero, uno tras otro. Hershel cae de rodillas en el pasto, mirando cómo matan a su familia."},
+  {"id": "h", "text": "Cuando parece que no queda nadie, se escucha un último gruñido. De la oscuridad del granero sale alguien chiquito, con la remera celeste manchada de sangre."},
+  {"id": "i", "text": "Es Sophia. Convertida. Carol corre hacia ella gritando su nombre, y Daryl la tiene que agarrar en el aire y tirarla al piso para frenarla."},
+  {"id": "j", "text": "Nadie se mueve. Shane baja el arma. Y entonces Rick da un paso adelante. Saca su revólver, apunta a la nena que buscaron durante semanas… y le dispara en la cabeza."},
+  {"id": "k", "text": "Sophia cae en el pasto. Carol llora en silencio. Y todos entienden que, todo este tiempo, la nena que buscaban estuvo a unos metros, encerrada en el granero."}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "w2c5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Daryl se clavó su propia flecha.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, Lori descubrió que está embarazada, y el muerto del pozo se partió en dos. Ahora, Daryl sale solo a caballo a buscar a Sophia, con su ballesta en la espalda."},
+  {"id": "b", "text": "En la orilla de un arroyo encuentra algo flotando: la muñeca de Sophia. Daryl sonríe por primera vez. Está cerca."},
+  {"id": "c", "text": "Pero una serpiente asusta al caballo. El caballo se para en dos patas, lo tira, y Daryl cae rodando por un barranco hasta el río."},
+  {"id": "d", "text": "Al llegar abajo, siente algo en el costado. Una de sus propias flechas se le clavó en el cuerpo, de lado a lado. Está sangrando, en el agua helada, solo."},
+  {"id": "e", "text": "Se arranca la manga de la camisa y se venda la herida. Intenta trepar el barranco con la flecha adentro, pero se resbala y vuelve a caer. Se golpea la cabeza contra una roca."},
+  {"id": "f", "text": "Y entonces aparece Merle, su hermano. Pero no es real: es una alucinación. Merle se burla de él, le dice que es un idiota por buscar a una nena que no es de su familia."},
+  {"id": "g", "text": "Daryl abre los ojos y hay un muerto encima, mordiéndole la bota. Lo patea, agarra una rama y le aplasta la cabeza a golpes."},
+  {"id": "h", "text": "Viene otro. A Daryl no le quedan flechas. Así que se arranca la que tiene clavada en el costado, gritando del dolor, la carga en la ballesta y le dispara en la cabeza."},
+  {"id": "i", "text": "Trepa el barranco con las uñas, apretando los dientes. Arriba se cuelga del cuello las orejas de los muertos como un collar, y camina hacia la granja con la muñeca en la mano."},
+  {"id": "j", "text": "Desde el techo de la casa rodante, Andrea ve una figura que sale del bosque, cubierta de sangre y tambaleándose. Cree que es un muerto. Agarra el rifle."},
+  {"id": "k", "text": "Rick le grita que no dispare. Pero Andrea dispara. La bala le roza la cabeza a Daryl, que cae al pasto desmayado."},
+  {"id": "l", "text": "Lo llevan adentro. Hershel le cose el costado y la cabeza. Daryl despierta y dice: encontré la muñeca de Sophia. Está viva."},
+  {"id": "m", "text": "Esa noche, Glenn sale a caminar y pasa por el granero. Escucha ruidos adentro. Mira por una rendija… y ve decenas de muertos encerrados. Hershel los está guardando."}
+ ]
+}
