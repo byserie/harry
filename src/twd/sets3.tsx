@@ -867,3 +867,45 @@ export const BusAdentro: React.FC<{ t: number; hands?: number; broken?: number }
     </g>
   </Svg>
 );
+
+/** Sala de la casa de Hershel: mesa, lámpara, cuadros. */
+export const SalaGranja: React.FC<{ t: number; dusk?: boolean }> = ({ t, dusk = false }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#d8c8a0" />
+    {Array.from({ length: 16 }).map((_, i) => <rect key={i} x={L + i * 130} y={0} width={4} height={1300} fill="#c8b890" />)}
+    <g stroke={INK} strokeWidth={6}>
+      <rect x={-260} y={420} width={300} height={360} fill={dusk ? "#e89058" : "#a8d8f0"} />
+      <line x1={-110} y1={420} x2={-110} y2={780} />
+      <rect x={760} y={460} width={180} height={140} fill="#8a6a4a" />
+      <rect x={780} y={480} width={140} height={100} fill="#6a8a9a" />
+      <rect x={1080} y={420} width={20} height={600} fill="#4a3a2a" />
+      <path d="M 1030 420 L 1150 420 L 1120 330 L 1060 330 Z" fill="#f4e0a0" />
+    </g>
+    <circle cx={1090} cy={400} r={90 + Math.sin(t * 3) * 4} fill="#fff4c0" opacity={0.25} />
+    <rect x={L} y={1300} width={WW} height={H - 1300} fill="#8a5a3a" />
+    {Array.from({ length: 10 }).map((_, i) => <line key={i} x1={L} y1={1340 + i * 64} x2={L + WW} y2={1340 + i * 64} stroke="#7a4a2a" strokeWidth={5} />)}
+  </Svg>
+);
+
+/** Campo de noche con una vaca muerta (panza abierta). */
+export const CampoNoche: React.FC<{ t: number; cow?: boolean }> = ({ t, cow = true }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#141a34" />
+    {Array.from({ length: 40 }).map((_, i) => <circle key={i} cx={L + rnd(`s${i}`) * WW} cy={rnd(`y${i}`) * 900} r={3} fill="#f4f0d0" opacity={0.5 + 0.5 * Math.sin(t * 2 + i)} />)}
+    <circle cx={1000} cy={260} r={80} fill="#f4f0d0" />
+    <path d={`M ${L} 1250 Q 300 1180 ${L + WW} 1260 L ${L + WW} ${H} L ${L} ${H} Z`} fill="#1e2e24" />
+    {Array.from({ length: 40 }).map((_, i) => <path key={i} d={`M ${L + i * 50} ${1300 + (i % 4) * 140} l ${6 + (i % 3) * 4} -40`} stroke="#2e4a34" strokeWidth={5} />)}
+    {cow ? (
+      <g transform="translate(760 1460)" stroke={INK} strokeWidth={6}>
+        <ellipse cx={0} cy={0} rx={220} ry={90} fill="#e8e4dc" />
+        <ellipse cx={-80} cy={-30} rx={60} ry={34} fill="#2a2a2e" />
+        <ellipse cx={90} cy={-20} rx={50} ry={28} fill="#2a2a2e" />
+        <ellipse cx={240} cy={20} rx={70} ry={48} fill="#e8e4dc" />
+        <path d="M 270 -10 l 20 -40 M 220 -14 l -10 -40" />
+        {[-150, -70, 60, 140].map((x) => <line key={x} x1={x} y1={70} x2={x + 80} y2={110} strokeWidth={14} />)}
+        <path d="M -60 50 q 60 50 130 0 q -60 -20 -130 0 Z" fill="#a8121e" />
+        <circle cx={250} cy={10} r={6} fill={INK} />
+      </g>
+    ) : null}
+  </Svg>
+);

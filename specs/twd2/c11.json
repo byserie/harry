@@ -1,0 +1,21 @@
+{
+ "id": "w2c11",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Dale quiso salvar a todos… y terminó con la panza abierta.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, Rick salvó a Shane y trajo a Randall de vuelta. Ahora, en el granero, Daryl entra solo con un cuchillo y cierra la puerta."},
+  {"id": "b", "text": "Le pega en la cara, le clava el cuchillo en la pierna herida, y Randall grita. Al final confiesa: su grupo son treinta hombres armados, que hacen cosas horribles."},
+  {"id": "c", "text": "Daryl sale con los nudillos ensangrentados. Rick reúne a todos en la casa: van a ejecutar a Randall al atardecer."},
+  {"id": "d", "text": "Dale es el único que se opone. Va carpa por carpa, rogando: si lo matamos, dejamos de ser personas. Nadie lo escucha."},
+  {"id": "e", "text": "Mientras tanto, Carl se mete en el bosque. Encuentra un muerto atrapado en el barro, hundido hasta la cintura, y le tira piedras."},
+  {"id": "f", "text": "El muerto se suelta de golpe y se le tira encima. Carl cae al piso, el muerto le muerde la bota, y Carl escapa corriendo sin contarle a nadie."},
+  {"id": "g", "text": "Votan. Solo Andrea levanta la mano con Dale. Dale los mira a todos y dice: esto ya no es un grupo. Y se va."},
+  {"id": "h", "text": "En el granero, le vendan los ojos a Randall. Rick le apunta a la cabeza. Pero Carl aparece y grita: hacelo, papá. Rick baja el arma."},
+  {"id": "i", "text": "Esa noche, Dale camina solo por el campo. Encuentra una vaca muerta, con la panza abierta. Escucha un ruido detrás de él."},
+  {"id": "j", "text": "Es el muerto del barro, el mismo que soltó Carl. Se le tira encima, lo tumba, y le abre la panza con las manos."},
+  {"id": "k", "text": "Los gritos despiertan a todos. Daryl le clava el cuchillo en la cabeza al muerto. Dale está tirado, sangrando, sin poder hablar."},
+  {"id": "l", "text": "Rick le apunta a la cabeza, pero no puede. Daryl le saca el arma, le dice: lo siento, hermano, y dispara. Carl mira todo, en silencio."}
+ ]
+}
