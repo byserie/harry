@@ -1,0 +1,20 @@
+{
+ "id": "w2c9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Randall cayó del techo… y se clavó en la reja.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, Rick mató a Dave y Tony en el bar. Ahora, en la granja, Lori se desespera porque Rick no vuelve, y sale sola en un auto a buscarlo."},
+  {"id": "b", "text": "Maneja mirando un mapa. Cuando levanta la vista, un muerto está parado en medio del camino. Lo atropella, el auto da vueltas en el aire y cae dado vuelta en una zanja."},
+  {"id": "c", "text": "Lori despierta cabeza abajo, con la cara cortada y sangrando. Un muerto mete la mano por la ventana rota y la agarra del pelo. Ella busca algo, lo que sea, y encuentra un destornillador."},
+  {"id": "d", "text": "Se lo clava al muerto en el ojo. Una vez, dos, tres veces, gritando, hasta que deja de moverse. Después sale arrastrándose entre los vidrios."},
+  {"id": "e", "text": "En el bar, llegan los amigos de Dave y Tony. Llaman a gritos desde la calle. Rick no contesta. Uno se asoma por la ventana, y empieza el tiroteo."},
+  {"id": "f", "text": "Las balas rompen los vidrios y las botellas. Hershel le dispara a uno que intentaba entrar por atrás. Glenn se queda congelado, sin poder disparar."},
+  {"id": "g", "text": "Los disparos atraen a los muertos. Los atacantes huyen en su camioneta. Uno de ellos salta del techo para alcanzarla, cae mal, y la pierna se le clava en las puntas de una reja de hierro."},
+  {"id": "h", "text": "Se llama Randall. Grita, atravesado de lado a lado. Sus amigos lo abandonan. Rick quiere ayudarlo, pero los muertos ya los rodean."},
+  {"id": "i", "text": "Rick le agarra la pierna y tira con fuerza. La carne se desgarra y la pierna sale de la reja, chorreando sangre. Randall se desmaya del dolor."},
+  {"id": "j", "text": "En la ruta, Shane encuentra a Lori lastimada. Le miente: le dice que Rick ya volvió, para que suba a su auto. Cuando llegan, Rick todavía no está."},
+  {"id": "k", "text": "Al amanecer, Rick vuelve con Hershel, Glenn… y un prisionero con los ojos vendados y la pierna destrozada. Randall acaba de llegar a la granja."}
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "w2c8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick disparó primero… y los dos cayeron.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, Sophia salió del granero convertida y Rick le disparó. Ahora entierran a Sophia junto al árbol, con la muñeca. Carol no va al entierro. Dice que esa cosa no era su hija."},
+  {"id": "b", "text": "Shane y Rick se enfrentan a los gritos. Shane dice que tenía razón, que Sophia estuvo ahí todo el tiempo. Rick le responde que él no es el líder."},
+  {"id": "c", "text": "Hershel, destrozado por ver morir a su familia, desaparece. Saca una petaca escondida, vuelve a tomar después de años sin probar alcohol, y se va al bar del pueblo."},
+  {"id": "d", "text": "Rick y Glenn van a buscarlo. Lo encuentran sentado en la barra, borracho, con un vaso de whisky. Hershel les dice que no va a volver, que todo está perdido."},
+  {"id": "e", "text": "Rick lo convence con una sola frase: sus hijas lo necesitan. Pero justo cuando se van a ir, la puerta del bar se abre. Entran dos desconocidos armados: Dave y Tony."},
+  {"id": "f", "text": "Al principio parecen amables. Se sientan, toman, cuentan chistes. Pero empiezan a hacer preguntas: dónde viven, cuántos son, si tienen comida y mujeres."},
+  {"id": "g", "text": "Rick les dice que no pueden ir a la granja. El ambiente se pone tenso. Dave sonríe, se para, y camina por detrás de Rick muy despacio."},
+  {"id": "h", "text": "Dave y Tony llevan la mano a sus armas. Rick es más rápido. Le pega un tiro en la cabeza a Dave, se da vuelta y le dispara dos veces a Tony. Los dos caen muertos al piso."},
+  {"id": "i", "text": "Glenn y Hershel se quedan paralizados. Rick, con el arma todavía humeando, mira los cuerpos. Por primera vez, mató a dos personas vivas."}
+ ]
+}

@@ -709,3 +709,93 @@ export const GraneroFrente: React.FC<{ t: number; open?: number; lock?: boolean 
     {void t}
   </Svg>
 );
+
+/** Bar del pueblo: barra, botellas, banquetas, puerta (door 0..1). */
+export const Bar: React.FC<{ t: number; door?: number }> = ({ t, door = 0 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#5a3a2a" />
+    {Array.from({ length: 12 }).map((_, i) => <rect key={i} x={L + i * 170} y={0} width={14} height={1250} fill="#4a2a1a" />)}
+    <rect x={L} y={1250} width={WW} height={H - 1250} fill="#3a2418" />
+    {[620, 820].map((y) => <rect key={y} x={-300} y={y} width={1000} height={16} fill="#8a6a4a" stroke={INK} strokeWidth={4} />)}
+    {Array.from({ length: 16 }).map((_, i) => (
+      <g key={i} transform={`translate(${-270 + (i % 8) * 120} ${i < 8 ? 620 : 820})`} stroke={INK} strokeWidth={3}>
+        <rect x={-14} y={-90} width={28} height={90} rx={6} fill={["#4a8a4a", "#8a4a2a", "#c8a040", "#3a3a6a"][i % 4]} />
+        <rect x={-6} y={-120} width={12} height={34} fill={["#4a8a4a", "#8a4a2a", "#c8a040", "#3a3a6a"][i % 4]} />
+      </g>
+    ))}
+    <g stroke={INK} strokeWidth={6}>
+      <rect x={-400} y={1260} width={1200} height={60} fill="#8a5a2a" />
+      <rect x={-380} y={1320} width={1160} height={260} fill="#6a4020" />
+    </g>
+    <rect x={900} y={560} width={300} height={700} fill="#c8a878" stroke={INK} strokeWidth={8} />
+    <g transform={`translate(900 560) scale(${1 - door * 0.8} 1)`}><rect x={0} y={0} width={300} height={700} fill="#7a4a2a" stroke={INK} strokeWidth={8} /><circle cx={260} cy={360} r={14} fill="#c8a040" /></g>
+    <circle cx={200} cy={200} r={60} fill="#ffe8a0" opacity={0.3 + 0.05 * Math.sin(t * 3)} />
+    <line x1={200} y1={0} x2={200} y2={150} stroke={INK} strokeWidth={4} />
+    <path d="M 150 150 L 250 150 L 230 200 L 170 200 Z" fill="#f0d060" stroke={INK} strokeWidth={4} />
+  </Svg>
+);
+
+/** Ruta de campo con árboles, zanja a la derecha. */
+export const Ruta: React.FC<{ t: number; night?: boolean; speed?: number }> = ({ t, night = false, speed = 0 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill={night ? "#1a2040" : "#c8e0f0"} />
+    {Array.from({ length: 14 }).map((_, i) => {
+      const x = L + ((i * 150 - t * speed * 300) % WW + WW) % WW;
+      return <g key={i}><rect x={x} y={600} width={40} height={600} fill="#5a3a22" /><circle cx={x + 20} cy={580} r={120} fill={i % 2 ? "#3a6a3a" : "#4a7a3a"} /></g>;
+    })}
+    <rect x={L} y={1150} width={WW} height={H - 1150} fill="#7a9a5a" />
+    <rect x={L} y={1350} width={WW} height={300} fill="#5a5a60" />
+    {Array.from({ length: 10 }).map((_, i) => <rect key={i} x={L + ((i * 240 - t * speed * 600) % WW + WW) % WW} y={1490} width={120} height={14} fill="#e8e0a0" />)}
+    <path d={`M ${L} 1720 Q 540 1800 1540 1720 L 1540 ${H} L ${L} ${H} Z`} fill="#5a4a2a" />
+    {night ? <rect x={L} y={0} width={WW} height={H} fill="#000020" opacity={0.3} /> : null}
+  </Svg>
+);
+
+/** Interior del auto dado vuelta: techo abajo, ventanas rotas, vidrios. */
+export const AutoVolcado: React.FC<{ t: number; hand?: number }> = ({ t, hand = 0 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#2a2a30" />
+    <rect x={60} y={300} width={960} height={600} rx={40} fill="#7a9ab8" stroke={INK} strokeWidth={10} />
+    <path d="M 120 360 L 400 600 L 300 820 M 400 600 L 700 420 M 400 600 L 640 860" stroke="#e8f4f8" strokeWidth={6} />
+    <rect x={L} y={900} width={WW} height={500} fill="#4a3a3a" />
+    <rect x={L} y={1400} width={WW} height={H - 1400} fill="#6a5a50" />
+    {Array.from({ length: 16 }).map((_, i) => <path key={i} d={`M ${100 + (i * 67) % 900} ${1500 + (i * 41) % 300} l 20 -10 l 6 20 Z`} fill="#c8e0f0" stroke={INK} strokeWidth={2} />)}
+    {hand > 0 ? (
+      <g transform={`translate(${880 - hand * 140} ${600})`} stroke={INK} strokeWidth={6}>
+        <rect x={0} y={-30} width={260} height={60} rx={24} fill="#8ab07a" />
+        {[0, 1, 2, 3].map((j) => <rect key={j} x={-44} y={-30 + j * 16} width={50} height={13} rx={6} fill="#8ab07a" />)}
+      </g>
+    ) : null}
+    {void t}
+  </Svg>
+);
+
+/** Calle frente al bar, de noche: fachada, reja con puntas, camioneta (truck x). */
+export const CalleBar: React.FC<{ t: number; truck?: number; walkers?: number }> = ({ t, truck = 1300, walkers = 0 }) => (
+  <Svg>
+    <rect x={L} y={0} width={WW} height={H} fill="#141a30" />
+    <g stroke={INK} strokeWidth={6}>
+      <rect x={-300} y={500} width={900} height={760} fill="#6a4a3a" />
+      <rect x={-300} y={460} width={940} height={50} fill="#4a3a2a" />
+      <rect x={-200} y={700} width={240} height={200} fill="#f0c860" opacity={0.8} />
+      <rect x={200} y={760} width={160} height={500} fill="#3a2a1a" />
+      <rect x={-260} y={540} width={600} height={100} fill="#2a1a10" />
+    </g>
+    <text x={40} y={610} fontSize={70} fontWeight={700} fill="#ff6a3a" textAnchor="middle">BAR</text>
+    <rect x={L} y={1260} width={WW} height={H - 1260} fill="#3a3a44" />
+    {/* reja con puntas */}
+    <g stroke={INK} strokeWidth={4}>
+      <rect x={640} y={1180} width={600} height={14} fill="#3a3a42" />
+      <rect x={640} y={1400} width={600} height={14} fill="#3a3a42" />
+      {Array.from({ length: 13 }).map((_, i) => <g key={i}><rect x={650 + i * 46} y={1140} width={10} height={300} fill="#3a3a42" /><path d={`M ${645 + i * 46} 1142 L ${655 + i * 46} 1110 L ${665 + i * 46} 1142 Z`} fill="#5a5a62" /></g>)}
+    </g>
+    <g transform={`translate(${truck} 1560)`} stroke={INK} strokeWidth={6}>
+      <rect x={-220} y={-200} width={260} height={150} fill="#3a5a3a" />
+      <rect x={40} y={-260} width={180} height={210} rx={20} fill="#3a5a3a" />
+      <rect x={70} y={-240} width={120} height={80} fill="#a8c8d8" />
+      <circle cx={-140} cy={-40} r={40} fill="#2a2a2e" />
+      <circle cx={140} cy={-40} r={40} fill="#2a2a2e" />
+    </g>
+    {walkers > 0 ? Array.from({ length: Math.round(12 * walkers) }).map((_, i) => <MiniZ key={i} x={L + 100 + ((i * 160 + t * 25) % WW)} y={1330 + (i % 3) * 40} t={t} i={i} s={0.85} />) : null}
+  </Svg>
+);
