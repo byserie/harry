@@ -1,0 +1,21 @@
+{
+ "id": "w2c13",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Una horda de cientos de muertos invadió la granja.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, Rick mató a Shane, y Carl le disparó cuando volvió convertido. Ahora, el disparo atrajo a una horda gigante, que sale del bosque directo a la granja."},
+  {"id": "b", "text": "Los muertos rodean el granero donde están Rick y Carl. Jimmy acerca la casa rodante, y Rick prende fuego el granero con una antorcha."},
+  {"id": "c", "text": "Las llamas suben, y los muertos se queman, pero siguen caminando. Rick y Carl saltan del techo del granero, directo a la casa rodante."},
+  {"id": "d", "text": "Pero los muertos rompen la ventana de la casa rodante, y se tiran adentro. Jimmy no llega a escapar, y lo devoran."},
+  {"id": "e", "text": "Afuera, todos disparan desde los autos. Daryl en la moto, Andrea con el rifle, Hershel parado en el porche, disparando a cada muerto que se acerca."},
+  {"id": "f", "text": "Patricia corre con Beth de la mano. Un muerto la agarra del brazo y le muerde el cuello. Beth tira con fuerza, y Patricia la suelta para salvarla."},
+  {"id": "g", "text": "T-Dog sube a Lori a su camioneta. Andrea salva a Carol, pero cuando se da vuelta, ya se fueron todos. Andrea queda sola."},
+  {"id": "h", "text": "Corre por el bosque toda la noche. Al amanecer, la rodean los muertos. Se le termina la última bala, y cae al piso, agotada."},
+  {"id": "i", "text": "Un muerto se le tira encima. Y entonces, una espada le corta la cabeza de un solo golpe."},
+  {"id": "j", "text": "Detrás, aparece una figura encapuchada, con dos muertos encadenados, sin brazos y sin mandíbula, como si fueran mascotas."},
+  {"id": "k", "text": "En la ruta, Rick confiesa la verdad: en el hospital, el científico le dijo que todos estamos infectados. El que muere, vuelve, aunque no lo muerdan."},
+  {"id": "l", "text": "Lori lo mira con miedo. Rick grita: ¿quieren irse? Váyanse. Pero si se quedan, esto ya no es una democracia. Y a lo lejos, se ve una prisión."}
+ ]
+}
