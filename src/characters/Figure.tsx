@@ -171,6 +171,8 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   shaneb: HUMAN({ top: "#4a4a4a", bottom: "#2a3a6a", skin: "#e0b890", shade: "#c09870", hair: "#d0a888", hairStyle: "bald", eye: "#3a2a1a", build: 0.7 }),
   michonne: HUMAN({ female: true, top: "#5a5040", bottom: "#3a3a2a", skin: "#5a3a28", shade: "#3a2418", hair: "#141010", hairStyle: "braid", eye: "#1a1010", build: 0.3, vest: "#3a3428" }),
   zsophia: HUMAN({ female: true, top: "#5a7890", bottom: "#3a4a5a", skin: "#90b880", shade: "#709860", hair: "#a89060", hairStyle: "long", eye: "#f0f0d0", build: 0.05 }),
+  zshane: HUMAN({ top: "#3a3a3a", bottom: "#2a3a5a", skin: "#90b880", shade: "#709860", hair: "#80a070", hairStyle: "bald", eye: "#f0f0d0", build: 0.7 }),
+  zrandall: HUMAN({ top: "#6a6a52", bottom: "#2a2a3a", skin: "#90b880", shade: "#709860", hair: "#3a2a1a", hairStyle: "short", eye: "#f0f0d0", build: 0.3 }),
   dave: HUMAN({ top: "#a83a2a", bottom: "#2a2a34", skin: "#e8c4a4", shade: "#c9a080", hair: "#2a2018", hairStyle: "short", eye: "#3a2a1a", build: 0.5 }),
   tony: HUMAN({ top: "#3a3a3a", bottom: "#2a2a34", skin: "#e8b48f", shade: "#c99070", hair: "#141418", hairStyle: "buzz", eye: "#3a2a1a", build: 0.8 }),
   zombi4: HUMAN({ top: "#7a6a4a", bottom: "#4a3a2a", skin: "#88a878", shade: "#688858", hair: "#4a3a2a", hairStyle: "bald", eye: "#f0f0d0", build: 1 }),

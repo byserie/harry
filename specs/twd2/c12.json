@@ -1,0 +1,21 @@
+{
+ "id": "w2c12",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick le clavó un cuchillo a su mejor amigo.",
+ "scenes": [
+  {"id": "a", "text": "En el capítulo anterior, un muerto le abrió la panza a Dale y Daryl tuvo que rematarlo. Ahora, lo entierran. Rick promete hacer lo que Dale quería: no matar a Randall."},
+  {"id": "b", "text": "Pero Shane no está de acuerdo. Esa noche entra solo al granero, desata a Randall, y se lo lleva al bosque con los ojos vendados."},
+  {"id": "c", "text": "Randall cree que lo van a dejar ir. Le promete a Shane que lo puede unir a su grupo. Shane lo escucha, y de repente, le rompe el cuello."},
+  {"id": "d", "text": "Después se golpea la cara contra un árbol, hasta sangrar, para que parezca que Randall lo atacó."},
+  {"id": "e", "text": "Vuelve a la granja gritando: Randall se escapó y me pegó. Rick, Daryl y Glenn salen al bosque a buscarlo, armados."},
+  {"id": "f", "text": "Daryl y Glenn encuentran a Randall, caminando entre los árboles, convertido en muerto. Le dan un golpe en la cabeza, y descubren algo raro: no tiene ninguna mordida."},
+  {"id": "g", "text": "Mientras tanto, Shane lleva a Rick lejos, a un campo abierto, iluminado por la luna. Ahí, se da vuelta, y le apunta con la pistola."},
+  {"id": "h", "text": "Rick se queda quieto. Le da la espalda, deja su arma en el piso, y le dice: vamos a casa, no tenés que hacer esto."},
+  {"id": "i", "text": "Shane duda, se acerca llorando, y Rick le clava un cuchillo en el pecho. Shane cae de rodillas, y muere en sus brazos."},
+  {"id": "j", "text": "Rick grita, lleno de rabia. Pero Shane abre los ojos, convertido en muerto, y se levanta detrás de él."},
+  {"id": "k", "text": "Carl aparece en la oscuridad, levanta la pistola, y le dispara a Shane en la cabeza. Shane cae en el pasto, muerto para siempre."},
+  {"id": "l", "text": "Rick abraza a Carl. Detrás de ellos, cientos de muertos salen del bosque, atraídos por el disparo, y caminan hacia la granja."}
+ ]
+}

@@ -194,6 +194,8 @@ export const CAST = {
   shaneb: { name: "Shane", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
   michonne: { name: "¿?", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
   zsophia: { name: "", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 0.7, width: 0.3, extras: [] },
+  zshane: { name: "", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
+  zrandall: { name: "", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
   dave: { name: "Dave", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
   tony: { name: "Tony", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
   zombi4: { name: "", color: "#555", head: "#e8b48f", hair: "#141418", hairStyle: "none", height: 1.0, width: 0.3, extras: [] },
