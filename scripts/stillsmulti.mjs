@@ -18,8 +18,9 @@ for (const [i, it] of items.entries()) {
 }
 const args = ["-loglevel", "error", "-y"];
 files.forEach((f) => args.push("-i", f));
-const cols = Math.min(4, files.length);
-const layout = files.map((_, i) => `${(i % cols) * 576}_${Math.floor(i / cols) * 324}`).join("|");
+const cols = Math.min(process.env.V ? 8 : 4, files.length);
+const [TW, TH] = process.env.V ? [324, 576] : [576, 324];
+const layout = files.map((_, i) => `${(i % cols) * TW}_${Math.floor(i / cols) * TH}`).join("|");
 args.push("-filter_complex", files.length === 1 ? "[0:v]copy" : files.map((_, i) => `[${i}:v]`).join("") + `xstack=inputs=${files.length}:layout=${layout}:fill=black`, outSheet);
 execFileSync("ffmpeg", args);
 console.log("ok", outSheet);

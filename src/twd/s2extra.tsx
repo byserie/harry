@@ -10,7 +10,7 @@ import { HorrorDef } from "../terror/horror";
 import { tools } from "../terror/stories2";
 import { Radio } from "./sets";
 import { BosqueNoche } from "./sets3";
-import { Atasco, Auto, Barrio, CuartoGranja, Granja, Pantano, Rosa, Ruta, SalaGranja } from "./sets3";
+import { Atasco, Auto, Bar, Barrio, CuartoGranja, EstacionBus, Granja, GraneroAdentro, Pantano, Rosa, Ruta, SalaGranja } from "./sets3";
 import { Pistola } from "./weapons";
 import { C, Card, RED, W, fall, hide, jump, lie, showAt } from "./s2c1";
 import d1 from "../data/w2x1.audio.json";
@@ -26,6 +26,15 @@ import d10 from "../data/w2x10.audio.json";
 import d11 from "../data/w2x11.audio.json";
 import d12 from "../data/w2x12.audio.json";
 import d13 from "../data/w2x13.audio.json";
+import d8b from "../data/w2x8b.audio.json";
+import d8c from "../data/w2x8c.audio.json";
+import d9b from "../data/w2x9b.audio.json";
+import d10b from "../data/w2x10b.audio.json";
+import d11b from "../data/w2x11b.audio.json";
+import d11c from "../data/w2x11c.audio.json";
+import d12b from "../data/w2x12b.audio.json";
+import d12c from "../data/w2x12c.audio.json";
+import d13b from "../data/w2x13b.audio.json";
 
 const Walkie: React.FC = () => (
   <g stroke={INK} strokeWidth={3}>
@@ -63,7 +72,7 @@ const AutoEncima: React.FC<{ x: number }> = ({ x }) => <W><Auto x={x} y={1850} c
 
 type Mk = (w: (sc: string, word: string, nth?: number) => number, D: (id: string) => number) => SceneSpec;
 
-const MK: Record<number, Mk> = {
+const MK: Record<string, Mk> = {
   1: (w, D) => ({
     bg: ({ t }) => (t < w("x", "nadie") - 0.2 ? <Atasco t={t} /> : <Radio t={t} on={0} />),
     chars: [
@@ -273,16 +282,149 @@ const MK: Record<number, Mk> = {
       </>
     ),
   }),
+  "8b": (w, D) => ({
+    bg: ({ t }) => <SalaGranja t={t} />,
+    chars: [
+      C("beth", "Beth", 420, [{ t: 0, expr: "sadness" }, { t: w("x", "desmaya") - 0.1, rot: -90, dur: 0.45 }, { t: w("x", "shock"), expr: "sleep" }]),
+      C("maggie", "Maggie", 1100, [{ t: w("x", "desmaya") + 0.2, walk: 680, dur: 0.8 }, { t: w("x", "desmaya") + 0.3, expr: "surprise" }, { t: w("x", "después"), pose: "cower", dur: 99 }, { t: w("x", "shock"), expr: "sadness" }], { facing: -1 }),
+    ],
+    sfx: [{ t: w("x", "desmaya") + 0.35, s: "hit", v: 0.5 }],
+    shake: [[w("x", "desmaya") + 0.35, 0.3, 0.5]],
+    overlay: ({ t }) => (
+      <>
+        <Card t={t} t0={0.2} t1={w("x", "después") - 0.2} text="😵 BETH SE DESMAYA" color={RED} />
+        <Card t={t} t0={w("x", "después") - 0.2} t1={D("x") + 0.2} text="🫥 QUEDA EN SHOCK" />
+      </>
+    ),
+  }),
+  "8c": (w, D) => ({
+    bg: ({ t }) => <Bar t={t} />,
+    chars: [
+      C("hershel", "Hershel", 400, [{ t: 0.2, talk: D("x") - 1 }, { t: 0, expr: "sadness" }, { t: 0, pose: "sad", dur: 99 }]),
+      C("rick", "Rick", 720, [{ t: 0, expr: "focus" }, { t: w("x", "muertos"), expr: "sadness" }], { facing: -1 }),
+    ],
+    overlay: ({ t }) => (
+      <>
+        <Card t={t} t0={0.2} t1={w("x", "enfermos") - 0.2} text="👩 SU ESPOSA ESTABA EN EL GRANERO" />
+        <Card t={t} t0={w("x", "enfermos") - 0.2} t1={w("x", "hoy") - 0.2} text="💉 ESPERABA UNA CURA" />
+        <Card t={t} t0={w("x", "hoy") - 0.2} t1={D("x") + 0.2} text="💀 MUERTOS DESDE EL PRINCIPIO" color={RED} />
+      </>
+    ),
+  }),
+  "9b": (w, D) => ({
+    bg: ({ t }) => <Bar t={t} />,
+    chars: [
+      C("glenn", "Glenn", 380, [{ t: 0, pose: "cower", dur: 99 }, { t: 0, expr: "surprise" }, { t: w("x", "hershel"), look: 1 }, { t: w("x", "necesito"), expr: "focus" }], { holding: () => <Pistola /> }),
+      C("hershel", "Hershel", 720, [{ t: 0, expr: "focus" }, { t: w("x", "dice") - 0.1, talk: 3 }, { t: w("x", "dice"), pose: "point", dur: 1 }], { facing: -1, holding: () => <Pistola /> }),
+    ],
+    sfx: [{ t: 0.3, s: "shot", v: 0.6 }, { t: 1.2, s: "crash", v: 0.4 }, { t: w("x", "necesito") + 0.6, s: "shot", v: 0.6 }],
+    overlay: ({ t }) => (
+      <>
+        <Card t={t} t0={0.2} t1={w("x", "hershel") - 0.2} text="🫨 GLENN SE CONGELA" color={RED} />
+        <Card t={t} t0={w("x", "hershel") - 0.2} t1={D("x") + 0.2} text="🤝 “AHORA TE NECESITO”" />
+      </>
+    ),
+  }),
+  "10b": (w, D) => ({
+    bg: ({ t }) => <EstacionBus t={t} />,
+    chars: [
+      C("shaneb", "Shane", 380, [{ t: 0, expr: "anger" }, { t: 0.3, talk: w("x", "rick", 1) - 0.6 }, { t: w("x", "grita"), pose: "point", dur: 1.5 }, { t: w("x", "tuyos"), expr: "surprise" }], { holding: () => <Pistola /> }),
+      C("rick", "Rick", 700, [{ t: 0, expr: "focus" }, { t: w("x", "rick", 1), talk: 2 }, { t: w("x", "rick", 1), move: { x: 600 }, dur: 0.4 }, { t: w("x", "rick", 1), expr: "anger" }], { facing: -1 }),
+      C("randall", "Randall", 1000, [{ t: 0, pose: "cower", dur: 99 }, { t: 0, expr: "surprise" }], { blind: true, facing: -1 }),
+    ],
+    sfx: [{ t: w("x", "tuyos"), s: "heartbeat", v: 0.6 }],
+    overlay: ({ t }) => (
+      <>
+        <Card t={t} t0={0.2} t1={w("x", "rick", 1) - 0.2} text="😡 “MERECEN QUE LOS PROTEJAN”" color={RED} />
+        <Card t={t} t0={w("x", "rick", 1) - 0.2} t1={D("x") + 0.2} text="🛑 “ELLOS NO SON TUYOS”" />
+      </>
+    ),
+  }),
+  "11b": (w, D) => ({
+    bg: ({ t }) => <Granja t={t} />,
+    chars: [
+      C("andrea", "Andrea", 300, [{ t: 0, expr: "sadness" }, { t: w("x", "dice") - 0.1, talk: 3 }]),
+      C("dale", "Dale", 520, [{ t: 0, expr: "sadness" }], { facing: -1 }),
+      C("shaneb", "Shane", 900, [{ t: 0, pose: "crossed", dur: 99 }, { t: w("x", "sonríe"), expr: "joy" }], { facing: -1 }),
+    ],
+    overlay: ({ t }) => (
+      <>
+        <Card t={t} t0={0.2} t1={w("x", "shane") - 0.2} text="🤔 ANDREA DUDA" />
+        <Card t={t} t0={w("x", "shane") - 0.2} t1={D("x") + 0.2} text="😏 SHANE QUIERE QUE LO MATEN" color={RED} />
+      </>
+    ),
+  }),
+  "11c": (w, D) => ({
+    bg: ({ t }) => <GraneroAdentro t={t} />,
+    chars: [
+      C("randall", "Randall", 720, [{ t: 0, pose: "sit", dur: 99 }, { t: 0, expr: "sadness" }, { t: w("x", "pide") - 0.1, talk: 1.6 }], { y: 1640 }),
+      C("carl", "Carl", 1100, [{ t: 0.2, walk: 920, dur: 1.2 }, { t: 0, expr: "focus" }, { t: w("x", "shane") + 0.3, expr: "surprise" }, { t: w("x", "saca"), walk: 1300, dur: 1 }], { facing: -1 }),
+      C("shaneb", "Shane", 1400, [{ t: w("x", "shane") - 0.2, walk: 1080, dur: 0.6 }, { t: 0, expr: "anger" }, { t: w("x", "saca") - 0.1, talk: 2 }, { t: w("x", "saca"), walk: 1450, dur: 1 }], { facing: -1 }),
+    ],
+    sfx: [{ t: 0.2, s: "creak", v: 0.6 }, { t: w("x", "shane"), s: "step", v: 0.6 }],
+    overlay: ({ t }) => (
+      <>
+        <Card t={t} t0={0.2} t1={w("x", "pide") - 0.2} text="👀 CARL ENTRA AL GRANERO" />
+        <Card t={t} t0={w("x", "pide") - 0.2} t1={w("x", "shane") - 0.2} text="🙏 “AYUDAME”" color={RED} />
+        <Card t={t} t0={w("x", "shane") - 0.2} t1={D("x") + 0.2} text="😠 SHANE LO SACA A LOS GRITOS" />
+      </>
+    ),
+  }),
+  "12b": (w, D) => ({
+    bg: ({ t }) => <BosqueNoche t={t} />,
+    chars: [
+      C("shaneb", "Shane", 540, [{ t: 0, expr: "sadness" }, { t: w("x", "manos") - 0.2, pose: "hold", dur: 1.6 }, { t: w("x", "ensaya"), talk: 2.5 }, { t: w("x", "ensaya"), expr: "focus" }], { bleed: true }),
+    ],
+    sfx: [{ t: 0.2, s: "crickets", v: 0.5 }],
+    overlay: ({ t }) => (
+      <>
+        <Card t={t} t0={0.2} t1={w("x", "ensaya") - 0.2} text="🩸 SOLO EN EL BOSQUE" color={RED} />
+        <Card t={t} t0={w("x", "ensaya") - 0.2} t1={D("x") + 0.2} text="🎭 ENSAYA SU MENTIRA" />
+      </>
+    ),
+  }),
+  "12c": (w, D) => ({
+    bg: ({ t }) => <BosqueNoche t={t} />,
+    chars: [
+      C("zrandall", "", 380, [lie(-90)], { y: 1700 }),
+      C("daryl", "Daryl", 700, [{ t: 0, pose: "cower", dur: w("x", "barro") }, { t: 0, expr: "focus" }, { t: w("x", "entiende"), expr: "anger" }], { facing: -1 }),
+      C("glenn", "Glenn", 980, [{ t: 0, expr: "surprise" }], { facing: -1 }),
+    ],
+    fx: ({ t }) => (t > w("x", "barro") - 0.2 ? <W>{[0, 1, 2, 3].map((i) => <g key={i}><ellipse cx={520 + i * 110} cy={1760 + (i % 2) * 18} rx={22} ry={10} fill="#3a2a1a" /><ellipse cx={560 + i * 110} cy={1800 - (i % 2) * 18} rx={22} ry={10} fill="#5a3a1a" opacity={kf(t, [w("x", "barro") + i * 0.2, w("x", "barro") + i * 0.2 + 0.2], [0, 1])} /></g>)}</W> : null),
+    sfx: [{ t: w("x", "entiende"), s: "heartbeat", v: 0.6 }],
+    overlay: ({ t }) => (
+      <>
+        <Card t={t} t0={0.2} t1={w("x", "barro") - 0.2} text="🦴 EL CUELLO ROTO" color={RED} />
+        <Card t={t} t0={w("x", "barro") - 0.2} t1={w("x", "entiende") - 0.2} text="👣 HUELLAS DE SHANE" />
+        <Card t={t} t0={w("x", "entiende") - 0.2} t1={D("x") + 0.2} text="🔪 SHANE LO MATÓ" color={RED} />
+      </>
+    ),
+  }),
+  "13b": (w, D) => ({
+    bg: ({ t }) => <SalaGranja t={t} dusk />,
+    chars: [
+      C("lori", "Lori", 200, [{ t: 0.2, walk: 900, dur: 2 }, { t: 2.3, walk: 400, dur: 1.6 }, { t: 0, expr: "surprise" }, { t: 0.3, talk: 3 }, { t: w("x", "agarra") + 0.3, walk: 1400, dur: 1.4 }]),
+      C("tdog", "T-Dog", 1300, [{ t: (w("x", "agarra") - 0.9) - 0.3, walk: 620, dur: 0.9 }, { t: w("x", "agarra") + 0.3, walk: 1500, dur: 1.4 }, { t: 0, expr: "focus" }], { facing: -1 }),
+    ],
+    sfx: [{ t: 0.3, s: "roar", v: 0.4 }, { t: w("x", "agarra"), s: "engine", v: 0.5 }],
+    overlay: ({ t }) => (
+      <>
+        <Card t={t} t0={0.2} t1={(w("x", "agarra") - 0.9) - 0.3} text="😱 “¡CARL!”" color={RED} />
+        <Card t={t} t0={(w("x", "agarra") - 0.9) - 0.3} t1={D("x") + 0.2} text="🛻 T-DOG SE LA LLEVA" />
+      </>
+    ),
+  }),
 };
 
-const DATA: Record<number, unknown> = { 1: d1, 2: d2, 3: d3, 4: d4, 5: d5, 6: d6, 7: d7, 8: d8, 9: d9, 10: d10, 11: d11, 12: d12, 13: d13 };
+const DATA: Record<string, unknown> = { 1: d1, 2: d2, 3: d3, 4: d4, 5: d5, 6: d6, 7: d7, 8: d8, 9: d9, 10: d10, 11: d11, 12: d12, 13: d13, "8b": d8b, "8c": d8c, "9b": d9b, "10b": d10b, "11b": d11b, "11c": d11c, "12b": d12b, "12c": d12c, "13b": d13b };
 
-export const TWD2X: HorrorDef[] = Object.keys(MK).map((k) => {
-  const n = Number(k);
+export const TWD2X: HorrorDef[] = Object.keys(MK).map((n) => {
   const T = tools(DATA[n], `w2x${n}`);
   return {
     id: `w2x${n}`,
     audio: T.audio,
+    part: `T2 · CAP ${parseInt(n)}`,
+    clotilde: { x: -9999, y: -9999 },
     scenes: { x: MK[n](T.w, T.D) },
     hook: "",
     hookScene: "x",
