@@ -185,3 +185,25 @@ export const TWD3_COVERS: TwdCover[] = [
   { s: "T3", cap: "CAP 15", l1: "MERLE", l2: "lo pagó con su VIDA 💔", c1: "#ff4a4a", bg: "muro", a: { who: "merle3", pose: "hold", expr: "anger" }, b: { who: "gob2", pose: "angry", expr: "anger" } },
   { s: "T3", cap: "CAP 16", l1: "EL FINAL", l2: "más BRUTAL 🔥", c1: "#ff4a4a", bg: "tortura", a: { who: "andrea", pose: "sad", expr: "sadness" }, b: { who: "michonne", pose: "sad", expr: "sadness" } },
 ];
+
+export const MiniaturaTWDT3: React.FC = () => (
+  <AbsoluteFill style={{ background: "#0a0a10", overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: -200, top: -620, width: 1080, height: 1920, scale: "1.3", transformOrigin: "0 0", filter: "saturate(1.15) contrast(1.1)" }}>
+      <Prision t={1} walkers={1} smoke={1} fire={1} gateOpen night />
+    </div>
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(10,10,16,0.95) 0%, rgba(10,10,16,0.6) 45%, rgba(10,10,16,0) 75%)" }} />
+    <div style={{ position: "absolute", left: 520, top: -360, width: 1080, height: 1920, scale: "0.72", transformOrigin: "0 0" }}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <Figure who="michonne" x={180} y={1560} scale={2.1} facing={1} pose={POSES.hold(4)} expression="anger" showName={false} />
+        <Figure who="rick3" x={560} y={1560} scale={2.3} facing={1} pose={POSES.hold(8)} expression="anger" showName={false} />
+        <Figure who="gob2" x={980} y={1560} scale={2.2} facing={-1} pose={POSES.point(12)} expression="anger" showName={false} />
+      </svg>
+    </div>
+    <div style={{ position: "absolute", left: 30, top: 34, fontFamily: FONT, fontWeight: 700, lineHeight: 0.92 }}>
+      <div style={{ fontSize: 58, color: "#e8e8e8", ...stroke(12), letterSpacing: 3 }}>THE WALKING DEAD</div>
+      <div style={{ fontSize: 150, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 3</div>
+      <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
+      <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>prisión vs Woodbury ⚔️</div>
+    </div>
+  </AbsoluteFill>
+);
