@@ -39,6 +39,7 @@ export type Body = {
   build?: number; // 0 flaco … 1 ancho
   wheelchair?: boolean; // siempre sentado en silla de ruedas
   beard?: string; // color de barba
+  sleeveless?: boolean; // brazos al aire (sin mangas)
   belly?: boolean; // panza de embarazada
   oneLeg?: boolean; // le falta la pierna de adelante (pantalón doblado)
   patch?: boolean; // parche en el ojo
@@ -177,11 +178,11 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   michonne: HUMAN({ female: true, top: "#5a5040", bottom: "#3a3a2a", skin: "#5a3a28", shade: "#3a2418", hair: "#141010", hairStyle: "braid", eye: "#1a1010", build: 0.3, vest: "#3a3428" }),
   zsophia: HUMAN({ female: true, top: "#5a7890", bottom: "#3a4a5a", skin: "#90b880", shade: "#709860", hair: "#a89060", hairStyle: "long", eye: "#f0f0d0", build: 0.05 }),
   zshane: HUMAN({ top: "#3a3a3a", bottom: "#2a3a5a", skin: "#90b880", shade: "#709860", hair: "#80a070", hairStyle: "bald", eye: "#f0f0d0", build: 0.7 }),
-  rick3: HUMAN({ top: "#c8a868", bottom: "#5a4030", skin: "#e8c4a4", shade: "#c9a080", hair: "#5a3a20", hairStyle: "bob", eye: "#4a7aa8", build: 0.5, beard: "#6a4424" }),
+  rick3: HUMAN({ top: "#c8a868", bottom: "#3a4a6a", skin: "#e8c4a4", shade: "#c9a080", hair: "#8a8580", hairStyle: "short", eye: "#4a7aa8", build: 0.5, beard: "#6a6460" }),
   carl3: HUMAN({ top: "#5a7ac0", bottom: "#2a3a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#5a3a20", hairStyle: "short", eye: "#4a7aa8", build: 0.12, hat: "sheriff", hatColor: "#c8a060" }),
   lori3: HUMAN({ female: true, top: "#8a96a8", bottom: "#2a3a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#3a2414", hairStyle: "long", eye: "#4a6a5a", build: 0.25, belly: true }),
   lorib: HUMAN({ female: true, top: "#f4f4f4", bottom: "#f4f4f4", skin: "#f4e8e0", shade: "#e0d0c8", hair: "#3a2414", hairStyle: "long", eye: "#4a6a5a", build: 0.2 }),
-  daryl3: HUMAN({ top: "#4a3a2a", bottom: "#4a4a3a", skin: "#e8c4a4", shade: "#c9a080", hair: "#6a4a2a", hairStyle: "bob", eye: "#4a6a9a", build: 0.5, vest: "#2a2218", beard: "#5a4028" }),
+  daryl3: HUMAN({ top: "#3a3430", bottom: "#4a4a3a", skin: "#e8c4a4", shade: "#c9a080", hair: "#8a6a40", hairStyle: "bob", eye: "#4a6a9a", build: 0.5, vest: "#5a4028", sleeveless: true, beard: "#7a5a38" }),
   glenn3: HUMAN({ top: "#4a5a6a", bottom: "#2a3a5a", skin: "#f0d0a8", shade: "#d0b088", hair: "#141418", hairStyle: "short", eye: "#1a1010", build: 0.25, hat: "cap", hatColor: "#2a6ab0" }),
   hershel3: HUMAN({ top: "#a8c0d8", bottom: "#4a4a4a", skin: "#f0d0b0", shade: "#d0b090", hair: "#f4f4f4", hairStyle: "short", eye: "#4a7aa8", build: 0.4, beard: "#f4f4f4", oneLeg: true }),
   hershel3b: HUMAN({ top: "#a8c0d8", bottom: "#4a4a4a", skin: "#f0d0b0", shade: "#d0b090", hair: "#f4f4f4", hairStyle: "short", eye: "#4a7aa8", build: 0.4, beard: "#f4f4f4" }),
@@ -364,7 +365,7 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
 
   const arm = (sh0: P, el: P, hd: P, far: boolean) => (
     <g opacity={far ? 0.96 : 1}>
-      <Seg a={sh0} b={el} w={limbW + 2} col={!navi && b.top ? sleeve : b.skin} />
+      <Seg a={sh0} b={el} w={limbW + 2} col={!navi && b.top && !b.sleeveless ? sleeve : b.skin} />
       <Seg a={el} b={hd} w={limbW} col={b.skin} />
       <Hand p={hd} r={limbW * 0.72} col={b.skin} dir={{ x: hd.x - el.x, y: hd.y - el.y }} />
       {navi && b.beads ? <circle cx={el.x * 0.4 + hd.x * 0.6} cy={el.y * 0.4 + hd.y * 0.6} r={limbW * 0.5} fill="none" stroke={b.beads} strokeWidth={5} /> : null}
