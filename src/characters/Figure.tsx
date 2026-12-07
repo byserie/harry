@@ -645,8 +645,9 @@ const Beard: React.FC<{ b: Body; rx: number; ry: number; fx: number; seed: numbe
   });
   return (
     <g>
-      <path d={area} fill={col} opacity={0.62} />
-      {dots.map((d, i) => <circle key={i} cx={d.x} cy={d.y} r={1.5} fill={d.c} opacity={0.9} />)}
+      <path d={area} fill={col} opacity={0.5} />
+      <path d={area} fill={b.hairHi ?? col} opacity={b.hairHi ? 0.18 : 0} />
+      {dots.slice(0, 14).map((d, i) => <path key={i} d={`M ${d.x} ${d.y} l ${i % 2 ? 1.5 : -1.5} 4`} stroke={tone(col, -0.15)} strokeWidth={1.6} strokeLinecap="round" opacity={0.45} />)}
       {/* bigote */}
       <path d={`M ${fx - 17} ${ry * 0.31} Q ${fx} ${ry * 0.17} ${fx + 17} ${ry * 0.31} Q ${fx} ${ry * 0.25} ${fx - 17} ${ry * 0.31} Z`} fill={tone(col, -0.1)} stroke={tone(col, -0.35)} strokeWidth={1.5} />
     </g>
@@ -726,13 +727,13 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
         {eyeRy > 3 && undead ? <circle cx={ex + turn * 2} cy={eyeY + 1} r={2.2} fill="#8a8a70" /> : null}
         {eyeRy > 3 && !undead ? (
           <>
-            {!navi ? <circle cx={ex + turn * 3} cy={eyeY + 1} r={5.4} fill={b.eye} stroke={tone(b.eye, -0.35)} strokeWidth={1.4} /> : null}
-            <circle cx={ex + turn * 3} cy={eyeY + 1} r={navi ? 3.6 : 2.8} fill={INK} />
-            <circle cx={ex + turn * 3 - 2.5} cy={eyeY - 3} r={2.2} fill="#fff" />
+            {!navi ? <circle cx={ex + turn * 3} cy={eyeY + 1} r={6.4} fill={b.eye} stroke={tone(b.eye, -0.35)} strokeWidth={1.4} /> : null}
+            <circle cx={ex + turn * 3} cy={eyeY + 1} r={navi ? 3.6 : 3.4} fill={INK} />
+            <circle cx={ex + turn * 3 - 2.5} cy={eyeY - 3} r={2.7} fill="#fff" />
             <circle cx={ex + turn * 3 + 2.2} cy={eyeY + 3} r={1} fill="#fff" opacity={0.8} />
           </>
         ) : null}
-        {!navi ? <path d={`M ${ex - eyeRx - 1} ${eyeY - 1} Q ${ex} ${eyeY - Math.max(1, eyeRy) - 3.5} ${ex + eyeRx + 1} ${eyeY - 1}`} fill="none" stroke={INK} strokeWidth={4.5} strokeLinecap="round" /> : null}
+        {!navi ? <path d={`M ${ex - eyeRx - 1} ${eyeY - 1} Q ${ex} ${eyeY - Math.max(1, eyeRy) - 3.5} ${ex + eyeRx + 1} ${eyeY - 1}`} fill="none" stroke={INK} strokeWidth={3.2} strokeLinecap="round" /> : null}
       </g>
     );
   };
@@ -829,7 +830,7 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
       ) : null}
       {b.beard ? <Beard b={b} rx={rx} ry={ry} fx={fx} seed={seed} /> : null}
       {!navi && b.lines ? (
-        <g stroke={tone(b.skin, -0.28)} strokeWidth={2.6} fill="none" strokeLinecap="round" opacity={0.75}>
+        <g stroke={tone(b.skin, -0.22)} strokeWidth={2.2} fill="none" strokeLinecap="round" opacity={0.4}>
           <path d={`M ${fx - 22} ${-ry * 0.62} q 22 -7 44 0`} />
           <path d={`M ${fx - 16} ${-ry * 0.5} q 16 -5 32 0`} />
           <path d={`M ${fx - eyeSp - 13} ${eyeY + 8} l -7 4 M ${fx + eyeSp + 13} ${eyeY + 8} l 7 4`} />

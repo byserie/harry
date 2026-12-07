@@ -53,6 +53,18 @@ const ImpactFx: React.FC<{ spec: SceneSpec; t: number }> = ({ spec, t }) => {
 const Atmos: React.FC<{ t: number }> = ({ t }) => (
   <AbsoluteFill style={{ pointerEvents: "none" }}>
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(255,236,190,0.16) 0%, rgba(255,236,190,0) 38%, rgba(10,20,30,0) 65%, rgba(10,20,30,0.32) 100%)", mixBlendMode: "soft-light" }} />
+    <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, mixBlendMode: "screen" }}>
+      <defs>
+        <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#fff2cc" stopOpacity="0.22" />
+          <stop offset="1" stopColor="#fff2cc" stopOpacity="0" />
+        </linearGradient>
+      </defs>
+      {[0, 1, 2, 3].map((i) => {
+        const x = 120 + i * 260 + Math.sin(t * 0.4 + i) * 30;
+        return <polygon key={i} points={`${x},-40 ${x + 70 + i * 10},-40 ${x + 330},1500 ${x + 120},1500`} fill="url(#ray)" opacity={0.5 + 0.35 * Math.sin(t * 0.7 + i * 1.7)} />;
+      })}
+    </svg>
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
       {Array.from({ length: 34 }).map((_, i) => {
         const x = (random(`dx${i}`) * 1080 + t * (8 + random(`vx${i}`) * 14)) % 1080;
@@ -61,6 +73,7 @@ const Atmos: React.FC<{ t: number }> = ({ t }) => (
         return <circle key={i} cx={x} cy={y} r={r} fill="#fff6dc" opacity={0.18 + 0.25 * Math.abs(Math.sin(t * 1.3 + i))} />;
       })}
     </svg>
+    <AbsoluteFill style={{ opacity: 0.07, backgroundImage: `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' seed='${Math.floor(t * 12) % 9}'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>")`, mixBlendMode: "overlay" }} />
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 60% at 50% 48%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)" }} />
   </AbsoluteFill>
 );
@@ -173,7 +186,7 @@ export const Scene: React.FC<{ spec: SceneSpec; first?: boolean; dyn?: boolean; 
   }
   if (dyn) for (const s of spec.sfx ?? []) {
     const k = IMPACT[s.s];
-    if (k && t >= s.t && t < s.t + 0.3) shake = Math.max(shake, 14 * k * (1 - (t - s.t) / 0.3));
+    if (k && t >= s.t && t < s.t + 0.3) shake = Math.max(shake, 1.3 * k * (1 - (t - s.t) / 0.3));
   }
   const Bg = spec.bg;
   const Under = spec.under;
@@ -231,16 +244,16 @@ export const Scene: React.FC<{ spec: SceneSpec; first?: boolean; dyn?: boolean; 
           </>
         ) : vf ? (
           <Camera zoom={vf.z * (1 + punch2)} fx={540} fy={960} panX={-vf.z * (1 + punch2) * (vf.cx - 540)} panY={-vf.z * (1 + punch2) * (vf.cy - 960)} shake={shake} frame={frame}>
-            <Bg t={t} />
+            {dyn ? <AbsoluteFill style={{ filter: "blur(1.3px) brightness(0.93) saturate(0.92)" }}><Bg t={t} /></AbsoluteFill> : <Bg t={t} />}
             {Under ? <Under t={t} /> : null}
-            <Chars spec={spec} t={t} />
+            {dyn ? <AbsoluteFill style={{ filter: "drop-shadow(0 0 10px rgba(255,240,200,0.22)) drop-shadow(0 14px 14px rgba(0,0,0,0.35))" }}><Chars spec={spec} t={t} /></AbsoluteFill> : <Chars spec={spec} t={t} />}
             {Fx ? <Fx t={t} /> : null}
           </Camera>
         ) : (
           <Camera zoom={cam.z} fx={cam.x} fy={cam.y} shake={shake} frame={frame}>
-            <Bg t={t} />
+            {dyn ? <AbsoluteFill style={{ filter: "blur(1.3px) brightness(0.93) saturate(0.92)" }}><Bg t={t} /></AbsoluteFill> : <Bg t={t} />}
             {Under ? <Under t={t} /> : null}
-            <Chars spec={spec} t={t} />
+            {dyn ? <AbsoluteFill style={{ filter: "drop-shadow(0 0 10px rgba(255,240,200,0.22)) drop-shadow(0 14px 14px rgba(0,0,0,0.35))" }}><Chars spec={spec} t={t} /></AbsoluteFill> : <Chars spec={spec} t={t} />}
             {Fx ? <Fx t={t} /> : null}
           </Camera>
         )}
