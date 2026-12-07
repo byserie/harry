@@ -656,6 +656,7 @@ const Beard: React.FC<{ b: Body; rx: number; ry: number; fx: number; seed: numbe
 const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: number; tilt: number; expression: Expression; seed: number; talking?: boolean }> = ({ b, p, HR, turn, tilt, expression, seed, talking = false }) => {
   const frame = useCurrentFrame();
   const navi = b.kind === "navi";
+  const undead = b.eye === "#f0f0d0";
   const period = 90 + Math.floor(random(seed) * 40);
   const ph = (frame + seed * 7) % period;
   const blink = expression === "sleep" ? 1 : ph < 5 ? 1 - Math.abs(ph - 2.5) / 2.5 : 0;
@@ -683,6 +684,15 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
   const mouth = () => {
     const m = fx * 1.05;
     const my = navi ? 26 : 22;
+    if (undead) {
+      const o = 6 + Math.abs(Math.sin(frame * 0.12 + seed)) * 6;
+      return (
+        <g>
+          <path d={`M ${m - 14} ${my - 2} Q ${m} ${my - 6} ${m + 14} ${my} L ${m + 10} ${my + o} Q ${m} ${my + o + 4} ${m - 12} ${my + o - 2} Z`} fill="#2a0e14" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+          <path d={`M ${m - 9} ${my - 3} l 2 6 l 3 -6 l 3 6 l 3 -6 l 3 6 l 2 -6`} stroke="#d8d0a8" strokeWidth={2.5} fill="none" strokeLinejoin="round" />
+        </g>
+      );
+    }
     if (talking && expression !== "sleep") {
       const o = Math.abs(Math.sin(frame * 0.85 + seed)) * 0.8 + 0.15 * Math.abs(Math.sin(frame * 2.1));
       return <ellipse cx={m} cy={my + 2} rx={11 - o * 2} ry={2 + o * 10} fill="#6a1a2a" stroke={INK} strokeWidth={4} />;
@@ -712,8 +722,9 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
     const ex = fx + side * eyeSp;
     return (
       <g>
-        <ellipse cx={ex} cy={eyeY} rx={eyeRx} ry={Math.max(1, eyeRy)} fill={navi ? b.eye : "#ffffff"} stroke={INK} strokeWidth={3.5} />
-        {eyeRy > 3 ? (
+        <ellipse cx={ex} cy={eyeY} rx={eyeRx} ry={Math.max(1, eyeRy)} fill={navi ? b.eye : undead ? "#e4e6c4" : "#ffffff"} stroke={INK} strokeWidth={3.5} />
+        {eyeRy > 3 && undead ? <circle cx={ex + turn * 2} cy={eyeY + 1} r={2.2} fill="#8a8a70" /> : null}
+        {eyeRy > 3 && !undead ? (
           <>
             {!navi ? <circle cx={ex + turn * 3} cy={eyeY + 1} r={5.4} fill={b.eye} stroke={tone(b.eye, -0.35)} strokeWidth={1.4} /> : null}
             <circle cx={ex + turn * 3} cy={eyeY + 1} r={navi ? 3.6 : 2.8} fill={INK} />
@@ -775,8 +786,19 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
       <ellipse cx={-rx * 0.45} cy={ry * 0.1} rx={rx * 0.5} ry={ry * 0.85} fill="rgba(0,0,0,0.09)" />
       <ellipse cx={rx * 0.3} cy={-ry * 0.45} rx={rx * 0.35} ry={ry * 0.22} fill="#ffffff" opacity={0.14} />
       {/* mejillas */}
-      <ellipse cx={fx - 26} cy={12} rx={10} ry={6} fill={navi ? tone(b.skin, -0.2) : "#e88a8a"} opacity={0.45} />
-      <ellipse cx={fx + 26} cy={12} rx={10} ry={6} fill={navi ? tone(b.skin, -0.2) : "#e88a8a"} opacity={0.45} />
+      {undead ? (
+        <g>
+          <ellipse cx={fx - eyeSp} cy={eyeY + 1} rx={15} ry={14} fill="#2a3a22" opacity={0.55} />
+          <ellipse cx={fx + eyeSp} cy={eyeY + 1} rx={15} ry={14} fill="#2a3a22" opacity={0.55} />
+          <path d={`M ${fx - rx * 0.7} ${ry * 0.1} l 8 6 l -2 8 l 7 5 M ${fx + rx * 0.45} ${-ry * 0.6} l -6 8 l 4 6`} stroke="#4a5a3a" strokeWidth={2.4} fill="none" strokeLinecap="round" opacity={0.8} />
+          <ellipse cx={fx + 24} cy={16} rx={9} ry={6} fill="#5a3a3a" opacity={0.35} />
+        </g>
+      ) : (
+        <g>
+          <ellipse cx={fx - 26} cy={12} rx={10} ry={6} fill={navi ? tone(b.skin, -0.2) : "#e88a8a"} opacity={0.45} />
+          <ellipse cx={fx + 26} cy={12} rx={10} ry={6} fill={navi ? tone(b.skin, -0.2) : "#e88a8a"} opacity={0.45} />
+        </g>
+      )}
       {/* rayas y pecas fosforescentes na'vi */}
       {navi && b.stripes ? (
         <g stroke={b.stripes} strokeWidth={4.5} fill="none" strokeLinecap="round" opacity={0.8}>
