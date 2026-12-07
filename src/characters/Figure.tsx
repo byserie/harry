@@ -38,6 +38,11 @@ export type Body = {
   headphones?: string; // color de los audífonos (el protagonista del canal)
   build?: number; // 0 flaco … 1 ancho
   wheelchair?: boolean; // siempre sentado en silla de ruedas
+  beard?: string; // color de barba
+  belly?: boolean; // panza de embarazada
+  oneLeg?: boolean; // le falta la pierna de adelante (pantalón doblado)
+  patch?: boolean; // parche en el ojo
+  bag?: boolean; // bolsa de tela en la cabeza
 };
 
 const NAVI = (o: Partial<Body>): Body => ({
@@ -172,6 +177,38 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   michonne: HUMAN({ female: true, top: "#5a5040", bottom: "#3a3a2a", skin: "#5a3a28", shade: "#3a2418", hair: "#141010", hairStyle: "braid", eye: "#1a1010", build: 0.3, vest: "#3a3428" }),
   zsophia: HUMAN({ female: true, top: "#5a7890", bottom: "#3a4a5a", skin: "#90b880", shade: "#709860", hair: "#a89060", hairStyle: "long", eye: "#f0f0d0", build: 0.05 }),
   zshane: HUMAN({ top: "#3a3a3a", bottom: "#2a3a5a", skin: "#90b880", shade: "#709860", hair: "#80a070", hairStyle: "bald", eye: "#f0f0d0", build: 0.7 }),
+  rick3: HUMAN({ top: "#c8a868", bottom: "#5a4030", skin: "#e8c4a4", shade: "#c9a080", hair: "#5a3a20", hairStyle: "bob", eye: "#4a7aa8", build: 0.5, beard: "#6a4424" }),
+  carl3: HUMAN({ top: "#5a7ac0", bottom: "#2a3a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#5a3a20", hairStyle: "short", eye: "#4a7aa8", build: 0.12, hat: "sheriff", hatColor: "#c8a060" }),
+  lori3: HUMAN({ female: true, top: "#8a96a8", bottom: "#2a3a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#3a2414", hairStyle: "long", eye: "#4a6a5a", build: 0.25, belly: true }),
+  lorib: HUMAN({ female: true, top: "#f4f4f4", bottom: "#f4f4f4", skin: "#f4e8e0", shade: "#e0d0c8", hair: "#3a2414", hairStyle: "long", eye: "#4a6a5a", build: 0.2 }),
+  daryl3: HUMAN({ top: "#4a3a2a", bottom: "#4a4a3a", skin: "#e8c4a4", shade: "#c9a080", hair: "#6a4a2a", hairStyle: "bob", eye: "#4a6a9a", build: 0.5, vest: "#2a2218", beard: "#5a4028" }),
+  glenn3: HUMAN({ top: "#4a5a6a", bottom: "#2a3a5a", skin: "#f0d0a8", shade: "#d0b088", hair: "#141418", hairStyle: "short", eye: "#1a1010", build: 0.25, hat: "cap", hatColor: "#2a6ab0" }),
+  hershel3: HUMAN({ top: "#a8c0d8", bottom: "#4a4a4a", skin: "#f0d0b0", shade: "#d0b090", hair: "#f4f4f4", hairStyle: "short", eye: "#4a7aa8", build: 0.4, beard: "#f4f4f4", oneLeg: true }),
+  hershel3b: HUMAN({ top: "#a8c0d8", bottom: "#4a4a4a", skin: "#f0d0b0", shade: "#d0b090", hair: "#f4f4f4", hairStyle: "short", eye: "#4a7aa8", build: 0.4, beard: "#f4f4f4" }),
+  carol3: HUMAN({ female: true, top: "#8a6a4a", bottom: "#3a4a3a", skin: "#f0d0b0", shade: "#d0b090", hair: "#9a9aa0", hairStyle: "buzz", eye: "#4a7aa8", build: 0.2 }),
+  gob: HUMAN({ top: "#7a90a8", bottom: "#2a2a34", skin: "#e8c4a4", shade: "#c9a080", hair: "#4a3020", hairStyle: "short", eye: "#3a2a1a", build: 0.5 }),
+  gob2: HUMAN({ top: "#7a90a8", bottom: "#2a2a34", skin: "#e8c4a4", shade: "#c9a080", hair: "#4a3020", hairStyle: "short", eye: "#3a2a1a", build: 0.5, patch: true }),
+  merle3: HUMAN({ top: "#5a6a4a", bottom: "#3a4a3a", skin: "#e8b48f", shade: "#c99070", hair: "#c8a080", hairStyle: "bald", eye: "#3a2a1a", build: 0.65, beard: "#9a7a5a" }),
+  milton: HUMAN({ top: "#7a9a5a", bottom: "#6a5a40", skin: "#f0d0b0", shade: "#d0b090", hair: "#7a5030", hairStyle: "short", eye: "#3a2a1a", build: 0.2, glasses: true }),
+  martinez: HUMAN({ top: "#3a3a3a", bottom: "#2a2a34", skin: "#c8946a", shade: "#a8744a", hair: "#141418", hairStyle: "buzz", eye: "#1a1010", build: 0.55, beard: "#141418" }),
+  tyreese: HUMAN({ top: "#8a8a8a", bottom: "#2a2a30", skin: "#5a3a28", shade: "#3a2418", hair: "#141010", hairStyle: "buzz", eye: "#1a1010", build: 0.9 }),
+  sasha: HUMAN({ female: true, top: "#8a4a4a", bottom: "#2a2a34", skin: "#6a4430", shade: "#4a2c1c", hair: "#141010", hairStyle: "bun", eye: "#1a1010", build: 0.2 }),
+  axel: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#e8c4a4", shade: "#c9a080", hair: "#a8a8a8", hairStyle: "short", eye: "#3a2a1a", build: 0.3, beard: "#b8b8b8" }),
+  oscar: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#7a5038", shade: "#5a3a28", hair: "#141418", hairStyle: "bald", eye: "#1a1010", build: 0.5 }),
+  tomas: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#c8946a", shade: "#a8744a", hair: "#141418", hairStyle: "short", eye: "#1a1010", build: 0.6 }),
+  andrew: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#e8c4a4", shade: "#c9a080", hair: "#3a2a1a", hairStyle: "short", eye: "#3a2a1a", build: 0.2 }),
+  bigtiny: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#7a5038", shade: "#5a3a28", hair: "#141418", hairStyle: "bald", eye: "#1a1010", build: 1.0 }),
+  penny: HUMAN({ female: true, top: "#8ac0e8", bottom: "#8ac0e8", hair: "#5a3a20", hairStyle: "long", build: 0.05, skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
+  pennyb: HUMAN({ female: true, top: "#8ac0e8", bottom: "#8ac0e8", hair: "#5a3a20", hairStyle: "long", build: 0.05, bag: true, skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
+  morgan3: HUMAN({ vest: "#3a3a3a", top: "#6a6a5a", bottom: "#3a3a3a", skin: "#7a5038", shade: "#5a3a28", hair: "#1a1410", hairStyle: "buzz", eye: "#1a1010", build: 0.5, beard: "#2a2420" }),
+  zguardia: HUMAN({ top: "#3a4a6a", bottom: "#2a2a3a", hair: "#3a3a2a", hairStyle: "short", build: 0.4, skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
+  zpreso: HUMAN({ top: "#c8682a", bottom: "#c8682a", hair: "#3a3a2a", hairStyle: "buzz", build: 0.4, skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
+  zmerle: HUMAN({ top: "#5a6a4a", bottom: "#3a4a3a", hair: "#80a070", hairStyle: "bald", build: 0.65, beard: "#7a8a6a", skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
+  zmilton: HUMAN({ top: "#7a9a5a", bottom: "#6a5a40", hair: "#5a6040", hairStyle: "short", build: 0.2, glasses: true, skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
+  soldado3: HUMAN({ top: "#5a6a3a", bottom: "#4a5a30", skin: "#e8c4a4", shade: "#c9a080", hair: "#3a2a1a", hairStyle: "buzz", eye: "#3a2a1a", build: 0.5, hat: "cap", hatColor: "#4a5a30" }),
+  woodbury1: HUMAN({ top: "#c8a060", bottom: "#4a4a5a", skin: "#e8c4a4", shade: "#c9a080", hair: "#8a6a3a", hairStyle: "short", eye: "#3a2a1a", build: 0.4 }),
+  woodbury2: HUMAN({ female: true, top: "#d87a6a", bottom: "#4a5a7a", skin: "#f0d0b0", shade: "#d0b090", hair: "#a86a3a", hairStyle: "bun", eye: "#3a2a1a", build: 0.3 }),
+  chico: HUMAN({ top: "#6a8ac0", bottom: "#3a3a4a", skin: "#f0d0b0", shade: "#d0b090", hair: "#8a6a3a", hairStyle: "short", eye: "#3a2a1a", build: 0.1 }),
   zrandall: HUMAN({ top: "#6a6a52", bottom: "#2a2a3a", skin: "#90b880", shade: "#709860", hair: "#3a2a1a", hairStyle: "short", eye: "#f0f0d0", build: 0.3 }),
   dave: HUMAN({ top: "#a83a2a", bottom: "#2a2a34", skin: "#e8c4a4", shade: "#c9a080", hair: "#2a2018", hairStyle: "short", eye: "#3a2a1a", build: 0.5 }),
   tony: HUMAN({ top: "#3a3a3a", bottom: "#2a2a34", skin: "#e8b48f", shade: "#c99070", hair: "#141418", hairStyle: "buzz", eye: "#3a2a1a", build: 0.8 }),
@@ -435,6 +472,7 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
           fill="rgba(0,0,0,0.14)"
         />
         {b.vest ? <path d={`M ${pt(shoulder, shW * 0.7, -1).x} ${pt(shoulder, shW * 0.7, -1).y} L ${pt(hip, hpW * 0.8, -1).x} ${pt(hip, hpW * 0.8, -1).y} L ${pt(hip, hpW * 0.8, 1).x} ${pt(hip, hpW * 0.8, 1).y} L ${pt(shoulder, shW * 0.7, 1).x} ${pt(shoulder, shW * 0.7, 1).y} Z`} fill={b.vest} stroke={INK} strokeWidth={4} opacity={0.95} /> : null}
+        {b.belly ? <ellipse cx={pt(waist, waW * 1.15, 1).x} cy={waist.y + 16} rx={waW * 0.85} ry={46} fill={tone(b.top ?? b.skin, 0.08)} stroke={INK} strokeWidth={OUT} /> : null}
         {b.bandage ? (
           <g>
             <path d={`M ${pt(waist, waW + 3, -1).x} ${waist.y - 16} L ${pt(waist, waW + 3, 1).x} ${waist.y - 16} L ${pt(waist, waW + 3, 1).x} ${waist.y + 14} L ${pt(waist, waW + 3, -1).x} ${waist.y + 14} Z`} fill="#f4f0e8" stroke={INK} strokeWidth={4} />
@@ -465,7 +503,7 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
             <line x1={pt(beltY, hpW, -1).x} y1={beltY.y + 3} x2={pt(beltY, hpW, 1).x} y2={beltY.y + 3} stroke="#2a2018" strokeWidth={6} />
           </g>
         )}
-        {leg(kRr, aRr, hipR)}
+        {b.oneLeg ? <Seg a={hipR} b={{ x: hipR.x + (kRr.x - hipR.x) * 0.45, y: hipR.y + (kRr.y - hipR.y) * 0.45 }} w={legW + 4} col={b.bottom} /> : leg(kRr, aRr, hipR)}
         {chair ? (
           <g>
             {/* asiento, apoyapiés y ruedita delantera */}
@@ -671,6 +709,7 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
           ))}
         </g>
       ) : null}
+      {b.beard ? <path d={`M ${-rx * 0.88} ${ry * 0.05} Q ${-rx * 0.8} ${ry * 1.05} ${fx * 0.5} ${ry * 1.08} Q ${rx * 0.8} ${ry * 1.05} ${rx * 0.88} ${ry * 0.05} Q ${fx * 0.5} ${ry * 0.55} ${-rx * 0.88} ${ry * 0.05} Z`} fill={b.beard} stroke={INK} strokeWidth={3} opacity={0.95} /> : null}
       {eye(-1)}
       {eye(1)}
       {brow(-1)}
@@ -717,6 +756,8 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
           <rect x={rx - 9} y={-16} width={18} height={34} rx={7} fill={b.headphones} />
         </g>
       ) : null}
+      {b.patch ? <g><path d={`M ${-rx * 0.95} ${eyeY - 26} L ${rx * 0.95} ${eyeY - 4}`} stroke={INK} strokeWidth={5} /><ellipse cx={fx - eyeSp} cy={eyeY} rx={19} ry={16} fill={INK} /></g> : null}
+      {b.bag ? <path d={`M ${-rx * 1.08} ${ry * 0.6} Q ${-rx * 1.25} ${-ry * 1.3} 0 ${-ry * 1.25} Q ${rx * 1.25} ${-ry * 1.3} ${rx * 1.08} ${ry * 0.6} Q 0 ${ry * 0.85} ${-rx * 1.08} ${ry * 0.6} Z`} fill="#c8b890" stroke={INK} strokeWidth={4} /> : null}
       {b.blind ? <rect x={-rx * 1.02} y={-ry * 0.42} width={rx * 2.04} height={ry * 0.42} rx={6} fill="#f4f2ea" stroke={INK} strokeWidth={4} /> : null}
       {b.bleed ? <path d={`M ${fx - 6} ${ry * 0.22} q -4 22 2 40 q 8 -16 6 -40 Z M ${fx + 10} ${ry * 0.24} q -2 16 3 28`} fill="#c3121e" stroke="#c3121e" strokeWidth={5} strokeLinecap="round" /> : null}
       {b.mask ? (

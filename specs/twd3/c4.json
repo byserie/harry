@@ -1,0 +1,68 @@
+{
+ "id": "w3c4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El peor día del grupo… y el nacimiento de Judith.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 4",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Andrea y Michonne llegaron a Woodbury, el pueblo del Gobernador. Ahora volvemos a la prisión, donde todo parece tranquilo. Hershel camina con muletas por el patio."
+  },
+  {
+   "id": "b",
+   "text": "Lori lo mira y sonríe. Rick también. Por un momento, parece que la vida puede volver a ser normal. Pero alguien los está mirando desde los árboles."
+  },
+  {
+   "id": "c",
+   "text": "Es Andrew, el preso que Rick dejó afuera. Está vivo. Rompe los candados del portón, deja entrar a los muertos, y prende la alarma de la prisión."
+  },
+  {
+   "id": "d",
+   "text": "La sirena suena por todo el edificio. Los muertos entran por todos lados. El grupo se separa: cada uno corre para donde puede."
+  },
+  {
+   "id": "e",
+   "text": "Rick, Daryl y Glenn corren hacia el portón. Disparan a los muertos que entran, pero son demasiados. Y cada vez que suena la alarma, llegan más desde el bosque."
+  },
+  {
+   "id": "f",
+   "text": "T-Dog y Carol corren por un pasillo oscuro. Un muerto le muerde el hombro a T-Dog. Él sabe que ya está perdido."
+  },
+  {
+   "id": "g",
+   "text": "Entonces T-Dog empuja a Carol hacia una puerta y se da vuelta hacia los muertos. Le sonríe por última vez y se tira encima de ellos para que ella pueda escapar."
+  },
+  {
+   "id": "h",
+   "text": "Rick encuentra a Andrew en las calderas. Andrew le tira un golpe y se pelean en el piso. Rick lo patea contra la pared, y Oscar, el otro preso, le dispara a Andrew en la cabeza. Rick, desde ese momento, confía en Oscar."
+  },
+  {
+   "id": "i",
+   "text": "En otro pasillo, Lori se dobla del dolor. Empieza el parto, ahí, en el medio del ataque. Maggie y Carl la meten en un cuarto oscuro."
+  },
+  {
+   "id": "j",
+   "text": "Lori sangra demasiado. El bebé no sale. Y Lori sabe lo que eso significa. Le pide a Maggie que la abra. Que salve al bebé, aunque ella muera."
+  },
+  {
+   "id": "k",
+   "text": "Antes, se despide de Carl. Le acaricia la cara y le dice: vas a hacer lo correcto. Sos mi hombrecito. Y le pide que no deje que vuelva."
+  },
+  {
+   "id": "l",
+   "text": "Maggie, con las manos temblando, hace la cesárea con un cuchillo. Y de golpe, en la oscuridad, se escucha un llanto. Es una nena."
+  },
+  {
+   "id": "m",
+   "text": "Lori cierra los ojos. Ya no respira. Y Carl, con doce años, saca la pistola, le pide a Maggie que se vaya con la bebé, y se queda solo con su mamá. Se escucha un disparo."
+  },
+  {
+   "id": "n",
+   "text": "Rick llega al patio corriendo. Ve a Maggie con una bebé en brazos. Ve a Carl, solo, con la mirada vacía. Y busca a Lori con los ojos. (pausa) Lori no está. Rick cae de rodillas en el pasto, gritando, y no hay nada que lo consuele."
+  }
+ ],
+ "_hook": "El peor día del grupo… y el NACIMIENTO de Judith.",
+ "_q": "¿El capítulo más triste de la serie? SÍ o NO 👇"
+}

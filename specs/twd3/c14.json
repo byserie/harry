@@ -1,0 +1,68 @@
+{
+ "id": "w3c14",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Andrea escapó de Woodbury… y el Gobernador la está cazando.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 14",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, el Gobernador le pidió a Rick que le entregue a Michonne a cambio de paz. Ahora, en Woodbury, Andrea descubre la verdad: el Gobernador va a matarlos a todos igual."
+  },
+  {
+   "id": "b",
+   "text": "Milton le muestra un cuarto escondido. Una silla de dentista, cadenas, herramientas. El Gobernador lo preparó para Michonne. Andrea se queda sin aire."
+  },
+  {
+   "id": "c",
+   "text": "Esa noche, Andrea salta el muro de Woodbury y sale corriendo hacia la prisión. Quiere advertirles. Pero alguien la vio."
+  },
+  {
+   "id": "d",
+   "text": "El Gobernador sale solo a buscarla, en una camioneta. Las luces avanzan por la ruta oscura. Andrea corre por el pasto, escondiéndose entre los árboles."
+  },
+  {
+   "id": "e",
+   "text": "Al amanecer, Andrea llega a un depósito abandonado. Entra para esconderse. Y escucha que la camioneta frena afuera."
+  },
+  {
+   "id": "f",
+   "text": "El Gobernador entra al depósito, silbando una canción, tranquilo, con la pistola en la mano. Andrea se esconde detrás de unas cajas, conteniendo la respiración."
+  },
+  {
+   "id": "g",
+   "text": "Él camina despacio por los pasillos. Silba. Se para. Escucha. Y le dice: Andrea, no tenés a dónde ir."
+  },
+  {
+   "id": "h",
+   "text": "Andrea sube por una escalera de metal. Arriba, encuentra una puerta trabada. Del otro lado, escucha gruñidos: un montón de muertos encerrados."
+  },
+  {
+   "id": "i",
+   "text": "Andrea espera que el Gobernador suba detrás de ella. Y en el último segundo, abre la puerta y la tira hacia él. Los muertos salen y se tiran encima del Gobernador."
+  },
+  {
+   "id": "j",
+   "text": "Él pelea, dispara, grita, mientras Andrea baja corriendo y se escapa por otra salida."
+  },
+  {
+   "id": "k",
+   "text": "Mientras tanto, en Woodbury, Tyreese y Sasha ven el foso donde el Gobernador junta muertos para usar en la guerra. Tyreese empieza a desconfiar."
+  },
+  {
+   "id": "l",
+   "text": "Y esa noche, Milton entra al foso en secreto con un bidón de nafta. Prende fuego a todos los muertos. Las llamas naranjas suben al cielo. El plan del Gobernador se quema."
+  },
+  {
+   "id": "m",
+   "text": "Andrea, agotada, llega por fin a la prisión. Corre por el pasto hacia el alambrado. Rick está en una torre, mirando con los binoculares hacia el otro lado."
+  },
+  {
+   "id": "n",
+   "text": "Andrea está a metros de la reja. Levanta la mano para que la vean. (pausa) Y una mano la agarra por detrás. Es el Gobernador. Y Rick nunca la vio."
+  }
+ ],
+ "_hook": "Andrea escapó… y el Gobernador la está CAZANDO.",
+ "_q": "¿Andrea va a llegar a la prisión? SÍ o NO 👇"
+}

@@ -1,0 +1,68 @@
+{
+ "id": "w3c10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El Gobernador atacó la prisión con un camión… lleno de MUERTOS.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 10",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Daryl se fue con Merle y Rick echó a Tyreese de la prisión. Ahora, Rick sale todos los días afuera del alambrado, a caminar solo por el pasto. Busca a Lori."
+  },
+  {
+   "id": "b",
+   "text": "La ve entre los árboles, vestida de blanco. La sigue. Hershel lo mira desde la reja y le pide que vuelva. Pero Rick ya no escucha a nadie."
+  },
+  {
+   "id": "c",
+   "text": "Glenn toma el mando. Da órdenes, organiza guardias, pone gente en las torres. Pero está enojado, con ganas de vengarse por lo que le hicieron a Maggie."
+  },
+  {
+   "id": "d",
+   "text": "En el bosque, Daryl y Merle encuentran una familia atrapada en un puente, rodeada de muertos. Daryl corre a ayudarlos. Merle solo quiere robarles el auto."
+  },
+  {
+   "id": "e",
+   "text": "Daryl lo frena. Y discuten como nunca. Daryl le muestra a Merle las cicatrices de su espalda, de cuando su papá le pegaba. Y le dice: vos te fuiste, yo me quedé."
+  },
+  {
+   "id": "f",
+   "text": "Daryl decide volver a la prisión. Merle se queda solo un momento en el puente… y lo sigue. No tiene a nadie más."
+  },
+  {
+   "id": "g",
+   "text": "Mientras tanto, en la prisión, Axel, el preso, charla con Carol en el patio. Le cuenta historias, se ríe, la hace reír. Es un día tranquilo."
+  },
+  {
+   "id": "h",
+   "text": "Y de golpe, un disparo. Axel cae muerto delante de Carol. Desde los árboles, el Gobernador y sus hombres empiezan a disparar a la prisión."
+  },
+  {
+   "id": "i",
+   "text": "Carol se tira al piso y se cubre con el cuerpo de Axel. Las balas pegan en el cemento, en las torres, en las rejas. Glenn y Maggie disparan desde arriba."
+  },
+  {
+   "id": "j",
+   "text": "Rick queda afuera del alambrado, solo, sin poder volver. Corre hacia el portón con los muertos persiguiéndolo."
+  },
+  {
+   "id": "k",
+   "text": "Y entonces, un camión aparece a toda velocidad por el camino. Rompe el portón de la prisión, frena en el patio, y abre la puerta de atrás."
+  },
+  {
+   "id": "l",
+   "text": "Está lleno de muertos. Salen uno detrás de otro, tambaleándose, directo hacia Rick. Rick dispara hasta quedarse sin balas."
+  },
+  {
+   "id": "m",
+   "text": "Justo cuando un muerto se le tira encima, una flecha le atraviesa la cabeza. Daryl y Merle llegan corriendo desde los árboles y disparan a todos los muertos del patio."
+  },
+  {
+   "id": "n",
+   "text": "El Gobernador se sube a su camioneta y se va. Mira por el espejo, sonriendo. No vino a ganar. (pausa) Vino a avisar que va a volver."
+  }
+ ],
+ "_hook": "El Gobernador atacó con un camión… lleno de MUERTOS.",
+ "_q": "¿El Gobernador es el peor villano de la serie? SÍ o NO 👇"
+}

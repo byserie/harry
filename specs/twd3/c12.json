@@ -1,0 +1,68 @@
+{
+ "id": "w3c12",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Volvieron al pueblo de Rick… y encontraron a Morgan.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 12",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Andrea tuvo al Gobernador dormido y no pudo matarlo. Ahora, Rick sale de la prisión con Carl y Michonne. Van a su pueblo natal, a buscar las armas de la comisaría."
+  },
+  {
+   "id": "b",
+   "text": "En la ruta, un hombre con una mochila les hace señas desesperado. Les grita que paren, que lo ayuden. Rick no frena. Carl lo mira por la ventana."
+  },
+  {
+   "id": "c",
+   "text": "Llegan al pueblo de Rick. El cartel de la comisaría está igual. Pero las calles están llenas de trampas: alambres, pinchos, autos cruzados, y paredes escritas con tiza que dicen: aléjense."
+  },
+  {
+   "id": "d",
+   "text": "De pronto, un disparo desde una terraza. Un hombre con una máscara les dispara con un rifle. Rick cae al piso. La bala le pega en el chaleco antibalas."
+  },
+  {
+   "id": "e",
+   "text": "Carl le dispara al hombre, y lo tira. Rick corre a verlo, le saca la máscara… y se queda helado. Es Morgan. El hombre que lo salvó cuando despertó del coma."
+  },
+  {
+   "id": "f",
+   "text": "Lo llevan adentro de su departamento. Las paredes están llenas de nombres y frases escritas con tiza. Hay armas por todos lados."
+  },
+  {
+   "id": "g",
+   "text": "Morgan se despierta y no reconoce a Rick. Lo ataca con un cuchillo. Rick lo frena, y le dice su nombre una y otra vez, hasta que Morgan lo mira y lo reconoce."
+  },
+  {
+   "id": "h",
+   "text": "Morgan le cuenta lo que pasó: su hijo Duane murió. Su esposa, ya convertida, lo mordió. Y él no pudo dispararle cuando tuvo la oportunidad. Desde entonces, vive solo, limpiando."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Carl y Michonne van a un bar del pueblo. Carl quiere buscar algo: una foto de su familia, colgada en la pared, para que su hermana sepa cómo era su mamá."
+  },
+  {
+   "id": "j",
+   "text": "El bar está lleno de muertos. Michonne lo cubre con la espada. Carl agarra la foto. Y en el camino de vuelta, Michonne se arriesga por un gato de cerámica, solo porque le gustó. Carl se ríe por primera vez."
+  },
+  {
+   "id": "k",
+   "text": "Desde ese momento, Carl confía en Michonne. Y Michonne, que no confía en nadie, también empieza a confiar en Carl."
+  },
+  {
+   "id": "l",
+   "text": "Rick le pide a Morgan que se vaya con ellos a la prisión. Que no tiene que estar solo. Morgan llora y le dice que no. Que todos los que quiere mueren. (pausa) Que los fuertes no sobreviven: se los comen."
+  },
+  {
+   "id": "m",
+   "text": "Rick, Carl y Michonne cargan las armas en el auto y se van. Morgan cierra su puerta y se queda solo, entre sus paredes escritas."
+  },
+  {
+   "id": "n",
+   "text": "En la ruta, pasan por donde estaba el hombre de la mochila. Ahora está muerto, tirado en el piso. Rick frena, y sin decir nada, agarra su mochila y la sube al auto."
+  }
+ ],
+ "_hook": "Volvieron al pueblo de Rick… y encontraron a MORGAN.",
+ "_q": "¿Morgan tenía razón en quedarse? SÍ o NO 👇"
+}

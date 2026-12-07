@@ -1,0 +1,68 @@
+{
+ "id": "w3c8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Michonne le clavó un vidrio en el OJO al Gobernador.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 8",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Glenn peleó atado contra un muerto y Rick llegó a los muros de Woodbury. Ahora, entran de noche, en silencio, por un hueco en la pared."
+  },
+  {
+   "id": "b",
+   "text": "Encuentran a Glenn y Maggie en un galpón, golpeados, con las manos atadas. Les cortan las sogas. Pero los guardias ya se dieron cuenta."
+  },
+  {
+   "id": "c",
+   "text": "Tiran bombas de humo en la calle. Los disparos vienen de todos lados. Nadie ve nada. Rick dispara sin saber a quién."
+  },
+  {
+   "id": "d",
+   "text": "En la huida, una bala le da a Oscar. Cae al piso. Rick se da vuelta, pero ya no hay nada que hacer. Lo tienen que dejar."
+  },
+  {
+   "id": "e",
+   "text": "Mientras tanto, Michonne se separa del grupo. No vino a rescatar a nadie. Vino a buscar al Gobernador."
+  },
+  {
+   "id": "f",
+   "text": "Entra a su departamento y encuentra el cuarto secreto. Las peceras con cabezas. Y algo encadenado detrás de una puerta. Una nena con vestido y una bolsa en la cabeza."
+  },
+  {
+   "id": "g",
+   "text": "Es Penny, la hija del Gobernador. Está muerta, pero él la tiene ahí, la peina, le canta, y espera una cura."
+  },
+  {
+   "id": "h",
+   "text": "El Gobernador llega y grita: ¡no! Le ruega a Michonne que no la toque. Pero Michonne levanta la espada, y termina con Penny de un solo golpe."
+  },
+  {
+   "id": "i",
+   "text": "El Gobernador se le tira encima, furioso. Pelean entre las peceras. Los vidrios estallan, y las cabezas caen al piso."
+  },
+  {
+   "id": "j",
+   "text": "Michonne agarra un pedazo de vidrio y se lo clava en el ojo. El Gobernador grita, tapándose la cara. Y justo entra Andrea, apuntándole a Michonne con el arma. Michonne se va sin decir nada."
+  },
+  {
+   "id": "k",
+   "text": "Afuera, el grupo escapa. Pero Daryl se queda atrás para cubrirlos, y los hombres de Woodbury lo atrapan."
+  },
+  {
+   "id": "l",
+   "text": "Mientras tanto, en la prisión, Carl ve gente moviéndose en los túneles. Es un grupo nuevo: Tyreese, un hombre enorme con un martillo, y su hermana Sasha. Carl los encierra en una celda."
+  },
+  {
+   "id": "m",
+   "text": "Al otro día, el Gobernador aparece frente al pueblo con un parche negro en el ojo. Dice que los atacaron terroristas. Y señala a Merle: su hermano fue uno de ellos."
+  },
+  {
+   "id": "n",
+   "text": "Traen a Daryl con una bolsa en la cabeza y lo tiran en la arena. El Gobernador le dice a Merle que pruebe su lealtad. (pausa) Los dos hermanos, frente a frente. Peleen a muerte."
+  }
+ ],
+ "_hook": "Michonne le clavó un vidrio en el OJO al Gobernador.",
+ "_q": "¿Quién gana, Daryl o Merle? 👇"
+}

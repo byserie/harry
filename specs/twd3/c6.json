@@ -1,0 +1,68 @@
+{
+ "id": "w3c6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick hablaba por teléfono… con los muertos.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 6",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick entró a los túneles con un hacha y Daryl le dio de comer a la bebé. Ahora, Rick levanta el tubo del teléfono. Y alguien le contesta."
+  },
+  {
+   "id": "b",
+   "text": "Es una mujer. Le dice que está en un lugar seguro, con otros sobrevivientes. Rick le pregunta dónde. Ella no le contesta. Le pregunta qué perdió él."
+  },
+  {
+   "id": "c",
+   "text": "Rick no lo sabe, pero esas voces son de gente que ya no está. Jim, el que se quedó en el árbol. Jacqui, la que se quedó en el CDC. Amy, la hermana de Andrea."
+  },
+  {
+   "id": "d",
+   "text": "Rick cuelga y lo vuelve a levantar. Ahora es la voz de un hombre. Le dice que él puede decidir qué hacer con esa gente que tiene a su lado."
+  },
+  {
+   "id": "e",
+   "text": "Mientras tanto, el Gobernador manda a Merle a cazar a Michonne en el bosque. Merle sale en una camioneta con tres hombres, y le dicen que la traiga muerta."
+  },
+  {
+   "id": "f",
+   "text": "Michonne los espera escondida. Pelea con ellos con la espada, mata a dos, pero una bala le roza la pierna. Herida, escapa saltando a un río."
+  },
+  {
+   "id": "g",
+   "text": "Merle no quiere volver con las manos vacías. Le dice a sus hombres que la mataron, y vuelve a Woodbury mintiendo."
+  },
+  {
+   "id": "h",
+   "text": "Pero en el camino ve a Glenn y Maggie, que salieron a buscar comida en un almacén. Los reconoce. Les apunta con la pistola."
+  },
+  {
+   "id": "i",
+   "text": "Le pregunta a Glenn por su hermano. Y como Glenn no le dice nada, los sube a los dos a la camioneta, atados, y se los lleva a Woodbury."
+  },
+  {
+   "id": "j",
+   "text": "En la prisión, Carl agarra a su hermana en brazos. Mira a todos y dice: se va a llamar Judith. Como su maestra. Daryl sonríe y le dice: Pequeña Patea Traseros Judith."
+  },
+  {
+   "id": "k",
+   "text": "Daryl recorre los túneles, buscando a Carol. Escucha un ruido detrás de una puerta cerrada, en una celda. Y la abre."
+  },
+  {
+   "id": "l",
+   "text": "Ahí está Carol, desmayada, deshidratada, pero viva. Se había encerrado sola para escapar de los muertos. Daryl la levanta en brazos."
+  },
+  {
+   "id": "m",
+   "text": "Mientras tanto, Rick vuelve a levantar el teléfono. Y esta vez, la voz que escucha lo destroza. (pausa) Es Lori. Le pide perdón. Le dice que cuide a sus hijos."
+  },
+  {
+   "id": "n",
+   "text": "Rick cuelga, llorando. Mira el teléfono: el cable está cortado. Nunca funcionó. Y sale de la sala de calderas, en silencio, para cargar a su hija por primera vez."
+  }
+ ],
+ "_hook": "Rick hablaba por teléfono… con los MUERTOS.",
+ "_q": "¿Rick estaba loco o era real? 👇"
+}

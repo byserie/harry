@@ -1,0 +1,68 @@
+{
+ "id": "w3c7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Lo encerraron con un muerto… y una silla.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 7",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Merle secuestró a Glenn y Maggie, y Daryl encontró a Carol viva. Ahora, Michonne camina por el bosque, herida, con una canasta de leche para bebés que encontró en el camino."
+  },
+  {
+   "id": "b",
+   "text": "Llega al portón de la prisión. Los muertos la rodean. Rick y Carl salen a matarlos, y la ven caer desmayada contra el alambrado."
+  },
+  {
+   "id": "c",
+   "text": "La llevan adentro. Le apuntan, le sacan la espada. Ella no habla. Hasta que Rick le pregunta de dónde sacó la leche. Ella dice: Glenn y Maggie. Los tienen en Woodbury."
+  },
+  {
+   "id": "d",
+   "text": "Michonne les dibuja un mapa en el piso. Les cuenta del Gobernador, de los muros, de los hombres armados. Rick escucha todo, serio."
+  },
+  {
+   "id": "e",
+   "text": "En Woodbury, Glenn está atado a una silla en un cuarto vacío. Merle le pega en la cara, una y otra vez. Quiere saber dónde está el grupo. Glenn no habla."
+  },
+  {
+   "id": "f",
+   "text": "Merle se cansa. Abre la puerta y mete un muerto en el cuarto. Cierra la puerta con llave. Y se va."
+  },
+  {
+   "id": "g",
+   "text": "Glenn está atado a la silla. El muerto se le tira encima. Glenn se tira al piso, rueda, patea. Es la pelea más difícil de su vida."
+  },
+  {
+   "id": "h",
+   "text": "Con un golpe contra la pared, rompe la silla en pedazos. Se suelta una mano, agarra una pata de madera, y se la clava en la cabeza al muerto. Queda sentado en el piso, respirando agitado."
+  },
+  {
+   "id": "i",
+   "text": "En el cuarto de al lado, el Gobernador entra a ver a Maggie. Le habla tranquilo, muy cerca. Le pide que se saque la camisa. Maggie lo hace, con lágrimas en los ojos, pero no dice ni una palabra."
+  },
+  {
+   "id": "j",
+   "text": "Después, el Gobernador pone una pistola sobre la cabeza de Glenn. Y Maggie, para salvarlo, confiesa: están en la prisión. Son pocos."
+  },
+  {
+   "id": "k",
+   "text": "Mientras tanto, en la prisión, Rick arma un equipo de rescate: Daryl, Oscar, y Michonne, que les va a mostrar el camino. Hershel le pide a Rick que le traiga a su hija."
+  },
+  {
+   "id": "l",
+   "text": "En el camino, se esconden en una cabaña del bosque. Un hombre los descubre y empieza a gritar. Los muertos se acercan, y no tienen tiempo: lo dejan afuera para que los distraiga."
+  },
+  {
+   "id": "m",
+   "text": "Llegan de noche a los muros de Woodbury. Antorchas, guardias, y adentro, sus amigos."
+  },
+  {
+   "id": "n",
+   "text": "Desde los árboles, los cuatro miran el muro. Rick revisa el arma. (pausa) Y dice: vamos a buscarlos."
+  }
+ ],
+ "_hook": "Lo encerraron con un muerto… y una SILLA.",
+ "_q": "¿Glenn es el más valiente del grupo? SÍ o NO 👇"
+}

@@ -1,0 +1,68 @@
+{
+ "id": "w3c13",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick y el Gobernador cara a cara… en un granero.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 13",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick encontró a Morgan, y Morgan no quiso volver con ellos. Ahora, Rick llega a un granero abandonado, en el medio del campo. Andrea organizó una reunión para hablar de paz."
+  },
+  {
+   "id": "b",
+   "text": "Rick entra con el arma en la mano. Revisa cada rincón. Y en la oscuridad, sentado en una silla, con el parche en el ojo, lo espera el Gobernador."
+  },
+  {
+   "id": "c",
+   "text": "Se sientan frente a frente, en una mesa. El Gobernador deja su pistola sobre la mesa, debajo de la mano. Rick hace lo mismo. Nadie confía en nadie."
+  },
+  {
+   "id": "d",
+   "text": "Afuera esperan Daryl, Hershel y Martínez, la mano derecha del Gobernador. Daryl y Martínez se miran como dos perros a punto de pelear."
+  },
+  {
+   "id": "e",
+   "text": "Martínez le pregunta a Daryl cuántos muertos mató. Daryl le contesta: más que vos. Y casi se agarran a piñas, hasta que Hershel les dice que se calmen."
+  },
+  {
+   "id": "f",
+   "text": "Hershel y Milton, el científico, se sientan a un costado. Milton le pregunta por la pierna. Hershel le cuenta que Rick se la cortó para salvarlo. Milton anota todo en su libreta."
+  },
+  {
+   "id": "g",
+   "text": "Adentro, el Gobernador le cuenta a Rick que su esposa murió antes del fin del mundo, en un accidente de auto. Rick no dice nada de Lori."
+  },
+  {
+   "id": "h",
+   "text": "Y entonces el Gobernador hace su propuesta. Paz total, cada uno en su lugar, nadie se mete con nadie. Pero con una condición."
+  },
+  {
+   "id": "i",
+   "text": "Quiere a Michonne. Que se la entreguen, y la guerra se termina. Rick se queda mirándolo, sin contestar."
+  },
+  {
+   "id": "j",
+   "text": "El Gobernador se levanta, se pone el saco, y le dice: tenés dos días para pensarlo."
+  },
+  {
+   "id": "k",
+   "text": "Mientras tanto, en la prisión, Merle quiere atacar a Woodbury mientras el Gobernador está afuera. Glenn se le planta y le dice que no. Casi se pelean frente a todos."
+  },
+  {
+   "id": "l",
+   "text": "Esa noche, Glenn y Maggie, que estaban distanciados desde Woodbury, se reconcilian. Él le pide perdón por no haberla protegido. Ella lo abraza."
+  },
+  {
+   "id": "m",
+   "text": "Rick vuelve a la prisión y les cuenta a todos lo que pasó. Les dice que vamos a la guerra. Pero a Hershel, a solas, le cuenta la verdad: está pensando en entregar a Michonne."
+  },
+  {
+   "id": "n",
+   "text": "Y en Woodbury, el Gobernador se reúne con Martínez. Le dice que prepare a sus hombres. (pausa) Aunque le entreguen a Michonne… los va a matar a todos igual."
+  }
+ ],
+ "_hook": "Rick y el Gobernador CARA a CARA… en un granero.",
+ "_q": "¿Entregarías a Michonne? SÍ o NO 👇"
+}

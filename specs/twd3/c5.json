@@ -1,0 +1,68 @@
+{
+ "id": "w3c5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick enloqueció… y Daryl se convirtió en papá.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 5",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Lori murió dando a luz, T-Dog se sacrificó por Carol, y Carl tuvo que hacer lo que nadie quería. Ahora, Rick está en shock. No habla, no llora, no mira a nadie."
+  },
+  {
+   "id": "b",
+   "text": "Agarra un hacha y entra solo a los túneles de la prisión, donde murió Lori. Daryl le grita, pero Rick no se da vuelta."
+  },
+  {
+   "id": "c",
+   "text": "Adentro, Rick mata a cada muerto que encuentra, uno tras otro, con la mirada perdida. Busca el cuerpo de Lori. Y cuando llega al cuarto, solo encuentra un muerto tirado en el piso, con la panza llena."
+  },
+  {
+   "id": "d",
+   "text": "Rick entiende lo que pasó con el cuerpo de su esposa. Y le clava el cuchillo a ese muerto, una y otra vez, gritando, hasta quedarse sin fuerzas."
+  },
+  {
+   "id": "e",
+   "text": "Mientras tanto, la bebé llora sin parar. No tienen leche, y sin leche no va a pasar de esta noche. Daryl y Maggie salen a buscar a una guardería abandonada."
+  },
+  {
+   "id": "f",
+   "text": "La guardería tiene dibujos de nenes en las paredes, cunas vacías y juguetes tirados. Un muerto sale de un armario, y Daryl lo baja con la ballesta. Encuentran latas de leche en polvo y mamaderas."
+  },
+  {
+   "id": "g",
+   "text": "De vuelta en la prisión, Daryl agarra a la bebé con sus brazos enormes y le da la mamadera. La bebé se calma. Y Daryl, el tipo más rudo del grupo, sonríe por primera vez en toda la serie."
+  },
+  {
+   "id": "h",
+   "text": "Le dice: vos sos una pequeña patea traseros, ¿no? Todos se ríen. Hasta Carl. Pero la nena todavía no tiene nombre."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Glenn cava tumbas en el patio para Lori, T-Dog y Carol. Creen que Carol también murió. Daryl encuentra su cuchillo en el piso y lo deja sobre la tumba."
+  },
+  {
+   "id": "j",
+   "text": "En Woodbury, Michonne no confía. De noche entra a un depósito cerrado y busca su espada. La encuentra, la desenvaina, y descubre muertos encerrados en jaulas, preparados para algo."
+  },
+  {
+   "id": "k",
+   "text": "El Gobernador organiza un show para el pueblo. Una arena con antorchas, muertos encadenados en círculo, y dos hombres peleando en el medio. Merle se ríe como un nene."
+  },
+  {
+   "id": "l",
+   "text": "Michonne no aguanta más y decide irse. Andrea elige quedarse. Las dos se miran frente al portón, y Michonne se va sola, sin mirar atrás."
+  },
+  {
+   "id": "m",
+   "text": "Merle le pide al Gobernador permiso para buscarla. El Gobernador se lo da. Michonne sabe demasiado, y nadie puede saber lo que pasa en Woodbury."
+  },
+  {
+   "id": "n",
+   "text": "Y en la prisión, Rick termina solo en la sala de calderas, sucio, con el hacha en la mano. De repente, en el silencio total, un teléfono viejo empieza a sonar. (pausa) Riiing. Rick lo mira… y levanta el tubo."
+  }
+ ],
+ "_hook": "Rick ENLOQUECIÓ… y Daryl se convirtió en papá.",
+ "_q": "¿Daryl es el mejor papá de la serie? SÍ o NO 👇"
+}

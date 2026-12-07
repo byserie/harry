@@ -1,0 +1,68 @@
+{
+ "id": "w3c15",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Merle hizo lo correcto… y lo pagó con su vida.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 15",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, el Gobernador atrapó a Andrea a metros de la prisión. Ahora, Rick decide entregar a Michonne para salvar a su familia. Se lo cuenta solo a Hershel y a Merle."
+  },
+  {
+   "id": "b",
+   "text": "Pero mientras busca un alambre para atarla, Rick ve a Lori otra vez, a lo lejos, en el patio. Y entiende que no puede hacerlo. Ese no es el hombre que quiere ser."
+  },
+  {
+   "id": "c",
+   "text": "Merle no espera. Engaña a Michonne, la golpea, y la ata de las manos. La sube a un auto, y se la lleva hacia el lugar del encuentro."
+  },
+  {
+   "id": "d",
+   "text": "En el camino, Merle habla y habla. Le cuenta que nunca mató a nadie antes del fin del mundo. Que ahora perdió la cuenta. Michonne lo escucha en silencio."
+  },
+  {
+   "id": "e",
+   "text": "Paran en un motel. Merle intenta robar un auto, y la alarma empieza a sonar. Los muertos se acercan, y Michonne, atada, lo ayuda a matarlos."
+  },
+  {
+   "id": "f",
+   "text": "Michonne le dice: vos no sos como él. Podés volver. Y Merle se queda callado un rato largo."
+  },
+  {
+   "id": "g",
+   "text": "En medio de la ruta, Merle frena. Le corta la soga a Michonne y le dice: volvé. Yo tengo algo que hacer solo."
+  },
+  {
+   "id": "h",
+   "text": "Merle agarra una botella de whisky, toma un trago largo, y pone la música del auto a todo volumen. Maneja despacio, y una manada de muertos lo sigue por la ruta."
+  },
+  {
+   "id": "i",
+   "text": "Llega al lugar del encuentro, donde esperan los hombres del Gobernador. Los muertos llegan detrás de él y atacan. Merle, escondido, dispara uno por uno."
+  },
+  {
+   "id": "j",
+   "text": "Pero el Gobernador lo encuentra. Pelean en el piso. Merle le pega con la bayoneta, pero el Gobernador es más fuerte."
+  },
+  {
+   "id": "k",
+   "text": "Merle lo mira y le dice: no me voy a arrodillar. (pausa) Y el Gobernador le dispara."
+  },
+  {
+   "id": "l",
+   "text": "Daryl sale a buscar a su hermano. Lo encuentra en el lugar del encuentro, de espaldas. Y cuando Merle se da vuelta, ya no es Merle. Es un muerto."
+  },
+  {
+   "id": "m",
+   "text": "Daryl llora, grita, lo empuja al piso. Y lo tiene que terminar él mismo, una y otra vez, hasta que no puede más. Se queda sentado en el pasto, destruido."
+  },
+  {
+   "id": "n",
+   "text": "Mientras tanto, en la prisión, Glenn le pide permiso a Hershel. Después se arrodilla frente a Maggie, con un anillo que sacó de un muerto. Y Maggie, llorando, le dice que sí."
+  }
+ ],
+ "_hook": "Merle hizo lo correcto… y lo pagó con su VIDA.",
+ "_q": "¿Merle se redimió? SÍ o NO 👇"
+}

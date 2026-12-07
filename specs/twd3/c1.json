@@ -1,0 +1,68 @@
+{
+ "id": "w3c1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Encontraron el refugio perfecto… lleno de muertos.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 1",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En la temporada anterior, la granja ardió, Rick mató a Shane, y el grupo quedó solo en la ruta. Ahora pasaron ocho meses. Nadie dice el nombre de Shane, y nadie sonríe."
+  },
+  {
+   "id": "b",
+   "text": "Viven escapando de las manadas. Entran a una casa, buscan comida en los cajones, y encuentran solo latas vacías. Rick tiene la barba larga. Lori tiene una panza enorme. Carl ya no es un nene."
+  },
+  {
+   "id": "c",
+   "text": "Comen lo que encuentran: una lata de comida para perros, una lechuza. Carl encuentra un tarro de duraznos y se lo da a su mamá. Rick ni siquiera se acerca a Lori: desde lo de Shane, casi no se hablan."
+  },
+  {
+   "id": "d",
+   "text": "Un día, Rick ve algo entre los árboles. Una prisión rodeada de alambrado, con torres de vigilancia y paredes de cemento. Muertos con uniforme de guardia caminan por el patio. Rick sonríe: ese es su nuevo hogar."
+  },
+  {
+   "id": "e",
+   "text": "Cortan el alambrado. Glenn sube a una torre y cierra el portón. Rick, Daryl, Maggie, Carol y T-Dog forman un círculo en el patio y se dan la espalda. Los muertos se acercan… y caen uno detrás de otro."
+  },
+  {
+   "id": "f",
+   "text": "En el patio de la prisión encuentran algo que no esperaban: celdas con colchones, una enfermería y paredes que los separan del mundo. Por primera vez en meses, pueden dormir sin miedo."
+  },
+  {
+   "id": "g",
+   "text": "Esa noche hacen fuego en el patio. Beth canta en voz baja, y por primera vez en meses todos se quedan callados escuchando. Lori se toca la panza, y se le llenan los ojos de lágrimas."
+  },
+  {
+   "id": "h",
+   "text": "Lori le confiesa a Hershel su miedo: el bebé está quieto, no lo siente moverse. Y si muere adentro… puede volver y lastimarla. Hershel le agarra la mano y le promete que va a estar ahí."
+  },
+  {
+   "id": "i",
+   "text": "Al otro día entran al edificio. Los pasillos son oscuros, húmedos, y llenos de celdas abiertas. Avanzan con linternas, en fila, sin hacer ruido."
+  },
+  {
+   "id": "j",
+   "text": "Pero en un pasillo, una manada de muertos con cascos antidisturbios aparece de golpe. El grupo se separa y corre por los túneles. Y acá viene lo peor."
+  },
+  {
+   "id": "k",
+   "text": "Hershel dobla una esquina, y una mano sale de la oscuridad. Un muerto le muerde la pierna derecha. Hershel grita, y Maggie se tira de rodillas a su lado."
+  },
+  {
+   "id": "l",
+   "text": "Rick tiene un segundo para decidir. Si la mordida llega a la sangre, Hershel se convierte. Así que agarra el hacha, mira a Hershel… y le corta la pierna."
+  },
+  {
+   "id": "m",
+   "text": "Hershel se desmaya. Lo arrastran hasta una puerta, y la cierran justo cuando los muertos llegan. Maggie le aprieta la herida, temblando."
+  },
+  {
+   "id": "n",
+   "text": "Rick se da vuelta para respirar… y se queda helado. Detrás de las rejas de la cafetería, cinco hombres con mamelucos naranjas los miran. (pausa) Presos vivos. Y uno de ellos pregunta: ¿y ustedes quiénes son?"
+  }
+ ],
+ "_hook": "Encontraron el refugio PERFECTO… lleno de muertos.",
+ "_q": "¿Hubieras cortado la pierna? SÍ o NO 👇"
+}

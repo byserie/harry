@@ -1,0 +1,68 @@
+{
+ "id": "w3c9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rescató a Daryl… pero Daryl eligió a su hermano.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 9",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Michonne le clavó un vidrio en el ojo al Gobernador, y Daryl y Merle quedaron frente a frente en la arena. Ahora, el público grita: ¡peleen!"
+  },
+  {
+   "id": "b",
+   "text": "Merle le pega a Daryl en el piso, pero le susurra al oído: seguime la corriente, vamos a salir de acá juntos. Los muertos encadenados se acercan cada vez más."
+  },
+  {
+   "id": "c",
+   "text": "Y de golpe, explota todo. Rick y Maggie disparan desde afuera de la arena y tiran bombas de humo. La gente corre, grita, se pisa. Nadie ve nada."
+  },
+  {
+   "id": "d",
+   "text": "En medio del caos, Daryl y Merle escapan entre la multitud y salen por el muro. Rick los guía hasta el bosque."
+  },
+  {
+   "id": "e",
+   "text": "Pero en el bosque, el grupo no acepta a Merle. Glenn está furioso: Merle le pegó, lo encerró con un muerto, y le apuntó a Maggie. Michonne también: Merle la quiso matar."
+  },
+  {
+   "id": "f",
+   "text": "Merle se ríe y les dice a todos que son unos blandos. Rick toma una decisión: Merle no puede ir a la prisión. Y entonces Daryl dice: si él no va, yo tampoco."
+  },
+  {
+   "id": "g",
+   "text": "Carol llora. Glenn no dice nada. Y los hermanos Dixon se van caminando por un camino de tierra, juntos, sin mirar atrás."
+  },
+  {
+   "id": "h",
+   "text": "Volviendo a la prisión, el auto se encuentra con un muerto en el camino. Glenn se baja, le aplasta la cabeza con furia, una y otra vez, como si fuera Merle."
+  },
+  {
+   "id": "i",
+   "text": "En Woodbury, la gente está aterrada. Quieren irse del pueblo. El Gobernador aparece con el parche y ya no sonríe. Uno de los vecinos fue mordido, y el Gobernador le dispara en la cabeza, delante de todos."
+  },
+  {
+   "id": "j",
+   "text": "Andrea se para frente al pueblo y les habla: no se vayan, juntos estamos seguros. La gente se calma. El Gobernador la mira desde una ventana, sin decir nada."
+  },
+  {
+   "id": "k",
+   "text": "En la prisión, Tyreese y su hermana Sasha piden quedarse. Perdieron a casi todo su grupo en el camino. Ofrecen trabajar, cavar tumbas, lo que haga falta. Hershel le dice a Rick que son buena gente."
+  },
+  {
+   "id": "l",
+   "text": "Rick los escucha. Parece que va a aceptar. Pero de pronto mira hacia arriba, al pasillo del segundo piso. (pausa) Y ve a Lori, vestida de blanco, mirándolo."
+  },
+  {
+   "id": "m",
+   "text": "Rick empieza a gritar. Les grita a todos que se vayan. Les apunta con el arma. Todos lo miran asustados, porque ahí arriba no hay nadie."
+  },
+  {
+   "id": "n",
+   "text": "Tyreese y Sasha se van de la prisión. Y Rick queda ahí, mirando a la nada, mientras Carl lo mira sin decir una palabra."
+  }
+ ],
+ "_hook": "Rescató a Daryl… pero Daryl eligió a su HERMANO.",
+ "_q": "¿Daryl hizo bien en irse? SÍ o NO 👇"
+}

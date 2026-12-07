@@ -1,0 +1,68 @@
+{
+ "id": "w3c11",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Andrea tuvo al Gobernador dormido… y un cuchillo en la mano.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 11",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, el Gobernador atacó la prisión con un camión lleno de muertos. Ahora, el grupo vota: ¿se quedan a pelear o se van? Hershel dice que no hay a dónde ir."
+  },
+  {
+   "id": "b",
+   "text": "Merle vive en una celda. Nadie confía en él. Él dice que el plan es simple: entrar a Woodbury de noche y matar al Gobernador mientras duerme."
+  },
+  {
+   "id": "c",
+   "text": "Carl se sienta con su papá en una celda. Le dice, muy serio, que deje de ser el líder. Que descanse. Que deje que Hershel y Daryl decidan. Rick no le contesta."
+  },
+  {
+   "id": "d",
+   "text": "En Woodbury, Andrea le dice al Gobernador que quiere ir a la prisión a negociar la paz. Él le dice que vaya, pero que si se va, no vuelva. Milton la lleva en secreto."
+  },
+  {
+   "id": "e",
+   "text": "Andrea llega a la prisión, y Carol corre a abrazarla. Se reencuentra con todos. Pero Rick la mira serio, y Michonne ni siquiera la saluda."
+  },
+  {
+   "id": "f",
+   "text": "Le cuentan todo: el Gobernador secuestró a Glenn y Maggie, mandó a matar a Michonne, atacó la prisión, y mató a Axel. Andrea no lo puede creer."
+  },
+  {
+   "id": "g",
+   "text": "Andrea mira a la bebé por primera vez. Pregunta por Lori. Y nadie le contesta. Se le llenan los ojos de lágrimas."
+  },
+  {
+   "id": "h",
+   "text": "Carol la lleva aparte y le dice algo terrible: si querés terminar con esto, metete en su cama, y cuando se duerma… matalo. Así termina todo."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Tyreese y Sasha, que se fueron de la prisión, llegan a Woodbury. El Gobernador los recibe con una sonrisa, les da comida, y les da la mano. No saben quién es."
+  },
+  {
+   "id": "j",
+   "text": "Les pregunta por la prisión: cuántos son, por dónde se entra, dónde están las armas. Y Tyreese le cuenta todo, sin saber que le está dando información a su enemigo."
+  },
+  {
+   "id": "k",
+   "text": "Andrea vuelve a Woodbury. Y esa noche, en la cama del Gobernador, espera que se duerma. Él respira tranquilo, boca arriba."
+  },
+  {
+   "id": "l",
+   "text": "Andrea saca un cuchillo de su bolso. Lo levanta sobre su cuello, con la mano temblando. Un solo movimiento, y todo se termina."
+  },
+  {
+   "id": "m",
+   "text": "Pero lo mira. Piensa en el pueblo, en la gente que confía en él, en lo que pasaría después. (pausa) Y no puede."
+  },
+  {
+   "id": "n",
+   "text": "Andrea guarda el cuchillo, con lágrimas en los ojos, y se acuesta a su lado. Y el Gobernador sigue durmiendo, sin saber que estuvo a un segundo de morir."
+  }
+ ],
+ "_hook": "Andrea tuvo al Gobernador dormido… y un CUCHILLO en la mano.",
+ "_q": "¿Andrea tendría que haberlo hecho? SÍ o NO 👇"
+}

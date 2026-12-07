@@ -1,0 +1,68 @@
+{
+ "id": "w3c16",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El Gobernador mató a su propia gente… y Andrea no sobrevivió.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 16",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Merle liberó a Michonne y murió a manos del Gobernador. Ahora, en Woodbury, el Gobernador descubre que Milton quemó a sus muertos."
+  },
+  {
+   "id": "b",
+   "text": "Lo lleva al cuarto de tortura, donde está Andrea, atada a la silla de dentista. Le da un cuchillo a Milton y le ordena que la mate. Milton se niega, y se le tira encima."
+  },
+  {
+   "id": "c",
+   "text": "El Gobernador le clava el cuchillo en el estómago. Y lo deja tirado ahí, en el mismo cuarto que Andrea. Le dice: en este mundo, o matás… o morís. O morís y matás."
+  },
+  {
+   "id": "d",
+   "text": "Milton se va a morir, y cuando muera, va a volver. Y Andrea está atada a menos de un metro. Pero Milton, con sus últimas fuerzas, le dice que dejó una pinza en el piso."
+  },
+  {
+   "id": "e",
+   "text": "Mientras tanto, Woodbury sale con todo a atacar la prisión. Camiones, armas, hombres. El Gobernador va adelante."
+  },
+  {
+   "id": "f",
+   "text": "Entran a la prisión disparando. Rompen las torres. Pero adentro… no hay nadie. Todo está en silencio."
+  },
+  {
+   "id": "g",
+   "text": "Y entonces suenan las alarmas. El humo llena los pasillos. Los muertos salen de todos lados. Glenn y Maggie, con armadura, les disparan desde las sombras. Era una trampa."
+  },
+  {
+   "id": "h",
+   "text": "Los hombres de Woodbury corren aterrados, y escapan por la ruta. Y el Gobernador, furioso, frena la caravana y los obliga a volver. Ellos se niegan."
+  },
+  {
+   "id": "i",
+   "text": "Y el Gobernador les dispara. A su propia gente. Uno por uno. Solo sobrevive una mujer, Karen, que se esconde debajo de un cuerpo. Martínez lo mira y se sube a la camioneta con él."
+  },
+  {
+   "id": "j",
+   "text": "En la prisión, un chico de Woodbury se rinde y le ofrece su arma a Carl. Y Carl le dispara. Hershel lo vio todo. Rick mira a su hijo y no reconoce al nene que era."
+  },
+  {
+   "id": "k",
+   "text": "Rick, Daryl y Michonne van a Woodbury. Encuentran el cuarto de tortura. Milton está muerto en el piso. Y Andrea, sentada contra la pared, débil, con una mordida en el hombro."
+  },
+  {
+   "id": "l",
+   "text": "Andrea alcanzó a soltarse. Pero Milton volvió antes. Michonne se sienta a su lado y le agarra la mano."
+  },
+  {
+   "id": "m",
+   "text": "Andrea los mira, con lágrimas, y sonríe. Les dice: lo intenté. Le pide a Rick su arma. Quiere hacerlo ella misma. (pausa) Todos salen. Michonne se queda. Y se escucha un disparo."
+  },
+  {
+   "id": "n",
+   "text": "Al final, Rick vuelve a la prisión con un autobús. Bajan los sobrevivientes de Woodbury: ancianos, nenes, madres. Rick los mira, y sonríe. Ahora viven todos juntos. Y la guerra recién empieza."
+  }
+ ],
+ "_hook": "El Gobernador mató a su PROPIA gente… y Andrea no sobrevivió.",
+ "_q": "¿El mejor final de temporada? SÍ o NO 👇"
+}

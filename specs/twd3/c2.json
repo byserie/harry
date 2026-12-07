@@ -1,0 +1,68 @@
+{
+ "id": "w3c2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Los presos querían la prisión… y Rick tuvo que decidir.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 2",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick le cortó la pierna a Hershel y encontraron cinco presos vivos en la cafetería. Ahora, los dos grupos se apuntan con armas, frente a frente."
+  },
+  {
+   "id": "b",
+   "text": "Los presos llevan diez meses encerrados. No saben nada de lo que pasó afuera. Cuando miran por la ventana y ven a los muertos caminando, se quedan con la boca abierta."
+  },
+  {
+   "id": "c",
+   "text": "Los presos les cuentan cómo era: el día del brote se encerraron en la cafetería con un guardia que les prometió volver. Nunca volvió. Comieron latas durante diez meses, sin saber que el mundo se había terminado."
+  },
+  {
+   "id": "d",
+   "text": "El jefe se llama Tomás. Es grande, desconfiado, y quiere la prisión para ellos. Rick hace un trato: les da la mitad de la comida de la cafetería, y ellos se van a otro bloque."
+  },
+  {
+   "id": "e",
+   "text": "Rick y Daryl les enseñan a matar muertos en un pasillo. Les dicen: a la cabeza, siempre a la cabeza. Pero Tomás es violento y desprolijo, y pega donde sea."
+  },
+  {
+   "id": "f",
+   "text": "En la pelea, un muerto le araña el brazo a Big Tiny, uno de los presos. Big Tiny dice que está bien, que no es nada. Pero todos saben lo que eso significa."
+  },
+  {
+   "id": "g",
+   "text": "Tomás no lo duda: le aplasta la cabeza a su propio amigo, una y otra vez, hasta que deja de moverse. Rick lo mira y entiende que ese hombre es peligroso."
+  },
+  {
+   "id": "h",
+   "text": "Y entonces pasa. En medio de otra pelea, Tomás le tira un muerto encima a Rick, como si fuera un accidente. Rick lo esquiva por centímetros."
+  },
+  {
+   "id": "i",
+   "text": "Rick lo mira. Tomás levanta el machete. Y Rick es más rápido: le clava el machete en la cabeza. Tomás cae, y nadie dice nada."
+  },
+  {
+   "id": "j",
+   "text": "Andrew, el amigo de Tomás, sale corriendo al patio. Rick lo persigue y cierra el portón detrás de él. Andrew queda afuera, solo, rodeado de muertos."
+  },
+  {
+   "id": "k",
+   "text": "Pero Axel y Oscar, los otros dos presos, no quieren pelear. Le ruegan a Rick que los deje vivir. Rick los encierra en un bloque lleno de cadáveres, para que limpien y se lo ganen."
+  },
+  {
+   "id": "l",
+   "text": "Mientras tanto, Carol practica con un muerto de la prisión cómo hacer una cesárea. Si Lori tiene problemas en el parto, alguien tiene que saber qué hacer."
+  },
+  {
+   "id": "m",
+   "text": "Glenn y Maggie se quedan con Hershel día y noche. Le baja la fiebre. Y de golpe, Hershel abre los ojos, busca la mano de Lori, y le sonríe."
+  },
+  {
+   "id": "n",
+   "text": "Todos lo festejan en silencio. Pero Rick está lejos, de espaldas, apoyado en una pared. (pausa) Lori lo mira. Él no la mira a ella. Y nadie sabe si eso tiene arreglo."
+  }
+ ],
+ "_hook": "Los presos querían la prisión… y Rick tuvo que DECIDIR.",
+ "_q": "¿Rick hizo bien con Tomás? SÍ o NO 👇"
+}

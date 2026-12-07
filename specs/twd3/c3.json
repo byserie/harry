@@ -1,0 +1,68 @@
+{
+ "id": "w3c3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El pueblo perfecto tenía un líder perfecto… y un secreto horrible.",
+ "jump": "TEMPORADA 3 · CAPÍTULO 3",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick mató a Tomás y Hershel despertó. Ahora vamos con Andrea, que quedó sola en el bosque y fue salvada por una mujer con una espada."
+  },
+  {
+   "id": "b",
+   "text": "Andrea está enferma, con fiebre, y Michonne la cuida. Michonne lleva dos muertos encadenados, sin brazos y sin mandíbula, como mascotas. Así los otros muertos no las ven."
+  },
+  {
+   "id": "c",
+   "text": "Una noche, un helicóptero militar cae envuelto en humo en el bosque. Las dos se acercan a mirar, escondidas detrás de los árboles."
+  },
+  {
+   "id": "d",
+   "text": "Unos hombres armados llegan en camionetas y las rodean. El jefe se acerca sonriendo. Tiene una bayoneta en lugar de mano. Es Merle, el hermano de Daryl. Y mira a Andrea: rubia…"
+  },
+  {
+   "id": "e",
+   "text": "Las llevan a un pueblo llamado Woodbury. Muros altos, calles limpias, chicos jugando, gente que sonríe. Andrea no lo puede creer. Hay luz, hay comida, hay agua caliente."
+  },
+  {
+   "id": "f",
+   "text": "El que manda es un hombre amable, educado, con voz tranquila. Todos le dicen el Gobernador. Les sirve whisky, les da una habitación. Pero Michonne no le cree nada."
+  },
+  {
+   "id": "g",
+   "text": "Andrea se da una ducha caliente por primera vez en meses. Se mira en el espejo, se pone ropa limpia, y se ríe sola. Michonne, en cambio, no suelta la espada ni para dormir."
+  },
+  {
+   "id": "h",
+   "text": "Al otro día, el Gobernador sale a buscar a los soldados del helicóptero. Los encuentra vivos, en la ruta. Les dice que vienen a ayudar. Los soldados bajan las armas."
+  },
+  {
+   "id": "i",
+   "text": "Y el Gobernador da la orden. Sus hombres los matan a todos. Y vuelve a Woodbury con el camión de los soldados, lleno de armas."
+  },
+  {
+   "id": "j",
+   "text": "Esa tarde le habla al pueblo en la plaza. Dice que los soldados ya estaban muertos cuando llegaron. La gente aplaude. Michonne lo mira de reojo, sin aplaudir."
+  },
+  {
+   "id": "k",
+   "text": "Merle le cuenta a Andrea que Daryl puede estar vivo. Andrea le dice que estaba con ellos. Y Merle se queda pensando, con los ojos brillantes."
+  },
+  {
+   "id": "l",
+   "text": "Michonne quiere irse ya. Andrea le pide quedarse un poco más: por primera vez en meses, se siente segura."
+  },
+  {
+   "id": "m",
+   "text": "El Gobernador lleva a Andrea a recorrer el pueblo. Le muestra el laboratorio de Milton, su científico, que estudia a los muertos para entender si queda algo de humano en ellos."
+  },
+  {
+   "id": "n",
+   "text": "Esa noche, el Gobernador entra a una habitación cerrada con llave. Se sirve un whisky y se sienta en un sillón. Frente a él hay una pared llena de peceras iluminadas. (pausa) Y adentro de cada una, flotan cabezas de muertos."
+  }
+ ],
+ "_hook": "El pueblo perfecto tenía un líder perfecto… y un secreto HORRIBLE.",
+ "_q": "¿Confiarías en el Gobernador? SÍ o NO 👇"
+}
