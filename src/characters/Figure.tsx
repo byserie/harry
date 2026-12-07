@@ -18,7 +18,10 @@ export type Body = {
   bottom: string;
   shoes?: string; // humanos
   hair: string;
-  hairStyle: "braid" | "buzz" | "short" | "bob" | "bun" | "long" | "bald";
+  hairStyle: "braid" | "buzz" | "short" | "bob" | "bun" | "long" | "bald" | "wavy" | "shaggy";
+  hairHi?: string; // mechones/canas
+  beardStyle?: "full" | "stubble"; // barba tupida o de varios días
+  lines?: boolean; // arrugas (frente, ojos, surcos)
   eye: string;
   female?: boolean;
   mask?: boolean;
@@ -178,33 +181,33 @@ export const FIGS: Partial<Record<CharId, Body>> = {
   michonne: HUMAN({ female: true, top: "#5a5040", bottom: "#3a3a2a", skin: "#5a3a28", shade: "#3a2418", hair: "#141010", hairStyle: "braid", eye: "#1a1010", build: 0.3, vest: "#3a3428" }),
   zsophia: HUMAN({ female: true, top: "#5a7890", bottom: "#3a4a5a", skin: "#90b880", shade: "#709860", hair: "#a89060", hairStyle: "long", eye: "#f0f0d0", build: 0.05 }),
   zshane: HUMAN({ top: "#3a3a3a", bottom: "#2a3a5a", skin: "#90b880", shade: "#709860", hair: "#80a070", hairStyle: "bald", eye: "#f0f0d0", build: 0.7 }),
-  rick3: HUMAN({ top: "#c8a868", bottom: "#3a4a6a", skin: "#e8c4a4", shade: "#c9a080", hair: "#8a8580", hairStyle: "short", eye: "#4a7aa8", build: 0.5, beard: "#6a6460" }),
+  rick3: HUMAN({ top: "#c8a868", bottom: "#3a4a6a", skin: "#e8c0a0", shade: "#c99c7c", hair: "#3a2c22", hairHi: "#a8a49c", hairStyle: "wavy", eye: "#5a9ad8", build: 0.5, beard: "#5a5048", beardStyle: "stubble", lines: true }),
   carl3: HUMAN({ top: "#5a7ac0", bottom: "#2a3a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#5a3a20", hairStyle: "short", eye: "#4a7aa8", build: 0.12, hat: "sheriff", hatColor: "#c8a060" }),
   lori3: HUMAN({ female: true, top: "#8a96a8", bottom: "#2a3a6a", skin: "#f0d0b0", shade: "#d0b090", hair: "#3a2414", hairStyle: "long", eye: "#4a6a5a", build: 0.25, belly: true }),
   lorib: HUMAN({ female: true, top: "#f4f4f4", bottom: "#f4f4f4", skin: "#f4e8e0", shade: "#e0d0c8", hair: "#3a2414", hairStyle: "long", eye: "#4a6a5a", build: 0.2 }),
-  daryl3: HUMAN({ top: "#3a3430", bottom: "#4a4a3a", skin: "#e8c4a4", shade: "#c9a080", hair: "#8a6a40", hairStyle: "bob", eye: "#4a6a9a", build: 0.5, vest: "#5a4028", sleeveless: true, beard: "#7a5a38" }),
-  glenn3: HUMAN({ top: "#4a5a6a", bottom: "#2a3a5a", skin: "#f0d0a8", shade: "#d0b088", hair: "#141418", hairStyle: "short", eye: "#1a1010", build: 0.25, hat: "cap", hatColor: "#2a6ab0" }),
-  hershel3: HUMAN({ top: "#a8c0d8", bottom: "#4a4a4a", skin: "#f0d0b0", shade: "#d0b090", hair: "#f4f4f4", hairStyle: "short", eye: "#4a7aa8", build: 0.4, beard: "#f4f4f4", oneLeg: true }),
-  hershel3b: HUMAN({ top: "#a8c0d8", bottom: "#4a4a4a", skin: "#f0d0b0", shade: "#d0b090", hair: "#f4f4f4", hairStyle: "short", eye: "#4a7aa8", build: 0.4, beard: "#f4f4f4" }),
+  daryl3: HUMAN({ top: "#3a3430", bottom: "#4a4a3a", skin: "#e8c4a4", shade: "#c9a080", hair: "#6a4a2a", hairStyle: "shaggy", eye: "#4a6a9a", build: 0.5, vest: "#5a4028", sleeveless: true, beard: "#5a3e24", beardStyle: "stubble" }),
+  glenn3: HUMAN({ top: "#4a5a6a", bottom: "#2a3a5a", skin: "#f0d0a8", shade: "#d0b088", hair: "#141418", hairStyle: "short", eye: "#1a1010", build: 0.25, hat: "cap", hatColor: "#2a6ab0" , lines: false}),
+  hershel3: HUMAN({ top: "#a8c0d8", bottom: "#4a4a4a", skin: "#f0d0b0", shade: "#d0b090", hair: "#f4f4f4", hairStyle: "short", eye: "#4a7aa8", build: 0.4, beard: "#f4f4f4", oneLeg: true , lines: true}),
+  hershel3b: HUMAN({ top: "#a8c0d8", bottom: "#4a4a4a", skin: "#f0d0b0", shade: "#d0b090", hair: "#f4f4f4", hairStyle: "short", eye: "#4a7aa8", build: 0.4, beard: "#f4f4f4" , lines: true}),
   carol3: HUMAN({ female: true, top: "#8a6a4a", bottom: "#3a4a3a", skin: "#f0d0b0", shade: "#d0b090", hair: "#9a9aa0", hairStyle: "buzz", eye: "#4a7aa8", build: 0.2 }),
-  gob: HUMAN({ top: "#7a90a8", bottom: "#2a2a34", skin: "#e8c4a4", shade: "#c9a080", hair: "#4a3020", hairStyle: "short", eye: "#3a2a1a", build: 0.5 }),
-  gob2: HUMAN({ top: "#7a90a8", bottom: "#2a2a34", skin: "#e8c4a4", shade: "#c9a080", hair: "#4a3020", hairStyle: "short", eye: "#3a2a1a", build: 0.5, patch: true }),
-  merle3: HUMAN({ top: "#5a6a4a", bottom: "#3a4a3a", skin: "#e8b48f", shade: "#c99070", hair: "#c8a080", hairStyle: "bald", eye: "#3a2a1a", build: 0.65, beard: "#9a7a5a" }),
+  gob: HUMAN({ top: "#7a90a8", bottom: "#2a2a34", skin: "#e8c4a4", shade: "#c9a080", hair: "#4a3020", hairStyle: "short", eye: "#3a2a1a", build: 0.5 , beard: "#3a3028", beardStyle: "stubble"}),
+  gob2: HUMAN({ top: "#7a90a8", bottom: "#2a2a34", skin: "#e8c4a4", shade: "#c9a080", hair: "#4a3020", hairStyle: "short", eye: "#3a2a1a", build: 0.5, patch: true , beard: "#3a3028", beardStyle: "stubble"}),
+  merle3: HUMAN({ top: "#5a6a4a", bottom: "#3a4a3a", skin: "#e8b48f", shade: "#c99070", hair: "#c8a080", hairStyle: "bald", eye: "#3a2a1a", build: 0.65, beard: "#9a7a5a" , lines: true}),
   milton: HUMAN({ top: "#7a9a5a", bottom: "#6a5a40", skin: "#f0d0b0", shade: "#d0b090", hair: "#7a5030", hairStyle: "short", eye: "#3a2a1a", build: 0.2, glasses: true }),
-  martinez: HUMAN({ top: "#3a3a3a", bottom: "#2a2a34", skin: "#c8946a", shade: "#a8744a", hair: "#141418", hairStyle: "buzz", eye: "#1a1010", build: 0.55, beard: "#141418" }),
-  tyreese: HUMAN({ top: "#8a8a8a", bottom: "#2a2a30", skin: "#5a3a28", shade: "#3a2418", hair: "#141010", hairStyle: "buzz", eye: "#1a1010", build: 0.9 }),
+  martinez: HUMAN({ top: "#3a3a3a", bottom: "#2a2a34", skin: "#c8946a", shade: "#a8744a", hair: "#141418", hairStyle: "buzz", eye: "#1a1010", build: 0.55, beard: "#141418" , lines: false}),
+  tyreese: HUMAN({ top: "#8a8a8a", bottom: "#2a2a30", skin: "#5a3a28", shade: "#3a2418", hair: "#141010", hairStyle: "buzz", eye: "#1a1010", build: 0.9 , lines: false}),
   sasha: HUMAN({ female: true, top: "#8a4a4a", bottom: "#2a2a34", skin: "#6a4430", shade: "#4a2c1c", hair: "#141010", hairStyle: "bun", eye: "#1a1010", build: 0.2 }),
-  axel: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#e8c4a4", shade: "#c9a080", hair: "#a8a8a8", hairStyle: "short", eye: "#3a2a1a", build: 0.3, beard: "#b8b8b8" }),
+  axel: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#e8c4a4", shade: "#c9a080", hair: "#a8a8a8", hairStyle: "short", eye: "#3a2a1a", build: 0.3, beard: "#b8b8b8" , lines: true}),
   oscar: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#7a5038", shade: "#5a3a28", hair: "#141418", hairStyle: "bald", eye: "#1a1010", build: 0.5 }),
-  tomas: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#c8946a", shade: "#a8744a", hair: "#141418", hairStyle: "short", eye: "#1a1010", build: 0.6 }),
+  tomas: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#c8946a", shade: "#a8744a", hair: "#141418", hairStyle: "short", eye: "#1a1010", build: 0.6 , lines: false}),
   andrew: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#e8c4a4", shade: "#c9a080", hair: "#3a2a1a", hairStyle: "short", eye: "#3a2a1a", build: 0.2 }),
   bigtiny: HUMAN({ top: "#e8781a", bottom: "#e8781a", skin: "#7a5038", shade: "#5a3a28", hair: "#141418", hairStyle: "bald", eye: "#1a1010", build: 1.0 }),
   penny: HUMAN({ female: true, top: "#8ac0e8", bottom: "#8ac0e8", hair: "#5a3a20", hairStyle: "long", build: 0.05, skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
   pennyb: HUMAN({ female: true, top: "#8ac0e8", bottom: "#8ac0e8", hair: "#5a3a20", hairStyle: "long", build: 0.05, bag: true, skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
-  morgan3: HUMAN({ vest: "#3a3a3a", top: "#6a6a5a", bottom: "#3a3a3a", skin: "#7a5038", shade: "#5a3a28", hair: "#1a1410", hairStyle: "buzz", eye: "#1a1010", build: 0.5, beard: "#2a2420" }),
+  morgan3: HUMAN({ vest: "#3a3a3a", top: "#6a6a5a", bottom: "#3a3a3a", skin: "#7a5038", shade: "#5a3a28", hair: "#1a1410", hairStyle: "buzz", eye: "#1a1010", build: 0.5, beard: "#2a2420" , lines: false}),
   zguardia: HUMAN({ top: "#3a4a6a", bottom: "#2a2a3a", hair: "#3a3a2a", hairStyle: "short", build: 0.4, skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
   zpreso: HUMAN({ top: "#c8682a", bottom: "#c8682a", hair: "#3a3a2a", hairStyle: "buzz", build: 0.4, skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
-  zmerle: HUMAN({ top: "#5a6a4a", bottom: "#3a4a3a", hair: "#80a070", hairStyle: "bald", build: 0.65, beard: "#7a8a6a", skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
+  zmerle: HUMAN({ top: "#5a6a4a", bottom: "#3a4a3a", hair: "#80a070", hairStyle: "bald", build: 0.65, beard: "#7a8a6a", skin: "#90b880", shade: "#709860", eye: "#f0f0d0" , lines: true}),
   zmilton: HUMAN({ top: "#7a9a5a", bottom: "#6a5a40", hair: "#5a6040", hairStyle: "short", build: 0.2, glasses: true, skin: "#90b880", shade: "#709860", eye: "#f0f0d0" }),
   soldado3: HUMAN({ top: "#5a6a3a", bottom: "#4a5a30", skin: "#e8c4a4", shade: "#c9a080", hair: "#3a2a1a", hairStyle: "buzz", eye: "#3a2a1a", build: 0.5, hat: "cap", hatColor: "#4a5a30" }),
   woodbury1: HUMAN({ top: "#c8a060", bottom: "#4a4a5a", skin: "#e8c4a4", shade: "#c9a080", hair: "#8a6a3a", hairStyle: "short", eye: "#3a2a1a", build: 0.4 }),
@@ -570,6 +573,86 @@ const Tag: React.FC<{ x: number; y: number; name: string; color: string }> = ({ 
   );
 };
 
+/** Pelo ondulado (por mechones), con canas opcionales. */
+const WavyHair: React.FC<{ b: Body; rx: number; ry: number; seed: number; shaggy?: boolean }> = ({ b, rx, ry, seed, shaggy }) => {
+  const R = (t: number, k = 1) => ({ x: (rx + 8) * k * Math.cos((t * Math.PI) / 180), y: -(ry + 8) * k * Math.sin((t * Math.PI) / 180) });
+  const t0 = shaggy ? 212 : 204, t1 = -14, N = 10;
+  let d = "";
+  for (let i = 0; i <= N; i++) {
+    const t = t0 + ((t1 - t0) * i) / N;
+    const p = R(t);
+    if (i === 0) d += `M ${p.x} ${p.y + (shaggy ? 30 : 16)}`;
+    else {
+      const tm = t0 + ((t1 - t0) * (i - 0.5)) / N;
+      const c = R(tm, shaggy ? 1.05 + 0.03 * Math.sin(i * 2.3 + seed) : 1.13 + 0.04 * Math.sin(i * 2.3 + seed));
+      d += ` Q ${c.x} ${c.y} ${p.x} ${p.y}`;
+    }
+  }
+  // línea del pelo con mechones que caen sobre la frente
+  d += ` Q ${rx * 0.98} ${-ry * 0.1} ${rx * 0.78} ${-ry * 0.32}`;
+  d += ` Q ${rx * 0.62} ${-ry * 0.32} ${rx * 0.52} ${-ry * 0.5}`;
+  d += ` Q ${rx * 0.36} ${-ry * 0.36} ${rx * 0.12} ${-ry * 0.58}`;
+  d += ` Q ${-rx * 0.1} ${-ry * 0.42} ${-rx * 0.32} ${-ry * 0.56}`;
+  d += ` Q ${-rx * 0.62} ${-ry * 0.38} ${-rx * 0.72} ${-ry * 0.08}`;
+  d += ` Q ${-rx * 0.78} ${ry * 0.1} ${-rx * 0.74} ${ry * 0.3} Z`;
+  const dark = tone(b.hair, -0.3);
+  const hi = b.hairHi ?? tone(b.hair, 0.35);
+  // mechones de atrás (nuca, tapan la oreja lejana)
+  const back = [0, 1, 2, 3].map((i) => {
+    const x0 = -rx * (0.98 - i * 0.05), y0 = ry * (0.05 + i * 0.12);
+    const len = (shaggy ? 46 : 30) + i * 4;
+    return `M ${x0} ${y0} q ${-14 + i * 2} ${len * 0.5} ${-2 + (i % 2) * 6} ${len} q 8 -6 12 -${len * 0.7}`;
+  });
+  return (
+    <g strokeLinejoin="round">
+      {back.map((bd, i) => <path key={i} d={bd} fill={b.hair} stroke={INK} strokeWidth={3.5} />)}
+      <path d={d} fill={b.hair} stroke={INK} strokeWidth={4} />
+      {/* rulos (Rick) o mechones lacios desprolijos (Daryl) */}
+      {shaggy ? [0, 1, 2, 3, 4, 5, 6].map((i) => {
+        const x = -rx * 0.75 + i * rx * 0.26;
+        return <path key={`s${i}`} d={`M ${x} ${-ry * 0.95 + Math.abs(i - 3) * 6} Q ${x + 6} ${-ry * 0.55} ${x + 2 + (i % 2) * 6} ${-ry * 0.3 + (i % 3) * 8}`} stroke={dark} strokeWidth={3} fill="none" strokeLinecap="round" />;
+      }) : [0, 1, 2, 3, 4, 5].map((i) => {
+        const a = 160 - i * 26;
+        const p = R(a, 0.82);
+        return <path key={i} d={`M ${p.x - 8} ${p.y + 2} q 6 -10 14 -2 q 4 6 -2 10`} stroke={dark} strokeWidth={3} fill="none" strokeLinecap="round" />;
+      })}
+      {/* canas / brillo */}
+      {[0, 1, 2, 3].map((i) => {
+        const a = 150 - i * 34;
+        const p = R(a, 0.94), q = R(a - 14, 0.72);
+        return <path key={`h${i}`} d={`M ${p.x} ${p.y} Q ${(p.x + q.x) / 2 + 6} ${(p.y + q.y) / 2 - 6} ${q.x} ${q.y}`} stroke={hi} strokeWidth={3.2} fill="none" strokeLinecap="round" opacity={0.85} />;
+      })}
+    </g>
+  );
+};
+
+/** Barba tupida o de varios días (con textura y bigote). */
+const Beard: React.FC<{ b: Body; rx: number; ry: number; fx: number; seed: number }> = ({ b, rx, ry, fx, seed }) => {
+  const col = b.beard as string;
+  if (b.beardStyle !== "stubble") {
+    return (
+      <g>
+        <path d={`M ${-rx * 0.88} ${ry * 0.05} Q ${-rx * 0.8} ${ry * 1.05} ${fx * 0.5} ${ry * 1.08} Q ${rx * 0.8} ${ry * 1.05} ${rx * 0.88} ${ry * 0.05} Q ${fx * 0.5} ${ry * 0.55} ${-rx * 0.88} ${ry * 0.05} Z`} fill={col} stroke={INK} strokeWidth={3} opacity={0.95} />
+        {[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M ${-rx * 0.5 + i * rx * 0.25 + fx * 0.4} ${ry * 0.6} l ${2 - i} 12`} stroke={tone(col, 0.3)} strokeWidth={2.4} strokeLinecap="round" opacity={0.7} />)}
+      </g>
+    );
+  }
+  const area = `M ${-rx * 0.86} ${-ry * 0.02} Q ${-rx * 0.82} ${ry * 0.92} ${fx * 0.5} ${ry * 1.02} Q ${rx * 0.82} ${ry * 0.92} ${rx * 0.86} ${-ry * 0.02} Q ${rx * 0.62} ${ry * 0.3} ${fx + 18} ${ry * 0.22} Q ${fx} ${ry * 0.12} ${fx - 18} ${ry * 0.22} Q ${-rx * 0.62} ${ry * 0.3} ${-rx * 0.86} ${-ry * 0.02} Z`;
+  const dots = Array.from({ length: 70 }).map((_, i) => {
+    const u = random(seed * 13 + i) * 2 - 1, v = random(seed * 29 + i * 3);
+    const x = u * rx * 0.8, y = ry * (0.25 + v * 0.72) - Math.abs(u) * ry * 0.18;
+    return { x, y, c: i % 3 === 0 ? (b.hairHi ?? tone(col, 0.45)) : tone(col, -0.25) };
+  });
+  return (
+    <g>
+      <path d={area} fill={col} opacity={0.62} />
+      {dots.map((d, i) => <circle key={i} cx={d.x} cy={d.y} r={1.5} fill={d.c} opacity={0.9} />)}
+      {/* bigote */}
+      <path d={`M ${fx - 17} ${ry * 0.31} Q ${fx} ${ry * 0.17} ${fx + 17} ${ry * 0.31} Q ${fx} ${ry * 0.25} ${fx - 17} ${ry * 0.31} Z`} fill={tone(col, -0.1)} stroke={tone(col, -0.35)} strokeWidth={1.5} />
+    </g>
+  );
+};
+
 const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: number; tilt: number; expression: Expression; seed: number; talking?: boolean }> = ({ b, p, HR, turn, tilt, expression, seed, talking = false }) => {
   const frame = useCurrentFrame();
   const navi = b.kind === "navi";
@@ -592,7 +675,10 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
     if (expression === "sadness") { y1 = -28; y2 = -18; }
     if (expression === "focus") { y1 = -16; y2 = -20; }
     if (expression === "joy") { y1 = -25; y2 = -24; }
-    return <path d={`M ${bx - side * 3} ${y1 + eyeY + 4} L ${bx + side * 13} ${y2 + eyeY + 4}`} stroke={navi ? "#1c2a4a" : b.hair} strokeWidth={6} strokeLinecap="round" />;
+    if (navi) return <path d={`M ${bx - side * 3} ${y1 + eyeY + 4} L ${bx + side * 13} ${y2 + eyeY + 4}`} stroke="#1c2a4a" strokeWidth={6} strokeLinecap="round" />;
+    const a = { x: bx - side * 5, y: y1 + eyeY + 5 }, c = { x: bx + side * 14, y: y2 + eyeY + 3 };
+    const browCol = b.hairStyle === "bald" && b.beard ? b.beard : tone(b.hair, -0.25);
+    return <path d={`M ${a.x} ${a.y + 3} Q ${(a.x + c.x) / 2} ${Math.min(a.y, c.y) - 5} ${c.x} ${c.y} Q ${(a.x + c.x) / 2} ${Math.min(a.y, c.y) - 1} ${a.x} ${a.y - 3} Z`} fill={browCol} stroke={INK} strokeWidth={1.6} strokeLinejoin="round" />;
   };
   const mouth = () => {
     const m = fx * 1.05;
@@ -629,11 +715,13 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
         <ellipse cx={ex} cy={eyeY} rx={eyeRx} ry={Math.max(1, eyeRy)} fill={navi ? b.eye : "#ffffff"} stroke={INK} strokeWidth={3.5} />
         {eyeRy > 3 ? (
           <>
-            {!navi ? <circle cx={ex + turn * 3} cy={eyeY + 1} r={5.2} fill={b.eye} /> : null}
+            {!navi ? <circle cx={ex + turn * 3} cy={eyeY + 1} r={5.4} fill={b.eye} stroke={tone(b.eye, -0.35)} strokeWidth={1.4} /> : null}
             <circle cx={ex + turn * 3} cy={eyeY + 1} r={navi ? 3.6 : 2.8} fill={INK} />
             <circle cx={ex + turn * 3 - 2.5} cy={eyeY - 3} r={2.2} fill="#fff" />
+            <circle cx={ex + turn * 3 + 2.2} cy={eyeY + 3} r={1} fill="#fff" opacity={0.8} />
           </>
         ) : null}
+        {!navi ? <path d={`M ${ex - eyeRx - 1} ${eyeY - 1} Q ${ex} ${eyeY - Math.max(1, eyeRy) - 3.5} ${ex + eyeRx + 1} ${eyeY - 1}`} fill="none" stroke={INK} strokeWidth={4.5} strokeLinecap="round" /> : null}
       </g>
     );
   };
@@ -667,10 +755,16 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
       case "braid":
       case "long":
         return <path d={`M ${-rx - 3} ${6} Q ${-rx - 6} ${-ry - 8} 0 ${-ry - 6} Q ${rx + 4} ${-ry - 6} ${rx + 1} ${-14} Q ${rx * 0.3} ${-ry * 0.75} ${-rx * 0.45} ${-ry * 0.55} Q ${-rx * 0.8} ${-ry * 0.2} ${-rx - 3} ${6} Z`} fill={b.hair} stroke={INK} strokeWidth={4} strokeLinejoin="round" />;
+      case "wavy":
+      case "shaggy":
+        return <WavyHair b={b} rx={rx} ry={ry} seed={seed} shaggy={b.hairStyle === "shaggy"} />;
       default:
         return null;
     }
   };
+  const sheen = !navi && b.hairStyle !== "bald" && b.hairStyle !== "wavy" && b.hairStyle !== "shaggy" ? (
+    <path d={`M ${-rx * 0.45} ${-ry * 0.92} Q ${rx * 0.05} ${-ry * 1.08} ${rx * 0.5} ${-ry * 0.86}`} stroke={b.hairHi ?? tone(b.hair, 0.35)} strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.7} />
+  ) : null;
 
   return (
     <g transform={`translate(${p.x} ${p.y}) rotate(${tilt})`}>
@@ -699,6 +793,7 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
         : null}
       {b.paint ? <path d={`M ${fx - 34} ${-2} L ${fx - 8} ${4} M ${fx + 8} ${4} L ${fx + 34} ${-2}`} stroke={b.paint} strokeWidth={6} strokeLinecap="round" /> : null}
       {hair()}
+      {sheen}
       {b.headdress ? (
         <g>
           <path d={`M ${-rx} ${-ry * 0.55} Q 0 ${-ry * 0.85} ${rx} ${-ry * 0.55}`} stroke={b.headdress} strokeWidth={7} fill="none" strokeDasharray="3 8" strokeLinecap="round" />
@@ -710,7 +805,15 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
           ))}
         </g>
       ) : null}
-      {b.beard ? <path d={`M ${-rx * 0.88} ${ry * 0.05} Q ${-rx * 0.8} ${ry * 1.05} ${fx * 0.5} ${ry * 1.08} Q ${rx * 0.8} ${ry * 1.05} ${rx * 0.88} ${ry * 0.05} Q ${fx * 0.5} ${ry * 0.55} ${-rx * 0.88} ${ry * 0.05} Z`} fill={b.beard} stroke={INK} strokeWidth={3} opacity={0.95} /> : null}
+      {b.beard ? <Beard b={b} rx={rx} ry={ry} fx={fx} seed={seed} /> : null}
+      {!navi && b.lines ? (
+        <g stroke={tone(b.skin, -0.28)} strokeWidth={2.6} fill="none" strokeLinecap="round" opacity={0.75}>
+          <path d={`M ${fx - 22} ${-ry * 0.62} q 22 -7 44 0`} />
+          <path d={`M ${fx - 16} ${-ry * 0.5} q 16 -5 32 0`} />
+          <path d={`M ${fx - eyeSp - 13} ${eyeY + 8} l -7 4 M ${fx + eyeSp + 13} ${eyeY + 8} l 7 4`} />
+          <path d={`M ${fx - 9} ${8} q -9 8 -10 18 M ${fx + 15} ${8} q 9 8 10 18`} />
+        </g>
+      ) : null}
       {eye(-1)}
       {eye(1)}
       {brow(-1)}
@@ -719,7 +822,11 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
       {navi ? (
         <path d={`M ${fx + 2} ${-4} L ${fx + 6} ${12} Q ${fx} ${17} ${fx - 7} ${12}`} fill="none" stroke={b.stripes ?? INK} strokeWidth={4} strokeLinecap="round" />
       ) : (
-        <path d={`M ${fx + 4} ${2} Q ${fx + 9} ${12} ${fx + 2} ${13}`} fill="none" stroke={b.shade} strokeWidth={4} strokeLinecap="round" />
+        <g>
+          <path d={`M ${fx + 3} ${-6} Q ${fx + 10} ${10} ${fx + 2} ${13}`} fill="none" stroke={tone(b.skin, -0.22)} strokeWidth={4} strokeLinecap="round" />
+          <circle cx={fx - 1} cy={12} r={1.8} fill={tone(b.skin, -0.4)} />
+          <path d={`M ${fx + 6} ${-2} q 2 4 1 7`} stroke="#ffffff" strokeWidth={2} opacity={0.35} fill="none" strokeLinecap="round" />
+        </g>
       )}
       {mouth()}
       {b.scar ? <path d={`M ${fx - 26} ${-30} L ${fx - 8} ${10} M ${fx - 22} ${-18} l 6 -3 M ${fx - 17} ${-6} l 6 -3`} stroke="#b05a4a" strokeWidth={3.5} strokeLinecap="round" /> : null}

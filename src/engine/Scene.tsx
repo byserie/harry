@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, random, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
 import { Stickman } from "../characters/Stickman";
 import { Figure, FIGS } from "../characters/Figure";
@@ -17,12 +17,53 @@ const TRANS_FRAMES = 12;
 const punchOf = (spec: SceneSpec, t: number) => {
   let p = 0;
   for (const s of spec.sfx ?? []) {
-    if (!["boom", "crash", "roar", "zap"].includes(s.s)) continue;
+    if (!["boom", "crash", "roar", "zap", "shot", "hit", "arrow"].includes(s.s)) continue;
     const d = t - s.t;
-    if (d >= 0 && d < 0.5) p = Math.max(p, (s.s === "boom" || s.s === "crash" ? 0.08 : 0.05) * Math.exp(-d * 8));
+    if (d >= 0 && d < 0.5) p = Math.max(p, (s.s === "boom" || s.s === "crash" || s.s === "shot" ? 0.08 : 0.05) * Math.exp(-d * 8));
   }
   return p;
 };
+
+const IMPACT: Record<string, number> = { shot: 1, boom: 1, crash: 0.9, hit: 0.7, arrow: 0.5, roar: 0.4 };
+/** Fogonazo + estallido de cómic en golpes y disparos. */
+const ImpactFx: React.FC<{ spec: SceneSpec; t: number }> = ({ spec, t }) => {
+  const hits = (spec.sfx ?? []).filter((s) => IMPACT[s.s] && t >= s.t && t < s.t + 0.35);
+  if (!hits.length) return null;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      {hits.map((h, i) => {
+        const d = (t - h.t) / 0.35, k = IMPACT[h.s];
+        const r = 260 + 520 * d;
+        const pts = Array.from({ length: 24 }).map((_, j) => {
+          const a = (j / 24) * Math.PI * 2, rr = j % 2 ? r * 0.55 : r;
+          return `${540 + Math.cos(a) * rr},${980 + Math.sin(a) * rr}`;
+        }).join(" ");
+        return (
+          <svg key={i} width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+            <polygon points={pts} fill="none" stroke="#ffd23a" strokeWidth={14 * (1 - d)} opacity={0.75 * k * (1 - d)} />
+            <rect width={1080} height={1920} fill={h.s === "shot" || h.s === "boom" ? "#fff3c0" : "#ffffff"} opacity={0.42 * k * Math.max(0, 1 - d * 3)} />
+          </svg>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+/** Atmósfera cinematográfica: polvo en el aire, luz cenital, gradación y viñeta. */
+const Atmos: React.FC<{ t: number }> = ({ t }) => (
+  <AbsoluteFill style={{ pointerEvents: "none" }}>
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(255,236,190,0.16) 0%, rgba(255,236,190,0) 38%, rgba(10,20,30,0) 65%, rgba(10,20,30,0.32) 100%)", mixBlendMode: "soft-light" }} />
+    <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+      {Array.from({ length: 34 }).map((_, i) => {
+        const x = (random(`dx${i}`) * 1080 + t * (8 + random(`vx${i}`) * 14)) % 1080;
+        const y = (random(`dy${i}`) * 1920 - t * (10 + random(`vy${i}`) * 18) + 1920 * 4) % 1920;
+        const r = 1.5 + random(`r${i}`) * 3;
+        return <circle key={i} cx={x} cy={y} r={r} fill="#fff6dc" opacity={0.18 + 0.25 * Math.abs(Math.sin(t * 1.3 + i))} />;
+      })}
+    </svg>
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 60% at 50% 48%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)" }} />
+  </AbsoluteFill>
+);
 
 const Chars: React.FC<{ spec: SceneSpec; t: number }> = ({ spec, t }) => {
   const states = spec.chars.map((c) => ({ c, st: charState(c, t) })).filter((o) => o.st.show);
@@ -130,13 +171,17 @@ export const Scene: React.FC<{ spec: SceneSpec; first?: boolean; dyn?: boolean; 
   for (const [st, amt, d = 0.35] of spec.shake ?? []) {
     if (t >= st && t < st + d) shake = Math.max(shake, amt * (1 - (t - st) / d));
   }
+  if (dyn) for (const s of spec.sfx ?? []) {
+    const k = IMPACT[s.s];
+    if (k && t >= s.t && t < s.t + 0.3) shake = Math.max(shake, 14 * k * (1 - (t - s.t) / 0.3));
+  }
   const Bg = spec.bg;
   const Under = spec.under;
   const Fx = spec.fx;
   const Overlay = spec.overlay;
   return (
     <AbsoluteFill style={first ? {} : transStyle(dyn ? "slide" : spec.trans ?? "circle", frame, dyn ? 8 : TRANS_FRAMES)}>
-      <AbsoluteFill style={{ backgroundColor: "#1b1b2f", overflow: "hidden", rotate: `${dc.rot}deg`, scale: dc.rot ? "1.04" : undefined }}>
+      <AbsoluteFill style={{ backgroundColor: "#1b1b2f", overflow: "hidden", rotate: `${dc.rot}deg`, scale: dc.rot ? "1.04" : undefined, filter: dyn ? "contrast(1.08) saturate(1.12)" : undefined }}>
         {land ? (
           <>
             {wide ? null : <div
@@ -199,6 +244,8 @@ export const Scene: React.FC<{ spec: SceneSpec; first?: boolean; dyn?: boolean; 
             {Fx ? <Fx t={t} /> : null}
           </Camera>
         )}
+        {dyn && !land ? <Atmos t={t} /> : null}
+        {dyn ? <ImpactFx spec={spec} t={t} /> : null}
         {dyn ? <SpeedLines spec={spec} t={t} /> : null}
         {Overlay ? <Overlay t={t} /> : null}
         {dyn ? <Pops spec={spec} t={t} /> : null}
