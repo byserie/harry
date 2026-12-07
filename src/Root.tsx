@@ -47,7 +47,7 @@ import { w2c12 } from "./twd/s2c12";
 import { w2c13 } from "./twd/s2c13";
 import { twd2, twd3, twd4, twd5, twd6 } from "./twd/chapters";
 import { PARTE1 } from "./parte1/stories";
-import { MiniaturaTWDT1, MiniaturaTWDT2, PortadaTWD, TarjetaCapTWD, TWD_COVERS, TWD2_COVERS } from "./twd/thumbs";
+import { MiniaturaTWDT1, MiniaturaTWDT2, PortadaTWD, TarjetaCapTWD, TWD_COVERS, TWD2_COVERS, TWD3_COVERS } from "./twd/thumbs";
 import { s1def, s2def, s3def, s4def, s5def, s6def, s9def, s10def } from "./terror/stories3";
 import { Flyer500 } from "./rd/flyer";
 import { PromoReto, retoFrames } from "./rd/reto";
@@ -328,6 +328,9 @@ export const RemotionRoot: React.FC = () => {
       ))}
       {TWD2_COVERS.map((d, i) => (
         <Still key={`twd2${i}`} id={`PortadaTWD2c${i + 1}`} component={() => <PortadaTWD d={d} />} width={1080} height={1920} />
+      ))}
+      {TWD3_COVERS.map((d, i) => (
+        <Still key={`twd3${i}`} id={`PortadaTWD3c${i + 1}`} component={() => <PortadaTWD d={d} />} width={1080} height={1920} />
       ))}
       <Still id="BannerYT" component={BannerYT} width={2560} height={1440} />
       {[h1, h2, h3, h4, h5, h6, h7, h8, h9, h10, s1def, s2def, s3def, s4def, s5def, s6def, s7def, s8def, s9def, s10def, bz1, twd1, twd2, twd3, twd4, twd5, twd6, w2c1, w2c2, w2c3, w2c4, w2c5, w2c6, w2c7, w2c8, w2c9, w2c10, w2c11, w2c12, w2c13, ...PARTE1].map((d) => (

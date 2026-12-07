@@ -7,6 +7,7 @@ import type { CharId } from "../characters/cast";
 import type { Expression } from "../characters/Stickman";
 import { Atlanta, Campamento, HospitalPasillo, Tanque } from "./sets";
 import { Asilo, Azotea, Bosque, CDCFuera, Explosion, Horda, Laboratorio } from "./sets2";
+import { Arena, Calderas, CalleTrampas, CuartoTortura, DeptoGob, Foso, MuroWoodbury, Pasillo, Prision, Woodbury } from "../twd3/sets4";
 import { Atasco, Bar, Barranco, CalleBar, CampoNoche, EstacionBus, Granja, GraneroFrente, Iglesia, PozoDia, Ruta } from "./sets3";
 
 const stroke = (w: number) => ({ WebkitTextStroke: `${w}px #0a0a10`, paintOrder: "stroke fill" as const });
@@ -36,6 +37,19 @@ const BG: Record<string, React.FC> = {
   campoVacio: () => <CampoNoche t={1} cow={false} />,
   fuego: () => <Granja t={1} night walkers={1} fire={1} />,
   ruta: () => <Ruta t={1} />,
+  prision: () => <Prision t={1} walkers={1} />,
+  prisionNoche: () => <Prision t={1} walkers={1} night />,
+  prisionFuego: () => <Prision t={1} walkers={1} smoke={1} fire={1} gateOpen />,
+  pasillo: () => <Pasillo t={1} dark={0.4} alarm />,
+  calderas: () => <Calderas t={1} ring />,
+  woodbury: () => <Woodbury t={1} crowd={1} />,
+  woodburyNoche: () => <Woodbury t={1} night />,
+  muro: () => <MuroWoodbury t={1} smoke={1} />,
+  depto: () => <DeptoGob t={1} broken={1} />,
+  arena: () => <Arena t={1} smoke={0.5} />,
+  trampas: () => <CalleTrampas t={1} />,
+  foso: () => <Foso t={1} fire={1} />,
+  tortura: () => <CuartoTortura t={1} />,
 };
 void Horda;
 
@@ -152,3 +166,22 @@ export const MiniaturaTWDT2: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+export const TWD3_COVERS: TwdCover[] = [
+  { s: "T3", cap: "CAP 1", l1: "LE CORTARON", l2: "la pierna a Hershel 🪓", c1: "#ff4a4a", bg: "prision", a: { who: "rick3", pose: "hold", expr: "anger" }, b: { who: "hershel3", pose: "cower", expr: "surprise" } },
+  { s: "T3", cap: "CAP 2", l1: "LOS PRESOS", l2: "querían la prisión 🔪", c1: "#ffb03a", bg: "pasillo", a: { who: "rick3", pose: "angry", expr: "anger" }, b: { who: "tomas", pose: "point", expr: "anger" } },
+  { s: "T3", cap: "CAP 3", l1: "EL PUEBLO PERFECTO", l2: "tiene un secreto 🤫", c1: "#ffe14d", bg: "woodbury", a: { who: "andrea", pose: "surprised", expr: "surprise" }, b: { who: "gob", pose: "wave", expr: "joy" } },
+  { s: "T3", cap: "CAP 4", l1: "EL PEOR DÍA", l2: "del grupo 💔", c1: "#ff4a4a", bg: "pasillo", a: { who: "carl3", pose: "sad", expr: "sadness" }, b: { who: "maggie", pose: "hold", expr: "sadness" } },
+  { s: "T3", cap: "CAP 5", l1: "DARYL", l2: "se volvió papá 🍼", c1: "#7dff9a", bg: "prision", a: { who: "rick3", pose: "angry", expr: "anger" }, b: { who: "daryl3", pose: "hold", expr: "joy" } },
+  { s: "T3", cap: "CAP 6", l1: "RICK HABLA", l2: "con los MUERTOS 📞", c1: "#ff4a4a", bg: "calderas", a: { who: "rick3", pose: "hold", expr: "surprise" }, b: { who: "lorib", pose: "stand", expr: "sadness" } },
+  { s: "T3", cap: "CAP 7", l1: "UN MUERTO", l2: "y una SILLA 🪑", c1: "#ff4a4a", bg: "tortura", a: { who: "glenn3", pose: "armsUp", expr: "anger" }, b: { who: "zombi4", pose: "point", expr: "anger" } },
+  { s: "T3", cap: "CAP 8", l1: "UN VIDRIO", l2: "en el OJO 👁️", c1: "#ff4a4a", bg: "depto", a: { who: "michonne", pose: "angry", expr: "anger" }, b: { who: "gob2", pose: "cower", expr: "anger" } },
+  { s: "T3", cap: "CAP 9", l1: "DARYL ELIGIÓ", l2: "a su HERMANO 🏹", c1: "#ffb03a", bg: "arena", a: { who: "daryl3", pose: "hold", expr: "anger" }, b: { who: "merle3", pose: "point", expr: "joy" } },
+  { s: "T3", cap: "CAP 10", l1: "UN CAMIÓN", l2: "lleno de MUERTOS 🚚", c1: "#ff4a4a", bg: "prisionFuego", a: { who: "rick3", pose: "surprised", expr: "surprise" }, b: { who: "gob2", pose: "point", expr: "anger" } },
+  { s: "T3", cap: "CAP 11", l1: "LO TUVO", l2: "DORMIDO… 🔪", c1: "#ffe14d", bg: "woodburyNoche", a: { who: "andrea", pose: "hold", expr: "focus" }, b: { who: "gob2", pose: "stand", expr: "sleep" } },
+  { s: "T3", cap: "CAP 12", l1: "ENCONTRARON", l2: "a MORGAN 😱", c1: "#7dff9a", bg: "trampas", a: { who: "rick3", pose: "surprised", expr: "surprise" }, b: { who: "morgan3", pose: "point", expr: "anger" } },
+  { s: "T3", cap: "CAP 13", l1: "CARA A CARA", l2: "en un granero 🤝", c1: "#ffb03a", bg: "prisionNoche", a: { who: "rick3", pose: "crossed", expr: "focus" }, b: { who: "gob2", pose: "point", expr: "joy" } },
+  { s: "T3", cap: "CAP 14", l1: "LA ESTÁ", l2: "CAZANDO 🔦", c1: "#ff4a4a", bg: "woodburyNoche", a: { who: "andrea", pose: "cower", expr: "surprise" }, b: { who: "gob2", pose: "point", expr: "anger" } },
+  { s: "T3", cap: "CAP 15", l1: "MERLE", l2: "lo pagó con su VIDA 💔", c1: "#ff4a4a", bg: "muro", a: { who: "merle3", pose: "hold", expr: "anger" }, b: { who: "gob2", pose: "angry", expr: "anger" } },
+  { s: "T3", cap: "CAP 16", l1: "EL FINAL", l2: "más BRUTAL 🔥", c1: "#ff4a4a", bg: "tortura", a: { who: "andrea", pose: "sad", expr: "sadness" }, b: { who: "michonne", pose: "sad", expr: "sadness" } },
+];
