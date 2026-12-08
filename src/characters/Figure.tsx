@@ -261,6 +261,41 @@ const Seg: React.FC<{ a: P; b: P; w: number; col: string }> = ({ a, b, w, col })
   );
 };
 
+/** Brazo/pierna con forma real: se afina hacia la punta, tiene músculo y un solo contorno continuo. */
+const segPath = (a: P, b: P, wa: number, wb: number, bulge: number) => {
+  const dx = b.x - a.x, dy = b.y - a.y;
+  const L = Math.hypot(dx, dy) || 1;
+  const ux = dx / L, uy = dy / L, px = -uy, py = ux;
+  const ra = wa / 2, rb = wb / 2, rm = Math.max(ra, rb) * bulge;
+  const m = { x: a.x + dx * 0.42, y: a.y + dy * 0.42 };
+  return `M ${a.x + px * ra} ${a.y + py * ra} Q ${m.x + px * rm * 1.08} ${m.y + py * rm * 1.08} ${b.x + px * rb} ${b.y + py * rb} A ${rb} ${rb} 0 0 0 ${b.x - px * rb} ${b.y - py * rb} Q ${m.x - px * rm} ${m.y - py * rm} ${a.x - px * ra} ${a.y - py * ra} A ${ra} ${ra} 0 0 0 ${a.x + px * ra} ${a.y + py * ra} Z`;
+};
+const Chain: React.FC<{ pts: P[]; ws: number[]; cols: string[]; bulge?: number[] }> = ({ pts, ws, cols, bulge = [] }) => {
+  const segs = pts.slice(0, -1).map((a, i) => ({ d: segPath(a, pts[i + 1], ws[i], ws[i + 1], bulge[i] ?? 1.05), a, b: pts[i + 1], i }));
+  return (
+    <>
+      {segs.map((g) => <path key={`o${g.i}`} d={g.d} fill={INK} stroke={INK} strokeWidth={OUT * 2} strokeLinejoin="round" />)}
+      {segs.map((g) => <path key={`f${g.i}`} d={g.d} fill={cols[g.i]} />)}
+      {segs.map((g) => {
+        const dx = g.b.x - g.a.x, dy = g.b.y - g.a.y, L = Math.hypot(dx, dy) || 1;
+        const px = -dy / L, py = dx / L, o = ws[g.i] * 0.26, o2 = ws[g.i + 1] * 0.26;
+        return (
+          <g key={`s${g.i}`} strokeLinecap="round">
+            <path d={`M ${g.a.x + px * o} ${g.a.y + py * o} L ${g.b.x + px * o2} ${g.b.y + py * o2}`} stroke={tone(cols[g.i], -0.3)} strokeWidth={ws[g.i + 1] * 0.32} opacity={0.55} />
+            <path d={`M ${g.a.x - px * o * 1.15} ${g.a.y - py * o * 1.15} L ${g.b.x - px * o2 * 1.15} ${g.b.y - py * o2 * 1.15}`} stroke={tone(cols[g.i], 0.32)} strokeWidth={ws[g.i + 1] * 0.14} opacity={0.6} />
+          </g>
+        );
+      })}
+      {/* puño de manga / borde del pantalón donde cambia el color */}
+      {segs.slice(1).map((g) => (cols[g.i] !== cols[g.i - 1] ? (() => {
+        const dx = g.b.x - g.a.x, dy = g.b.y - g.a.y, L = Math.hypot(dx, dy) || 1;
+        const px = -dy / L, py = dx / L, r = ws[g.i] * 0.62;
+        return <path key={`c${g.i}`} d={`M ${g.a.x + px * r} ${g.a.y + py * r} L ${g.a.x - px * r} ${g.a.y - py * r}`} stroke={tone(cols[g.i - 1], -0.35)} strokeWidth={5} strokeLinecap="round" />;
+      })() : null))}
+    </>
+  );
+};
+
 /** Mano con pulgar y dedos. */
 const Hand: React.FC<{ p: P; r: number; col: string; dir: P }> = ({ p, r, col, dir }) => {
   const a = (Math.atan2(dir.y, dir.x) * 180) / Math.PI - 90;
@@ -331,6 +366,7 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
   const UA = navi ? 68 : 60, FA = navi ? 66 : 58;
   const HR = navi ? 40 : 44; // radio de la cabeza
   const limbW = navi ? 17 : 22, legW = navi ? 21 : 26;
+  const armW = 27 + (b.build ?? 0.3) * 8 - (b.female ? 3 : 0), lgW = 36 + (b.build ?? 0.3) * 8;
 
   const hip0: P = { x: 0, y: 0 };
   const kneeR = add(hip0, down(pose.rHip), TH);
@@ -347,9 +383,9 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
   const head = add(neck, up, HR + 4);
   // torso (antes de los miembros: brazos y piernas salen de los costados)
   const perp: P = { x: -up.y, y: up.x };
-  const shW = (navi ? 34 : 38) + build * 14;
-  const waW = (navi ? 20 : 30) + build * 8;
-  const hpW = (navi ? 28 : 32) + build * 8 + (b.female ? 6 : 0);
+  const shW = (navi ? 34 : b.female ? 38 : 45) + build * 14;
+  const waW = (navi ? 20 : b.female ? 30 : 36) + build * 8;
+  const hpW = (navi ? 28 : 36) + build * 8 + (b.female ? 6 : 0);
   const shR = add(add(shoulder, perp, shW * 0.72), up, -6);
   const shL = add(add(shoulder, perp, -shW * 0.72), up, -6);
   const hipR = add(hip, perp, hpW * 0.42);
@@ -368,20 +404,36 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
 
   const arm = (sh0: P, el: P, hd: P, far: boolean) => (
     <g opacity={far ? 0.96 : 1}>
-      <Seg a={sh0} b={el} w={limbW + 2} col={!navi && b.top && !b.sleeveless ? sleeve : b.skin} />
-      <Seg a={el} b={hd} w={limbW} col={b.skin} />
+      {navi ? (
+        <>
+          <Seg a={sh0} b={el} w={limbW + 2} col={b.skin} />
+          <Seg a={el} b={hd} w={limbW} col={b.skin} />
+        </>
+      ) : (
+        <Chain pts={[sh0, el, hd]} ws={[armW * 1.12, armW * 0.84, armW * 0.66]} cols={[b.top && !b.sleeveless ? sleeve : b.skin, b.skin]} bulge={[1.08, 1.12]} />
+      )}
       <Hand p={hd} r={limbW * 0.72} col={b.skin} dir={{ x: hd.x - el.x, y: hd.y - el.y }} />
       {navi && b.beads ? <circle cx={el.x * 0.4 + hd.x * 0.6} cy={el.y * 0.4 + hd.y * 0.6} r={limbW * 0.5} fill="none" stroke={b.beads} strokeWidth={5} /> : null}
     </g>
   );
   const leg = (k: P, a: P, h0: P) => (
     <g>
-      <Seg a={h0} b={k} w={legW + 3} col={thigh} />
-      <Seg a={k} b={a} w={legW - 2} col={shin} />
+      {navi ? (
+        <>
+          <Seg a={h0} b={k} w={legW + 3} col={thigh} />
+          <Seg a={k} b={a} w={legW - 2} col={shin} />
+        </>
+      ) : (
+        <Chain pts={[h0, k, a]} ws={pantsLong ? [lgW * 1.18, lgW * 0.94, lgW * 0.9] : [lgW * 1.12, lgW * 0.84, lgW * 0.6]} cols={[thigh, shin]} bulge={[1.04, pantsLong ? 1.02 : 1.12]} />
+      )}
       {navi ? (
         <ellipse cx={a.x + 12} cy={a.y + 2} rx={20} ry={9} fill={b.skin} stroke={INK} strokeWidth={4} />
       ) : (
-        <path d={`M ${a.x - 12} ${a.y - 8} L ${a.x + 26} ${a.y - 4} Q ${a.x + 32} ${a.y + 8} ${a.x + 20} ${a.y + 10} L ${a.x - 12} ${a.y + 10} Z`} fill={b.shoes ?? b.skin} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+        <g>
+          <path d={`M ${a.x - 17} ${a.y - 12} Q ${a.x + 4} ${a.y - 16} ${a.x + 14} ${a.y - 8} Q ${a.x + 38} ${a.y - 4} ${a.x + 40} ${a.y + 8} L ${a.x + 40} ${a.y + 13} L ${a.x - 18} ${a.y + 13} Z`} fill={b.shoes ?? "#3a2e26"} stroke={INK} strokeWidth={4.5} strokeLinejoin="round" />
+          <path d={`M ${a.x - 17} ${a.y + 8} L ${a.x + 40} ${a.y + 8}`} stroke={tone(b.shoes ?? "#3a2e26", 0.35)} strokeWidth={3.5} />
+          <path d={`M ${a.x + 6} ${a.y - 9} q 10 2 16 6`} stroke={tone(b.shoes ?? "#3a2e26", 0.3)} strokeWidth={2.5} fill="none" strokeLinecap="round" />
+        </g>
       )}
     </g>
   );
@@ -445,7 +497,7 @@ export const Figure: React.FC<Props> = ({ who, x, y, scale = 2, facing = 1, pose
         {arm(shL, elbL, handL, true)}
         {leg(kLl, aLl, hipL)}
         {/* cuello */}
-        <Seg a={shoulder} b={neck} w={navi ? 16 : 20} col={b.skin} />
+        <Seg a={shoulder} b={neck} w={navi ? 16 : 27} col={b.skin} />
         {/* torso */}
         <defs>
           <linearGradient id={`tg-${who}`} x1="0" y1="0" x2="1" y2="0.3">
@@ -665,8 +717,8 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
   const rx = HR * (navi ? 0.86 : 0.95);
   const ry = HR * (navi ? 1.12 : 1.05);
   const eyeSp = navi ? 17 : 16;
-  const eyeRx = navi ? 11 : 8.5;
-  const eyeRy = (navi ? 12 : 10) * (1 - blink * 0.92) * (expression === "surprise" ? 1.3 : expression === "focus" ? 0.7 : 1);
+  const eyeRx = navi ? 11 : 8;
+  const eyeRy = (navi ? 12 : 9.2) * (1 - blink * 0.92) * (expression === "surprise" ? 1.12 : expression === "focus" ? 0.75 : 1);
   const eyeY = navi ? -6 : -4;
 
   const brow = (side: -1 | 1) => {
@@ -723,17 +775,17 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
     const ex = fx + side * eyeSp;
     return (
       <g>
-        <ellipse cx={ex} cy={eyeY} rx={eyeRx} ry={Math.max(1, eyeRy)} fill={navi ? b.eye : undead ? "#e4e6c4" : "#ffffff"} stroke={INK} strokeWidth={3.5} />
+        <ellipse cx={ex} cy={eyeY} rx={eyeRx} ry={Math.max(1, eyeRy)} fill={navi ? b.eye : undead ? "#e4e6c4" : "#ffffff"} stroke={INK} strokeWidth={navi ? 3.5 : 2.6} />
         {eyeRy > 3 && undead ? <circle cx={ex + turn * 2} cy={eyeY + 1} r={2.2} fill="#8a8a70" /> : null}
         {eyeRy > 3 && !undead ? (
           <>
-            {!navi ? <circle cx={ex + turn * 3} cy={eyeY + 1} r={6.4} fill={b.eye} stroke={tone(b.eye, -0.35)} strokeWidth={1.4} /> : null}
-            <circle cx={ex + turn * 3} cy={eyeY + 1} r={navi ? 3.6 : 3.4} fill={INK} />
-            <circle cx={ex + turn * 3 - 2.5} cy={eyeY - 3} r={2.7} fill="#fff" />
-            <circle cx={ex + turn * 3 + 2.2} cy={eyeY + 3} r={1} fill="#fff" opacity={0.8} />
+            {!navi ? <ellipse cx={ex + turn * 2} cy={eyeY + 1.5} rx={Math.min(eyeRx - 1.2, 7.2)} ry={Math.min(Math.max(1, eyeRy) - 1, 8.2)} fill={tone(b.eye, -0.25)} /> : null}
+            <ellipse cx={ex + turn * 2} cy={eyeY + 2} rx={navi ? 3.6 : 4.2} ry={navi ? 3.6 : Math.min(5, Math.max(1, eyeRy) - 3)} fill={INK} />
+            <circle cx={ex + turn * 2 - 2.4} cy={eyeY - 2} r={2.6} fill="#fff" />
+            <circle cx={ex + turn * 2 + 2.4} cy={eyeY + 4} r={1.2} fill="#fff" opacity={0.85} />
           </>
         ) : null}
-        {!navi ? <path d={`M ${ex - eyeRx - 1} ${eyeY - 1} Q ${ex} ${eyeY - Math.max(1, eyeRy) - 3.5} ${ex + eyeRx + 1} ${eyeY - 1}`} fill="none" stroke={INK} strokeWidth={3.2} strokeLinecap="round" /> : null}
+        {!navi && !undead ? <path d={`M ${ex - eyeRx} ${eyeY - Math.max(1, eyeRy) * 0.45} Q ${ex} ${eyeY - Math.max(1, eyeRy) - 2} ${ex + eyeRx} ${eyeY - Math.max(1, eyeRy) * 0.45}`} fill="none" stroke={INK} strokeWidth={2.4} strokeLinecap="round" /> : null}
       </g>
     );
   };
