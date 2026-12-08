@@ -773,6 +773,18 @@ const Face: React.FC<{ b: Body; c: { name: string }; p: P; HR: number; turn: num
 
   const eye = (side: -1 | 1) => {
     const ex = fx + side * eyeSp;
+    if (!navi && !undead) {
+      // ojos simples y relajados: óvalo oscuro con brillo, sin blanco alrededor
+      const ry2 = Math.max(1.2, 7 * (1 - blink * 0.85) * (expression === "surprise" ? 1.15 : expression === "focus" ? 0.7 : 1));
+      if (ry2 < 2.5) return <path d={`M ${ex - 6} ${eyeY + 1} Q ${ex} ${eyeY + 4} ${ex + 6} ${eyeY + 1}`} stroke={INK} strokeWidth={3} fill="none" strokeLinecap="round" />;
+      return (
+        <g>
+          <ellipse cx={ex + turn * 2} cy={eyeY + 1} rx={5.4} ry={ry2} fill={tone(b.eye, -0.62)} />
+          <circle cx={ex + turn * 2 - 1.6} cy={eyeY - ry2 * 0.35} r={2} fill="#fff" />
+          {expression === "joy" ? <path d={`M ${ex - 7} ${eyeY + 6} Q ${ex} ${eyeY + 1} ${ex + 7} ${eyeY + 6}`} stroke={b.skin} strokeWidth={4} fill="none" /> : null}
+        </g>
+      );
+    }
     return (
       <g>
         <ellipse cx={ex} cy={eyeY} rx={eyeRx} ry={Math.max(1, eyeRy)} fill={navi ? b.eye : undead ? "#e4e6c4" : "#ffffff"} stroke={INK} strokeWidth={navi ? 3.5 : 2.6} />
