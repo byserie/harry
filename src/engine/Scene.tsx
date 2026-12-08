@@ -52,8 +52,8 @@ const ImpactFx: React.FC<{ spec: SceneSpec; t: number }> = ({ spec, t }) => {
 /** Atmósfera cinematográfica: polvo en el aire, luz cenital, gradación y viñeta. */
 const Atmos: React.FC<{ t: number }> = ({ t }) => (
   <AbsoluteFill style={{ pointerEvents: "none" }}>
-    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(255,236,190,0.16) 0%, rgba(255,236,190,0) 38%, rgba(10,20,30,0) 65%, rgba(10,20,30,0.32) 100%)", mixBlendMode: "soft-light" }} />
-    <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, mixBlendMode: "screen" }}>
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(255,236,190,0.16) 0%, rgba(255,236,190,0) 38%, rgba(10,20,30,0) 65%, rgba(10,20,30,0.32) 100%)", }} />
+    <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
       <defs>
         <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#fff2cc" stopOpacity="0.22" />
@@ -73,7 +73,6 @@ const Atmos: React.FC<{ t: number }> = ({ t }) => (
         return <circle key={i} cx={x} cy={y} r={r} fill="#fff6dc" opacity={0.18 + 0.25 * Math.abs(Math.sin(t * 1.3 + i))} />;
       })}
     </svg>
-    <AbsoluteFill style={{ opacity: 0.07, backgroundImage: `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' seed='${Math.floor(t * 12) % 9}'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>")`, mixBlendMode: "overlay" }} />
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 60% at 50% 48%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)" }} />
   </AbsoluteFill>
 );
@@ -194,7 +193,7 @@ export const Scene: React.FC<{ spec: SceneSpec; first?: boolean; dyn?: boolean; 
   const Overlay = spec.overlay;
   return (
     <AbsoluteFill style={first ? {} : transStyle(dyn ? "slide" : spec.trans ?? "circle", frame, dyn ? 8 : TRANS_FRAMES)}>
-      <AbsoluteFill style={{ backgroundColor: "#1b1b2f", overflow: "hidden", rotate: `${dc.rot}deg`, scale: dc.rot ? "1.04" : undefined, filter: dyn ? "contrast(1.08) saturate(1.12)" : undefined }}>
+      <AbsoluteFill style={{ backgroundColor: "#1b1b2f", overflow: "hidden", rotate: `${dc.rot}deg`, scale: dc.rot ? "1.04" : undefined }}>
         {land ? (
           <>
             {wide ? null : <div
@@ -244,16 +243,16 @@ export const Scene: React.FC<{ spec: SceneSpec; first?: boolean; dyn?: boolean; 
           </>
         ) : vf ? (
           <Camera zoom={vf.z * (1 + punch2)} fx={540} fy={960} panX={-vf.z * (1 + punch2) * (vf.cx - 540)} panY={-vf.z * (1 + punch2) * (vf.cy - 960)} shake={shake} frame={frame}>
-            {dyn ? <AbsoluteFill style={{ filter: "blur(1.3px) brightness(0.93) saturate(0.92)" }}><Bg t={t} /></AbsoluteFill> : <Bg t={t} />}
+            <Bg t={t} />{dyn ? <AbsoluteFill style={{ backgroundColor: "rgba(20,24,30,0.08)" }} /> : null}
             {Under ? <Under t={t} /> : null}
-            {dyn ? <AbsoluteFill style={{ filter: "drop-shadow(0 0 10px rgba(255,240,200,0.22)) drop-shadow(0 14px 14px rgba(0,0,0,0.35))" }}><Chars spec={spec} t={t} /></AbsoluteFill> : <Chars spec={spec} t={t} />}
+            <Chars spec={spec} t={t} />
             {Fx ? <Fx t={t} /> : null}
           </Camera>
         ) : (
           <Camera zoom={cam.z} fx={cam.x} fy={cam.y} shake={shake} frame={frame}>
-            {dyn ? <AbsoluteFill style={{ filter: "blur(1.3px) brightness(0.93) saturate(0.92)" }}><Bg t={t} /></AbsoluteFill> : <Bg t={t} />}
+            <Bg t={t} />{dyn ? <AbsoluteFill style={{ backgroundColor: "rgba(20,24,30,0.08)" }} /> : null}
             {Under ? <Under t={t} /> : null}
-            {dyn ? <AbsoluteFill style={{ filter: "drop-shadow(0 0 10px rgba(255,240,200,0.22)) drop-shadow(0 14px 14px rgba(0,0,0,0.35))" }}><Chars spec={spec} t={t} /></AbsoluteFill> : <Chars spec={spec} t={t} />}
+            <Chars spec={spec} t={t} />
             {Fx ? <Fx t={t} /> : null}
           </Camera>
         )}
