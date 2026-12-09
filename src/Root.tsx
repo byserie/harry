@@ -9,6 +9,7 @@ import { ElencoT3, SetsT3 } from "./twd3/elenco";
 import { TWD3 } from "./twd3";
 import { TWD4 } from "./twd4";
 import { TWD5 } from "./twd5";
+import { TWD6 } from "./twd6";
 import { p3full, p3fullAudio } from "./peli3/full";
 import { p4full, p4fullAudio } from "./peli4/full";
 import { p5full, p5fullAudio } from "./peli5/full";
@@ -367,6 +368,12 @@ export const RemotionRoot: React.FC = () => {
       ))}
       {TWD5.map((d) => (
         <Composition key={`T5W${d.id}`} id={`TerrorW-${d.id}`} component={() => <LandCtx.Provider value><WideCtx.Provider value><HorrorShort def={d} noBadge /></WideCtx.Provider></LandCtx.Provider>} durationInFrames={d.audio.durationInFrames} fps={30} width={1920} height={1080} />
+      ))}
+      {TWD6.map((d) => (
+        <Composition key={`T6${d.id}`} id={`Terror-${d.id}`} component={() => <HorrorShort def={d} />} durationInFrames={d.audio.durationInFrames} fps={30} width={1080} height={1920} />
+      ))}
+      {TWD6.map((d) => (
+        <Composition key={`T6W${d.id}`} id={`TerrorW-${d.id}`} component={() => <LandCtx.Provider value><WideCtx.Provider value><HorrorShort def={d} noBadge /></WideCtx.Provider></LandCtx.Provider>} durationInFrames={d.audio.durationInFrames} fps={30} width={1920} height={1080} />
       ))}
       {TWD2X.map((d) => (
         <Composition key={`V${d.id}`} id={`Terror-${d.id}`} component={() => <HorrorShort def={d} />} durationInFrames={d.audio.durationInFrames} fps={30} width={1080} height={1920} />

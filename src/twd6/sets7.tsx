@@ -406,3 +406,16 @@ export const TorreCae: React.FC<{ t: number; t0: number }> = ({ t, t0 }) => {
     </g>
   );
 };
+
+/** Moto de Daryl, para poner en `under` debajo de un personaje con pose "ride". */
+export const Moto: React.FC<{ x: number; y?: number; facing?: number }> = ({ x, y = 1600, facing = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${1.7 * facing} 1.7)`} stroke={INK} strokeWidth={6}>
+    <circle cx={-110} cy={-40} r={52} fill="#222" />
+    <circle cx={120} cy={-40} r={52} fill="#222" />
+    <circle cx={-110} cy={-40} r={18} fill="#8a8a8a" />
+    <circle cx={120} cy={-40} r={18} fill="#8a8a8a" />
+    <path d="M -110 -40 L -30 -120 L 70 -120 L 120 -40" fill="none" strokeWidth={12} />
+    <rect x={-70} y={-150} width={130} height={40} rx={14} fill="#3a3a3a" />
+    <path d="M 70 -120 L 100 -200 L 140 -200" fill="none" strokeWidth={8} />
+  </g>
+);
