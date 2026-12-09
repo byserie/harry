@@ -134,7 +134,7 @@ const scenes: Record<string, SceneSpec> = {
   },
   f: {
     bg: ({ t }) => <Deposito t={t} />,
-    fx: ({ t }) => <Giratoria t={t} />,
+    under: ({ t }) => <Giratoria t={t} />,
     chars: [
       C("glenn4", "Glenn", 400, [{ t: 0, expr: "surprise" }]),
       C("noah", "Noah", 540, [{ t: 0, expr: "surprise" }]),
@@ -155,7 +155,7 @@ const scenes: Record<string, SceneSpec> = {
   },
   g: {
     bg: ({ t }) => <Deposito t={t} />,
-    fx: ({ t }) => <Giratoria t={t} spin={w("g", "empuja")} />,
+    under: ({ t }) => <Giratoria t={t} spin={w("g", "empuja")} />,
     chars: [
       C("nicholas", "Nicholas", 680, [{ t: w("g", "empuja"), walk: 1000, run: true, dur: 1.2 }, { t: 0, expr: "surprise" }], { facing: -1 }),
       C("noah", "Noah", 540, [{ t: w("g", "noah"), expr: "surprise" }, { t: w("g", "glenn"), pose: "point", dur: 99 }], { facing: -1 }),
@@ -170,7 +170,7 @@ const scenes: Record<string, SceneSpec> = {
   },
   h: {
     bg: ({ t }) => <Deposito t={t} />,
-    fx: ({ t }) => <Giratoria t={t} />,
+    under: ({ t }) => <Giratoria t={t} />,
     chars: [
       C("glenn4", "Glenn", 360, [{ t: 0, expr: "surprise" }, { t: w("h", "glenn", 1), expr: "sadness" }]),
       C("noah", "Noah", 700, [{ t: 0, expr: "surprise" }], { facing: -1 }),

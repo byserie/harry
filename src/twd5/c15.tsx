@@ -140,7 +140,7 @@ const scenes: Record<string, SceneSpec> = {
   h: {
     bg: ({ t }) => <Alexandria t={t} />,
     chars: [
-      C("peteA", "Pete", 560, [{ ...lie(90), t: 0 }], { y: 1700 }),
+      C("peteA", "", 560, [{ ...lie(90), t: 0 }], { y: 1660 }),
       C("rick5", "Rick", 520, [{ t: 0, expr: "anger" }, { t: w("h", "saca"), pose: "point", dur: 99 }], { holding: (t) => (t > w("h", "saca") ? <Pistola /> : null) }),
       C("deanna", "Deanna", 200, [{ t: w("h", "grita") - 0.1, talk: 1.4 }, { t: 0, expr: "surprise" }]),
       C("aaron", "", 860, [{ t: 0, expr: "surprise" }], { facing: -1 }),
