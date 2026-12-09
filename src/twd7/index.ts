@@ -7,4 +7,6 @@ import { w7c5 } from "./c5";
 import { w7c6 } from "./c6";
 import { w7c7 } from "./c7";
 import { w7c8 } from "./c8";
-export const TWD7: HorrorDef[] = [w7c1, w7c2, w7c3, w7c4, w7c5, w7c6, w7c7, w7c8];
+import { w7c9 } from "./c9";
+import { w7c10 } from "./c10";
+export const TWD7: HorrorDef[] = [w7c1, w7c2, w7c3, w7c4, w7c5, w7c6, w7c7, w7c8, w7c9, w7c10];
