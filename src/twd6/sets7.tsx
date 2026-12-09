@@ -167,8 +167,8 @@ export const CabanaEastman: React.FC<{ t: number; cell?: boolean }> = ({ t, cell
     <rect x={L} y={1300} width={WW} height={H - 1300} fill="#6a4a30" />
     {cell ? (
       <g stroke="#3a2414" strokeWidth={18}>
-        {Array.from({ length: 6 }).map((_, i) => <line key={i} x1={-360 + i * 90} y1={700} x2={-360 + i * 90} y2={1320} />)}
-        <line x1={-380} y1={720} x2={110} y2={720} />
+        {Array.from({ length: 6 }).map((_, i) => <line key={i} x1={60 + i * 90} y1={700} x2={60 + i * 90} y2={1320} />)}
+        <line x1={40} y1={720} x2={530} y2={720} />
       </g>
     ) : null}
     <g transform={`translate(${900 + Math.sin(t) * 10} 1460)`} stroke={INK} strokeWidth={5}>

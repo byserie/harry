@@ -1,4 +1,6 @@
 import { HorrorDef } from "../terror/horror";
 import { w6c1 } from "./c1";
 import { w6c2 } from "./c2";
-export const TWD6: HorrorDef[] = [w6c1, w6c2];
+import { w6c3 } from "./c3";
+import { w6c4 } from "./c4";
+export const TWD6: HorrorDef[] = [w6c1, w6c2, w6c3, w6c4];
