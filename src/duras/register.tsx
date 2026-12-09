@@ -3,6 +3,7 @@ import { AbsoluteFill, Composition, Still } from "remotion";
 import { DAudio, DurasVideo } from "./View";
 import { Duran } from "./Duran";
 import { Space } from "./art";
+import { OpcionesPersonaje } from "./options";
 import full from "../data/duras1.audio.json";
 import sMarte from "../data/duras1_s_marte.audio.json";
 import sMercurio from "../data/duras1_s_mercurio.audio.json";
@@ -69,6 +70,7 @@ export const DurasCompositions: React.FC = () => (
     {SHORTS.map((s) => (
       <Composition key={s.id} id={s.comp} component={shortComp(s.id, s.audio)} durationInFrames={s.audio.durationInFrames} fps={30} width={1080} height={1920} />
     ))}
+    <Still id="DurasOpciones" component={OpcionesPersonaje} width={1920} height={1080} />
     <Still id="DurasPersonaje" component={Personaje} width={1920} height={1080} />
   </>
 );

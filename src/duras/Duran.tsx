@@ -28,13 +28,19 @@ export type DuranProps = {
   ghost?: boolean;
   opacity?: number;
   look?: number;
+  pal?: Palette;
 };
+
+export type Palette = { shirt: string; pants: string; hair: string; stripe?: string; shoes?: string };
+export const PALETTES: Record<string, Palette> = {
+  rojo: { shirt: "#ff3b3b", pants: "#1f2a52", hair: "#2b1a12", stripe: "#ffffff", shoes: "#ffffff" },
+  magenta: { shirt: "#ff2e93", pants: "#2a1f5c", hair: "#2b1a12", stripe: "#ffd34d", shoes: "#ffd34d" },
+  naranja: { shirt: "#ff7a00", pants: "#13203f", hair: "#2b1a12", stripe: "#ffffff", shoes: "#ffffff" },
+};
+export let DEFAULT_PAL: Palette = PALETTES.rojo;
 
 const INK = "#1b1b2f";
 const SKIN = "#f6c7a1";
-const SHIRT = "#9be22f";
-const PANTS = "#22305a";
-const HAIR = "#2b1a12";
 
 export const mix = (a: string, b: string, k: number) => {
   const p = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
@@ -125,8 +131,11 @@ const Ghost: React.FC<{ t: number; opacity: number }> = ({ t, opacity }) => {
 export const Duran: React.FC<DuranProps> = (p) => {
   const {
     t, x, y, s = 1, face = 1, pose = "idle", expr = "neutral", talk = 0, puff = 0, frost = 0, burn = 0,
-    squash = 0, wind = 0, bubbles = 0, rot = 0, walk = 0, ghost = false, opacity = 1, look = 0,
+    squash = 0, wind = 0, bubbles = 0, rot = 0, walk = 0, ghost = false, opacity = 1, look = 0, pal = DEFAULT_PAL,
   } = p;
+  const SHIRT = pal.shirt;
+  const PANTS = pal.pants;
+  const HAIR = pal.hair;
   const bob = Math.sin(t * 2.4) * 4 * (1 - squash);
   if (ghost) {
     return (
@@ -248,10 +257,11 @@ export const Duran: React.FC<DuranProps> = (p) => {
             <path d={d} stroke={PANTS} strokeWidth={40} strokeLinecap="round" fill="none" />
           </g>
         ))}
-        <ellipse cx={-44 + step * 26} cy={2} rx={36} ry={17} fill="#fff" stroke={INK} strokeWidth={6} />
-        <ellipse cx={44 - step * 26} cy={2} rx={36} ry={17} fill="#fff" stroke={INK} strokeWidth={6} />
+        <ellipse cx={-44 + step * 26} cy={2} rx={36} ry={17} fill={pal.shoes ?? "#fff"} stroke={INK} strokeWidth={6} />
+        <ellipse cx={44 - step * 26} cy={2} rx={36} ry={17} fill={pal.shoes ?? "#fff"} stroke={INK} strokeWidth={6} />
         {/* torso */}
         <rect x={-tw} y={-325} width={tw * 2} height={180} rx={44} fill={shirt} stroke={INK} strokeWidth={7} />
+        {pal.stripe && <rect x={-tw + 4} y={-262} width={tw * 2 - 8} height={22} fill={pal.stripe} />}
         <rect x={-tw + 6} y={-182} width={tw * 2 - 12} height={30} rx={12} fill={PANTS} />
         <Arm side={-1} a={la + (pose === "flail" ? flap : 0)} b={lb} skin={skin} shirt={shirt} puff={puff} />
         <Arm side={1} a={ra + flap} b={rb} skin={skin} shirt={shirt} puff={puff} />
