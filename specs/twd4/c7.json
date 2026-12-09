@@ -1,0 +1,60 @@
+{
+ "id": "w4c7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El Gobernador quería una vida tranquila… y armó un ejército.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 7",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, el Gobernador, ahora Brian, cayó en el campamento de Martínez. Ahora, Martínez lo deja quedarse, pero sin poder."
+  },
+  {
+   "id": "b",
+   "text": "En el campamento hay casas rodantes, fogatas, gente armada. Hay comida y protección. Pero el Gobernador, que antes mandaba un pueblo entero, ahora tiene que obedecer."
+  },
+  {
+   "id": "c",
+   "text": "Una noche, Martínez toma de más y le ofrece el mando del campamento. Pero el Gobernador no quiere compartir. Lo empuja a un pozo de muertos."
+  },
+  {
+   "id": "d",
+   "text": "Martínez se pone a hablar del pasado, de Woodbury, de cuando eran fuertes. El Gobernador lo escucha, callado, mirándolo fijo. Y mientras Martínez se ríe, piensa qué hacer."
+  },
+  {
+   "id": "e",
+   "text": "Ahora mandan dos hermanos, Pete y Mitch. Pete es demasiado bueno, y no quiere robarle a otros. Así que el Gobernador lo hunde en un lago."
+  },
+  {
+   "id": "f",
+   "text": "Los muertos lo tienen. Martínez grita. El Gobernador mira desde arriba sin pestañear. Pantalla negra. Al otro día, dice que fue un accidente."
+  },
+  {
+   "id": "g",
+   "text": "Mitch se queda con él, con miedo. El Gobernador ahora manda todo, otra vez. Y le promete a Lilly y a Meghan que nada malo les va a pasar."
+  },
+  {
+   "id": "h",
+   "text": "Pero el campamento no es seguro. Hay muertos por todos lados. El Gobernador busca un lugar mejor, con cercas y paredes. Y lo encuentra."
+  },
+  {
+   "id": "i",
+   "text": "Tara se enamora de una chica del campamento, Alisha. Lilly se siente segura. Y Meghan juega en el barro cerca del pozo. Pero ese pozo está lleno de muertos, y el Gobernador lo ve."
+  },
+  {
+   "id": "j",
+   "text": "Se acerca a la prisión y la mira con binoculares. Ve a Michonne caminando. Ve a Hershel en la huerta. (pausa) Y en su cara aparece una sonrisa que da miedo."
+  },
+  {
+   "id": "k",
+   "text": "Así que decide mudarse. Agarra el auto, carga a Lilly, a Tara y a Meghan, y se van de noche. Pero la ruta está tapada por una manada. No hay salida. Tienen que volver al campamento."
+  },
+  {
+   "id": "l",
+   "text": "Y el Gobernador se da cuenta: no hay lugar seguro. Solo uno. Uno con cercas y paredes, y gente que él odia. Ahí tiene que ir."
+  }
+ ],
+ "_hook": "El Gobernador quería una vida tranquila… y armó un ejército.",
+ "_q": "¿Martínez tenía que confiar en él? SÍ o NO 👇"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w4c5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "La prisión se llenó de enfermos… y Hershel se quedó solo con ellos.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 5",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick echó a Carol de la prisión. Ahora, en el bloque de los enfermos, Hershel cuida a todos solo. Glenn y Sasha están muy graves."
+  },
+  {
+   "id": "b",
+   "text": "Uno de los enfermos, el doctor Caleb, también se está muriendo. Le dice a Hershel que se vaya, que se va a contagiar. Hershel le contesta: alguien tiene que quedarse."
+  },
+  {
+   "id": "c",
+   "text": "Hershel les da té, les lee la Biblia, les sonríe. Pero cada hora muere alguien, y Hershel tiene que encargarse para que no se levanten."
+  },
+  {
+   "id": "d",
+   "text": "Glenn empeora. Se ahoga, no puede respirar. Hershel y Lizzie lo conectan a una máquina para darle aire. Lizzie tiene diez años, y le salva la vida a Glenn."
+  },
+  {
+   "id": "e",
+   "text": "Maggie golpea la puerta del bloque. Quiere ayudar a su papá. Hershel no la deja pasar. Le dice que la ama, y que se quede afuera, viva."
+  },
+  {
+   "id": "f",
+   "text": "Afuera, la cerca se rompe. Rick y Maggie pelean solos contra los muertos que entran. Carl agarra un rifle y se suma. Rick le dice: ahora te necesito."
+  },
+  {
+   "id": "g",
+   "text": "Adentro, los muertos que se levantaron rodean a Hershel. Sin luz, sin ayuda, Hershel pelea con todo lo que tiene, con su pierna de madera, y gana."
+  },
+  {
+   "id": "h",
+   "text": "Rick le dice a Carl que lo que él hizo con su pistola tiene que terminar. Pero hoy no. Hoy lo necesita. Le da un rifle, y juntos disparan por los huecos de la cerca."
+  },
+  {
+   "id": "i",
+   "text": "Al final, llegan Daryl y los demás con los remedios. Glenn y Sasha se salvan. Hershel se sienta solo, y llora en silencio."
+  },
+  {
+   "id": "j",
+   "text": "Lizzie ve a un muerto en la celda de al lado, y le dice: tranquilo, no pasa nada. Lo llama por su nombre. Hershel la mira, preocupado. La nena no entiende que son peligrosos."
+  },
+  {
+   "id": "k",
+   "text": "Rick le cuenta a Daryl lo de Carol. Daryl se queda quieto, sin hablar. Carol era su mejor amiga."
+  },
+  {
+   "id": "l",
+   "text": "Y esa noche, del otro lado de la ruta, alguien mira la prisión. Tiene un parche en el ojo. (pausa) El Gobernador volvió."
+  },
+  {
+   "id": "m",
+   "text": "Al día siguiente, Rick y Carl salen al patio, y ven la huerta destruida, la cerca en el piso, los chanchos muertos. Rick se saca el uniforme de granjero, y vuelve a ponerse el arma."
+  }
+ ],
+ "_hook": "La prisión se llenó de enfermos… y Hershel se quedó solo con ellos.",
+ "_q": "¿Hershel es el más valiente de la serie? SÍ o NO 👇"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w4c2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Un muerto despertó adentro de la prisión… mientras todos dormían.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 2",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Patrick murió en las duchas y volvió. Ahora es de noche, y camina por el bloque D, donde todos duermen con las puertas abiertas."
+  },
+  {
+   "id": "b",
+   "text": "Entra a una celda, y ataca al que duerme ahí. Los gritos despiertan a todos. Y cada uno que cae, se levanta. En minutos, el bloque D es una pesadilla."
+  },
+  {
+   "id": "c",
+   "text": "Rick, Daryl, Glenn y Michonne bajan a pelear en la oscuridad. Sacan a la gente de las celdas, una por una. Cuando termina, hay doce muertos. Y nadie entiende qué pasó."
+  },
+  {
+   "id": "d",
+   "text": "Entre los muertos está Glenn, que pelea con un cuchillo en la boca de un pasillo. Michonne tira la espada, Daryl dispara la ballesta. Y Carol saca a los chicos de las camas, uno por uno, para esconderlos."
+  },
+  {
+   "id": "e",
+   "text": "Hershel revisa los cuerpos, y encuentra algo raro: los ojos están llenos de sangre, los pulmones rotos. No es una mordida. Es una gripe. Y es contagiosa."
+  },
+  {
+   "id": "f",
+   "text": "Rick junta a todos en el patio, y les explica: los que están enfermos tienen que separarse ya. Nadie quiere dejar a su familia. Pero no hay otra opción."
+  },
+  {
+   "id": "g",
+   "text": "Afuera, los muertos se juntan contra la cerca. Son cientos. Empujan y empujan, y los postes empiezan a doblarse. Rick y Daryl ven que se va a caer."
+  },
+  {
+   "id": "h",
+   "text": "Entonces Rick toma una decisión que le duele. Sube a sus chanchos a la camioneta. Los chanchos que crió con sus manos. Y los usa para alejar a los muertos de la cerca."
+  },
+  {
+   "id": "i",
+   "text": "Uno por uno, los suelta. La manada los sigue y se aleja. Rick mira por el espejo, y se le cae el último pedazo de su vida de granjero."
+  },
+  {
+   "id": "j",
+   "text": "Mientras tanto, Carol le cuenta una historia a una nena, Lizzie, que le pone nombres a los muertos. Le dice que no son monstruos, que son personas distintas. Carol la mira preocupada."
+  },
+  {
+   "id": "k",
+   "text": "Y otra nena, Mika, es demasiado buena. No quiere pelear. Carol le dice: en este mundo, tenés que ser fuerte. Y le enseña a usar un cuchillo."
+  },
+  {
+   "id": "l",
+   "text": "Y entonces aparece Michonne, que vuelve herida. Se torció el tobillo cuando un muerto cayó del puente. Por primera vez la vemos con miedo. Toma a Judith en brazos… y llora sin saber por qué."
+  },
+  {
+   "id": "m",
+   "text": "Rick encuentra un rastro de sangre que va hasta afuera, y en el patio, dos cuerpos quemados. Son Karen y David, los dos primeros enfermos. (pausa) Alguien los mató para frenar la gripe."
+  }
+ ],
+ "_hook": "Un muerto despertó adentro de la prisión… mientras todos dormían.",
+ "_q": "¿Carol hizo bien en enseñarles a pelear a los chicos? SÍ o NO 👇"
+}

@@ -1,0 +1,60 @@
+{
+ "id": "w4c9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick no despertaba… y Carl se quedó solo.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 9",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, la prisión cayó y el grupo se separó. Ahora Rick y Carl caminan por la ruta. Rick está todo golpeado, apenas puede caminar."
+  },
+  {
+   "id": "b",
+   "text": "Carl le grita a su papá. Le dice que todo es su culpa, que no protegió a nadie, que Judith murió por él. Rick no contesta. No tiene fuerzas."
+  },
+  {
+   "id": "c",
+   "text": "Encuentran una casa vacía. Rick se acuesta en el sillón y no se despierta. Carl tiene que hacer todo solo: buscar comida, vigilar, pelear."
+  },
+  {
+   "id": "d",
+   "text": "Carl sale a recorrer las casas del barrio. Entra a una, y un muerto le cae encima. Pelea, se enoja, y se escapa por los pelos. Pierde un zapato."
+  },
+  {
+   "id": "e",
+   "text": "Pero en otra casa encuentra algo increíble: una lata gigante de pudín de chocolate. Más de un kilo. Se sube al techo y se la come entera, solo, mirando el cielo."
+  },
+  {
+   "id": "f",
+   "text": "Carl le habla a su papá dormido. Le dice que ya no lo necesita, que él puede solo. Que es más fuerte. Pero cuando termina de hablar, se le escapan las lágrimas."
+  },
+  {
+   "id": "g",
+   "text": "Mientras tanto, Michonne camina por el bosque con dos muertos encadenados, como antes. Les cortó los brazos para que no la lastimen. Así nadie la ve."
+  },
+  {
+   "id": "h",
+   "text": "Una noche, Michonne sueña con su vida de antes. Con su hijo, Andre. Con su novio, Mike, y su amigo Terry. Todos se reían. Después todo se oscurece."
+  },
+  {
+   "id": "i",
+   "text": "Y se despierta llorando. Mira a los muertos encadenados, y ve que uno se parece a ella. Ese día, los suelta, y decide buscar a los demás."
+  },
+  {
+   "id": "j",
+   "text": "Esa noche, Rick se despierta, y casi se transforma en uno de ellos: tose, no puede hablar. Carl le apunta con la pistola, pero no puede disparar. Lo abraza llorando."
+  },
+  {
+   "id": "k",
+   "text": "Rick se levanta y Carl le dice que lo extraña. Que no era en serio lo que dijo. Rick lo abraza fuerte."
+  },
+  {
+   "id": "l",
+   "text": "Y alguien golpea la puerta. Rick y Carl se asustan. Miran por la mirilla. (pausa) Es Michonne. Los encontró. Rick sonríe, y le dice a Carl: es para vos."
+  }
+ ],
+ "_hook": "Rick no despertaba… y Carl se quedó solo.",
+ "_q": "¿Carl ya era un hombre? SÍ o NO 👇"
+}

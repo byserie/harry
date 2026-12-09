@@ -1,0 +1,60 @@
+{
+ "id": "w4c10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Judith está viva… y nadie lo sabía.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 10",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick y Carl encontraron a Michonne. Ahora vemos qué pasó con los demás. Empezando por Beth y Daryl, que caminan solos por el bosque."
+  },
+  {
+   "id": "b",
+   "text": "Beth quiere encontrar a los demás. Daryl ya no quiere nada. Persiguen un rastro, y ven a dos nenas muertas en las vías. Beth llora. Daryl también."
+  },
+  {
+   "id": "c",
+   "text": "En una casa, Beth encuentra galletas y un vaso de jugo de uva. Se ríe como una nena. Le dice a Daryl que todavía hay cosas lindas en este mundo. Daryl no le cree, pero la sigue."
+  },
+  {
+   "id": "d",
+   "text": "Mientras tanto, Tyreese camina con dos nenas, Lizzie y Mika… y con un bebé en los brazos. Es Judith. ¡Está viva! Tyreese la salvó de la prisión."
+  },
+  {
+   "id": "e",
+   "text": "Pero los muertos los rodean. Tyreese pelea con todo. Las nenas gritan, Judith llora. Y cuando parece que todo termina, aparece Carol. Mata a los muertos y salva a todos."
+  },
+  {
+   "id": "f",
+   "text": "Carol mira a Tyreese. Él no sabe que ella mató a Karen. Ella decide no contarle. Y juntos siguen caminando por las vías."
+  },
+  {
+   "id": "g",
+   "text": "Encuentran un cartel: Terminus. Un lugar seguro para todos. Los que llegan, sobreviven. Carol mira a Tyreese: vamos."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Maggie, Bob y Sasha buscan a Glenn. Maggie revisa el colectivo de la prisión, y no está. Encuentra solo muertos. Pero no pierde la esperanza."
+  },
+  {
+   "id": "i",
+   "text": "Y en la prisión, en una celda, Glenn se despierta, solo. La gripe lo había desmayado. Todo está quemado, lleno de muertos. Sale con armadura antidisturbios."
+  },
+  {
+   "id": "j",
+   "text": "Afuera encuentra a Tara, sentada sola, llorando. Ella venía con el Gobernador. Glenn no sabe, pero le pide ayuda. Juntos se van a buscar a Maggie."
+  },
+  {
+   "id": "k",
+   "text": "En la ruta, Glenn se desmaya otra vez. Tara pelea sola. Y de pronto, unos disparos salvan a los dos. Un camión frena, y baja un hombre enorme, pelirrojo. Abraham."
+  },
+  {
+   "id": "l",
+   "text": "Con él viene una chica, Rosita, y un hombre raro con peinado de hongo, Eugene. Abraham les dice: este hombre tiene la cura. Vamos a Washington. (pausa) ¿Quieren venir?"
+  }
+ ],
+ "_hook": "Judith está viva… y nadie lo sabía.",
+ "_q": "¿Tyreese es el mejor papá de la serie? SÍ o NO 👇"
+}

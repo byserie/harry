@@ -1,0 +1,60 @@
+{
+ "id": "w4c14",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Carol tuvo que tomar la decisión más difícil de su vida.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 14",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, se llevaron a Beth y Daryl se unió a los Reclamadores. Ahora Carol, Tyreese, Lizzie, Mika y Judith caminan hacia Terminus."
+  },
+  {
+   "id": "b",
+   "text": "Encuentran una casa preciosa en el medio del campo, con un árbol de nueces y un aljibe. Carol dice que podrían quedarse a vivir ahí para siempre."
+  },
+  {
+   "id": "c",
+   "text": "Tyreese le cuenta a Carol que en la prisión, cuando Karen murió, él quería matar al culpable. Y que ahora ya no sabe lo que quiere. Carol lo escucha, con un nudo en la garganta."
+  },
+  {
+   "id": "d",
+   "text": "Pero Lizzie sigue rara. Juega con un muerto en el campo, como si fuera su amigo. Carol la ve y la frena. Lizzie le grita: ¡no le hagas daño!"
+  },
+  {
+   "id": "e",
+   "text": "Mika es distinta. Es buena, pero entiende el mundo. Le dice a Carol: Lizzie no está bien. Tiene la cabeza confundida."
+  },
+  {
+   "id": "f",
+   "text": "Carol le enseña a Lizzie a disparar. Le dice: tenés que entender, no son personas, son peligrosos. Lizzie dice que sí, pero no lo entiende."
+  },
+  {
+   "id": "g",
+   "text": "Un día, Carol y Tyreese vuelven a la casa, y encuentran a Lizzie con un cuchillo, sonriendo. Mika está en el suelo. Pantalla negra."
+  },
+  {
+   "id": "h",
+   "text": "Carol y Tyreese encuentran humo a lo lejos: un incendio. Carol dice que tiene que haber más gente cerca. Y por un momento, sienten que van a estar bien."
+  },
+  {
+   "id": "i",
+   "text": "Lizzie les dice: no se preocupen. Va a volver. Ella va a volver. Y apunta a Judith. Carol y Tyreese entienden que Lizzie es un peligro para todos."
+  },
+  {
+   "id": "j",
+   "text": "Carol se lleva a Lizzie afuera. Le dice: mirá las flores, Lizzie. Mirá las flores. (pausa) Pantalla negra. Se escucha un disparo."
+  },
+  {
+   "id": "k",
+   "text": "Esa noche, Carol le confiesa todo a Tyreese. Que fue ella quien mató a Karen y a David. Le da la pistola. Le dice: hacé lo que tengas que hacer."
+  },
+  {
+   "id": "l",
+   "text": "Tyreese la mira. Llora. Y le dice: te perdono. Pero no lo voy a olvidar nunca. Al otro día, Carol, Tyreese y Judith siguen camino a Terminus."
+  }
+ ],
+ "_hook": "Carol tuvo que tomar la decisión más difícil de su vida.",
+ "_q": "¿Carol hizo lo correcto? SÍ o NO 👇"
+}

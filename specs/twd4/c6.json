@@ -1,0 +1,60 @@
+{
+ "id": "w4c6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El Gobernador empezó de nuevo… con otro nombre.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 6",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, el Gobernador apareció mirando la prisión. Ahora volvemos a lo que pasó después de que mató a su propia gente."
+  },
+  {
+   "id": "b",
+   "text": "Martínez y los demás lo abandonaron. El Gobernador camina solo por la ruta. Con barba, sucio, sin nada. Deja de ser el Gobernador."
+  },
+  {
+   "id": "c",
+   "text": "Mira las fotos de su hija, Penny, una por una, y las quema. Quema también Woodbury en su mente. Una noche, se sienta en una ruta y espera que los muertos lo encuentren. Pero no viene nadie."
+  },
+  {
+   "id": "d",
+   "text": "Un día, encuentra un edificio donde vive una familia: un abuelo enfermo, dos hermanas, Lilly y Tara, y una nena, Meghan. Él les dice que se llama Brian."
+  },
+  {
+   "id": "e",
+   "text": "Les trae remedios, le enseña a Meghan a jugar ajedrez. Meghan lo hace sonreír, como su hija Penny. Y por primera vez en mucho tiempo, es bueno."
+  },
+  {
+   "id": "f",
+   "text": "Lilly es enfermera. Tara es policía. Ellas lo cuidan, le dan un lugar. Y el Gobernador empieza a contar mentiras: que es un hombre común, que perdió a su familia, que no hizo nada malo."
+  },
+  {
+   "id": "g",
+   "text": "Pero el abuelo muere, y se transforma. El Gobernador lo frena con un tanque de oxígeno, delante de Meghan, para salvarlas. Lilly lo mira, y lo abraza."
+  },
+  {
+   "id": "h",
+   "text": "Una noche, Meghan le pregunta qué le pasó en el ojo. Él le sonríe, y le dice: un accidente. Y le cuenta que antes tenía una hija igual a ella. Meghan lo abraza."
+  },
+  {
+   "id": "i",
+   "text": "Se van juntos. En la ruta, caen en un pozo lleno de muertos. El Gobernador mata a todos, con las manos, y saca a Meghan en brazos."
+  },
+  {
+   "id": "j",
+   "text": "Y cuando salen del pozo, alguien los está mirando desde arriba. Es Martínez. (pausa) Y Martínez tiene un campamento lleno de gente armada."
+  },
+  {
+   "id": "k",
+   "text": "Lilly le da un beso. Tara empieza a confiar en él. Y por un momento, parece que el Gobernador se va a quedar así para siempre: Brian, el hombre bueno."
+  },
+  {
+   "id": "l",
+   "text": "Martínez lo reconoce, lo mira de arriba abajo. Le pregunta: ¿Brian? ¿Te cambiaste el nombre? El Gobernador no contesta. (pausa) Y Martínez decide no contarle a nadie quién es."
+  }
+ ],
+ "_hook": "El Gobernador empezó de nuevo… con otro nombre.",
+ "_q": "¿El Gobernador puede cambiar? SÍ o NO 👇"
+}

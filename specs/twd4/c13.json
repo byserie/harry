@@ -1,0 +1,60 @@
+{
+ "id": "w4c13",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Se llevaron a Beth en un auto… y Daryl se quedó solo.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 13",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Daryl y Beth quemaron la cabaña. Ahora encuentran una casa de pompas fúnebres, limpia, con comida. Parece que alguien la cuida."
+  },
+  {
+   "id": "b",
+   "text": "Beth canta en el piano. Daryl la mira desde la puerta. Se ríen juntos. Daryl le dice que podrían quedarse ahí. Que tal vez no es tan malo."
+  },
+  {
+   "id": "c",
+   "text": "Daryl cocina, Beth arregla las flores. Ponen la mesa, y por un rato parece una casa de verdad. Un perro aparece en la puerta, y Daryl lo sigue: no era un perro. Eran los muertos."
+  },
+  {
+   "id": "d",
+   "text": "Pero una noche, los muertos entran a la casa. Daryl le grita a Beth que corra. Ella sale por el frente. Él los distrae por atrás."
+  },
+  {
+   "id": "e",
+   "text": "Daryl llega a la ruta. Y ve un auto negro alejándose a toda velocidad. Con una cruz blanca en el vidrio de atrás. Beth no está."
+  },
+  {
+   "id": "f",
+   "text": "Daryl corre detrás del auto, toda la noche, hasta que no puede más. Se cae en el medio de la ruta."
+  },
+  {
+   "id": "g",
+   "text": "Mientras tanto, Maggie, Bob y Sasha siguen buscando a Glenn. Maggie deja mensajes pintados en carteles: Glenn, andá a Terminus."
+  },
+  {
+   "id": "h",
+   "text": "Sasha quiere quedarse en un edificio seguro. Maggie quiere seguir. Se separan, y se reencuentran en el camino. Bob les dice: hay que mantener la esperanza."
+  },
+  {
+   "id": "i",
+   "text": "Bob le cuenta a Sasha que, cuando la prisión cayó, él pensó que era el fin. Pero que ahora tiene esperanza. Sasha le dice que está loco. Bob se ríe."
+  },
+  {
+   "id": "j",
+   "text": "Y Daryl, solo y destrozado, se encuentra con un grupo de hombres. Es el mismo grupo que Rick vio en la casa. Joe es el jefe. Se llaman los Reclamadores."
+  },
+  {
+   "id": "k",
+   "text": "Sasha y Bob se dan un beso. Y Maggie, a la mañana siguiente, ya se fue, sola, a buscar a Glenn. Bob y Sasha la siguen por las vías."
+  },
+  {
+   "id": "l",
+   "text": "Joe le dice a Daryl que se una a ellos. Que las reglas son simples: si algo es tuyo, decís que es tuyo. Daryl no tiene a nadie. (pausa) Y decide quedarse con ellos."
+  }
+ ],
+ "_hook": "Se llevaron a Beth en un auto… y Daryl se quedó solo.",
+ "_q": "¿Daryl hizo bien en unirse a los Reclamadores? SÍ o NO 👇"
+}

@@ -1,0 +1,60 @@
+{
+ "id": "w4c1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Vivían en paz en la prisión… hasta que alguien tosió.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 1",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En la temporada anterior, el Gobernador atacó la prisión, y Rick trajo a la gente de Woodbury a vivir con ellos. Ahora pasaron varios meses, y la prisión parece un pueblo."
+  },
+  {
+   "id": "b",
+   "text": "Hay una huerta, chanchos, chicos jugando. Rick dejó el arma y ahora es granjero. Planta tomates, y no quiere saber nada con mandar. Ahora decide un consejo: Daryl, Carol, Hershel, Glenn y Sasha."
+  },
+  {
+   "id": "c",
+   "text": "Daryl es el héroe de todos. Los chicos lo siguen, le traen comida, lo aman. Él no sabe dónde meterse. Y Carol, a escondidas, les enseña a los chicos a usar cuchillos."
+  },
+  {
+   "id": "d",
+   "text": "Un grupo sale a buscar comida a un supermercado gigante. Van Daryl, Glenn, Michonne, Tyreese, y uno nuevo, Bob, que dice ser médico del ejército. Y Zach, el novio de Beth."
+  },
+  {
+   "id": "e",
+   "text": "Adentro está lleno de cosas. Pero Bob tira una botella de vino por accidente, y arriba, en el techo, hay un helicóptero estrellado con una manada encima."
+  },
+  {
+   "id": "f",
+   "text": "El techo se rompe. Los muertos caen del cielo, uno detrás del otro. Corren todos. Bob queda atrapado, y Daryl lo saca de un tirón. Pero Zach… no llega a salir."
+  },
+  {
+   "id": "g",
+   "text": "Daryl vuelve y se lo cuenta a Beth. Ella no llora. Dice que ya no llora más por nadie, que así es más fácil. Daryl la mira, y no sabe qué contestar."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Rick está en el bosque revisando trampas, y encuentra a una mujer, Clara, flaca, sucia, temblando. Le pide ayuda para ella y su marido."
+  },
+  {
+   "id": "i",
+   "text": "Rick la sigue a su campamento. Pero el marido… es solo una cabeza de muerto, envuelta en una bolsa. Y Clara saca un cuchillo. Quería dársela a su marido como comida."
+  },
+  {
+   "id": "j",
+   "text": "Rick la frena. Ella le pregunta: ¿no hiciste cosas malas para sobrevivir? Y antes de que Rick conteste, se clava el cuchillo. Pantalla negra. Rick vuelve en silencio."
+  },
+  {
+   "id": "k",
+   "text": "Esa noche, en la prisión, un chico, Patrick, se siente mal. Tose, transpira, le arde todo. Va a las duchas, y cae al piso. Nadie lo ve."
+  },
+  {
+   "id": "l",
+   "text": "Y Patrick… abre los ojos. Pero ya no es Patrick. Sale caminando por el pasillo, despacio, hacia las celdas donde todos duermen. (pausa) Hay algo adentro de la prisión."
+  }
+ ],
+ "_hook": "Vivían en paz en la prisión… hasta que alguien tosió.",
+ "_q": "¿Rick tendría que haber dejado las armas? SÍ o NO 👇"
+}

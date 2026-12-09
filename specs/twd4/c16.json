@@ -1,0 +1,64 @@
+{
+ "id": "w4c16",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Llegaron a Terminus… y era una trampa.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 16",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Glenn y Maggie se reencontraron y llegaron a Terminus. Ahora Rick, Carl y Michonne caminan por las vías, cerca del mismo lugar."
+  },
+  {
+   "id": "b",
+   "text": "Rick le cuenta a Michonne que antes no podía hablar de Lori. Que Carl le recuerda todo lo que hizo mal. Michonne le dice: estás haciendo lo mejor posible."
+  },
+  {
+   "id": "c",
+   "text": "Esa noche, cerca del fuego, aparecen los Reclamadores. Joe le apunta a Rick con una pistola en la cabeza. Y entre ellos está Daryl."
+  },
+  {
+   "id": "d",
+   "text": "Daryl intenta frenarlos. Les dice que Rick es un buen hombre, que lo deje ir. Los Reclamadores le pegan a Daryl hasta tirarlo al suelo."
+  },
+  {
+   "id": "e",
+   "text": "Y uno de ellos agarra a Carl. Joe se ríe: vamos a hacerte sufrir, Rick. Tu hijo primero, después la mujer. Y Rick los mira, y algo se le enciende."
+  },
+  {
+   "id": "f",
+   "text": "Rick le da un cabezazo a Joe. Ruedan por el suelo. Joe lo tiene agarrado. Rick no puede moverse. Y entonces, Rick hace algo salvaje. Pantalla negra."
+  },
+  {
+   "id": "g",
+   "text": "Cuando vuelve la imagen, Joe está tirado. Rick tiene la cara manchada, la mirada perdida. Michonne lo mira. Carl lo mira. Daryl también."
+  },
+  {
+   "id": "h",
+   "text": "Rick no le hace nada al hombre que agarró a Carl: lo deja en manos de Daryl. Esa noche nadie duerme. Rick le dice a Carl: perdón por lo que viste."
+  },
+  {
+   "id": "i",
+   "text": "Al día siguiente llegan a Terminus. Entran por atrás, con cuidado. Mary está asando carne. Les ofrece un plato. Les dice: bienvenidos."
+  },
+  {
+   "id": "j",
+   "text": "Pero Rick ve cosas raras. Uno de ellos tiene el reloj de Hershel. Otro tiene la armadura de Glenn. Otro tiene el poncho de Maggie. (pausa) Rick saca la pistola."
+  },
+  {
+   "id": "k",
+   "text": "Empiezan los disparos. Corren por los pasillos. Ven velas, fotos de gente muerta, un cartel que dice: nunca más confíen. Los empujan hacia un vagón de tren."
+  },
+  {
+   "id": "l",
+   "text": "Los encierran adentro. Rick, Daryl, Michonne y Carl, en la oscuridad. Y en el vagón no están solos: están Glenn, Maggie, Abraham, todos."
+  },
+  {
+   "id": "m",
+   "text": "Rick se acerca a la puerta. Mira por las rejas. Y dice, tranquilo: se van a sentir muy tontos cuando sepan a quién están encerrando. (pausa) Continuará en la Temporada 5."
+  }
+ ],
+ "_hook": "Llegaron a Terminus… y era una trampa.",
+ "_q": "¿El mejor final de temporada? SÍ o NO 👇"
+}

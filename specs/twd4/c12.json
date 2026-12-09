@@ -1,0 +1,60 @@
+{
+ "id": "w4c12",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Daryl y Beth se emborracharon… y Daryl contó todo.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 12",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick escapó de un grupo peligroso. Ahora volvemos con Daryl y Beth, que caminan solos por el bosque, sin hablar."
+  },
+  {
+   "id": "b",
+   "text": "Beth le dice a Daryl que nunca tomó alcohol. Que quiere probar antes de morir. Daryl se ríe. Le dice que no hay alcohol por acá."
+  },
+  {
+   "id": "c",
+   "text": "Pero encuentran un club de golf, y adentro una botella. Beth la quiere tomar. Daryl se la quita. Le dice: tu primer trago no va a ser esto."
+  },
+  {
+   "id": "d",
+   "text": "Beth y Daryl pelean contra unos muertos en el club de golf. Beth casi muere, y Daryl la salva. Le grita que tenga cuidado. Ella le grita que deje de tratarla como a una nena."
+  },
+  {
+   "id": "e",
+   "text": "Y la lleva a una cabaña perdida en el bosque, donde su hermano Merle tenía licor casero. Se sientan en el porche, toman, y juegan a un juego: yo nunca."
+  },
+  {
+   "id": "f",
+   "text": "Beth pregunta: yo nunca estuve preso. Daryl no toma. Yo nunca me enamoré. Beth toma. Y Daryl se empieza a enojar."
+  },
+  {
+   "id": "g",
+   "text": "Daryl le grita. Le cuenta que antes del fin del mundo no era nadie. Que vivía en una casa como esta, con Merle. Que bebía, que robaba, que no servía para nada."
+  },
+  {
+   "id": "h",
+   "text": "Y después, de golpe, llora. Le dice que debería haber salvado a Hershel. Que cree que fue su culpa. Beth lo abraza."
+  },
+  {
+   "id": "i",
+   "text": "Beth le dice: vos no sos como Merle. Sos mejor. Y algún día, cuando yo no esté, vas a extrañarme."
+  },
+  {
+   "id": "j",
+   "text": "Daryl le cuenta que, el día que todo empezó, él estaba cazando ardillas con Merle. Que ni siquiera se dio cuenta de que el mundo se terminaba. Beth se ríe, y él también."
+  },
+  {
+   "id": "k",
+   "text": "Antes de irse, prenden fuego la cabaña. Toda la vida vieja de Daryl se quema. Y Beth y Daryl le hacen un gesto, como diciendo adiós."
+  },
+  {
+   "id": "l",
+   "text": "Siguen caminando. Por primera vez, sonríen los dos. (pausa) Pero el bosque los está mirando."
+  }
+ ],
+ "_hook": "Daryl y Beth se emborracharon… y Daryl contó todo.",
+ "_q": "¿Daryl y Beth hacen buena pareja? SÍ o NO 👇"
+}

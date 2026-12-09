@@ -1,0 +1,60 @@
+{
+ "id": "w4c4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick tuvo que decidir… qué hacer con Carol.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 4",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Carol le confesó a Rick que mató a Karen y David. Ahora, Rick y Carol salen juntos a buscar remedios a un pueblo."
+  },
+  {
+   "id": "b",
+   "text": "En una casa encuentran a dos chicos, Sam y Ally, que piden ayuda. Carol les enseña a sobrevivir. Rick les dice que vuelvan antes que oscurezca. Pero nunca vuelven."
+  },
+  {
+   "id": "c",
+   "text": "Carol le dice a Rick que tuvo que hacerlo. Que si no, la gripe los mataba a todos. Rick le pregunta: ¿y si la hubieras matado a mi hijo? Carol baja la mirada."
+  },
+  {
+   "id": "d",
+   "text": "Más tarde, encuentran un reloj de Ally al lado de un muerto. Rick entiende que Carol tiene razón: el mundo es cruel. Pero no puede olvidar lo que ella hizo."
+  },
+  {
+   "id": "e",
+   "text": "Mientras tanto, Daryl, Michonne, Bob y Tyreese llegan a la facultad. Está llena de muertos colgados del techo, que caen cuando los tocan."
+  },
+  {
+   "id": "f",
+   "text": "Encuentran los remedios. Llenan las mochilas. Pero Bob se cae en la escalera, y casi lo muerden. Daryl lo salva, y ve que en la mochila de Bob hay una botella de licor."
+  },
+  {
+   "id": "g",
+   "text": "Daryl le grita: ¿arriesgaste a todos por una botella? Le quiere romper la cara. Bob le dice que no puede dejarla. Daryl lo agarra del cuello: si tomás antes de que los enfermos tengan los remedios, te mato."
+  },
+  {
+   "id": "h",
+   "text": "Bob les cuenta que su grupo anterior murió, uno tras otro, y que él siempre sobrevivía. Dice que el licor es lo único que lo hace dormir. Michonne lo escucha, y le pone la mano en el hombro."
+  },
+  {
+   "id": "i",
+   "text": "De vuelta en el pueblo, Rick y Carol terminan de cargar el auto. Rick la mira, y le dice que no puede volver a la prisión. Que Tyreese la mataría."
+  },
+  {
+   "id": "j",
+   "text": "Y Michonne le confiesa a Daryl que todavía busca al Gobernador. Que va a seguir buscando hasta encontrarlo. Daryl le dice: ya está, dejalo. Pero ella no puede."
+  },
+  {
+   "id": "k",
+   "text": "Le deja comida, un arma y el auto. Carol no discute. Lo mira y le dice: no sos el mismo, Rick. (pausa) Rick se va solo. Y Carol queda en la ruta, mirando cómo se aleja."
+  },
+  {
+   "id": "l",
+   "text": "Rick vuelve a la prisión con el auto lleno de remedios. Hershel lo recibe con una sonrisa. Rick tiene que contarle a todos lo que hizo con Carol, y todavía no sabe cómo."
+  }
+ ],
+ "_hook": "Rick tuvo que decidir… qué hacer con Carol.",
+ "_q": "¿Rick hizo bien en echar a Carol? SÍ o NO 👇"
+}

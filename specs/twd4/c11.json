@@ -1,0 +1,64 @@
+{
+ "id": "w4c11",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick se escondió debajo de una cama… y el enemigo se acostó arriba.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 11",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Judith apareció viva con Tyreese y Carol, y Glenn conoció a Abraham. Ahora Rick, Carl y Michonne viven en la casa del barrio."
+  },
+  {
+   "id": "b",
+   "text": "Rick está mejor. Michonne y Carl salen a buscar comida juntos. Michonne le cuenta a Carl que tenía un hijo, Andre. Carl la escucha, y se hacen amigos."
+  },
+  {
+   "id": "c",
+   "text": "Michonne y Carl entran a una casa con un cuarto de bebé, con dibujos en la pared. Carl ve el cuarto y piensa en Judith. Michonne lo abraza, y le dice: la extrañamos los dos."
+  },
+  {
+   "id": "d",
+   "text": "Mientras tanto, Rick se queda dormido en la casa. Y lo despiertan voces. Entra un grupo de hombres armados, muy peligrosos. Rick se mete debajo de la cama."
+  },
+  {
+   "id": "e",
+   "text": "Uno de los hombres se tira en la cama donde está Rick. A centímetros de su cara. Rick ni respira. El hombre se duerme encima de él."
+  },
+  {
+   "id": "f",
+   "text": "Los hombres discuten por la cama. Pelean entre ellos. Uno de ellos, el jefe, se llama Joe. Y Rick ve sus botas desde el piso."
+  },
+  {
+   "id": "g",
+   "text": "Rick se arrastra despacio, sale por la ventana, y escapa sin que lo vean. Corre a buscar a Carl y a Michonne antes de que vuelvan."
+  },
+  {
+   "id": "h",
+   "text": "Afuera, uno de los hombres atrapa a otro, y lo ahorca en el pasto. Rick lo ve todo por la ventana. Entiende que, si lo encuentran, no tiene ninguna oportunidad."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Glenn se despierta en el camión de Abraham, y quiere volver a buscar a Maggie. Abraham no quiere perder tiempo. Glenn se baja igual."
+  },
+  {
+   "id": "j",
+   "text": "Abraham se enoja y lo sigue. Pelean, se tiran golpes. Y Eugene, para frenarlos, dispara al aire… y le rompe el tanque de nafta al camión."
+  },
+  {
+   "id": "k",
+   "text": "Eugene les explica, muy serio, que es científico. Que sabe qué causó todo esto. Y que en Washington pueden revertirlo. Que hay que llevarlo ahí."
+  },
+  {
+   "id": "l",
+   "text": "Rick encuentra a Carl y a Michonne en la ruta. Les dice: no podemos volver. Hay que irnos ya. (pausa) Y ven el mismo cartel: Terminus. Santuario para todos."
+  },
+  {
+   "id": "m",
+   "text": "Rosita y Tara se hacen amigas en el camino. Abraham le habla a Glenn de su familia, que perdió al principio de todo. Y Glenn entiende por qué Abraham necesita llegar a Washington."
+  }
+ ],
+ "_hook": "Rick se escondió debajo de una cama… y el enemigo se acostó arriba.",
+ "_q": "¿Eugene tiene la cura? SÍ o NO 👇"
+}

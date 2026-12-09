@@ -1,0 +1,72 @@
+{
+ "id": "w4c8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El Gobernador volvió con un tanque… y la prisión cayó.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 8",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, el Gobernador encontró la prisión y armó un ejército. Ahora vuelve con un tanque de guerra. Y con dos rehenes: Hershel y Michonne."
+  },
+  {
+   "id": "b",
+   "text": "Rick ve el tanque, a los hombres armados, a Hershel y a Michonne de rodillas, atados. Le dice a todos que preparen las armas, pero que nadie dispare hasta que él diga."
+  },
+  {
+   "id": "c",
+   "text": "Rick sale a hablar con él. Le pide que vivan todos juntos, que pueden olvidar la guerra. Le dice: todos ya cambiamos. Podemos volver."
+  },
+  {
+   "id": "d",
+   "text": "Hershel mira a Rick y le sonríe. Una sonrisa en paz. Él ya sabe lo que va a pasar. Rick lo mira y no puede hacer nada."
+  },
+  {
+   "id": "e",
+   "text": "El Gobernador lo escucha. Duda. Lo mira a Hershel, que le sonríe. Y dice una sola palabra: mentiroso."
+  },
+  {
+   "id": "f",
+   "text": "Saca la espada de Michonne, y ataca a Hershel. Pantalla negra. Rick grita. Y empieza la guerra."
+  },
+  {
+   "id": "g",
+   "text": "El tanque derriba la cerca. Las balas vuelan por todos lados. Los muertos entran por los agujeros. Lizzie y Mika, las nenas, disparan para proteger a los demás."
+  },
+  {
+   "id": "h",
+   "text": "Meghan, la nena del Gobernador, se esconde en el barro. Un muerto la encuentra. Lilly llega tarde. Pantalla negra. Y el Gobernador lo ve, y algo se le rompe por dentro."
+  },
+  {
+   "id": "i",
+   "text": "Daryl usa a un muerto como escudo, y destruye el tanque con una granada en el cañón. Tyreese protege a las nenas. Y Lizzie le salva la vida a Tyreese disparándole a dos hombres."
+  },
+  {
+   "id": "j",
+   "text": "Rick y el Gobernador pelean cuerpo a cuerpo, en el barro. El Gobernador lo ahorca. Rick no puede respirar."
+  },
+  {
+   "id": "k",
+   "text": "Y de pronto, Michonne le clava la espada al Gobernador por la espalda. Lo deja tirado. Y Lilly, la mujer que lo quería, aparece y le dispara."
+  },
+  {
+   "id": "l",
+   "text": "Pero la prisión está perdida. Se quema, se llena de muertos. Todos corren hacia el bosque, cada uno por su lado."
+  },
+  {
+   "id": "m",
+   "text": "Beth y Daryl salen por un lado. Maggie, Bob y Sasha por otro. Glenn está tirado en un colectivo, desmayado por la gripe. Michonne camina sola. Y Carol… sigue en algún lugar del bosque."
+  },
+  {
+   "id": "n",
+   "text": "Rick y Carl buscan a Judith. Encuentran la sillita de la bebé… vacía, en el pasto. Carl grita. Rick cae de rodillas."
+  },
+  {
+   "id": "o",
+   "text": "Rick y Carl se alejan juntos, solos, cubiertos de barro. Detrás, la prisión arde. (pausa) El grupo se rompió. Y nadie sabe quién sobrevivió."
+  }
+ ],
+ "_hook": "El Gobernador volvió con un tanque… y la prisión cayó.",
+ "_q": "¿El mejor capítulo de toda la serie? SÍ o NO 👇"
+}

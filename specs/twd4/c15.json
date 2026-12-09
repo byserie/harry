@@ -1,0 +1,60 @@
+{
+ "id": "w4c15",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Glenn y Maggie se reencontraron… en un túnel lleno de muertos.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 15",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Carol tomó la decisión más difícil de su vida. Ahora Glenn, Tara, Abraham, Rosita y Eugene caminan por las vías, buscando a Maggie."
+  },
+  {
+   "id": "b",
+   "text": "Glenn encuentra los carteles que dejó Maggie. Andá a Terminus, firmado Maggie. Glenn sonríe por primera vez en días."
+  },
+  {
+   "id": "c",
+   "text": "Abraham quiere llevar a Eugene a Washington. Glenn quiere ir a Terminus. Discuten. Pero Eugene, que es muy lento, termina ayudando a Glenn."
+  },
+  {
+   "id": "d",
+   "text": "Bob, Sasha y Maggie encuentran los carteles de Terminus en las vías. Maggie corre, con la esperanza en la cara. Sasha la sigue. Bob les dice que no la van a perder."
+  },
+  {
+   "id": "e",
+   "text": "Glenn y Tara entran a un túnel oscuro, larguísimo, para llegar más rápido. Tara se lastima la pierna. Hay muertos atrapados en el derrumbe."
+  },
+  {
+   "id": "f",
+   "text": "Abraham les dice a todos que Eugene es la persona más importante del mundo. Eugene asiente, muy serio, comiendo de una lata. Rosita se ríe de los dos."
+  },
+  {
+   "id": "g",
+   "text": "Los muertos se acercan, cientos, en la oscuridad. Glenn y Tara están atrapados. No tienen balas. Se miran, y se toman de la mano."
+  },
+  {
+   "id": "h",
+   "text": "Y de golpe, luces. Disparos. Del otro lado del túnel, aparecen Maggie, Sasha y Bob. Y con ellos, Abraham y Rosita, que dieron la vuelta."
+  },
+  {
+   "id": "i",
+   "text": "Glenn y Maggie se miran a través del túnel. Corren. Se abrazan. Se besan. Todos se ríen, por primera vez en meses."
+  },
+  {
+   "id": "j",
+   "text": "Glenn le da a Maggie una foto que guardó todo este tiempo. Maggie la quema. Le dice: ya no la necesitamos. Ahora estamos juntos."
+  },
+  {
+   "id": "k",
+   "text": "Eugene le confiesa a Glenn que no sabe pelear, que no sabe cazar, que solo sabe pensar. Glenn le dice que eso también sirve."
+  },
+  {
+   "id": "l",
+   "text": "Todos llegan a Terminus juntos. Es un lugar tranquilo, con flores. Una mujer, Mary, les sonríe y les ofrece comida. (pausa) Demasiado tranquilo."
+  }
+ ],
+ "_hook": "Glenn y Maggie se reencontraron… en un túnel lleno de muertos.",
+ "_q": "¿El reencuentro más lindo de la serie? SÍ o NO 👇"
+}

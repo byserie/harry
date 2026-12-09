@@ -1,0 +1,68 @@
+{
+ "id": "w4c3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Alguien mató a su novia… y Tyreese se volvió loco.",
+ "jump": "TEMPORADA 4 · CAPÍTULO 3",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, encontraron quemados a Karen y David, los primeros enfermos. Ahora Tyreese está destrozado. Karen era su novia."
+  },
+  {
+   "id": "b",
+   "text": "Tyreese le grita a Rick que encuentre al culpable. Rick intenta calmarlo, y Tyreese le pega. Rick se enoja, y le da una paliza enorme. No lo puede frenar nadie."
+  },
+  {
+   "id": "c",
+   "text": "Mientras Rick se lava las manos ensangrentadas, se mira al espejo. Ve al hombre de antes, el que mataba sin pensar. El granjero que quería ser desaparece de golpe."
+  },
+  {
+   "id": "d",
+   "text": "La gripe crece. Ya hay más de veinte enfermos, y Glenn y Sasha también se contagiaron. Los separan en otro bloque para que no contagien a los demás."
+  },
+  {
+   "id": "e",
+   "text": "Hershel recuerda algo: hay una facultad de veterinaria a cincuenta kilómetros, con remedios para animales que sirven para la gripe. Daryl, Michonne, Bob y Tyreese salen a buscarlos."
+  },
+  {
+   "id": "f",
+   "text": "En la ruta, la radio del auto agarra una voz, y Daryl se distrae. Y de golpe, frente a ellos, una manada gigante, miles de muertos que cubren todo el camino."
+  },
+  {
+   "id": "g",
+   "text": "Arriba, en el cielo, ni un pájaro. Abajo, la manada no termina nunca. Bob grita que no hay salida, y Michonne le tapa la boca. Si los escuchan, mueren todos."
+  },
+  {
+   "id": "h",
+   "text": "Rodean el auto, lo golpean, rompen los vidrios. Salen corriendo hacia el bosque. Tyreese queda atrás, solo, rodeado. Pelea con un martillo contra todos."
+  },
+  {
+   "id": "i",
+   "text": "Y cuando todos piensan que murió, Tyreese aparece, cubierto de barro, vivo. No dice nada. Siguen caminando."
+  },
+  {
+   "id": "j",
+   "text": "Mientras tanto, Hershel sale al bosque a buscar hierbas para el té de los enfermos. Carl va con él. Hershel le dice: tenemos que arriesgarnos, si no, no vale la pena."
+  },
+  {
+   "id": "k",
+   "text": "Hershel junta las bayas, y un muerto aparece detrás de un árbol. Carl lo salva con un tiro. Hershel le agradece, y le dice que tiene que ir a cuidar a los enfermos aunque se contagie."
+  },
+  {
+   "id": "l",
+   "text": "Rick encuentra a Carol junto al agua. La mira, y le pregunta lo que nadie se animaba. ¿Vos mataste a Karen y a David?"
+  },
+  {
+   "id": "m",
+   "text": "Antes de entrar al bloque de los enfermos, Hershel le da un beso a Maggie y a Beth. Maggie no quiere dejarlo. Él le dice: soy médico. No puedo mirar desde afuera."
+  },
+  {
+   "id": "n",
+   "text": "Carol lo mira tranquila, sin llorar. Y le dice: sí. Para salvarnos a todos. (pausa) Rick se queda mudo. Y Carol se va, como si no hubiera dicho nada."
+  }
+ ],
+ "_hook": "Alguien mató a su novia… y Tyreese se volvió loco.",
+ "_q": "¿Carol hizo bien en matar a Karen? SÍ o NO 👇"
+}
