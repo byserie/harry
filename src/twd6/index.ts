@@ -13,4 +13,6 @@ import { w6c11 } from "./c11";
 import { w6c12 } from "./c12";
 import { w6c13 } from "./c13";
 import { w6c14 } from "./c14";
-export const TWD6: HorrorDef[] = [w6c1, w6c2, w6c3, w6c4, w6c5, w6c6, w6c7, w6c8, w6c9, w6c10, w6c11, w6c12, w6c13, w6c14];
+import { w6c15 } from "./c15";
+import { w6c16 } from "./c16";
+export const TWD6: HorrorDef[] = [w6c1, w6c2, w6c3, w6c4, w6c5, w6c6, w6c7, w6c8, w6c9, w6c10, w6c11, w6c12, w6c13, w6c14, w6c15, w6c16];
