@@ -432,7 +432,7 @@ const Final: React.FC<{ sp: SP }> = ({ sp }) => {
     scene = (
       <g>
         <BG bg={bg} W={W} H={H} t={t} />
-        <g transform={`translate(${cx} ${vert ? H * 0.62 : H * 0.7}) scale(${vert ? 0.85 : 1})`}>
+        <g transform={`translate(${vert ? cx : W * 0.5} ${vert ? H * 0.62 : H * 0.76}) scale(${vert ? 0.85 : 0.9})`}>
           <ellipse cx={0} cy={60} rx={230} ry={40} fill="#3e1d08" opacity={0.6} />
           <rect x={-200} y={20} width={400} height={44} rx={20} fill="#9aa3b5" stroke={INK} strokeWidth={8} />
           <circle cx={0} cy={-80} r={130} fill="#c9ced8" stroke={INK} strokeWidth={10} />
