@@ -1,0 +1,64 @@
+{
+ "id": "w5c8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El intercambio salió bien… hasta el último segundo.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 8",
+ "_hook": "El intercambio salió bien… hasta el último segundo.",
+ "_q": "¿Daryl tenía que hacer lo que hizo? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick atrapó a tres policías del hospital. Ahora uno de ellos, Lamson, se suelta y corre por las calles con las manos atadas."
+  },
+  {
+   "id": "b",
+   "text": "Rick lo persigue en el auto. Le grita que pare. Lamson no para. Rick lo atropella. Y antes de que se levante, lo termina. Pantalla negra."
+  },
+  {
+   "id": "c",
+   "text": "Rick vuelve con los otros policías y les dice: lo intenté. Tyreese lo mira, triste. Pero el plan sigue."
+  },
+  {
+   "id": "d",
+   "text": "En el hospital, Beth sabe que Carol está grave. Habla con Dawn. Dawn le dice que los policías no la respetan, que solo la quieren usar. Beth la mira y piensa: ella también tiene miedo."
+  },
+  {
+   "id": "e",
+   "text": "Beth descubre la verdad: Dawn mató a Hanson, su jefe anterior, para quedarse con el poder. Beth le dice a Dawn: no sos la buena de esta historia."
+  },
+  {
+   "id": "f",
+   "text": "Rick y los demás llegan al hospital con los dos policías. Dawn sale a recibirlos, con sus policías armados. Rick le dice: tengo dos de los tuyos. Vos tenés dos de los míos."
+  },
+  {
+   "id": "g",
+   "text": "Dawn acepta. Traen a Carol en silla de ruedas, despierta. Traen a Beth. Cambian a los rehenes uno por uno. Todo sale bien."
+  },
+  {
+   "id": "h",
+   "text": "Pero cuando ya están por irse, Dawn dice: Noah también es mío. Él se queda. Noah, temblando, da un paso hacia adelante."
+  },
+  {
+   "id": "i",
+   "text": "Beth no lo soporta. Se acerca a Dawn con unas tijeras escondidas, y se las clava en el hombro. Dawn se da vuelta y dispara."
+  },
+  {
+   "id": "j",
+   "text": "Beth cae al piso. Pantalla negra."
+  },
+  {
+   "id": "k",
+   "text": "Daryl reacciona en un segundo. Saca la pistola y le dispara a Dawn. Dawn cae. Todos los policías levantan las armas. Nadie dispara. Rick grita: ¡basta!"
+  },
+  {
+   "id": "l",
+   "text": "Daryl levanta a Beth en brazos y sale caminando del hospital, llorando. Afuera, Maggie llega corriendo con Glenn, feliz, porque le dijeron que su hermana estaba viva."
+  },
+  {
+   "id": "m",
+   "text": "Y Maggie ve a Daryl salir con Beth en brazos. (pausa) Y cae de rodillas, gritando. Era su hermana. Y llegó tarde."
+  }
+ ]
+}

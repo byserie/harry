@@ -1,0 +1,64 @@
+{
+ "id": "w5c13",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Carol hacía galletas… y amenazaba a los chicos.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 13",
+ "_hook": "Carol hacía galletas… y amenazaba a los chicos.",
+ "_q": "¿Carol es la más peligrosa de Alexandria? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, el grupo entró a Alexandria. Ahora Rick, Carol y Daryl se juntan afuera de los muros, en secreto, para hablar."
+  },
+  {
+   "id": "b",
+   "text": "Carol dice que hay que robar las armas de Alexandria, por las dudas. Rick dice que sí. Daryl no está seguro. Daryl no quiere vivir así."
+  },
+  {
+   "id": "c",
+   "text": "Carol se hace la vecina perfecta. Usa un cárdigan, sonríe, lleva galletas a todas las casas. Todos la quieren."
+  },
+  {
+   "id": "d",
+   "text": "Esa noche, Carol entra al depósito de armas. Un nene, Sam, el hijo de Jessie, la ve. Carol le dice que se calle."
+  },
+  {
+   "id": "e",
+   "text": "Carol le dice a Sam: si le contás a alguien, te voy a atar a un árbol afuera, y los muertos te van a encontrar. Y nadie te va a buscar."
+  },
+  {
+   "id": "f",
+   "text": "Sam se queda temblando. Carol le da una galleta y se va. El nene no dice nada."
+  },
+  {
+   "id": "g",
+   "text": "Daryl se siente fuera de lugar. No se baña, no usa ropa nueva. Aaron lo invita a cenar con Eric. Le cocinan pasta. Daryl se ríe un poco."
+  },
+  {
+   "id": "h",
+   "text": "Aaron le muestra una moto vieja que encontró. Y le dice: queremos que seas reclutador, como yo. Que salgas a buscar gente buena. Daryl acepta."
+  },
+  {
+   "id": "i",
+   "text": "Rick y Jessie se acercan cada vez más. En la fiesta de bienvenida, Rick la mira. Ella le sonríe. Se quedan solos un momento."
+  },
+  {
+   "id": "j",
+   "text": "Rick le cuenta a Jessie sobre su vida afuera. Ella le dice: sos un buen hombre. Y Rick se va antes de hacer algo de lo que se arrepienta."
+  },
+  {
+   "id": "k",
+   "text": "Sasha no puede vivir tranquila. Va a la fiesta y la gente le pregunta cosas tontas. Ella grita, enojada: ¿de verdad les importa qué comida hacer?"
+  },
+  {
+   "id": "l",
+   "text": "Michonne guarda su espada en la pared, como adorno. Le dice a Rick: quiero que esto funcione."
+  },
+  {
+   "id": "m",
+   "text": "Pero Rick, en la cocina, esconde una pistola robada en su cinturón. (pausa) Rick todavía no confía en nadie."
+  }
+ ]
+}

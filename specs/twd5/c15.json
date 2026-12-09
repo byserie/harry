@@ -1,0 +1,64 @@
+{
+ "id": "w5c15",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick perdió el control… delante de todo Alexandria.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 15",
+ "_hook": "Rick perdió el control… delante de todo Alexandria.",
+ "_q": "¿Rick hizo bien en enfrentar a Pete? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, murieron Aiden y Noah. Ahora Deanna llora a su hijo, Aiden. Le pide a Rick que le cuente qué pasó."
+  },
+  {
+   "id": "b",
+   "text": "Glenn le cuenta a Deanna que Nicholas los traicionó. Deanna no sabe qué hacer. Su hijo murió, y su gente no sabe sobrevivir."
+  },
+  {
+   "id": "c",
+   "text": "Rick va a hablar con Jessie. Le dice que sabe lo de Pete. Que lo puede detener. Jessie tiene miedo, pero acepta."
+  },
+  {
+   "id": "d",
+   "text": "Michonne le dice a Rick: no. No podés matarlo así. Hay reglas acá. Rick dice: las reglas no sirven si alguien está en peligro."
+  },
+  {
+   "id": "e",
+   "text": "Carl y Enid salen del muro juntos. Ven a un grupo de muertos con una letra marcada en la frente: una W. Carl no entiende qué significa."
+  },
+  {
+   "id": "f",
+   "text": "Sasha sale sola, todos los días, a cazar muertos fuera del muro. Michonne y Rosita la siguen. Sasha llora en el bosque. Le dice a Michonne: ya no sé estar viva."
+  },
+  {
+   "id": "g",
+   "text": "Rick ve a Pete pegándole a Jessie. Y explota. Pelean. Atraviesan una ventana de vidrio. Ruedan por la calle, golpeándose."
+  },
+  {
+   "id": "h",
+   "text": "Todo Alexandria sale a ver. Rick está encima de Pete. Deanna grita: ¡Rick, basta! Rick saca la pistola y apunta a todos."
+  },
+  {
+   "id": "i",
+   "text": "Rick grita, con la cara llena de cortes: ¡ustedes no sobrevivirían ni un día afuera! ¡Van a tener que cambiar!"
+  },
+  {
+   "id": "j",
+   "text": "Todos lo miran con miedo. Carl, Jessie, Deanna. Rick parece un salvaje. Gabriel lo mira y dice: se los dije."
+  },
+  {
+   "id": "k",
+   "text": "Y Michonne aparece detrás de Rick. Le pega en la cabeza, y Rick cae al suelo, desmayado."
+  },
+  {
+   "id": "l",
+   "text": "Deanna mira a Rick tirado. Le dice a su gente: tenemos que decidir qué hacer con él."
+  },
+  {
+   "id": "m",
+   "text": "Y en ese momento, un muerto entra por la puerta abierta. (pausa) Alguien dejó la puerta abierta. Y Alexandria no está preparada."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w5c1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Escaparon de Terminus… gracias a una sola persona.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 1",
+ "_hook": "Escaparon de Terminus… gracias a una sola persona.",
+ "_q": "¿Carol es la mejor de toda la serie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick y todos quedaron encerrados en un vagón de Terminus. Ahora, adentro, preparan armas con lo que encuentran: maderas, cinturones, clavos."
+  },
+  {
+   "id": "b",
+   "text": "Pero la gente de Terminus es más rápida. Sacan a Rick, a Glenn, a Daryl y a Bob, y los llevan a un galpón. Los arrodillan frente a una canaleta de metal. Atados. Con la boca tapada."
+  },
+  {
+   "id": "c",
+   "text": "El jefe de Terminus, Gareth, anota números en una libreta. No los mira. Para él, no son personas. Glenn llora en silencio. Rick mira todo, buscando una salida."
+  },
+  {
+   "id": "d",
+   "text": "Mientras tanto, lejos de ahí, Carol y Tyreese caminan con Judith. Ven humo, escuchan disparos. Carol mira a lo lejos y entiende: el grupo está en Terminus."
+  },
+  {
+   "id": "e",
+   "text": "Carol se cubre con barro y restos de muertos, para que no la huelan. Y camina sola, entre la manada, hacia la cerca de Terminus."
+  },
+  {
+   "id": "f",
+   "text": "Carol dispara a un tanque de gas. Hay una explosión gigante. La cerca se cae, y cientos de muertos entran a Terminus. Todo se vuelve caos."
+  },
+  {
+   "id": "g",
+   "text": "En el galpón, Rick aprovecha. Se suelta, agarra un arma, y libera a los demás. Corren por los pasillos, entre fuego, muertos y gente de Terminus."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Tyreese cuida a Judith en una cabaña. Un hombre de Terminus lo toma de rehén. Tyreese tiene que pelear con muertos afuera y con el hombre adentro. Y gana."
+  },
+  {
+   "id": "i",
+   "text": "Rick abre el vagón y saca a todos. Rick quiere volver y terminar con Terminus. Pero el grupo le dice que no. Ya está. Se van."
+  },
+  {
+   "id": "j",
+   "text": "En el bosque, Carol aparece. Daryl la ve, corre, y la abraza como nunca abrazó a nadie. Carol llora. Rick la mira, y le da las gracias."
+  },
+  {
+   "id": "k",
+   "text": "Y Carol los lleva a la cabaña. Ahí está Tyreese, con Judith en brazos. Rick la ve, y se le caen las lágrimas. Carl abraza a su hermana."
+  },
+  {
+   "id": "l",
+   "text": "Antes de irse, Rick tapa el cartel de Terminus y escribe: no hay santuario, solo muerte. Para que nadie más caiga."
+  },
+  {
+   "id": "m",
+   "text": "Y lejos, en las vías, un hombre sigue sus huellas. Lleva un bastón. Ve el cartel tachado. (pausa) Es Morgan. El de la primera temporada. Y está buscando a Rick."
+  }
+ ]
+}

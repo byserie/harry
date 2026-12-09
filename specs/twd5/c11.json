@@ -1,0 +1,64 @@
+{
+ "id": "w5c11",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Un desconocido les ofreció un hogar… y Rick le pegó.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 11",
+ "_hook": "Un desconocido les ofreció un hogar… y Rick le pegó.",
+ "_q": "¿Rick tenía razón en desconfiar? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, apareció Aaron. Ahora Maggie y Sasha lo llevan al granero. Rick lo ve, y sin decir nada, le pega una piña. Aaron cae desmayado."
+  },
+  {
+   "id": "b",
+   "text": "Cuando Aaron se despierta, les muestra fotos. Un barrio con casas, muros altos, paneles solares. Se llama Alexandria. Dice que los quieren invitar."
+  },
+  {
+   "id": "c",
+   "text": "Rick no le cree. Le dice que miente. Que debe tener un ejército esperando afuera. Aaron le dice: estoy solo. Bueno, con un amigo."
+  },
+  {
+   "id": "d",
+   "text": "Rick decide ir a ver los autos que Aaron dice tener. Michonne lo convence de no matar a Aaron. Le dice: tenemos que intentar confiar."
+  },
+  {
+   "id": "e",
+   "text": "Encuentran los autos, una casa rodante y un auto. Viajan de noche. Pero la ruta está llena de muertos, y los autos se separan."
+  },
+  {
+   "id": "f",
+   "text": "Glenn, Michonne y Aaron buscan al amigo de Aaron, Eric. Lo encuentran, con la pierna lastimada. Aaron lo abraza y lo besa. Son pareja."
+  },
+  {
+   "id": "g",
+   "text": "Rick casi se queda sin nafta y la casa rodante se rompe. Abraham le dice: tranquilo. Ya pasamos cosas peores. Y la arreglan juntos."
+  },
+  {
+   "id": "h",
+   "text": "Rick encuentra el auto destruido, las luces encendidas, una mochila tirada. Piensa lo peor. Pero aparecen los demás, sanos y salvos."
+  },
+  {
+   "id": "i",
+   "text": "Llegan a la mañana. Ven los muros de Alexandria. Escuchan algo del otro lado: chicos jugando. Risas. Música."
+  },
+  {
+   "id": "j",
+   "text": "Rick se para frente a la puerta. Tiene la pistola en la mano. Carl lo mira, y le dice: papá, ya llegamos."
+  },
+  {
+   "id": "k",
+   "text": "Rick mira a Judith en brazos de Carl. Respira hondo. Hace muchísimo que no ve un lugar así."
+  },
+  {
+   "id": "l",
+   "text": "Michonne le dice: vamos. Rick guarda la pistola… pero no del todo."
+  },
+  {
+   "id": "m",
+   "text": "Y se abre la puerta de Alexandria. (pausa) Del otro lado, una mujer sonriente los espera. Se llama Deanna."
+  }
+ ]
+}

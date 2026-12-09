@@ -1,0 +1,64 @@
+{
+ "id": "w5c10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "No había agua, ni comida… y apareció un desconocido.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 10",
+ "_hook": "No había agua, ni comida… y apareció un desconocido.",
+ "_q": "¿Confiarías en Aaron? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, murió Tyreese. Ahora el grupo camina por la ruta hacia Washington. Hace un calor terrible. No hay agua. No hay comida."
+  },
+  {
+   "id": "b",
+   "text": "Están flacos, sucios, agotados. Encuentran una camioneta vieja, pero no anda. Siguen caminando. Algunos ya no hablan."
+  },
+  {
+   "id": "c",
+   "text": "Daryl se aleja, solo, y prende un cigarrillo. Piensa en Beth. Se tapa la cara y llora, donde nadie lo vea."
+  },
+  {
+   "id": "d",
+   "text": "Sasha está furiosa con el mundo. Pelea con los muertos con rabia, sin cuidarse. Michonne le dice: te vas a lastimar. Sasha no escucha."
+  },
+  {
+   "id": "e",
+   "text": "Encuentran un puente con muertos colgando. Maggie mira el horizonte, y se dice que ya no siente nada."
+  },
+  {
+   "id": "f",
+   "text": "Y de pronto, en la ruta, aparecen botellas de agua. Muchas. Con un cartel: de un amigo. Rick dice: no la toquen. Puede ser una trampa."
+  },
+  {
+   "id": "g",
+   "text": "Y entonces llueve. Una tormenta enorme. Todos abren la boca y toman el agua del cielo. Se ríen. Por fin."
+  },
+  {
+   "id": "h",
+   "text": "La tormenta empeora. Se meten en un granero. Una manada de muertos empuja las puertas. Todos, juntos, sostienen la puerta con el cuerpo, toda la noche."
+  },
+  {
+   "id": "i",
+   "text": "A la mañana, la tormenta se fue. Afuera, los árboles cayeron encima de los muertos. Están a salvo. Maggie y Sasha miran el amanecer, juntas."
+  },
+  {
+   "id": "j",
+   "text": "Rick les cuenta una historia de su abuelo, que en la guerra se decía: ya estoy muerto. Y así sobrevivía. Rick dice: nosotros somos los muertos que caminan."
+  },
+  {
+   "id": "k",
+   "text": "Daryl le dice: no. Nosotros no somos ellos. Y Rick sonríe."
+  },
+  {
+   "id": "l",
+   "text": "Maggie y Sasha salen a mirar el campo. Y aparece un hombre limpio, peinado, con una mochila. Levanta las manos."
+  },
+  {
+   "id": "m",
+   "text": "Les dice: hola. Me llamo Aaron. (pausa) Tengo buenas noticias. Hay un lugar para ustedes."
+  }
+ ]
+}

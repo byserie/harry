@@ -1,0 +1,64 @@
+{
+ "id": "w5c12",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Llegaron al lugar perfecto… y Rick ya planeaba robarlo.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 12",
+ "_hook": "Llegaron al lugar perfecto… y Rick ya planeaba robarlo.",
+ "_q": "¿Rick se adaptaría a Alexandria? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, el grupo llegó a Alexandria. Ahora Deanna los recibe, uno por uno, con una cámara de video. Es la líder. Antes era política."
+  },
+  {
+   "id": "b",
+   "text": "Deanna le pregunta a Rick: ¿qué querés? Rick, todo sucio, con barba, le dice: quiero que mi familia esté a salvo."
+  },
+  {
+   "id": "c",
+   "text": "Deanna le pregunta a Daryl, a Carol, a Michonne. Carol sonríe y dice que era ama de casa, que cocina y cuida chicos. Pero todo es una actuación."
+  },
+  {
+   "id": "d",
+   "text": "Les piden las armas. Rick duda, pero las entrega. Le dan una casa con agua caliente. Rick se baña. Se afeita la barba. Por primera vez en años."
+  },
+  {
+   "id": "e",
+   "text": "Carl conoce a otros chicos de su edad, y a una chica, Enid, que salta el muro sola. Carl la sigue. Enid le dice: este lugar no es real."
+  },
+  {
+   "id": "f",
+   "text": "Deanna le da trabajo a Rick: policía de Alexandria. Y a Michonne también. Deanna les dice: necesitamos gente que sepa sobrevivir."
+  },
+  {
+   "id": "g",
+   "text": "Glenn sale a buscar suministros con un grupo de Alexandria. Aiden, el hijo de Deanna, es un fanfarrón que juega con los muertos."
+  },
+  {
+   "id": "h",
+   "text": "Aiden ata a un muerto para practicar. Glenn le dice que es peligroso. Aiden se enoja. Pelean en el suelo. Glenn le gana."
+  },
+  {
+   "id": "i",
+   "text": "Deanna ve la pelea. No defiende a su hijo. Le dice a Glenn: tenías razón. Mi hijo tiene que aprender."
+  },
+  {
+   "id": "j",
+   "text": "Rick conoce a Jessie, una vecina amable. Ella le corta el pelo. Rick sonríe. Jessie tiene marido, Pete, médico."
+  },
+  {
+   "id": "k",
+   "text": "Rick y Carol, esa noche, se juntan. Rick dice: estas personas no sobrevivirían ni un día afuera. Si se vuelven débiles, tomamos el lugar."
+  },
+  {
+   "id": "l",
+   "text": "Carl le dice a su papá que le gusta Alexandria. Rick le contesta: no te acostumbres. Vamos a estar atentos."
+  },
+  {
+   "id": "m",
+   "text": "Y Rick mira por la ventana. (pausa) Si las cosas salen mal, ya tiene un plan para quedarse con Alexandria."
+  }
+ ]
+}

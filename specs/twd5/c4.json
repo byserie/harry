@@ -1,0 +1,64 @@
+{
+ "id": "w5c4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Beth despertó en un hospital… y no era un lugar seguro.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 4",
+ "_hook": "Beth despertó en un hospital… y no era un lugar seguro.",
+ "_q": "¿Beth tenía que quedarse en el hospital? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Daryl volvió sin Carol. Ahora vemos qué pasó con Beth, la que se llevaron en el auto negro. Beth se despierta en una cama de hospital."
+  },
+  {
+   "id": "b",
+   "text": "Tiene puntos en la cara y una venda en el brazo. A su lado, una mujer con uniforme de policía. Se llama Dawn. Dice: te salvamos. Ahora nos debés."
+  },
+  {
+   "id": "c",
+   "text": "El hospital está en Atlanta. Lo manejan policías. Hay médicos, luz, comida. Pero nadie puede irse. Todos trabajan para pagar lo que les dieron."
+  },
+  {
+   "id": "d",
+   "text": "Beth conoce al doctor Edwards. Le enseña a curar pacientes. Es amable, pero raro. Le dice: no hagas preguntas. Así sobrevivís."
+  },
+  {
+   "id": "e",
+   "text": "Beth conoce a Noah, un chico joven que limpia los pisos. Noah le dice: acá nadie sale. Hace meses que estoy y nunca me dejaron ir."
+  },
+  {
+   "id": "f",
+   "text": "Un policía, Gorman, se acerca a Beth y le dice: me debés algo. Se acerca mucho. Beth le pega con un frasco en la cabeza. Gorman cae. Pantalla negra."
+  },
+  {
+   "id": "g",
+   "text": "Dawn le dice a Beth que esto es lo que pasa cuando el mundo se rompe: los fuertes protegen a los débiles, y los débiles pagan."
+  },
+  {
+   "id": "h",
+   "text": "Beth descubre que el doctor Edwards dejó morir a un paciente a propósito, para quedarse con su lugar. Ahora entiende que nadie es bueno ahí adentro."
+  },
+  {
+   "id": "i",
+   "text": "Beth y Noah arman un plan para escapar. Bajan por el hueco de un ascensor, lleno de muertos. Beth casi cae, pero se agarra de un cable."
+  },
+  {
+   "id": "j",
+   "text": "Corren por el estacionamiento hacia la reja. Noah llega afuera. Pero a Beth la atrapan los policías y la llevan adentro de nuevo."
+  },
+  {
+   "id": "k",
+   "text": "Noah escapa por la reja y corre. Mira a Beth por última vez, y le promete que va a volver con ayuda."
+  },
+  {
+   "id": "l",
+   "text": "Dawn le dice a Beth: no te preocupes. Ahora estás a salvo. Pero Beth la mira con odio. Sabe que tiene que salir."
+  },
+  {
+   "id": "m",
+   "text": "Y en ese momento, traen a una nueva paciente en una camilla, desmayada. Beth la mira. (pausa) Es Carol."
+  }
+ ]
+}

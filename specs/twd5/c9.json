@@ -1,0 +1,64 @@
+{
+ "id": "w5c9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Tyreese vio a los que perdió… antes de irse.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 9",
+ "_hook": "Tyreese vio a los que perdió… antes de irse.",
+ "_q": "¿La despedida más triste de la serie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Beth murió en el hospital. Ahora el grupo entierra a Beth. Nadie habla. Maggie no puede mirar."
+  },
+  {
+   "id": "b",
+   "text": "Noah les cuenta que su familia vive en Richmond, en un barrio con muros. Rick decide ir. Dice: es un lugar seguro. Tenemos que intentarlo."
+  },
+  {
+   "id": "c",
+   "text": "Rick, Michonne, Glenn, Tyreese y Noah viajan en auto. Llegan a Richmond. Y ven los muros… destruidos. Las casas quemadas. Todo vacío."
+  },
+  {
+   "id": "d",
+   "text": "Noah corre a su casa, desesperado. Su madre no está. Su hermano no está. Se sienta en el piso y llora como un nene."
+  },
+  {
+   "id": "e",
+   "text": "Tyreese entra a la casa a buscar algo. Ve las fotos de la familia de Noah. Y en ese momento, el hermano de Noah, ya transformado, le muerde el brazo."
+  },
+  {
+   "id": "f",
+   "text": "Tyreese cae al piso. Y empieza a ver cosas. Aparecen frente a él personas que ya murieron: Martínez, Bob, el Gobernador, Lizzie y Mika."
+  },
+  {
+   "id": "g",
+   "text": "Martínez le dice: no hay lugar para vos en este mundo. Bob le dice: está todo bien, amigo. Lizzie y Mika le dicen: ya estás bien. Ya podés descansar."
+  },
+  {
+   "id": "h",
+   "text": "El Gobernador le habla de la prisión. Le dice: vos también dejaste morir a gente. Tyreese le grita que no. Que él siempre intentó ayudar."
+  },
+  {
+   "id": "i",
+   "text": "Los demás lo encuentran. Michonne le corta el brazo para frenar la infección. Lo cargan al auto. Rick maneja lo más rápido que puede."
+  },
+  {
+   "id": "j",
+   "text": "Tyreese, en el asiento de atrás, escucha la radio. Escucha noticias de antes, de cuando todo empezó. Y le dice a la voz: yo no quiero esto."
+  },
+  {
+   "id": "k",
+   "text": "Tyreese ve a Beth. Ella canta, tranquila. Lizzie y Mika lo toman de las manos. Le dicen: ya está. Ya podés soltar."
+  },
+  {
+   "id": "l",
+   "text": "Tyreese cierra los ojos. Muere en paz. Rick para el auto. Todos se quedan en silencio."
+  },
+  {
+   "id": "m",
+   "text": "Lo entierran al lado de una ruta. (pausa) Y Sasha, cuando se entera, pierde a la última persona que le quedaba."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w5c6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Carol y Daryl… y un auto que lo cambió todo.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 6",
+ "_hook": "Carol y Daryl… y un auto que lo cambió todo.",
+ "_q": "¿Carol y Daryl son los mejores amigos de la serie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Eugene confesó que mentía. Ahora volvemos atrás, a la noche en que Carol y Daryl siguieron al auto negro de la cruz blanca."
+  },
+  {
+   "id": "b",
+   "text": "Lo siguen hasta Atlanta. Entran en la ciudad. Todo es silencio, autos abandonados, edificios vacíos. Carol mira las calles y recuerda cosas."
+  },
+  {
+   "id": "c",
+   "text": "Recuerda el refugio de mujeres al que fue cuando su esposo Ed le pegaba. Y recuerda cuando Rick la echó de la prisión. Dice: siempre estoy empezando de nuevo."
+  },
+  {
+   "id": "d",
+   "text": "Pasan la noche en un refugio vacío. Adentro hay una habitación con muertos. Carol y Daryl se encargan, juntos, sin decir nada. Daryl le dice: no me dejes otra vez."
+  },
+  {
+   "id": "e",
+   "text": "Al día siguiente, Daryl ve a alguien robándoles las armas. Es Noah, el chico que escapó del hospital. Noah corre, y los deja encerrados."
+  },
+  {
+   "id": "f",
+   "text": "Carol y Daryl quedan atrapados en un camión colgando de un puente, rodeados de muertos. El camión se cae. Pero se salvan por los pelos."
+  },
+  {
+   "id": "g",
+   "text": "Y encuentran a Noah, que se lastimó una pierna. Lo atrapan. Noah les dice: no soy malo. Me escapé de un hospital donde tienen a una chica. Se llama Beth."
+  },
+  {
+   "id": "h",
+   "text": "Daryl abre los ojos grandes. ¿Beth está viva? Noah les cuenta del hospital, de los policías, de Dawn."
+  },
+  {
+   "id": "i",
+   "text": "Carol va adelante, mirando hacia el hospital. Y de pronto, un auto con la cruz blanca pasa muy rápido. La atropella."
+  },
+  {
+   "id": "j",
+   "text": "Carol queda tirada en la calle, desmayada. Los policías del hospital la levantan y se la llevan. Daryl está escondido. No puede hacer nada."
+  },
+  {
+   "id": "k",
+   "text": "Daryl y Noah corren detrás del auto, pero ya es tarde. Carol está adentro del hospital. Igual que Beth."
+  },
+  {
+   "id": "l",
+   "text": "Daryl se lleva a Noah con él. Le dice: vamos a buscar a mi gente. Y entre todos, las vamos a sacar de ahí."
+  },
+  {
+   "id": "m",
+   "text": "Y así llegan a la iglesia, donde Daryl aparece en el bosque frente a Michonne. (pausa) Ahora Rick sabe que Beth y Carol están vivas. Y en peligro."
+  }
+ ]
+}

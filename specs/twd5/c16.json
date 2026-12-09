@@ -1,0 +1,64 @@
+{
+ "id": "w5c16",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Alexandria tenía que decidir… y Rick estaba armado.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 16",
+ "_hook": "Alexandria tenía que decidir… y Rick estaba armado.",
+ "_q": "¿El final de la temporada 5 fue perfecto? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick perdió el control frente a todo Alexandria. Ahora Rick se despierta en una cama. Michonne está a su lado."
+  },
+  {
+   "id": "b",
+   "text": "Deanna decide hacer una reunión esa noche. Todo Alexandria va a decidir si Rick se queda o se va. Rick dice: no me voy a ir."
+  },
+  {
+   "id": "c",
+   "text": "Glenn sigue a Nicholas fuera del muro. Nicholas le dispara a Glenn en el hombro y lo deja con los muertos. Glenn sobrevive, y lo atrapa. Pero lo perdona."
+  },
+  {
+   "id": "d",
+   "text": "Daryl y Aaron salen a buscar gente. Siguen a un hombre raro con un poncho. Llegan a un campo de autos con comida enlatada. Es una trampa."
+  },
+  {
+   "id": "e",
+   "text": "Encuentran una lata con anzuelos y una W marcada. Los autos están llenos de muertos atrapados. Daryl y Aaron quedan encerrados en un auto."
+  },
+  {
+   "id": "f",
+   "text": "Y alguien abre la puerta del auto y los salva. Es un hombre con un bastón. Morgan. Le dice a Daryl: hola. ¿Viste a un hombre llamado Rick?"
+  },
+  {
+   "id": "g",
+   "text": "Morgan pelea con su bastón, rápido, sin matar a nadie si puede evitarlo. Dice que aprendió que toda vida es preciosa."
+  },
+  {
+   "id": "h",
+   "text": "Sasha va al cementerio y se acuesta entre las tumbas, esperando a los muertos. Gabriel aparece, y le pide que lo termine. Sasha decide no hacerlo."
+  },
+  {
+   "id": "i",
+   "text": "En la reunión, Rick no llega a tiempo. Está afuera, persiguiendo a los muertos que entraron por la puerta que Gabriel dejó abierta."
+  },
+  {
+   "id": "j",
+   "text": "Rick llega a la reunión, con un muerto en los brazos. Lo tira al piso y dice: todos tienen que entender esto. Afuera, ellos vienen."
+  },
+  {
+   "id": "k",
+   "text": "Y Pete, borracho, aparece con la espada de Michonne. Grita, y por accidente, mata al esposo de Deanna, Reg. Pantalla negra."
+  },
+  {
+   "id": "l",
+   "text": "Deanna mira a Rick y dice: Rick… hacelo. Y Rick le dispara a Pete. Todos se quedan en silencio."
+  },
+  {
+   "id": "m",
+   "text": "Y en ese momento, por la puerta, entran Daryl, Aaron… y Morgan. Morgan ve a Rick con la pistola humeante. (pausa) Y le dice: ¿Rick?"
+  }
+ ]
+}

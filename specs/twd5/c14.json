@@ -1,0 +1,64 @@
+{
+ "id": "w5c14",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Una salida salió mal… y alguien traicionó a todos.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 14",
+ "_hook": "Una salida salió mal… y alguien traicionó a todos.",
+ "_q": "¿Nicholas es el peor de Alexandria? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick se guardó una pistola. Ahora Glenn, Tara, Eugene, Aiden, Noah y Nicholas salen a buscar piezas para los paneles solares de Alexandria."
+  },
+  {
+   "id": "b",
+   "text": "Llegan a un depósito. Aiden, para hacerse el valiente, le dispara a un muerto con armadura. Y el muerto tiene una granada. Explota."
+  },
+  {
+   "id": "c",
+   "text": "Aiden queda atrapado, clavado en una reja. Tara cae inconsciente. Glenn grita: ¡hay que sacarlos! Pero Nicholas solo quiere correr."
+  },
+  {
+   "id": "d",
+   "text": "Eugene, el que nunca pelea, levanta a Tara y la carga solo. Por primera vez, Eugene es valiente."
+  },
+  {
+   "id": "e",
+   "text": "Glenn intenta salvar a Aiden, pero los muertos llegan primero. Aiden muere. Nicholas huye cobarde, dejando a todos atrás."
+  },
+  {
+   "id": "f",
+   "text": "Glenn, Noah y Nicholas quedan atrapados en una puerta giratoria de vidrio. Afuera, los muertos golpean el vidrio por los dos lados."
+  },
+  {
+   "id": "g",
+   "text": "Nicholas abre la puerta, y empuja para escapar él solo. Noah queda del otro lado, contra los muertos. Glenn intenta agarrarle la mano."
+  },
+  {
+   "id": "h",
+   "text": "Los muertos atrapan a Noah. Glenn lo ve todo a través del vidrio. Pantalla negra. Glenn llora."
+  },
+  {
+   "id": "i",
+   "text": "Glenn persigue a Nicholas y lo alcanza. Le pega. Pero no lo mata. Lo trae de vuelta a Alexandria."
+  },
+  {
+   "id": "j",
+   "text": "Mientras tanto, en Alexandria, Gabriel va a ver a Deanna. Le dice que el grupo de Rick es peligroso. Que no son buenas personas."
+  },
+  {
+   "id": "k",
+   "text": "Carol y Sam hablan. Sam le pregunta cómo conseguir un arma. Carol ve marcas en el brazo del nene. Y entiende que el padre, Pete, le pega a Jessie."
+  },
+  {
+   "id": "l",
+   "text": "Carol le cuenta a Rick. Le dice: Pete le pega a su mujer. Y Rick, sin pensarlo, dice: entonces voy a tener que matarlo."
+  },
+  {
+   "id": "m",
+   "text": "Glenn entra a Alexandria con Nicholas. Lo mira y le dice: sé lo que hiciste. (pausa) Y Alexandria empieza a romperse por dentro."
+  }
+ ]
+}

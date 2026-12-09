@@ -1,0 +1,64 @@
+{
+ "id": "w5c7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Tenían que rescatar a Beth… sin una sola bala.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 7",
+ "_hook": "Tenían que rescatar a Beth… sin una sola bala.",
+ "_q": "¿El plan de Rick iba a funcionar? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, se llevaron a Carol al hospital. Ahora Rick arma un plan para entrar al hospital y rescatar a Carol y a Beth."
+  },
+  {
+   "id": "b",
+   "text": "Rick quiere atacar a lo bruto, matar a todos los policías. Pero Tyreese propone otra cosa: tomar rehenes, y cambiarlos por Carol y Beth. Sin sangre."
+  },
+  {
+   "id": "c",
+   "text": "Rick, Daryl, Sasha, Tyreese y Noah van a Atlanta. Michonne, Carl y Gabriel se quedan en la iglesia con Judith. Gabriel está muy nervioso."
+  },
+  {
+   "id": "d",
+   "text": "En la ciudad, preparan una trampa. Rick, Daryl y Sasha esperan arriba de un edificio. Noah conoce la ruta de los policías."
+  },
+  {
+   "id": "e",
+   "text": "Los policías pasan. Rick les grita que se rindan. Atrapan a tres: Lamson, Licari y Shepherd. Uno intenta escapar. Pelean."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, en el camión de bomberos, Abraham sigue sentado en la ruta, sin moverse. Rosita le pide que se levante. Él no responde."
+  },
+  {
+   "id": "g",
+   "text": "Eugene sigue desmayado. Rosita le cuida la cara. Glenn y Tara buscan agua. Encuentran un río y pescan. Por un momento, se ríen."
+  },
+  {
+   "id": "h",
+   "text": "Abraham se levanta por fin, y le pide perdón a Eugene, que sigue en el suelo. Le dice: no te mereces lo que te hice."
+  },
+  {
+   "id": "i",
+   "text": "En la iglesia, Gabriel arranca una tabla del piso y se escapa por un agujero. Corre por el bosque. Se pincha el pie con un clavo."
+  },
+  {
+   "id": "j",
+   "text": "Gabriel llega a una escuela abandonada. Ve los cuerpos de su gente. La gente que él dejó afuera. Llora y les pide perdón."
+  },
+  {
+   "id": "k",
+   "text": "Michonne y Carl descubren que Gabriel se escapó. Lo buscan. Y cuando lo encuentran, trae algo detrás: una manada de muertos."
+  },
+  {
+   "id": "l",
+   "text": "En la ciudad, uno de los policías rehenes, Lamson, le dice a Rick: Dawn es peligrosa, pero no es mala. El problema es que los demás le tienen miedo."
+  },
+  {
+   "id": "m",
+   "text": "Rick mira el hospital a lo lejos. Respira. Mañana entran. (pausa) Y nadie sabe que en el hospital, Beth tiene un plan propio."
+  }
+ ]
+}

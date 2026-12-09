@@ -1,0 +1,64 @@
+{
+ "id": "w5c3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Los cazadores eran ellos… y la iglesia fue la trampa.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 3",
+ "_hook": "Los cazadores eran ellos… y la iglesia fue la trampa.",
+ "_q": "¿Rick se pasó con los de Terminus? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, los de Terminus se llevaron a Bob. Ahora lo dejan tirado en el pasto, frente a la iglesia. Llorando y riéndose a la vez."
+  },
+  {
+   "id": "b",
+   "text": "Bob les cuenta a todos lo que pasó. Que se llevaron su pierna. Y les muestra el hombro: tiene una mordida. Les dice: ellos se comieron carne contaminada. Y se ríe."
+  },
+  {
+   "id": "c",
+   "text": "Rick quiere saber la verdad. Se acerca a Gabriel y le grita: ¿qué hiciste? Gabriel llora y confiesa."
+  },
+  {
+   "id": "d",
+   "text": "Cuando empezó todo, la gente del pueblo golpeó la puerta de la iglesia pidiendo ayuda. Y Gabriel no les abrió. Los dejó afuera. Y todos murieron."
+  },
+  {
+   "id": "e",
+   "text": "Rick arma un plan. Hace creer a Terminus que el grupo se fue. Pero se esconden en el bosque, y esperan."
+  },
+  {
+   "id": "f",
+   "text": "Esa noche, Gareth y los suyos entran a la iglesia, con armas, buscando a los que quedaron. Gareth llama: ¡salgan, no hay salida!"
+  },
+  {
+   "id": "g",
+   "text": "Y de pronto, se apagan las luces. Rick, Michonne, Sasha y Abraham les disparan a los pies. Los de Terminus caen, y quedan de rodillas en el piso de la iglesia."
+  },
+  {
+   "id": "h",
+   "text": "Gareth le ruega a Rick. Le dice: podemos irnos lejos, no nos vas a ver nunca más. Rick le responde: te dije lo que iba a pasar. Y saca el machete. Pantalla negra."
+  },
+  {
+   "id": "i",
+   "text": "Gabriel mira la iglesia, ahora toda destrozada. Dice: esto es la casa de Dios. Maggie le contesta: no. Solo son cuatro paredes y un techo."
+  },
+  {
+   "id": "j",
+   "text": "Bob está muriendo. Se despide de todos, uno por uno. Le dice a Rick: las pesadillas terminan. Y a Sasha: sos lo mejor que me pasó."
+  },
+  {
+   "id": "k",
+   "text": "Bob muere sonriendo. Tyreese se queda con Sasha. Y Sasha no deja que nadie más lo toque. Ella misma se encarga, para que no se levante."
+  },
+  {
+   "id": "l",
+   "text": "Abraham dice que ya no puede esperar. Se va a Washington con Eugene. Glenn y Maggie deciden ir con él. El grupo se separa otra vez."
+  },
+  {
+   "id": "m",
+   "text": "Y en el bosque, de noche, alguien aparece frente a la iglesia. Michonne levanta la espada. (pausa) Es Daryl. Volvió solo. Y Carol no está con él."
+  }
+ ]
+}

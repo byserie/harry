@@ -1,0 +1,64 @@
+{
+ "id": "w5c2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Encontraron una iglesia… y un cura que escondía algo.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 2",
+ "_hook": "Encontraron una iglesia… y un cura que escondía algo.",
+ "_q": "¿Le creerías al padre Gabriel? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Carol los salvó de Terminus. Ahora el grupo camina por el bosque. Rick dice: nadie se separa. Pero Rick también esconde armas en una bolsa, por las dudas."
+  },
+  {
+   "id": "b",
+   "text": "De pronto escuchan un grito. Encuentran a un hombre arriba de una roca, rodeado de muertos. Es un cura. Se llama Gabriel. Lo salvan."
+  },
+  {
+   "id": "c",
+   "text": "Gabriel dice que nunca mató a nadie. Ni a un muerto. Rick le pregunta: ¿cuántos mataste? Gabriel dice: ninguno. Y Rick no le cree."
+  },
+  {
+   "id": "d",
+   "text": "Gabriel los lleva a su iglesia. Es chica, de madera, con ventanas tapadas. Adentro tiene comida enlatada. Gabriel vive solo hace meses."
+  },
+  {
+   "id": "e",
+   "text": "Rick, Michonne, Sasha y Bob van con Gabriel a buscar comida a un banco de alimentos. El sótano está inundado, lleno de muertos podridos debajo del agua."
+  },
+  {
+   "id": "f",
+   "text": "Bob se hunde en el agua y un muerto lo agarra. Sasha lo salva. Bob se ríe. Dice: ya está, estoy bien. Pero esconde algo. Una mordida en el hombro."
+  },
+  {
+   "id": "g",
+   "text": "Carl encuentra marcas en las paredes de la iglesia, afuera. Rasguños, cuchillos. Y una frase tallada: te vas a quemar por esto. Rick empieza a sospechar."
+  },
+  {
+   "id": "h",
+   "text": "Bob le dice a Abraham que Eugene es importante. Abraham quiere irse ya, a Washington. Le pide a Rick que vengan. Rick dice que lo va a pensar."
+  },
+  {
+   "id": "i",
+   "text": "Esa noche, todos comen juntos en la iglesia. Hay vino, risas, y por un momento parece que todo está bien. Rick dice: vamos a Washington."
+  },
+  {
+   "id": "j",
+   "text": "Bob sale afuera solo, y llora. Nadie sabe por qué. Se sienta en el pasto, mirando la iglesia."
+  },
+  {
+   "id": "k",
+   "text": "Y alguien lo golpea por detrás. Bob se despierta en un lugar oscuro, frente a una fogata. Ve a un hombre que conoce: Gareth, el de Terminus."
+  },
+  {
+   "id": "l",
+   "text": "Gareth le dice: tranquilo. No te vamos a hacer daño… todavía. Y Bob ve a su alrededor a la gente de Terminus. Están vivos. Y tienen hambre."
+  },
+  {
+   "id": "m",
+   "text": "Bob mira su pierna. Algo pasó. (pausa) Gareth le dice: si te sirve de consuelo, sabés mucho mejor de lo que pensábamos."
+  }
+ ]
+}

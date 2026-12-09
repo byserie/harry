@@ -1,0 +1,64 @@
+{
+ "id": "w5c5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Eugene tenía la cura… o eso decía.",
+ "jump": "TEMPORADA 5 · CAPÍTULO 5",
+ "_hook": "Eugene tenía la cura… o eso decía.",
+ "_q": "¿Perdonarías a Eugene? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Beth vio llegar a Carol al hospital. Ahora volvemos con Abraham, Eugene, Rosita, Tara, Glenn y Maggie, que van en un colectivo hacia Washington."
+  },
+  {
+   "id": "b",
+   "text": "El colectivo choca y vuelca. Hay muertos por todos lados. Abraham pelea con furia. Eugene, en cambio, se esconde. No sabe pelear."
+  },
+  {
+   "id": "c",
+   "text": "Siguen a pie hasta un pueblo. Entran a una biblioteca para pasar la noche. Abraham y Rosita están juntos. Eugene los espía, y se da cuenta de que nadie lo mira a él."
+  },
+  {
+   "id": "d",
+   "text": "Abraham recuerda su vida antes. Tenía una esposa y dos hijos. Cuando empezó todo, él mató a unos hombres para protegerlos. Su familia le tuvo miedo, y escapó. Los encontró muertos."
+  },
+  {
+   "id": "e",
+   "text": "Abraham estaba por rendirse, con un arma en la mano, cuando apareció Eugene corriendo, perseguido por muertos. Le gritó: tengo que llegar a Washington. Y así Abraham encontró una razón para vivir."
+  },
+  {
+   "id": "f",
+   "text": "Al día siguiente encuentran un camión de bomberos. Eugene lo maneja. Están felices. Pero Eugene, en secreto, rompe el camión para que no puedan seguir."
+  },
+  {
+   "id": "g",
+   "text": "Llegan a una ruta bloqueada por una manada gigante, cientos de muertos. Abraham quiere pasar igual, a la fuerza. Glenn le dice que es una locura."
+  },
+  {
+   "id": "h",
+   "text": "Abraham grita: ¡vamos a pasar! Y Eugene grita más fuerte: ¡no soy científico!"
+  },
+  {
+   "id": "i",
+   "text": "Todos se quedan quietos. Eugene confiesa: mentí. No sé cómo curar nada. Sabía que si decía que tenía la cura, alguien me iba a proteger."
+  },
+  {
+   "id": "j",
+   "text": "Abraham se queda helado. Todo lo que hizo, todos los que murieron por el camino, fue por una mentira. Y le pega a Eugene, una y otra vez, hasta que Eugene cae al piso."
+  },
+  {
+   "id": "k",
+   "text": "Rosita y Glenn lo frenan. Eugene está en el suelo, desmayado. Abraham se aleja y se sienta en el pavimento. Ya no le queda nada."
+  },
+  {
+   "id": "l",
+   "text": "Abraham mira la manada, los muertos caminando. Se queda sentado, con la mirada vacía. Maggie se sienta a su lado. No le dice nada."
+  },
+  {
+   "id": "m",
+   "text": "Y Tara se queda con Eugene, y le dice: te equivocaste. Pero estás vivo. (pausa) Y la ruta a Washington ya no tiene sentido."
+  }
+ ]
+}
