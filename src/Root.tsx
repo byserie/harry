@@ -15,6 +15,7 @@ import { p7full, p7fullAudio } from "./peli7/full";
 import { p8full, p8fullAudio } from "./peli8/full";
 import { ShortCompositions } from "./shorts/register";
 import { EditCompositions } from "./edits/Edit";
+import { DurasCompositions } from "./duras/register";
 import { MuestraElenco, MuestraJake, MuestraNoche, MuestraNocheYT } from "./avatar/Muestra";
 import { avdemo, avdemoAudio } from "./avatar/demo";
 import { av1full, av1fullAudio } from "./avatar/av1";
@@ -368,6 +369,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="AvMuestraElenco" component={MuestraElenco} durationInFrames={60} {...V} />
       <ShortCompositions />
       <EditCompositions />
+      <DurasCompositions />
     </>
   );
 };

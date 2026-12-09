@@ -11,7 +11,7 @@ const browserExecutable = fs.existsSync("/opt/pw-browsers/chromium_headless_shel
 const composition = await selectComposition({ serveUrl, id: comp, browserExecutable });
 const files = [];
 for (const f of frames) {
-  const output = `/tmp/claude-0/st-${f}.png`;
+  const output = `/tmp/claude-0/s/486634591190/scratchpad/st-${f}.png`;
   await renderStill({ composition, serveUrl, output, frame: f, scale: 0.3, browserExecutable });
   files.push(output);
 }

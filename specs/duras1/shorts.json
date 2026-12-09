@@ -1,0 +1,54 @@
+{
+  "base": "specs/duras1/full.json",
+  "shorts": [
+    {
+      "id": "duras1_s_marte", "planet": "marte",
+      "hook": "En MARTE tu saliva hierve en la lengua. ¿Cuánto durarías sin traje?",
+      "scenes": ["ma_arrive", "ma_pressure", "ma_cold", "ma_air", "ma_faint", "ma_death", "ma_final"],
+      "override": { "ma_final": "Lo bueno: te perdiste uno de los atardeceres más lindos del sistema solar. En Marte, los atardeceres son azules." },
+      "close": "¿Y vos? ¿Cuánto durarías en Marte?"
+    },
+    {
+      "id": "duras1_s_mercurio", "planet": "mercurio",
+      "hook": "En Mercurio el suelo está a 430 grados… y la noche te CONGELA.",
+      "scenes": ["me_arrive", "me_day", "me_night", "me_trick", "me_faint", "me_death", "me_final"],
+      "override": { "me_arrive": "Mercurio, el planeta más cercano al Sol. Acá casi no hay aire: es como pararte en el vacío del espacio." },
+      "close": "¿Vos qué elegís: el día o la noche de Mercurio?"
+    },
+    {
+      "id": "duras1_s_neptuno", "planet": "urano",
+      "hook": "En Neptuno el viento sopla a MÁS de 2000 kilómetros por hora.",
+      "scenes": ["un_arrive", "un_air", "un_cold", "un_wind", "un_faint", "un_death", "un_final"],
+      "override": { "un_arrive": "Urano y Neptuno, los gigantes de hielo. Primer problema: no tienen suelo. Durán no aterriza… se cae." },
+      "close": "¿Y vos? ¿Cuánto aguantarías en Neptuno?"
+    },
+    {
+      "id": "duras1_s_saturno", "planet": "saturno",
+      "hook": "En Saturno llueven DIAMANTES… y no podés juntar ni uno.",
+      "scenes": ["sa_arrive", "sa_sink", "sa_storm", "sa_faint", "sa_death", "sa_final"],
+      "override": { "sa_arrive": "Saturno. No tiene suelo. Es tan liviano que, si existiera una bañera gigante, flotaría." },
+      "close": "¿Vos te tirarías a buscar diamantes en Saturno?"
+    },
+    {
+      "id": "duras1_s_jupiter", "planet": "jupiter",
+      "hook": "En Júpiter pesarías como dos personas y MEDIA.",
+      "scenes": ["ju_arrive", "ju_rad", "ju_grav", "ju_spot", "ju_faint", "ju_death", "ju_final"],
+      "override": { "ju_arrive": "Júpiter, el más grande de todos. Adentro entran más de mil Tierras." },
+      "close": "¿Y vos? ¿Cuánto durarías en Júpiter?"
+    },
+    {
+      "id": "duras1_s_venus", "planet": "venus",
+      "hook": "Una sonda BLINDADA duró 127 minutos en Venus. ¿Y vos?",
+      "scenes": ["ve_arrive", "ve_heat", "ve_pressure", "ve_death", "ve_venera", "ve_final"],
+      "override": { "ve_arrive": "Venus. Desde lejos parece hermoso, todo cubierto de nubes. Pero esas nubes son de ácido sulfúrico." },
+      "close": "¿Sabías que Venus era peor que Mercurio?"
+    },
+    {
+      "id": "duras1_s_ranking", "planet": "ranking",
+      "hook": "Te tiro en cada planeta SIN traje. Este es el ranking.",
+      "scenes": ["c_rank", "c_note"],
+      "override": {},
+      "close": "¿Y vos? ¿En qué planeta durarías más?"
+    }
+  ]
+}

@@ -85,6 +85,11 @@ def _synth(text, out):
              "--length-scale", "0.92", "--sentence-silence", "0.18"],
             input=text.encode(), check=True, capture_output=True,
         )
+    elif ENGINE.startswith("espeak"):
+        # Voz local de prueba (sin descargas): espeak-ng, p. ej. "espeak:mb-mx2"
+        voice = ENGINE.split(":", 1)[1] if ":" in ENGINE else "mb-mx2"
+        subprocess.run(["espeak-ng", "-v", voice, "-s", str(int(150 * SPEED)), "-p", "48", "-w", str(out), text],
+                       check=True, capture_output=True)
     elif ENGINE.startswith("kokoro"):
         import soundfile as sf
         from kokoro_onnx import Kokoro
