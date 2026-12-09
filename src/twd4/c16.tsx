@@ -183,9 +183,9 @@ const scenes: Record<string, SceneSpec> = {
   l: {
     bg: ({ t }) => <Vagon t={t} />,
     chars: [
-      C("rick4", "Rick", 200, [{ t: 0, expr: "anger" }]),
-      C("carl3", "Carl", 330, [{ t: 0, expr: "sadness" }]),
-      C("daryl3", "Daryl", 460, [{ t: 0, expr: "focus" }]),
+      C("rick4", "Rick", 100, [{ t: 0, expr: "anger" }]),
+      C("carl3", "Carl", 290, [{ t: 0, expr: "sadness" }]),
+      C("daryl3", "Daryl", 480, [{ t: 0, expr: "focus" }]),
       C("glenn4", "Glenn", 680, [{ t: 0, alpha: 0 }, { t: w("l", "glenn") - 0.2, alpha: 1, dur: 0.3 }, { t: 0, expr: "joy" }], { facing: -1 }),
       C("maggie", "Maggie", 820, [{ t: 0, alpha: 0 }, { t: w("l", "maggie") - 0.2, alpha: 1, dur: 0.3 }, { t: 0, expr: "joy" }], { facing: -1 }),
       C("abraham", "Abraham", 960, [{ t: 0, alpha: 0 }, { t: w("l", "abraham") - 0.2, alpha: 1, dur: 0.3 }], { facing: -1 }),

@@ -5,7 +5,7 @@ import { tools } from "../terror/stories2";
 import { CasaVacia } from "../twd/sets";
 import { Barrio, Ruta } from "../twd/sets3";
 import { Pistola, Rifle } from "../twd/weapons";
-import { C, Card, RED, W, lie } from "../twd3/kit";
+import { C, Card, RED, W, hide, lie, showAt } from "../twd3/kit";
 import { Guarderia, Katana, Negro } from "../twd3/sets4";
 import { Camion, Vias } from "./sets5";
 import data from "../data/w4c11.audio.json";
@@ -14,7 +14,7 @@ const T = tools(data, "w4c11");
 const { w, D } = T;
 
 /** Rick escondido debajo de la cama (vista lateral). */
-const BajoCama: React.FC<{ t: number; man?: number }> = ({ t, man = 0 }) => (
+const BajoCama: React.FC<{ t: number }> = () => (
   <W>
     <rect x={-460} y={0} width={2000} height={1920} fill="#1c1a20" />
     <rect x={-460} y={1500} width={2000} height={420} fill="#2c241c" />
@@ -23,18 +23,6 @@ const BajoCama: React.FC<{ t: number; man?: number }> = ({ t, man = 0 }) => (
       <rect x={100} y={1190} width={880} height={30} fill="#4a3a2a" />
       <rect x={110} y={1220} width={30} height={300} fill="#4a3a2a" />
       <rect x={940} y={1220} width={30} height={300} fill="#4a3a2a" />
-    </g>
-    {man > 0 && t > man ? (
-      <g stroke="#141418" strokeWidth={5} transform={`translate(0 ${Math.max(0, 1 - (t - man) * 3) * -200})`}>
-        <rect x={260} y={1010} width={520} height={80} rx={30} fill="#5a4a3a" />
-        <circle cx={820} cy={1040} r={46} fill="#d8a888" />
-      </g>
-    ) : null}
-    <g transform={`translate(0 ${Math.sin(t * 1.5) * 2})`}>
-      <rect x={240} y={1360} width={520} height={90} rx={40} fill="#3a4a5a" stroke="#141418" strokeWidth={5} />
-      <circle cx={800} cy={1400} r={50} fill="#d8a888" stroke="#141418" strokeWidth={5} />
-      <path d="M 760 1430 q 40 30 80 0" fill="#6a4a2a" stroke="#141418" strokeWidth={4} />
-      <ellipse cx={815} cy={1390} rx={6} ry={8} fill="#141418" />
     </g>
   </W>
 );
@@ -105,8 +93,11 @@ const scenes: Record<string, SceneSpec> = {
     ),
   },
   e: {
-    bg: ({ t }) => <BajoCama t={t} man={w("e", "tira")} />,
-    chars: [],
+    bg: ({ t }) => <BajoCama t={t} />,
+    chars: [
+      C("rick4", "Rick", 300, [lie(90), { t: 0, expr: "focus" }, { t: w("e", "respira"), expr: "surprise" }], { y: 1500 }),
+      C("reclamador", "", 300, [lie(90), hide(0), showAt(w("e", "tira")), { t: w("e", "duerme"), expr: "sleep" }], { y: 1150 }),
+    ],
     sfx: [{ t: w("e", "tira"), s: "creak", v: 0.8 }, { t: w("e", "respira"), s: "heartbeat", v: 0.9 }],
     shake: [[w("e", "tira"), 0.4, 0.3]],
     overlay: ({ t }) => (
@@ -117,9 +108,9 @@ const scenes: Record<string, SceneSpec> = {
     ),
   },
   f: {
-    bg: ({ t }) => <BajoCama t={t} man={0} />,
+    bg: ({ t }) => <BajoCama t={t} />,
     fx: () => <Botas />,
-    chars: [],
+    chars: [C("rick4", "Rick", 700, [lie(90), { t: 0, expr: "surprise" }], { y: 1560 })],
     sfx: [{ t: 0.4, s: "hit", v: 0.6 }, { t: 1.1, s: "hit", v: 0.6 }],
     overlay: ({ t }) => (
       <>

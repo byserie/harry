@@ -8,11 +8,27 @@ import type { Expression } from "../characters/Stickman";
 import { Atlanta, Campamento, HospitalPasillo, Tanque } from "./sets";
 import { Asilo, Azotea, Bosque, CDCFuera, Explosion, Horda, Laboratorio } from "./sets2";
 import { Arena, Calderas, CalleTrampas, CuartoTortura, DeptoGob, Foso, MuroWoodbury, Pasillo, Prision, Woodbury } from "../twd3/sets4";
+import { Celdas } from "../twd3/sets4";
+import { Cabana, CasaCampo, Depto, Funeraria, Super, Terminus, Tunel, Vias } from "../twd4/sets5";
+import { Barrio } from "./sets3";
 import { Atasco, Bar, Barranco, CalleBar, CampoNoche, EstacionBus, Granja, GraneroFrente, Iglesia, PozoDia, Ruta } from "./sets3";
 
 const stroke = (w: number) => ({ WebkitTextStroke: `${w}px #0a0a10`, paintOrder: "stroke fill" as const });
 type Who = { who: CharId; pose: PoseName; expr: Expression };
 const BG: Record<string, React.FC> = {
+  prisionT4: () => <Prision t={1} walkers={2} />,
+  prisionFuego4: () => <Prision t={1} walkers={4} smoke={1} fire={1} night />,
+  celdasT4: () => <Celdas t={1} />,
+  super: () => <Super t={1} crack={1} />,
+  depto4: () => <Depto t={1} />,
+  barrio: () => <Barrio t={1} />,
+  vias: () => <Vias t={1} sign />,
+  cabana: () => <Cabana t={1} night fire={1} />,
+  funeraria: () => <Funeraria t={1} />,
+  casaCampo: () => <CasaCampo t={1} />,
+  tunel: () => <Tunel t={1} light={1} />,
+  terminus: () => <Terminus t={1} candles />,
+  rutaNoche: () => <Ruta t={1} night />,
   hospital: () => <HospitalPasillo t={1} hands={1} />,
   tanque: () => <Atlanta t={1} horde={1} tank />,
   azotea: () => <Azotea t={1} cuffs={1} saw />,
@@ -204,6 +220,47 @@ export const MiniaturaTWDT3: React.FC = () => (
       <div style={{ fontSize: 150, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 3</div>
       <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
       <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>prisión vs Woodbury ⚔️</div>
+    </div>
+  </AbsoluteFill>
+);
+
+export const TWD4_COVERS: TwdCover[] = [
+  { s: "T4", cap: "CAP 1", l1: "LA GRIPE", l2: "llegó a la prisión 🤧", c1: "#7dff9a", bg: "super", a: { who: "daryl3", pose: "hold", expr: "focus" }, b: { who: "zpatrick", pose: "stand", expr: "anger" } },
+  { s: "T4", cap: "CAP 2", l1: "ALGUIEN QUEMÓ", l2: "a dos enfermos 🔥", c1: "#ff4a4a", bg: "celdasT4", a: { who: "rick4", pose: "surprised", expr: "surprise" }, b: { who: "tyreese", pose: "angry", expr: "anger" } },
+  { s: "T4", cap: "CAP 3", l1: "CAROL", l2: "confesó todo 😱", c1: "#ff4a4a", bg: "prisionT4", a: { who: "carol4", pose: "crossed", expr: "focus" }, b: { who: "rick4", pose: "surprised", expr: "surprise" } },
+  { s: "T4", cap: "CAP 4", l1: "RICK ECHÓ", l2: "a Carol 💔", c1: "#ffb03a", bg: "barrio", a: { who: "rick4", pose: "sad", expr: "sadness" }, b: { who: "carol4", pose: "sad", expr: "sadness" } },
+  { s: "T4", cap: "CAP 5", l1: "HERSHEL", l2: "se quedó SOLO 🩺", c1: "#7dff9a", bg: "celdasT4", a: { who: "hershel3b", pose: "hold", expr: "focus" }, b: { who: "lizzie", pose: "stand", expr: "joy" } },
+  { s: "T4", cap: "CAP 6", l1: "EL GOBERNADOR", l2: "se cambió el nombre 🎭", c1: "#ffe14d", bg: "depto4", a: { who: "gob4", pose: "wave", expr: "joy" }, b: { who: "meghan", pose: "wave", expr: "joy" } },
+  { s: "T4", cap: "CAP 7", l1: "ARMÓ", l2: "un EJÉRCITO 😈", c1: "#ff4a4a", bg: "rutaNoche", a: { who: "gob4", pose: "point", expr: "anger" }, b: { who: "martinez", pose: "surprised", expr: "surprise" } },
+  { s: "T4", cap: "CAP 8", l1: "LA PRISIÓN", l2: "CAYÓ 🔥", c1: "#ff4a4a", bg: "prisionFuego4", a: { who: "rick4", pose: "angry", expr: "anger" }, b: { who: "gob4", pose: "point", expr: "anger" } },
+  { s: "T4", cap: "CAP 9", l1: "CARL", l2: "se quedó SOLO 🍫", c1: "#ffe14d", bg: "barrio", a: { who: "carl3", pose: "hold", expr: "joy" }, b: { who: "michonne", pose: "sad", expr: "sadness" } },
+  { s: "T4", cap: "CAP 10", l1: "JUDITH", l2: "ESTÁ VIVA 👶", c1: "#7dff9a", bg: "vias", a: { who: "tyreese", pose: "hold", expr: "joy" }, b: { who: "abraham", pose: "crossed", expr: "focus" } },
+  { s: "T4", cap: "CAP 11", l1: "DEBAJO", l2: "de la cama 😰", c1: "#ff4a4a", bg: "barrio", a: { who: "rick4", pose: "cower", expr: "surprise" }, b: { who: "joe", pose: "point", expr: "joy" } },
+  { s: "T4", cap: "CAP 12", l1: "DARYL", l2: "contó TODO 🥃", c1: "#ffb03a", bg: "cabana", a: { who: "daryl3", pose: "angry", expr: "anger" }, b: { who: "beth4", pose: "surprised", expr: "surprise" } },
+  { s: "T4", cap: "CAP 13", l1: "SE LLEVARON", l2: "a Beth 🚗", c1: "#ff4a4a", bg: "funeraria", a: { who: "daryl3", pose: "sad", expr: "sadness" }, b: { who: "beth4", pose: "hold", expr: "joy" } },
+  { s: "T4", cap: "CAP 14", l1: "MIRÁ", l2: "las flores 🌼", c1: "#ffe14d", bg: "casaCampo", a: { who: "carol4", pose: "sad", expr: "sadness" }, b: { who: "lizzie", pose: "stand", expr: "joy" } },
+  { s: "T4", cap: "CAP 15", l1: "EL REENCUENTRO", l2: "más lindo 💑", c1: "#7dff9a", bg: "tunel", a: { who: "glenn4", pose: "cheer", expr: "joy" }, b: { who: "maggie", pose: "cheer", expr: "joy" } },
+  { s: "T4", cap: "CAP 16", l1: "TERMINUS", l2: "era una TRAMPA 🚃", c1: "#ff4a4a", bg: "terminus", a: { who: "rick4", pose: "angry", expr: "anger" }, b: { who: "mary", pose: "wave", expr: "joy" } },
+];
+
+export const MiniaturaTWDT4: React.FC = () => (
+  <AbsoluteFill style={{ background: "#0a0a10", overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: -200, top: -620, width: 1080, height: 1920, scale: "1.3", transformOrigin: "0 0" }}>
+      <Prision t={1} walkers={4} smoke={1} fire={1} night />
+    </div>
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(10,10,16,0.95) 0%, rgba(10,10,16,0.6) 45%, rgba(10,10,16,0) 75%)" }} />
+    <div style={{ position: "absolute", left: 520, top: -360, width: 1080, height: 1920, scale: "0.72", transformOrigin: "0 0" }}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <Figure who="daryl3" x={180} y={1560} scale={2.1} facing={1} pose={POSES.hold(4)} expression="focus" showName={false} />
+        <Figure who="rick4" x={560} y={1560} scale={2.3} facing={1} pose={POSES.hold(8)} expression="anger" showName={false} />
+        <Figure who="gob4" x={980} y={1560} scale={2.2} facing={-1} pose={POSES.point(12)} expression="anger" showName={false} />
+      </svg>
+    </div>
+    <div style={{ position: "absolute", left: 30, top: 34, fontFamily: FONT, fontWeight: 700, lineHeight: 0.92 }}>
+      <div style={{ fontSize: 58, color: "#e8e8e8", ...stroke(12), letterSpacing: 3 }}>THE WALKING DEAD</div>
+      <div style={{ fontSize: 150, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 4</div>
+      <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
+      <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>de la prisión a Terminus 🚃</div>
     </div>
   </AbsoluteFill>
 );
