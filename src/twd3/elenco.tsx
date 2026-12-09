@@ -18,6 +18,7 @@ export const ElencoT3: React.FC = () => (
 );
 
 import { useCurrentFrame } from "remotion";
+import { Barrera, BaseAntenas, CabanaEastman, Callejon, Cantera, CasaRodante, ClaroNegan, Farmacia, Hilltop, Lago, Matadero, PasilloBase, RutaFila } from "../twd6/sets7";
 import { Arena, Calderas, CalleTrampas, Cafeteria, Celdas, CuartoMorgan, CuartoTortura, DeptoGob, Deposito, Foso, Guarderia, Helicoptero, MuroWoodbury, Pasillo, Prision, PrisionLejos, Puente, Woodbury } from "./sets4";
 const SETS = [
   (t: number) => <Prision t={t} walkers={1} />, (t: number) => <Prision t={t} night fire={0.6} smoke={0.5} truck={500} gateOpen />, (t: number) => <PrisionLejos t={t} />, (t: number) => <Pasillo t={t} lights={[100]} />,
@@ -26,8 +27,17 @@ const SETS = [
   (t: number) => <Arena t={t} />, (t: number) => <Helicoptero t={t} />, (t: number) => <Guarderia t={t} />, (t: number) => <CuartoMorgan t={t} />,
   (t: number) => <CalleTrampas t={t} />, (t: number) => <Deposito t={t} door={1} />, (t: number) => <Foso t={t} fire={1} />, (t: number) => <CuartoTortura t={t} />, (t: number) => <Puente t={t} />,
 ];
+const SETS6 = [
+  (t: number) => <Cantera t={t} />, (t: number) => <RutaFila t={t} />, (t: number) => <Callejon t={t} />, (t: number) => <CasaRodante t={t} crowd={1} />,
+  (t: number) => <CabanaEastman t={t} />, (t: number) => <Hilltop t={t} />, (t: number) => <BaseAntenas t={t} />, (t: number) => <PasilloBase t={t} fotos alarm />,
+  (t: number) => <Matadero t={t} fire={1} />, (t: number) => <Farmacia t={t} />, (t: number) => <Lago t={t} fire={1} />, (t: number) => <ClaroNegan t={t} />,
+  (t: number) => <Barrera t={t} kind="cadena" />, (t: number) => <Barrera t={t} kind="troncos" night />,
+];
 export const SetsT3: React.FC = () => {
-  const f = useCurrentFrame();
+  const f0 = useCurrentFrame();
+  const L6 = process.env.REMOTION_SETS6 ? SETS6 : null;
+  if (L6) return (<LandCtx.Provider value><WideCtx.Provider value><Scene spec={{ bg: ({ t }) => L6[f0 % L6.length](t), chars: [], autoCam: false, cam: [{ t: 0, z: 1, x: 540, y: 1000 }] }} first /></WideCtx.Provider></LandCtx.Provider>);
+  const f = f0;
   return (
     <LandCtx.Provider value>
       <WideCtx.Provider value>
