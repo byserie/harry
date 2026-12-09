@@ -3,6 +3,7 @@ import { AbsoluteFill, random, Sequence, staticFile, useCurrentFrame, useVideoCo
 import { Audio } from "@remotion/media";
 import { Duran, Expr, Pose } from "./Duran";
 import { GasBG, INK, PL, PlanetDisc, PlanetKey, Rocket, Space, SurfaceBG, Vignette } from "./art";
+import { P3, Planets3D } from "./Planets3D";
 import { BigText, Captions, clamp, DataCard, ease, Timer, TimerState, Word } from "./hud";
 import { Bg, CHAPTERS, FxKey, RANK, SceneDef, SCENES, SHORT_BG } from "./scenes";
 
@@ -65,15 +66,28 @@ const BG: React.FC<{ bg: Bg; W: number; H: number; t: number; fall?: number; win
   return <SurfaceBG W={W} H={H} t={t} k={bg as never} horizon={0.66} />;
 };
 
-const Svg: React.FC<{ W: number; H: number; children: React.ReactNode; z?: number; fx?: number; fy?: number; shake?: number; t?: number }> = ({ W, H, children, z = 1, fx, fy, shake = 0, t = 0 }) => {
+/** Capa de dibujo. Con `p3`, los planetas se dibujan en 3D (three.js) entre `under` (fondo) y `children`. */
+const Svg: React.FC<{ W: number; H: number; children?: React.ReactNode; z?: number; fx?: number; fy?: number; shake?: number; t?: number; under?: React.ReactNode; p3?: P3[] }> = ({ W, H, children, z = 1, fx, fy, shake = 0, t = 0, under, p3 }) => {
   const ox = fx ?? W / 2;
   const oy = fy ?? H / 2;
   const sx = shake ? Math.sin(t * 70) * 12 * shake : 0;
   const sy = shake ? Math.cos(t * 55) * 9 * shake : 0;
-  return (
+  const tr = `translate(${ox + sx} ${oy + sy}) scale(${z}) translate(${-ox} ${-oy})`;
+  const layer = (c: React.ReactNode) => (
     <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0 }}>
-      <g transform={`translate(${ox + sx} ${oy + sy}) scale(${z}) translate(${-ox} ${-oy})`}>{children}</g>
+      <g transform={tr}>{c}</g>
     </svg>
+  );
+  return (
+    <>
+      {under && layer(under)}
+      {p3 && p3.length > 0 && (
+        <div style={{ position: "absolute", inset: 0, transform: `translate(${sx}px, ${sy}px)` }}>
+          <Planets3D W={W} H={H} t={t} planets={p3} z={z} fx={ox} fy={oy} />
+        </div>
+      )}
+      {children && layer(children)}
+    </>
   );
 };
 
@@ -136,11 +150,18 @@ const Fact: React.FC<{ sp: SP }> = ({ sp }) => {
   const flash = d.v === "lightning" ? Math.max(0, Math.sin(t * 3.1) > 0.97 ? 1 : 0, (t % 2.3) < 0.08 ? 1 : 0) : 0;
   return (
     <AbsoluteFill>
-      <Svg W={W} H={H} z={z} fx={l.dx} fy={l.dy - 300}>
-        <BG bg={bg} W={W} H={H} t={t} fall={d.fall} wind={d.windBg} />
+      <Svg
+        W={W}
+        H={H}
+        t={t}
+        z={z}
+        fx={l.dx}
+        fy={l.dy - 300}
+        under={<BG bg={bg} W={W} H={H} t={t} fall={d.fall} wind={d.windBg} />}
+        p3={d.v === "radiation" ? [{ k: "jupiter", x: ctx.vert ? W * 0.5 : W * 0.78, y: ctx.vert ? H * 1.02 : H * 0.95, r: ctx.vert ? 520 : 600, spin: 0.2 }] : undefined}
+      >
         {d.v === "radiation" && (
           <g>
-            <PlanetDisc k="jupiter" x={ctx.vert ? W * 0.5 : W * 0.78} y={ctx.vert ? H * 1.02 : H * 0.95} r={ctx.vert ? 520 : 600} t={t} />
             {[0, 1, 2].map((i) => (
               <ellipse key={i} cx={ctx.vert ? W * 0.5 : W * 0.78} cy={ctx.vert ? H * 1.02 : H * 0.95} rx={(ctx.vert ? 700 : 820) + i * 130} ry={(ctx.vert ? 200 : 230) + i * 40} fill="none" stroke={i === 1 ? "#b6ff3b" : "#c77dff"} strokeWidth={26 - i * 6} opacity={0.35 + 0.25 * Math.sin(t * 6 + i)} />
             ))}
@@ -192,17 +213,21 @@ const Arrive: React.FC<{ sp: SP }> = ({ sp }) => {
     const r = Math.min(W, H) * (vert ? 0.28 : 0.27) * (0.8 + 0.2 * k);
     return (
       <AbsoluteFill>
-        <Svg W={W} H={H} shake={worst ? 0.4 * (1 - clamp(t / 1.2)) : 0} t={t}>
-          <Space W={W} H={H} t={t} tint={worst ? "#3a0d0d" : "#1a1f4a"} drift={60} />
-          {two ? (
-            <>
-              <PlanetDisc k="urano" x={W / 2 - r * (vert ? 0.55 : 1.1)} y={H * (vert ? 0.4 : 0.45)} r={r * 0.75} t={t} glow={1} />
-              <PlanetDisc k="neptuno" x={W / 2 + r * (vert ? 0.55 : 1.1)} y={H * (vert ? 0.56 : 0.45)} r={r * 0.75} t={t} glow={1} />
-            </>
-          ) : (
-            <PlanetDisc k={p} x={W / 2} y={H * 0.45} r={r} t={t} glow={1 + 0.3 * Math.sin(t * 4)} tilt={t * 6} />
-          )}
-        </Svg>
+        <Svg
+          W={W}
+          H={H}
+          shake={worst ? 0.4 * (1 - clamp(t / 1.2)) : 0}
+          t={t}
+          under={<Space W={W} H={H} t={t} tint={worst ? "#3a0d0d" : "#1a1f4a"} drift={60} />}
+          p3={
+            two
+              ? [
+                  { k: "urano", x: W / 2 - r * (vert ? 0.55 : 1.1), y: H * (vert ? 0.4 : 0.45), r: r * 0.6, glow: 1 },
+                  { k: "neptuno", x: W / 2 + r * (vert ? 0.55 : 1.1), y: H * (vert ? 0.56 : 0.45), r: r * 0.75, glow: 1 },
+                ]
+              : [{ k: p, x: W / 2, y: H * 0.45, r: p === "saturno" ? r * 0.7 : r, glow: 1 + 0.3 * Math.sin(t * 4), spin: 0.5 }]
+          }
+        />
         <BigText text={worst ? "EL PEOR" : `PARADA ${d.n}`} k={t / 0.5} x={W / 2} y={H * (vert ? 0.17 : 0.12)} size={worst ? 86 : 58} color={worst ? "#ff4d4d" : "#fff"} />
         <BigText text={two ? "URANO Y NEPTUNO" : PL[p].name} k={(t - 0.25) / 0.5} x={W / 2} y={H * (vert ? 0.76 : 0.84)} size={vert ? 120 : 130} color={PL[p].c} w={W * 0.95} />
       </AbsoluteFill>
@@ -361,7 +386,6 @@ const Final: React.FC<{ sp: SP }> = ({ sp }) => {
         <Space W={W} H={H} t={t} />
         <circle cx={vert ? W * 0.12 : W * 0.06} cy={H * 0.45} r={90} fill="#ffcf40" />
         <circle cx={vert ? W * 0.12 : W * 0.06} cy={H * 0.45} r={150} fill="#ffcf40" opacity={0.25} />
-        <PlanetDisc k="urano" x={cx} y={cy} r={vert ? 230 : 250} t={t} tilt={8} />
         <line x1={cx - 30} y1={cy - 330} x2={cx + 30} y2={cy + 330} stroke="#fff" strokeWidth={6} strokeDasharray="20 16" transform={`rotate(70 ${cx} ${cy})`} />
       </g>
     );
@@ -421,7 +445,6 @@ const Final: React.FC<{ sp: SP }> = ({ sp }) => {
     scene = (
       <g>
         <Space W={W} H={H} t={t} />
-        <PlanetDisc k="venus" x={cx} y={cy + 60} r={vert ? 260 : 280} t={t} />
         <circle cx={cx - (vert ? 380 : 520)} cy={cy + 200 - sunK * 300} r={70} fill="#ffcf40" opacity={sunK} />
         <text x={cx - (vert ? 380 : 520)} y={cy + 330} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={70} fill="#fff" opacity={sunK}>O</text>
         <text x={cx + (vert ? 380 : 520)} y={cy + 330} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={70} fill="#fff" opacity={sunK * 0.5}>E</text>
@@ -431,8 +454,14 @@ const Final: React.FC<{ sp: SP }> = ({ sp }) => {
   const ghostReach = d.v === "diamonds";
   return (
     <AbsoluteFill>
-      <Svg W={W} H={H} z={1 + 0.04 * ease(t / dur)}>
-        {scene}
+      <Svg
+        W={W}
+        H={H}
+        t={t}
+        z={1 + 0.04 * ease(t / dur)}
+        under={scene}
+        p3={d.v === "tilt" ? [{ k: "urano", x: cx, y: cy, r: vert ? 200 : 220, tilt: 82, spin: 0.8 }] : d.v === "dayyear" ? [{ k: "venus", x: cx, y: cy + 60, r: vert ? 260 : 280, spin: -0.15 }] : undefined}
+      >
         <Duran t={t} x={gx + (ghostReach ? Math.sin(t * 2) * 60 : 0)} y={gy} s={l.ds * 0.8} ghost />
         <Vignette W={W} H={H} />
       </Svg>
@@ -443,29 +472,30 @@ const Final: React.FC<{ sp: SP }> = ({ sp }) => {
 
 const LINEUP: PlanetKey[] = ["marte", "mercurio", "urano", "neptuno", "saturno", "jupiter", "venus"];
 
-const Lineup: React.FC<{ W: number; H: number; t: number; y: number; vert: boolean; hi?: PlanetKey; hiK?: number; r?: number; question?: boolean; target?: number }> = ({ W, H, t, y, vert, hi, hiK = 0, r, question, target }) => {
+const lineup = (o: { W: number; H: number; t: number; y: number; vert: boolean; hi?: PlanetKey; hiK?: number; r?: number; question?: boolean; target?: number }) => {
+  const { W, t, y, vert, hi, hiK = 0, r, question, target } = o;
   const n = LINEUP.length;
   const rr = r ?? (vert ? 62 : 82);
-  return (
-    <g>
-      {LINEUP.map((k, i) => {
-        const cols = vert ? 4 : n;
-        const row = vert ? Math.floor(i / 4) : 0;
-        const col = vert ? i % 4 : i;
-        const inRow = vert ? (row === 0 ? 4 : 3) : n;
-        const x = W / 2 + (col - (inRow - 1) / 2) * (W / (cols + 0.6));
-        const yy = y + row * rr * 3.2 + Math.sin(t * 2 + i) * 6;
-        return (
-          <g key={k}>
-            <PlanetDisc k={k} x={x} y={yy} r={k === "jupiter" || k === "saturno" ? rr * 1.15 : rr} t={t} glow={hi === k ? hiK * 2 : 0} />
-            {hi === k && hiK > 0 && <circle cx={x} cy={yy} r={rr * 1.6} fill="none" stroke="#ff4d4d" strokeWidth={10} opacity={hiK} />}
-            {question && <text x={x} y={yy + rr * 0.35} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={rr} fill="#fff" stroke={INK} strokeWidth={8} paintOrder="stroke">?</text>}
-            {target === i && <circle cx={x} cy={yy} r={rr * 1.45} fill="none" stroke="#ff4d4d" strokeWidth={12} strokeDasharray="30 18" transform={`rotate(${t * 120} ${x} ${yy})`} />}
-          </g>
-        );
-      })}
-    </g>
-  );
+  const p3: P3[] = [];
+  const over: React.ReactNode[] = [];
+  LINEUP.forEach((k, i) => {
+    const cols = vert ? 4 : n;
+    const row = vert ? Math.floor(i / 4) : 0;
+    const col = vert ? i % 4 : i;
+    const inRow = vert ? (row === 0 ? 4 : 3) : n;
+    const x = W / 2 + (col - (inRow - 1) / 2) * (W / (cols + 0.6));
+    const yy = y + row * rr * 3.2 + Math.sin(t * 2 + i) * 6;
+    const big = k === "jupiter" || k === "saturno" ? rr * 1.15 : rr;
+    p3.push({ k, x, y: yy, r: k === "saturno" ? big * 0.8 : big, glow: hi === k ? hiK * 2 : 0 });
+    over.push(
+      <g key={k}>
+        {hi === k && hiK > 0 && <circle cx={x} cy={yy} r={rr * 1.6} fill="none" stroke="#ff4d4d" strokeWidth={10} opacity={hiK} />}
+        {question && <text x={x} y={yy + rr * 0.35} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={rr} fill="#fff" stroke={INK} strokeWidth={8} paintOrder="stroke">?</text>}
+        {target === i && <circle cx={x} cy={yy} r={rr * 1.45} fill="none" stroke="#ff4d4d" strokeWidth={12} strokeDasharray="30 18" transform={`rotate(${t * 120} ${x} ${yy})`} />}
+      </g>,
+    );
+  });
+  return { p3, over: <g>{over}</g> };
 };
 
 const Teaser: React.FC<{ sp: SP }> = ({ sp }) => {
@@ -476,10 +506,14 @@ const Teaser: React.FC<{ sp: SP }> = ({ sp }) => {
     const target = Math.floor(t * 5) % 7;
     return (
       <AbsoluteFill>
-        <Svg W={W} H={H} z={1 + 0.08 * (t / split)}>
-          <Space W={W} H={H} t={t} drift={40} />
-          <Lineup W={W} H={H} t={t} y={vert ? H * 0.42 : H * 0.5} vert={vert} question target={target} />
-        </Svg>
+        {(() => {
+          const lu = lineup({ W, H, t, y: vert ? H * 0.42 : H * 0.5, vert, question: true, target });
+          return (
+            <Svg W={W} H={H} z={1 + 0.08 * (t / split)} t={t} under={<Space W={W} H={H} t={t} drift={40} />} p3={lu.p3}>
+              {lu.over}
+            </Svg>
+          );
+        })()}
       </AbsoluteFill>
     );
   }
@@ -541,9 +575,8 @@ const Launch: React.FC<{ sp: SP }> = ({ sp }) => {
   const hiK = clamp((t - tp) / 0.4);
   return (
     <AbsoluteFill>
-      <Svg W={W} H={H}>
-        <Space W={W} H={H} t={t} drift={80} />
-        <Lineup W={W} H={H} t={t} y={vert ? H * 0.5 : H * 0.62} vert={vert} hi="venus" hiK={hiK} />
+      <Svg W={W} H={H} t={t} under={<Space W={W} H={H} t={t} drift={80} />} p3={lineup({ W, H, t, y: vert ? H * 0.5 : H * 0.62, vert, hi: "venus", hiK }).p3}>
+        {lineup({ W, H, t, y: vert ? H * 0.5 : H * 0.62, vert, hi: "venus", hiK }).over}
         <Rocket x={-200 + u * (W + 400) / Math.max(1, dur - split)} y={vert ? H * 0.3 : H * 0.3} s={0.45} t={t} fire={1} rot={90} />
       </Svg>
       <BigText text="¿VOS CUÁNTO DURARÍAS?" k={(t - at("durarias", 0, 0.85)) / 0.4} x={W / 2} y={vert ? H * 0.2 : H * 0.17} size={vert ? 92 : 96} w={W * 0.92} />
@@ -557,10 +590,14 @@ const Board: React.FC<{ sp: SP }> = ({ sp }) => {
   const k = clamp((t - at("primera", 0, 0.2)) / 0.5);
   return (
     <AbsoluteFill>
-      <Svg W={W} H={H} z={1 + 0.15 * ease((t - at("casa", 0, 0.7)) / 1)} fx={vert ? W * 0.17 : W * 0.12} fy={vert ? H * 0.42 : H * 0.55}>
-        <Space W={W} H={H} t={t} />
-        <Lineup W={W} H={H} t={t} y={vert ? H * 0.42 : H * 0.55} vert={vert} question={k < 0.5} hi="marte" hiK={k} />
-      </Svg>
+      {(() => {
+        const lu = lineup({ W, H, t, y: vert ? H * 0.42 : H * 0.55, vert, question: k < 0.5, hi: "marte", hiK: k });
+        return (
+          <Svg W={W} H={H} t={t} z={1 + 0.15 * ease((t - at("casa", 0, 0.7)) / 1)} fx={vert ? W * 0.17 : W * 0.12} fy={vert ? H * 0.42 : H * 0.55} under={<Space W={W} H={H} t={t} />} p3={lu.p3}>
+            {lu.over}
+          </Svg>
+        );
+      })()}
       <BigText text="RANKING" k={t / 0.4} x={W / 2} y={vert ? H * 0.2 : H * 0.18} size={90} color="#ffd34d" />
     </AbsoluteFill>
   );
@@ -606,9 +643,7 @@ const Sun: React.FC<{ sp: SP }> = ({ sp }) => {
   const ks = ease((t - at("sol", 0, 0.4)) / 1.2);
   return (
     <AbsoluteFill>
-      <Svg W={W} H={H}>
-        <Space W={W} H={H} t={t} tint="#3a1a08" />
-        <PlanetDisc k="sol" x={vert ? W * 0.5 : W * 0.85} y={vert ? H * 0.95 : H * 0.55} r={(vert ? 380 : 420) * (0.6 + 0.4 * ks)} t={t} />
+      <Svg W={W} H={H} t={t} under={<Space W={W} H={H} t={t} tint="#3a1a08" />} p3={[{ k: "sol", x: vert ? W * 0.5 : W * 0.85, y: vert ? H * 0.95 : H * 0.55, r: (vert ? 380 : 420) * (0.6 + 0.4 * ks), spin: 0.1 }]}>
         <Rocket x={vert ? W * 0.3 : W * 0.4} y={vert ? H * 0.68 : H * 0.75} s={0.6} t={t} fire={1} rot={vert ? 150 : 60} pilot={false} />
         <Duran t={t} x={vert ? W * 0.62 : W * 0.2} y={vert ? H * 0.62 : H * 0.8} s={l.ds * 0.8} ghost />
       </Svg>
@@ -636,9 +671,7 @@ const Hook: React.FC<{ sp: SP; text: string }> = ({ sp, text }) => {
   const s = SIG[pk] ?? SIG.ranking;
   return (
     <AbsoluteFill>
-      <Svg W={W} H={H} z={1.15 - 0.1 * ease(t / 0.5)} fx={l.dx} fy={l.dy - 300}>
-        <BG bg={bg} W={W} H={H} t={t} wind={s.wind} />
-        {pk === "ranking" && <Lineup W={W} H={H} t={t} y={H * 0.42} vert r={60} />}
+      <Svg W={W} H={H} t={t} z={1.15 - 0.1 * ease(t / 0.5)} fx={l.dx} fy={l.dy - 300} under={<BG bg={bg} W={W} H={H} t={t} wind={s.wind} />} p3={pk === "ranking" ? lineup({ W, H, t, y: H * 0.42, vert: true, r: 60 }).p3 : undefined}>
         <Duran t={t} x={l.dx} y={l.dy - (isGas(bg) ? 60 : 0)} s={l.ds} expr={s.e} pose={s.pose ?? "arms"} puff={s.puff} bubbles={s.bubbles} burn={s.burn} frost={s.frost} squash={s.squash} wind={s.wind} />
         <Vignette W={W} H={H} k={0.55} />
       </Svg>
