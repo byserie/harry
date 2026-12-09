@@ -138,3 +138,63 @@ export const OpcionesPersonaje: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+/* ------------------------------------------------------------------ personaje detallado */
+import { Hero, HERO_PALS } from "./Hero";
+
+export const OpcionesHeroe: React.FC = () => {
+  const W = 1920;
+  const H = 1080;
+  const t = 1.2;
+  const vars: [string, string][] = [["rojo", "Rojo explorador"], ["amarillo", "Amarillo peligro"], ["celeste", "Celeste y pelirrojo"]];
+  const faces: [string, React.ComponentProps<typeof Hero>][] = [
+    ["feliz", { t, x: 0, y: 0, expr: "happy" }],
+    ["susto", { t, x: 0, y: 0, expr: "scared" }],
+    ["hinchado", { t, x: 0, y: 0, expr: "scared", puff: 1, bubbles: 1 }],
+    ["congelado", { t, x: 0, y: 0, expr: "cold", frost: 0.9 }],
+    ["quemado", { t, x: 0, y: 0, expr: "pain", burn: 0.9 }],
+    ["chau", { t, x: 0, y: 0, expr: "dead" }],
+  ];
+  return (
+    <AbsoluteFill>
+      <svg width={W} height={H}>
+        <Space W={W} H={H} t={1} />
+        <text x={W / 2} y={80} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={56} fill="#fff">
+          Explorador desastre: antiparras, curita y cronómetro gigante
+        </text>
+        {vars.map(([k, label], i) => {
+          const x = 175 + i * 330;
+          return (
+            <g key={k}>
+              <rect x={x - 150} y={120} width={300} height={820} rx={28} fill="#fff" opacity={0.06} />
+              <Hero t={t} x={x} y={880} s={0.88} hpal={HERO_PALS[k]} expr={i === 1 ? "smug" : "happy"} pose={i === 0 ? "wave" : i === 1 ? "point" : "watch"} />
+              <text x={x} y={1000} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={34} fill="#fff">{`${String.fromCharCode(65 + i)}. ${label}`}</text>
+            </g>
+          );
+        })}
+        {faces.map(([label, pr], i) => {
+          const col = i % 2;
+          const row = Math.floor(i / 2);
+          const cx = 1260 + col * 330;
+          const cy = 330 + row * 290;
+          return (
+            <g key={label}>
+              <defs>
+                <clipPath id={`fc${i}`}>
+                  <rect x={cx - 140} y={cy - 170} width={280} height={240} rx={24} />
+                </clipPath>
+              </defs>
+              <rect x={cx - 140} y={cy - 170} width={280} height={240} rx={24} fill="#fff" opacity={0.08} />
+              <g clipPath={`url(#fc${i})`}>
+                <g transform={`translate(${cx} ${cy + 290}) scale(0.62)`}>
+                  <Hero {...pr} hpal={HERO_PALS.rojo} />
+                </g>
+              </g>
+              <text x={cx} y={cy + 108} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={32} fill="#fff">{label}</text>
+            </g>
+          );
+        })}
+      </svg>
+    </AbsoluteFill>
+  );
+};
