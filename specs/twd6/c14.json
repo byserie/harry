@@ -1,0 +1,64 @@
+{
+ "id": "w6c14",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Denise cambió… y una flecha lo terminó todo.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 14",
+ "_hook": "Denise cambió… y una flecha lo terminó todo.",
+ "_q": "¿Dwight es el peor villano? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Carol y Maggie escaparon de los Salvadores. Ahora, en Alexandria, todos los días se ven iguales. Todo parece tranquilo."
+  },
+  {
+   "id": "b",
+   "text": "Denise quiere salir a buscar medicamentos. Le pide a Daryl y Rosita que la acompañen. Ellos no quieren, pero aceptan."
+  },
+  {
+   "id": "c",
+   "text": "Llegan a una farmacia vieja. Denise entra sola. Y encuentra un muerto encerrado. Se asusta, pero lo enfrenta, y lo vence."
+  },
+  {
+   "id": "d",
+   "text": "Denise está feliz. Por primera vez es valiente. Le dice a Daryl: necesitaba saber que podía."
+  },
+  {
+   "id": "e",
+   "text": "En el camino de vuelta, Denise encuentra una gaseosa de naranja. Para Tara, porque le gusta. Sonríe."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, Eugene y Abraham salen a buscar metal. Eugene quiere fabricar balas. Pelean."
+  },
+  {
+   "id": "g",
+   "text": "Eugene le dice a Abraham: ya no te necesito. Puedo cuidarme solo. Abraham se va enojado."
+  },
+  {
+   "id": "h",
+   "text": "Denise empieza a hablar con Daryl: ella le dice que tiene que dejar de esconderse. Que hay que seguir."
+  },
+  {
+   "id": "i",
+   "text": "Y en ese momento, una flecha la atraviesa desde atrás. Denise cae. Pantalla negra."
+  },
+  {
+   "id": "j",
+   "text": "Aparece Dwight. Con la ballesta de Daryl. Y con un grupo de Salvadores. Tienen a Eugene de rehén."
+  },
+  {
+   "id": "k",
+   "text": "Dwight le dice a Daryl: tenés que llevarnos a Alexandria. Pero Eugene muerde a Dwight. Se arma una pelea."
+  },
+  {
+   "id": "l",
+   "text": "Abraham vuelve a salvar a Eugene. Rosita y Daryl disparan. Los Salvadores huyen. Eugene queda herido, pero vivo."
+  },
+  {
+   "id": "m",
+   "text": "Daryl mira a Denise en el piso. Y dice: debería haberlo matado cuando pude. (pausa) Y Carol, esa noche, se va de Alexandria."
+  }
+ ]
+}

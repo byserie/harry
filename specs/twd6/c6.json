@@ -1,0 +1,64 @@
+{
+ "id": "w6c6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Daryl, Sasha y Abraham alejaron la horda… y conocieron a los Salvadores.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 6",
+ "_hook": "Daryl, Sasha y Abraham alejaron la horda… y conocieron a los Salvadores.",
+ "_q": "¿Daryl tenía que ayudar a Dwight? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, la horda rodeó Alexandria. Ahora Daryl, Sasha y Abraham terminan de alejar la otra mitad de los muertos. Lo logran."
+  },
+  {
+   "id": "b",
+   "text": "Pero de repente, unos tipos en autos les disparan. Los persiguen. Daryl se separa de los demás en su moto."
+  },
+  {
+   "id": "c",
+   "text": "Daryl cae de la moto en el bosque. Se esconde. Y lo encuentran dos mujeres, Sherry y Tina, y un hombre, Dwight."
+  },
+  {
+   "id": "d",
+   "text": "Lo atan. Dwight le quita la ballesta. Pero Daryl se escapa, y Tina está enferma. Necesita insulina."
+  },
+  {
+   "id": "e",
+   "text": "Daryl decide ayudarlos. Van a un invernadero viejo a buscar la insulina. Pero hay muertos en el piso."
+  },
+  {
+   "id": "f",
+   "text": "Tina, débil, se agacha a buscar algo. Y un muerto la ataca. Pantalla negra."
+  },
+  {
+   "id": "g",
+   "text": "Dwight y Sherry lloran. Le cuentan a Daryl que escapan de un hombre llamado Negan. Que Negan es muy malo."
+  },
+  {
+   "id": "h",
+   "text": "Daryl les ofrece ir a Alexandria. Les dice: tenemos casas, comida, gente buena. Dwight parece aceptar."
+  },
+  {
+   "id": "i",
+   "text": "Pero Dwight lo traiciona. Le roba la moto y la ballesta. Y se va con Sherry."
+  },
+  {
+   "id": "j",
+   "text": "Mientras tanto, Abraham encuentra a Sasha y le dice: me gustás. Sasha se ríe. Abraham sonríe."
+  },
+  {
+   "id": "k",
+   "text": "Daryl encuentra un camión de combustible, y lo lleva hasta donde están Sasha y Abraham. Se reencuentran."
+  },
+  {
+   "id": "l",
+   "text": "Y de repente, Daryl agarra la radio. Y escucha una voz: ayuda. ¡Ayuda!"
+  },
+  {
+   "id": "m",
+   "text": "Es la voz de Glenn. (pausa) Glenn está vivo."
+  }
+ ]
+}

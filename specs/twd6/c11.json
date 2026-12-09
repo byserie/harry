@@ -1,0 +1,64 @@
+{
+ "id": "w6c11",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Llegaron a un lugar llamado Hilltop… y escucharon un nombre: Negan.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 11",
+ "_hook": "Llegaron a un lugar llamado Hilltop… y escucharon un nombre: Negan.",
+ "_q": "¿Rick hizo bien en aceptar el trato? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Jesús apareció en el cuarto de Rick. Ahora Jesús les cuenta que viene de otra comunidad. Hay más gente, en otro lado."
+  },
+  {
+   "id": "b",
+   "text": "Rick, Michonne, Glenn, Maggie, Daryl y Abraham van con Jesús. En el camino, rescatan a dos de sus amigos de un ataque de muertos."
+  },
+  {
+   "id": "c",
+   "text": "Llegan a Hilltop. Una casa antigua, enorme, con muros de madera, huertas, animales y gente trabajando. Parece otro mundo."
+  },
+  {
+   "id": "d",
+   "text": "El jefe de Hilltop se llama Gregory. Es un tipo arrogante, que no se acuerda el nombre de nadie. Le dice a Maggie: querida."
+  },
+  {
+   "id": "e",
+   "text": "De repente, llega un grupo de Hilltop que había salido. Uno de ellos, Ethan, le dice a Gregory: Negan quiere más. Y lo ataca con un cuchillo."
+  },
+  {
+   "id": "f",
+   "text": "Rick reacciona y pelea con Ethan. Ethan casi lo mata. Rick lo frena, para siempre. Pantalla negra."
+  },
+  {
+   "id": "g",
+   "text": "Rick queda cubierto de tierra, delante de toda la gente de Hilltop. Todos lo miran, en silencio."
+  },
+  {
+   "id": "h",
+   "text": "Jesús les explica todo. Hay un grupo, los Salvadores. Y su líder se llama Negan. Les roban la mitad de todo lo que tienen."
+  },
+  {
+   "id": "i",
+   "text": "Si no pagan, Negan mata a alguien. Ya mató a un chico de dieciséis años, para dar el ejemplo."
+  },
+  {
+   "id": "j",
+   "text": "Rick ve una oportunidad. Hilltop tiene comida. Alexandria tiene gente que pelea. Le dice a Gregory: hagamos un trato."
+  },
+  {
+   "id": "k",
+   "text": "Gregory acepta. Si Rick elimina a Negan, Hilltop les da la mitad de su comida."
+  },
+  {
+   "id": "l",
+   "text": "Maggie va al médico de Hilltop. Le hacen una ecografía. Ve al bebé por primera vez. Glenn le da la foto."
+  },
+  {
+   "id": "m",
+   "text": "Rick vuelve a Alexandria con un plan. (pausa) Van a atacar a los Salvadores. Y no saben a quién están desafiando."
+  }
+ ]
+}

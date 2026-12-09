@@ -1,0 +1,64 @@
+{
+ "id": "w6c7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Glenn estaba vivo… debajo de un contenedor.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 7",
+ "_hook": "Glenn estaba vivo… debajo de un contenedor.",
+ "_q": "¿Te esperabas que Glenn estuviera vivo? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Daryl escuchó a Glenn por la radio. Ahora volvemos al callejón. Y vemos qué pasó de verdad."
+  },
+  {
+   "id": "b",
+   "text": "Glenn no murió. Cuando cayó, Nicholas quedó encima suyo. Los muertos atacaron el cuerpo de Nicholas, y Glenn se arrastró debajo del contenedor."
+  },
+  {
+   "id": "c",
+   "text": "Glenn se queda debajo del contenedor un día entero. Los muertos pasan, uno por uno. Cuando se van, Glenn sale arrastrándose."
+  },
+  {
+   "id": "d",
+   "text": "Glenn encuentra a Enid, que estaba sola en el pueblo. Ella le da agua. Él le dice: volvamos juntos a Alexandria."
+  },
+  {
+   "id": "e",
+   "text": "Enid no quiere. Dice que todos se mueren. Pero Glenn la convence. Le dice: si no tenés esperanza, ya perdiste."
+  },
+  {
+   "id": "f",
+   "text": "Glenn y Enid llegan a Alexandria. Pero no pueden entrar. La horda rodea los muros por todos lados."
+  },
+  {
+   "id": "g",
+   "text": "Glenn sube a un árbol, ve los muros, y lanza un globo verde al aire. Es el globo que vio Maggie. Glenn quiere decirle: estoy vivo."
+  },
+  {
+   "id": "h",
+   "text": "Adentro de Alexandria, Rick le enseña a Ron a disparar. Ron mira a Rick con odio. Rick mató a su papá."
+  },
+  {
+   "id": "i",
+   "text": "Spencer intenta salir por una cuerda sobre los muertos. La cuerda se corta, y casi cae. Tara lo agarra."
+  },
+  {
+   "id": "j",
+   "text": "Morgan tiene al Lobo prisionero, en secreto. Y Rick se da cuenta de que Morgan dejó ir a los Lobos."
+  },
+  {
+   "id": "k",
+   "text": "Rick y Morgan discuten. Rick le dice: el mundo ya no funciona así. Morgan le dice: tal vez vos tenés que cambiar."
+  },
+  {
+   "id": "l",
+   "text": "Y de repente, la torre de la iglesia, la vieja, se empieza a caer. Cruje. Cae encima del muro."
+  },
+  {
+   "id": "m",
+   "text": "El muro se rompe. (pausa) Y los muertos empiezan a entrar a Alexandria."
+  }
+ ]
+}

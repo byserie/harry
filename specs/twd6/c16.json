@@ -1,0 +1,64 @@
+{
+ "id": "w6c16",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Iban a Hilltop… y Negan los estaba esperando.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 16",
+ "_hook": "Iban a Hilltop… y Negan los estaba esperando.",
+ "_q": "¿A quién crees que eligió Negan? 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Maggie se enfermó. Ahora, en la casa rodante, Rick maneja hacia Hilltop. Maggie está muy mal."
+  },
+  {
+   "id": "b",
+   "text": "En la ruta, los frenan los Salvadores. Hay una barrera. Les dicen: tienen que pagar. Rick da la vuelta."
+  },
+  {
+   "id": "c",
+   "text": "Por otro camino, otra barrera. Una fila de troncos. Y Salvadores apuntando. Rick da la vuelta otra vez."
+  },
+  {
+   "id": "d",
+   "text": "Por otro camino, una cadena de muertos, atados entre sí, colgando de los árboles. Entre ellos, uno con el pelo de Daryl."
+  },
+  {
+   "id": "e",
+   "text": "Rick pierde la paciencia. Cada camino está bloqueado. Negan les está jugando. Los está encerrando."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, Carol y Morgan están en un lugar raro. Unos hombres con armaduras de metal los rescatan. Nadie sabe quiénes son."
+  },
+  {
+   "id": "g",
+   "text": "Rick se baja con Eugene. Eugene dice: yo manejo la casa rodante, para engañarlos. Ustedes vayan a pie. Rick acepta."
+  },
+  {
+   "id": "h",
+   "text": "Rick, Maggie, Carl, Abraham, Sasha y Aaron caminan por el bosque, de noche, cargando a Maggie en una camilla."
+  },
+  {
+   "id": "i",
+   "text": "De repente, están rodeados. Cientos de Salvadores. Linternas por todos lados. No hay salida."
+  },
+  {
+   "id": "j",
+   "text": "Ponen a todos de rodillas en una fila. Traen a Daryl, Glenn, Michonne y Rosita. Todos de rodillas, en el piso."
+  },
+  {
+   "id": "k",
+   "text": "Se abre la puerta de una casa rodante. Sale un hombre, alto, sonriente, con una campera de cuero. Tiene un bate con alambre de púas. Se llama Lucille."
+  },
+  {
+   "id": "l",
+   "text": "Es Negan. Les dice: uno de ustedes va a pagar por lo que hicieron. Y empieza a elegir: de tin, marín, de do, pingüé."
+  },
+  {
+   "id": "m",
+   "text": "Negan levanta el bate. (pausa) Y la pantalla se pone negra."
+  }
+ ]
+}

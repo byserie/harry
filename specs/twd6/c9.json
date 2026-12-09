@@ -1,0 +1,64 @@
+{
+ "id": "w6c9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Caminaban entre los muertos… y un nene dijo «mamá».",
+ "jump": "TEMPORADA 6 · CAPÍTULO 9",
+ "_hook": "Caminaban entre los muertos… y un nene dijo «mamá».",
+ "_q": "¿Es el capítulo más fuerte de la serie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Sam dijo mamá en medio de los muertos. Ahora los muertos lo escuchan. Y lo atrapan. Pantalla negra."
+  },
+  {
+   "id": "b",
+   "text": "Jessie grita. Y los muertos la atrapan a ella también. Pero Jessie no suelta la mano de Carl. Rick tiene que soltarla, a la fuerza, para salvar a su hijo."
+  },
+  {
+   "id": "c",
+   "text": "Ron ve todo. Saca su pistola y le apunta a Rick. Michonne lo frena con la espada. Pero Ron dispara igual."
+  },
+  {
+   "id": "d",
+   "text": "La bala le da a Carl en el ojo. Carl dice: papá. Y cae. Pantalla negra."
+  },
+  {
+   "id": "e",
+   "text": "Rick levanta a Carl en brazos y corre a la enfermería. Denise tiene que operarlo. Rick nunca tuvo tanto miedo."
+  },
+  {
+   "id": "f",
+   "text": "Afuera, en la ruta, unos hombres en moto paran a Daryl, Sasha y Abraham. Dicen que trabajan para Negan. Que todo lo que tienen es de Negan."
+  },
+  {
+   "id": "g",
+   "text": "Daryl saca un lanzacohetes de abajo de la manta y los hace volar a todos. Boom. Ni preguntan dos veces."
+  },
+  {
+   "id": "h",
+   "text": "Rick sale de la enfermería, con la ropa de Carl llena de tierra. Mira a la horda. Agarra un hacha, y sale solo a pelear."
+  },
+  {
+   "id": "i",
+   "text": "Y de a uno, todos los de Alexandria salen a pelear con él. Hasta los que tenían miedo. Hasta los que nunca pelearon."
+  },
+  {
+   "id": "j",
+   "text": "Glenn y Enid están afuera del muro, rodeados. Glenn está por morir, pero llegan Sasha y Abraham y lo salvan."
+  },
+  {
+   "id": "k",
+   "text": "Daryl prende fuego el lago con combustible. Los muertos van hacia la luz del fuego, y se queman. Ya no son tantos."
+  },
+  {
+   "id": "l",
+   "text": "Pelean toda la noche. Al amanecer, Alexandria está llena de muertos caídos. Pero están vivos. Ganaron."
+  },
+  {
+   "id": "m",
+   "text": "Carl se despierta en la enfermería. Rick le agarra la mano y le dice: te quiero mostrar el nuevo mundo. (pausa) Carl le aprieta la mano."
+  }
+ ]
+}

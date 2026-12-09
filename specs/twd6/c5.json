@@ -1,0 +1,64 @@
+{
+ "id": "w6c5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Los muertos rodearon Alexandria… y nadie sabía qué hacer.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 5",
+ "_hook": "Los muertos rodearon Alexandria… y nadie sabía qué hacer.",
+ "_q": "¿Vos te hubieras quedado en Alexandria? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, conocimos el pasado de Morgan. Ahora Rick llega a Alexandria corriendo, con miles de muertos detrás. Entra justo a tiempo."
+  },
+  {
+   "id": "b",
+   "text": "La horda rodea los muros. Miles de muertos golpean las paredes. Adentro, la gente entra en pánico."
+  },
+  {
+   "id": "c",
+   "text": "Los de Alexandria lloran, gritan, roban comida de la despensa. Dicen que van a morir todos."
+  },
+  {
+   "id": "d",
+   "text": "Deanna, que perdió a su esposo y a su hijo, ya no puede liderar. Se sienta en su casa, sola, y hace planos de un futuro que no sabe si va a llegar."
+  },
+  {
+   "id": "e",
+   "text": "Rick les habla a todos. Les dice: estamos vivos. Tenemos los muros. Tenemos que pelear por esto. Y la gente lo escucha."
+  },
+  {
+   "id": "f",
+   "text": "Maggie está desesperada. Glenn no volvió. Ella quiere salir a buscarlo, pero Aaron la frena."
+  },
+  {
+   "id": "g",
+   "text": "Aaron y Maggie salen por un túnel de alcantarilla para buscar a Glenn. Pero el túnel está lleno de muertos. Tienen que volver."
+  },
+  {
+   "id": "h",
+   "text": "Maggie le cuenta un secreto a Aaron: está embarazada. Y Glenn no lo sabe."
+  },
+  {
+   "id": "i",
+   "text": "Rick y Jessie hablan. Se acercan. Y por primera vez, se besan."
+  },
+  {
+   "id": "j",
+   "text": "Denise, una mujer de Alexandria, tiene que hacerse cargo de la enfermería. Pero tiene miedo. No es doctora. Era psicóloga."
+  },
+  {
+   "id": "k",
+   "text": "Denise intenta salvar a un chico herido, y lo logra. Llora de alegría. Se da cuenta de que sí puede."
+  },
+  {
+   "id": "l",
+   "text": "Maggie sube a la torre y mira la horda. Ve un globo verde en el cielo, a lo lejos. Nadie sabe quién lo lanzó."
+  },
+  {
+   "id": "m",
+   "text": "Y Maggie piensa en Glenn. (pausa) Y espera. Porque si Glenn está vivo, algún día va a volver."
+  }
+ ]
+}

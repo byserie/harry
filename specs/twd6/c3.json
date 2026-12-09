@@ -1,0 +1,64 @@
+{
+ "id": "w6c3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Glenn quedó atrapado arriba de un contenedor… rodeado de muertos.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 3",
+ "_hook": "Glenn quedó atrapado arriba de un contenedor… rodeado de muertos.",
+ "_q": "¿Glenn sobrevivió? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, los Lobos atacaron Alexandria. Ahora Rick, Glenn, Michonne y otros intentan volver a casa. Los muertos los siguen."
+  },
+  {
+   "id": "b",
+   "text": "Pasan por un pueblo. Glenn tiene una idea: prender fuego un depósito para llamar a los muertos. Va con Nicholas."
+  },
+  {
+   "id": "c",
+   "text": "Pero el depósito ya se quemó. Llegan tarde. Y los muertos los rodean en un callejón."
+  },
+  {
+   "id": "d",
+   "text": "Glenn y Nicholas se suben arriba de un contenedor de basura. Abajo, cientos de muertos los rodean por todos lados."
+  },
+  {
+   "id": "e",
+   "text": "Nicholas mira a Glenn y le dice: gracias. Y se rinde. Pantalla negra."
+  },
+  {
+   "id": "f",
+   "text": "Nicholas cae, y empuja a Glenn con él. Glenn se cae del contenedor, en medio de los muertos. Glenn grita."
+  },
+  {
+   "id": "g",
+   "text": "Vemos a los muertos encima de algo. Glenn grita, debajo de todos. Y la pantalla se corta. Nadie sabe si Glenn está vivo."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Rick corre solo por la ruta. Llega a una casa rodante, la del grupo. Quiere usarla para alejar a los muertos."
+  },
+  {
+   "id": "i",
+   "text": "Pero aparecen los Lobos. Rick pelea con ellos. Los mata a todos. Y la casa rodante no arranca."
+  },
+  {
+   "id": "j",
+   "text": "Michonne guía al resto del grupo. Pierden gente en el camino. Los de Alexandria no saben pelear."
+  },
+  {
+   "id": "k",
+   "text": "Rick, encerrado en la casa rodante, ve venir a la horda. Miles de muertos que pasan al lado. Rick cierra los ojos."
+  },
+  {
+   "id": "l",
+   "text": "Glenn no aparece por ningún lado. Michonne y los demás llegan a Alexandria sin él."
+  },
+  {
+   "id": "m",
+   "text": "Y la última imagen es Rick, solo, rodeado de muertos, apretando la radio. (pausa) Y a Glenn, nadie lo vio más."
+  }
+ ]
+}

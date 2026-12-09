@@ -1,0 +1,64 @@
+{
+ "id": "w6c10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick y Daryl conocieron a un desconocido… que cambió todo.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 10",
+ "_hook": "Rick y Daryl conocieron a un desconocido… que cambió todo.",
+ "_q": "¿Rick y Michonne son la mejor pareja de la serie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Alexandria venció a la horda. Ahora pasaron dos meses. Alexandria se está reconstruyendo. Rick parece feliz."
+  },
+  {
+   "id": "b",
+   "text": "Carl, con un parche en el ojo, va a la escuela. Judith juega. Rick toma café y se ríe con Michonne. Por fin, paz."
+  },
+  {
+   "id": "c",
+   "text": "Rick y Daryl salen a buscar comida. Encuentran un camión lleno de latas. Y de repente, aparece un tipo con barba y gorro."
+  },
+  {
+   "id": "d",
+   "text": "Se llama Jesús. Es amable, simpático. Y es un ladrón muy hábil. Les roba las llaves del camión, y se escapa."
+  },
+  {
+   "id": "e",
+   "text": "Rick y Daryl persiguen a Jesús. Lo atrapan. Jesús se escapa otra vez. Y otra. Es imposible atraparlo."
+  },
+  {
+   "id": "f",
+   "text": "Al final, Jesús se mete en el camión. Rick, Daryl y Jesús pelean. Y el camión se cae a un lago. Se hunde, con toda la comida."
+  },
+  {
+   "id": "g",
+   "text": "Jesús se desmaya. Rick y Daryl lo atan y lo llevan a Alexandria, en el baúl del auto."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Michonne y Spencer salen al bosque. Spencer busca a su mamá, Deanna, que ahora es una muerta caminando."
+  },
+  {
+   "id": "i",
+   "text": "Spencer encuentra a Deanna. Llora. Michonne lo ayuda a dejarla descansar. Lo entierran juntos."
+  },
+  {
+   "id": "j",
+   "text": "Esa noche, Michonne llega a casa y le da a Rick una pasta de dientes de menta. Y Rick le da a ella unas pastillas de menta. Se ríen."
+  },
+  {
+   "id": "k",
+   "text": "Están en el sillón. Se miran. Se toman de la mano. Y se besan. Rick y Michonne, por fin, juntos."
+  },
+  {
+   "id": "l",
+   "text": "Al día siguiente, se despiertan juntos. Y de repente, alguien está parado en la puerta del cuarto."
+  },
+  {
+   "id": "m",
+   "text": "Es Jesús, que se escapó otra vez. (pausa) Y les dice: hola. Creo que tenemos que hablar."
+  }
+ ]
+}

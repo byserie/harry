@@ -1,0 +1,64 @@
+{
+ "id": "w6c13",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Carol y Maggie quedaron atrapadas… y se defendieron solas.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 13",
+ "_hook": "Carol y Maggie quedaron atrapadas… y se defendieron solas.",
+ "_q": "¿Carol y Maggie son las más fuertes? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, los Salvadores atraparon a Carol y Maggie. Ahora las llevan a un edificio. Un matadero viejo."
+  },
+  {
+   "id": "b",
+   "text": "Las vigilan cuatro mujeres. Su jefa se llama Paula. Es fría, inteligente, y no tiene miedo de nada."
+  },
+  {
+   "id": "c",
+   "text": "Carol finge que tiene miedo. Tiembla, llora, reza. Paula se ríe. Piensa que Carol es débil. Pero Carol está fingiendo."
+  },
+  {
+   "id": "d",
+   "text": "Maggie se agarra la panza. Paula le pregunta si está embarazada. Maggie dice que sí. Paula no le cree que eso importe."
+  },
+  {
+   "id": "e",
+   "text": "Paula le cuenta a Carol su historia. Que antes era secretaria, tenía una familia. Y que ahora es otra persona."
+  },
+  {
+   "id": "f",
+   "text": "Carol y Maggie se desatan, y escapan. Pelean con las Salvadoras. Una por una."
+  },
+  {
+   "id": "g",
+   "text": "Carol encuentra a Paula, y pelean. Paula le dice: cuantas veces lo hiciste. Carol dice: demasiadas."
+  },
+  {
+   "id": "h",
+   "text": "Carol empuja a Paula, y Paula cae encima de un muerto encadenado. Pantalla negra."
+  },
+  {
+   "id": "i",
+   "text": "Llega un grupo de Salvadores por la radio. Carol y Maggie los engañan, y los encierran en un cuarto."
+  },
+  {
+   "id": "j",
+   "text": "Prenden fuego el cuarto, con todos adentro. Carol mira el fuego y llora. No quiere seguir haciendo esto."
+  },
+  {
+   "id": "k",
+   "text": "Rick llega con el grupo, y las encuentra vivas. Pero hay un último Salvador vivo. Dice que se llama Negan."
+  },
+  {
+   "id": "l",
+   "text": "Rick lo mira, y lo elimina. Pero no era Negan. Todos dicen lo mismo: todos somos Negan."
+  },
+  {
+   "id": "m",
+   "text": "Carol le dice a Daryl, muy bajito: no estoy bien. (pausa) Y algo en Carol, por fin, se rompe."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w6c15",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Carol se fue… y Daryl salió a vengarse.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 15",
+ "_hook": "Carol se fue… y Daryl salió a vengarse.",
+ "_q": "¿Daryl hizo bien en salir solo? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Denise murió por una flecha. Ahora, a la mañana, Carol ya no está. Dejó una carta: no puedo matar más por ustedes."
+  },
+  {
+   "id": "b",
+   "text": "Rick y Morgan salen a buscarla. Morgan le dice a Rick que dejó ir a los Lobos, y que tiene que ser más humano."
+  },
+  {
+   "id": "c",
+   "text": "Carol maneja sola. La para un grupo de Salvadores. Ella finge tener miedo. Y cuando ellos se distraen, los vence a todos."
+  },
+  {
+   "id": "d",
+   "text": "Carol queda herida. Pero sigue sola. Ya no quiere volver."
+  },
+  {
+   "id": "e",
+   "text": "Daryl sale solo a buscar a Dwight. Quiere venganza por Denise. Glenn, Michonne y Rosita lo siguen."
+  },
+  {
+   "id": "f",
+   "text": "Rick dice: no, no podemos salir todos. Pero ya es tarde. Daryl, Glenn, Michonne y Rosita se van."
+  },
+  {
+   "id": "g",
+   "text": "Morgan encuentra a Carol en un campo, herida. Ella le dice: dejame sola. Pero Morgan no la deja."
+  },
+  {
+   "id": "h",
+   "text": "Daryl encuentra a Dwight en el bosque. Pero es una trampa. Los Salvadores los rodean a todos."
+  },
+  {
+   "id": "i",
+   "text": "Dwight le dispara a Daryl en el hombro. Daryl cae. Y los Salvadores se llevan a Daryl, Glenn, Michonne y Rosita."
+  },
+  {
+   "id": "j",
+   "text": "Rick vuelve a Alexandria. Daryl y los demás no aparecen. Rick sabe que algo malo pasó."
+  },
+  {
+   "id": "k",
+   "text": "Maggie se desmaya. Se agarra la panza. Algo está mal con el bebé. Tiene que ir a Hilltop, al médico."
+  },
+  {
+   "id": "l",
+   "text": "Rick decide llevarla, en la casa rodante, con Abraham, Sasha, Eugene, Aaron y Carl."
+  },
+  {
+   "id": "m",
+   "text": "Rick mira para atrás, a Alexandria. (pausa) Y no sabe que el viaje a Hilltop va a ser el peor de su vida."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w6c2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Atacaron Alexandria… y Carol se disfrazó de uno de ellos.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 2",
+ "_hook": "Atacaron Alexandria… y Carol se disfrazó de uno de ellos.",
+ "_q": "¿Carol es la mejor de toda la serie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, sonó una bocina en Alexandria. Ahora vemos qué pasó. Unos hombres atacan la ciudad. Tienen una W pintada en la frente."
+  },
+  {
+   "id": "b",
+   "text": "Son los Lobos. Los mismos que marcaban a los muertos con la W. Entran por todos lados, con machetes, gritando como animales."
+  },
+  {
+   "id": "c",
+   "text": "Un camión choca contra la torre, y la bocina se traba. Por eso suena sin parar. Por eso los muertos se dieron vuelta."
+  },
+  {
+   "id": "d",
+   "text": "Carol estaba haciendo comida. Ve lo que pasa, se saca el cárdigan, y se pinta una W en la frente con pintura roja. Se disfraza de ellos."
+  },
+  {
+   "id": "e",
+   "text": "Carol camina entre los Lobos como si fuera uno más. Y uno por uno, los va eliminando. Nadie la descubre."
+  },
+  {
+   "id": "f",
+   "text": "Morgan también pelea, con su bastón. Pero él no mata. Golpea, desarma, y les dice a los Lobos que se vayan."
+  },
+  {
+   "id": "g",
+   "text": "Morgan encuentra a cinco Lobos en una casa. Les pide que se vayan. Y los deja ir. Carol lo ve, y no lo puede creer."
+  },
+  {
+   "id": "h",
+   "text": "Enid, la chica nueva, se esconde. Recordamos su pasado: vio cómo los muertos atacaban a sus padres. Y desde entonces está sola."
+  },
+  {
+   "id": "i",
+   "text": "Carl protege a Judith y a Ron en una casa. Escuchan los gritos afuera, pero no salen."
+  },
+  {
+   "id": "j",
+   "text": "Maggie, Aaron y Spencer pelean en la entrada. Spencer se cae desde la torre. Aaron se da cuenta de algo horrible."
+  },
+  {
+   "id": "k",
+   "text": "Los Lobos tienen fotos de Alexandria. Las fotos son de la mochila de Aaron, la que perdió en el campo de autos. Aaron los trajo sin querer."
+  },
+  {
+   "id": "l",
+   "text": "Los Lobos se van. Alexandria queda llena de muertos y casas quemadas. Carol se limpia la W de la frente."
+  },
+  {
+   "id": "m",
+   "text": "Y Enid se va de Alexandria. Le deja a Carl una nota que dice: Solo sobreviví. (pausa) Y Alexandria nunca va a ser la misma."
+  }
+ ]
+}

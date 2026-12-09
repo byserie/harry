@@ -1,0 +1,64 @@
+{
+ "id": "w6c8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El muro se rompió… y los muertos entraron a Alexandria.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 8",
+ "_hook": "El muro se rompió… y los muertos entraron a Alexandria.",
+ "_q": "¿Rick tendría que haberse ido de Alexandria? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, la torre cayó sobre el muro. Ahora los muertos entran a Alexandria. Miles. La gente corre a esconderse."
+  },
+  {
+   "id": "b",
+   "text": "Deanna se cae y se corta la pierna. Rick la levanta, y entre todos se esconden en la casa de Jessie."
+  },
+  {
+   "id": "c",
+   "text": "Carl y Ron corren por la calle. Ron se para y le apunta a Carl con su arma, por la espalda. Pero no dispara. Todavía no."
+  },
+  {
+   "id": "d",
+   "text": "En la casa, Deanna muestra la pierna. No es un corte. Es una mordida. Deanna se va a morir."
+  },
+  {
+   "id": "e",
+   "text": "Deanna le dice a Michonne: esto es tuyo ahora. Cuidá a Alexandria. Y le dice a Rick: Judith es tuya. Pensá en ella."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, Morgan tiene al Lobo encerrado. Carol se entera, y quiere matarlo. Morgan la frena. Pelean."
+  },
+  {
+   "id": "g",
+   "text": "Carol y Morgan pelean con todo. Morgan la deja inconsciente. Y el Lobo se escapa, y toma de rehén a Denise."
+  },
+  {
+   "id": "h",
+   "text": "El Lobo sale con Denise. Pero en el camino, Denise lo convence de que no es tan malo. El Lobo empieza a dudar."
+  },
+  {
+   "id": "i",
+   "text": "Deanna sale de la casa con una pistola. Se enfrenta a los muertos ella sola. Le grita a Rick: ¡vivan! Pantalla negra."
+  },
+  {
+   "id": "j",
+   "text": "Rick tiene una idea. Cubre a todos con restos de muertos, como en la primera temporada. Así huelen como ellos. Así pueden caminar entre ellos."
+  },
+  {
+   "id": "k",
+   "text": "Rick, Carl, Michonne, Jessie, Sam, y Gabriel con Judith salen tomados de la mano. Caminan despacio entre los muertos."
+  },
+  {
+   "id": "l",
+   "text": "Sam ve a los muertos y se queda quieto. Tiembla. Mira a todos lados. Y dice, muy bajito: mamá."
+  },
+  {
+   "id": "m",
+   "text": "Jessie lo mira. Los muertos se dan vuelta. (pausa) Y el capítulo termina ahí."
+  }
+ ]
+}

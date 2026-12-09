@@ -1,0 +1,64 @@
+{
+ "id": "w6c4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Morgan conoció a un hombre… que le enseñó a no matar.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 4",
+ "_hook": "Morgan conoció a un hombre… que le enseñó a no matar.",
+ "_q": "¿Morgan tiene razón con su bastón? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Glenn desapareció. Ahora Morgan le cuenta su historia a un Lobo que tiene prisionero. Y volvemos al pasado."
+  },
+  {
+   "id": "b",
+   "text": "Morgan estaba solo, perdido. Mataba a todos, vivos o muertos. Había perdido a su esposa y a su hijo. Ya no hablaba con nadie."
+  },
+  {
+   "id": "c",
+   "text": "Morgan encuentra una cabaña en el bosque. Adentro hay un hombre llamado Eastman. Y una cabra llamada Tabitha."
+  },
+  {
+   "id": "d",
+   "text": "Eastman lo encierra en una celda, en la cabaña. Morgan grita: matame. Pero Eastman no lo mata. Le da comida, todos los días."
+  },
+  {
+   "id": "e",
+   "text": "Eastman le cuenta que era psiquiatra. Que trabajaba con gente peligrosa. Y que encontró una forma de sanar: el aikido."
+  },
+  {
+   "id": "f",
+   "text": "Eastman le enseña a pelear con un bastón. Sin matar. Le dice: toda vida es preciosa. Hasta la de los que nos hicieron daño."
+  },
+  {
+   "id": "g",
+   "text": "Morgan, poco a poco, vuelve a ser Morgan. Habla, sonríe, cuida de la cabra. Aprende a respirar."
+  },
+  {
+   "id": "h",
+   "text": "Pero un día, un muerto aparece. Morgan no puede atacarlo. Se queda paralizado. Eastman lo salva, y el muerto lo muerde."
+  },
+  {
+   "id": "i",
+   "text": "Eastman sabe que se va a morir. Le dice a Morgan: no te culpes. Seguí tu camino. Y Morgan lo cuida hasta el final."
+  },
+  {
+   "id": "j",
+   "text": "Morgan entierra a Eastman al lado de las tumbas de su cabaña. Llora, y le agradece."
+  },
+  {
+   "id": "k",
+   "text": "Morgan se va con el bastón de Eastman. Y en el camino, por primera vez, perdona a alguien que lo quiere matar."
+  },
+  {
+   "id": "l",
+   "text": "Volvemos al presente. El Lobo prisionero escucha la historia en silencio. Morgan le dice: vos también podés cambiar."
+  },
+  {
+   "id": "m",
+   "text": "El Lobo lo mira y dice: no. Yo te voy a matar. (pausa) Y Morgan lo deja encerrado igual, porque cree que todavía hay esperanza."
+  }
+ ]
+}

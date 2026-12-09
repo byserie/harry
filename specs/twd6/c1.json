@@ -1,0 +1,64 @@
+{
+ "id": "w6c1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Había miles de muertos en una cantera… y Rick tenía un plan.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 1",
+ "_hook": "Había miles de muertos en una cantera… y Rick tenía un plan.",
+ "_q": "¿El plan de Rick era una locura? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick le disparó a Pete. Ahora, Rick y Morgan entierran el cuerpo afuera del muro. Y encuentran algo enorme."
+  },
+  {
+   "id": "b",
+   "text": "Una cantera llena de muertos. Miles. Encerrados por unos camiones que ya se están rompiendo. Si se sueltan, van directo a Alexandria."
+  },
+  {
+   "id": "c",
+   "text": "Rick tiene un plan: sacar a los muertos de la cantera y llevarlos lejos, en fila, como un desfile, por la ruta. Muchos lo miran con miedo."
+  },
+  {
+   "id": "d",
+   "text": "Carter, uno de Alexandria, no quiere seguir a Rick. Planea matarlo en secreto. Pero Rick lo escucha todo, y lo enfrenta con la pistola."
+  },
+  {
+   "id": "e",
+   "text": "Rick le perdona la vida a Carter. Pero le dice: si hacés algo más, no te voy a perdonar. Morgan mira a Rick y no lo reconoce."
+  },
+  {
+   "id": "f",
+   "text": "Empieza el plan. Daryl adelante en su moto, Sasha y Abraham en un auto. Los muertos los siguen, despacio, por la ruta."
+  },
+  {
+   "id": "g",
+   "text": "Glenn, Michonne y otros los guían desde los costados, golpeando cosas para que no se desvíen. Todo va bien."
+  },
+  {
+   "id": "h",
+   "text": "A Carter lo muerde un muerto en el camino. Grita y grita, y los muertos lo escuchan. Rick lo calla para siempre. Pantalla negra."
+  },
+  {
+   "id": "i",
+   "text": "Rick mira a todos y dice: esto es lo que pasa afuera. Nadie dice nada. Siguen caminando."
+  },
+  {
+   "id": "j",
+   "text": "Pero de repente, suena una bocina, fuerte, desde Alexandria. Una bocina que no para."
+  },
+  {
+   "id": "k",
+   "text": "Los muertos escuchan la bocina. Y la mitad de la fila se da vuelta. Empiezan a caminar hacia Alexandria."
+  },
+  {
+   "id": "l",
+   "text": "Rick mira para atrás y se da cuenta: alguien está atacando Alexandria. Y él está lejos, con la mitad del grupo."
+  },
+  {
+   "id": "m",
+   "text": "La bocina sigue sonando. (pausa) Y miles de muertos van directo hacia la gente que Rick juró proteger."
+  }
+ ]
+}

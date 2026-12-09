@@ -4,10 +4,10 @@ import { Scene } from "../engine/Scene";
 import { CharTrack, SceneSpec } from "../engine/types";
 import { LandCtx, WideCtx } from "../engine/layout";
 
-const IDS = ["rick3", "carl3", "lori3", "lorib", "daryl3", "glenn3", "hershel3", "carol3", "gob", "gob2", "merle3", "milton", "martinez", "tyreese", "sasha", "axel", "oscar", "tomas", "andrew", "bigtiny", "penny", "pennyb", "morgan3", "zguardia", "zpreso", "zmerle", "soldado3", "michonne", "maggie", "beth", "andrea", "tdog"] as CharTrack["who"][];
+const IDS = (process.env.REMOTION_ELENCO ? ["carter","spencer","ronA","carl6","denise","eastman","lobo","jesus","gregory","ethan","dwight","sherry","tina","paula","negan","tobin","heath","salv1","salv2","reino","maggie6"] : ["rick3", "carl3", "lori3", "lorib", "daryl3", "glenn3", "hershel3", "carol3", "gob", "gob2", "merle3", "milton", "martinez", "tyreese", "sasha", "axel", "oscar", "tomas", "andrew", "bigtiny", "penny", "pennyb", "morgan3", "zguardia", "zpreso", "zmerle", "soldado3", "michonne", "maggie", "beth", "andrea", "tdog"]) as CharTrack["who"][];
 const spec: SceneSpec = {
   bg: () => <AbsoluteFill style={{ background: "#2a2a3a" }} />,
-  chars: IDS.map((who, i) => ({ who, label: who, x: -200 + (i % 8) * 500, y: 1300 + Math.floor(i / 8) * 900, s: 1.6, acts: [] })),
+  chars: process.env.REMOTION_ELENCO ? IDS.slice(Number(process.env.REMOTION_ELENCO) * 7, Number(process.env.REMOTION_ELENCO) * 7 + 7).map((who, i) => ({ who, label: who, x: -230 + i * 240, y: 1300, s: 1.6, acts: [] })) : IDS.map((who, i) => ({ who, label: who, x: -200 + (i % 8) * 500, y: 1300 + Math.floor(i / 8) * 900, s: 1.6, acts: [] })),
 };
 export const ElencoT3: React.FC = () => (
   <LandCtx.Provider value>

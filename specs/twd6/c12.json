@@ -1,0 +1,64 @@
+{
+ "id": "w6c12",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Atacaron a los Salvadores mientras dormían… y no era suficiente.",
+ "jump": "TEMPORADA 6 · CAPÍTULO 12",
+ "_hook": "Atacaron a los Salvadores mientras dormían… y no era suficiente.",
+ "_q": "¿Atacar a los Salvadores fue un error? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick hizo un trato con Hilltop. Ahora le cuenta a Alexandria el plan: atacar a los Salvadores antes de que ellos ataquen."
+  },
+  {
+   "id": "b",
+   "text": "Morgan no está de acuerdo. Dice que hay otra forma. Pero nadie lo escucha. Todos votan que sí."
+  },
+  {
+   "id": "c",
+   "text": "Carol hace galletas, muchas galletas. Las cuenta. Anota a toda la gente que mató. Se siente culpable."
+  },
+  {
+   "id": "d",
+   "text": "Carol y Tobin se dan un beso. Ella sonríe. Pero algo dentro de Carol se está rompiendo."
+  },
+  {
+   "id": "e",
+   "text": "De noche, el grupo llega a la base de los Salvadores, un edificio con antenas. Usan una cabeza falsa para engañar a los guardias."
+  },
+  {
+   "id": "f",
+   "text": "Glenn tiene que eliminar a los que duermen. Glenn nunca había matado a nadie vivo. Lo hace, en silencio, y le tiembla la mano."
+  },
+  {
+   "id": "g",
+   "text": "Glenn y Heath encuentran una pared llena de fotos polaroid. Son fotos de gente que los Salvadores mataron. Es horrible."
+  },
+  {
+   "id": "h",
+   "text": "Suena una alarma. Los Salvadores se despiertan. Hay disparos por todos lados. Rick y su grupo pelean pasillo por pasillo."
+  },
+  {
+   "id": "i",
+   "text": "Ganan. Eliminan a todos los Salvadores del edificio. Rick está feliz. Piensa que Negan murió ahí."
+  },
+  {
+   "id": "j",
+   "text": "Pero uno de los Salvadores, antes de morir, les dice: Negan no está acá. Hay más. Muchos más."
+  },
+  {
+   "id": "k",
+   "text": "Afuera, Carol y Maggie esperaban en el auto. Y unos Salvadores las rodean, y las apuntan."
+  },
+  {
+   "id": "l",
+   "text": "Una mujer les dice: tenemos a sus amigas. Hablemos de cómo arreglar esto."
+  },
+  {
+   "id": "m",
+   "text": "Rick mira la radio. (pausa) Y se da cuenta de que Negan sabe exactamente quiénes son."
+  }
+ ]
+}
