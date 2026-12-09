@@ -1,0 +1,64 @@
+{
+ "id": "w7c3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Daryl estaba encerrado… y una canción no paraba de sonar.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 3",
+ "_hook": "Daryl estaba encerrado… y una canción no paraba de sonar.",
+ "_q": "¿Daryl es el más fuerte de todos? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, conocimos el Reino. Ahora vamos al Santuario, la casa de Negan. Una fábrica enorme, llena de Salvadores."
+  },
+  {
+   "id": "b",
+   "text": "Daryl está encerrado en una celda oscura, desnudo, sin luz. Solo le dan sándwiches de comida para perros."
+  },
+  {
+   "id": "c",
+   "text": "Y le ponen una canción alegre, a todo volumen, una y otra vez, día y noche, para que no pueda dormir. Es una tortura."
+  },
+  {
+   "id": "d",
+   "text": "Dwight es el que lo cuida. Dwight vive en el Santuario y obedece a Negan. Pero se lo ve triste."
+  },
+  {
+   "id": "e",
+   "text": "En el Santuario, todos trabajan para Negan. Ganan puntos. Y cuando Negan entra, todos se arrodillan."
+  },
+  {
+   "id": "f",
+   "text": "Las esposas de Negan viven en una sala lujosa. Una de ellas es Sherry, la esposa de Dwight. Negan se la quitó."
+  },
+  {
+   "id": "g",
+   "text": "Dwight tiene la cara quemada. Fue el castigo de Negan, por escapar. Por eso obedece. Tiene miedo."
+  },
+  {
+   "id": "h",
+   "text": "Negan visita a Daryl. Le pregunta: ¿quién sos? Y espera que Daryl diga: soy Negan. Daryl no dice nada."
+  },
+  {
+   "id": "i",
+   "text": "Daryl se escapa de la celda una vez. Alguien dejó la puerta abierta. Corre por los pasillos."
+  },
+  {
+   "id": "j",
+   "text": "Pero lo atrapan en la puerta. Lo rodean, lo golpean. Negan le dice: ¿quién sos? Y Daryl responde: Daryl."
+  },
+  {
+   "id": "k",
+   "text": "Negan le muestra una foto de Glenn, para lastimarlo. Daryl llora en su celda, en silencio."
+  },
+  {
+   "id": "l",
+   "text": "Dwight también llora, mientras escucha a Sherry decirle que no la busque más."
+  },
+  {
+   "id": "m",
+   "text": "Y la canción vuelve a sonar. (pausa) Y Daryl sigue sin decir: soy Negan."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w7c12",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick y Michonne salieron a buscar armas… y se divirtieron.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 12",
+ "_hook": "Rick y Michonne salieron a buscar armas… y se divirtieron.",
+ "_q": "¿Rick y Michonne son los mejores juntos? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Eugene se unió a Negan. Ahora Rick y Michonne salen solos a buscar armas para los Carroñeros."
+  },
+  {
+   "id": "b",
+   "text": "Encuentran una feria abandonada, con soldados muertos. Y armas. Muchas armas."
+  },
+  {
+   "id": "c",
+   "text": "Pero están del otro lado de un parque lleno de muertos. Rick y Michonne arman un plan."
+  },
+  {
+   "id": "d",
+   "text": "Se quedan varios días ahí. Comen, se ríen, duermen juntos en un auto. Como unas vacaciones."
+  },
+  {
+   "id": "e",
+   "text": "Rick encuentra un ciervo. Quiere cazarlo para comer. Pero el ciervo se escapa."
+  },
+  {
+   "id": "f",
+   "text": "Rick se sube a una rueda de la fortuna para ver mejor. Y la rueda se rompe. Rick cae, entre los muertos."
+  },
+  {
+   "id": "g",
+   "text": "Michonne lo ve caer. Llora. Piensa que Rick murió."
+  },
+  {
+   "id": "h",
+   "text": "Pero Rick aparece, vivo. Tirado arriba de los muertos. Se levanta, y sigue peleando."
+  },
+  {
+   "id": "i",
+   "text": "Juntan las armas. Muchas. Y vuelven a Alexandria, felices."
+  },
+  {
+   "id": "j",
+   "text": "Rosita está desesperada. Quiere matar a Negan, ya. Y le pide a Sasha que la ayude."
+  },
+  {
+   "id": "k",
+   "text": "Sasha acepta. Las dos van a Hilltop, a buscar un rifle y un plan."
+  },
+  {
+   "id": "l",
+   "text": "Rick lleva las armas a Jadis. Pero Jadis dice: no son suficientes. Quiere más."
+  },
+  {
+   "id": "m",
+   "text": "Rosita mira a Rick y dice: no podemos esperar más. (pausa) Y Rosita y Sasha se van a matar a Negan, solas."
+  }
+ ]
+}

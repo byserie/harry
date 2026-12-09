@@ -1,0 +1,64 @@
+{
+ "id": "w7c15",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Tara rompió su promesa… para ganar la guerra.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 15",
+ "_hook": "Tara rompió su promesa… para ganar la guerra.",
+ "_q": "¿Tara hizo bien en romper la promesa? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Sasha se metió sola al Santuario. Ahora Tara le cuenta a Rick el secreto: existe Oceanside."
+  },
+  {
+   "id": "b",
+   "text": "Y Oceanside tiene armas. Muchas. Rick decide ir a buscarlas. Tara se siente culpable."
+  },
+  {
+   "id": "c",
+   "text": "Llegan a Oceanside de noche. Tiran fuegos artificiales para llamar a los muertos y distraer a las mujeres."
+  },
+  {
+   "id": "d",
+   "text": "Rick y su grupo rodean a las mujeres de Oceanside, sin lastimar a nadie. Les quitan las armas."
+  },
+  {
+   "id": "e",
+   "text": "Tara les dice: perdón. Pero necesitamos su ayuda contra Negan. Ustedes también perdieron gente."
+  },
+  {
+   "id": "f",
+   "text": "Las mujeres dicen que no. Natania intenta matar a Rick. Pero Michonne la frena."
+  },
+  {
+   "id": "g",
+   "text": "Y en ese momento, aparecen muertos en la playa. Todos pelean juntos, Oceanside y Alexandria."
+  },
+  {
+   "id": "h",
+   "text": "Después de la pelea, Cyndie le dice a Tara: no te vamos a ayudar a pelear. Pero llévense las armas."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, en el Santuario, Sasha está encerrada en una celda. Negan la visita."
+  },
+  {
+   "id": "j",
+   "text": "Negan le dice a Sasha: únete a nosotros. Ella no responde. Negan sonríe, y se va."
+  },
+  {
+   "id": "k",
+   "text": "Eugene la visita. Sasha le pide un cuchillo, para escapar. Eugene no se lo trae. Le trae otra cosa."
+  },
+  {
+   "id": "l",
+   "text": "Rick vuelve a Alexandria con las armas. Y encuentra a alguien esperándolo en la puerta."
+  },
+  {
+   "id": "m",
+   "text": "Es Dwight, de rodillas, con Rosita apuntándole. Dwight dice: quiero ayudarlos. (pausa) Y nadie le cree."
+  }
+ ]
+}

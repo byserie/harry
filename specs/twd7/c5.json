@@ -1,0 +1,64 @@
+{
+ "id": "w7c5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Los Salvadores llegaron a Hilltop… y Maggie estaba escondida.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 5",
+ "_hook": "Los Salvadores llegaron a Hilltop… y Maggie estaba escondida.",
+ "_q": "¿Maggie tiene que ser la líder de Hilltop? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Negan saqueó Alexandria. Ahora vamos a Hilltop. Maggie está en la cama, recuperándose. El bebé está bien."
+  },
+  {
+   "id": "b",
+   "text": "Sasha está con ella. Las dos lloran juntas. Perdieron a Glenn y a Abraham la misma noche."
+  },
+  {
+   "id": "c",
+   "text": "De noche, alguien deja abierta la puerta de Hilltop. Entran muertos. Y un auto con música a todo volumen."
+  },
+  {
+   "id": "d",
+   "text": "Maggie se levanta y maneja un tractor. Aplasta a los muertos y al auto. Gregory la mira desde la ventana, asustado."
+  },
+  {
+   "id": "e",
+   "text": "Llegan los Salvadores. El jefe se llama Simon. Simon es el segundo de Negan. Sonríe, pero da miedo."
+  },
+  {
+   "id": "f",
+   "text": "Gregory esconde a Maggie y a Sasha en un armario. No quiere problemas con Negan."
+  },
+  {
+   "id": "g",
+   "text": "Simon se lleva la comida, el whisky de Gregory, y hasta a un médico. Jesús los mira con odio."
+  },
+  {
+   "id": "h",
+   "text": "Jesús le dice a Maggie: Gregory es un cobarde. Tenés que liderar vos. Maggie lo piensa."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Carl y Enid van a Hilltop, a escondidas. Patinan juntos por la ruta. Se toman de la mano."
+  },
+  {
+   "id": "j",
+   "text": "Enid le pregunta a Carl: ¿a qué vamos? Carl dice: voy a matar a Negan."
+  },
+  {
+   "id": "k",
+   "text": "Carl ve un camión de los Salvadores, y se mete adentro, escondido, con un rifle."
+  },
+  {
+   "id": "l",
+   "text": "Jesús también se esconde en el camión. Los dos van rumbo al Santuario."
+  },
+  {
+   "id": "m",
+   "text": "El camión arranca. (pausa) Y Carl va directo a la casa de Negan."
+  }
+ ]
+}

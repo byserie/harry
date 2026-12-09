@@ -1,0 +1,64 @@
+{
+ "id": "w7c13",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Morgan prometió no matar… y algo lo rompió.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 13",
+ "_hook": "Morgan prometió no matar… y algo lo rompió.",
+ "_q": "¿Morgan hizo bien en volver a pelear? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rosita y Sasha salieron solas. Ahora vamos al Reino. Los Salvadores llegan a buscar su comida."
+  },
+  {
+   "id": "b",
+   "text": "Ezequiel les da los cerdos, como siempre. Pero los Salvadores dicen: falta uno. Y apuntan a Richard."
+  },
+  {
+   "id": "c",
+   "text": "Richard es un hombre del Reino que quiere guerra contra Negan. Y armó un plan secreto: hacer que maten a alguien, para que el Reino se enoje."
+  },
+  {
+   "id": "d",
+   "text": "Pero el plan sale mal. Un Salvador dispara. Y le pega a Benjamín, el chico que Morgan entrenaba. Pantalla negra."
+  },
+  {
+   "id": "e",
+   "text": "Morgan corre con Benjamín en brazos. Llegan a la casa de Carol, para que lo curen. Pero es tarde."
+  },
+  {
+   "id": "f",
+   "text": "Morgan se encierra en la cocina. Llora. Grita. Ya no puede más."
+  },
+  {
+   "id": "g",
+   "text": "Morgan descubre que todo fue culpa de Richard. Que el plan de Richard hizo que Benjamín muriera."
+  },
+  {
+   "id": "h",
+   "text": "Y Morgan, por primera vez en mucho tiempo, pierde el control. Acaba con Richard, delante de los Salvadores. Pantalla negra."
+  },
+  {
+   "id": "i",
+   "text": "Les dice a los Salvadores: es él. Él lo hizo. Y les da lo que faltaba."
+  },
+  {
+   "id": "j",
+   "text": "Morgan va a lo de Carol. Ella le pregunta: ¿qué pasó con Glenn? ¿Con los demás?"
+  },
+  {
+   "id": "k",
+   "text": "Y Morgan, roto, le dice la verdad. Glenn y Abraham murieron. Negan los mató."
+  },
+  {
+   "id": "l",
+   "text": "Carol se queda callada. Y algo cambia en su cara. Se levanta."
+  },
+  {
+   "id": "m",
+   "text": "Carol le dice a Ezequiel: es hora de pelear. (pausa) Y Morgan afila su bastón, en punta."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w7c7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Carl entró a la casa de Negan… para matarlo.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 7",
+ "_hook": "Carl entró a la casa de Negan… para matarlo.",
+ "_q": "¿Carl fue valiente o tonto? 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Tara guardó un secreto. Ahora volvemos al camión. Carl y Jesús llegan al Santuario."
+  },
+  {
+   "id": "b",
+   "text": "Jesús se baja antes. Le dice a Carl: vení conmigo. Pero Carl se queda. Quiere matar a Negan."
+  },
+  {
+   "id": "c",
+   "text": "Carl sale del camión con el rifle y dispara. Elimina a dos Salvadores. Todos se tiran al piso."
+  },
+  {
+   "id": "d",
+   "text": "Negan aparece y le dice a Carl: bajá el arma. Y Dwight lo tira al piso. Carl queda atrapado."
+  },
+  {
+   "id": "e",
+   "text": "Negan lo lleva a pasear por el Santuario. Le muestra todo. Le habla como si fueran amigos."
+  },
+  {
+   "id": "f",
+   "text": "Negan le pide a Carl que se saque el vendaje del ojo. Carl lo hace. Negan le dice algo cruel, y Carl llora."
+  },
+  {
+   "id": "g",
+   "text": "Negan se siente mal. Le pide perdón. Y le dice: sos un chico muy valiente."
+  },
+  {
+   "id": "h",
+   "text": "Negan castiga a uno de sus hombres delante de todos, por romper una regla. Carl mira, y no puede creer lo que ve."
+  },
+  {
+   "id": "i",
+   "text": "Negan lleva a Carl de vuelta a Alexandria. Rick no está. Negan entra a la casa de Rick como si fuera suya."
+  },
+  {
+   "id": "j",
+   "text": "Negan encuentra a Judith. La agarra en brazos y juega con ella. Carl lo mira con miedo."
+  },
+  {
+   "id": "k",
+   "text": "Mientras tanto, Rick y Aaron están afuera, buscando cosas para Negan, en un lago lleno de muertos."
+  },
+  {
+   "id": "l",
+   "text": "Spencer le dice a Rosita: Rick nos va a matar a todos. Y Michonne, sola, atrapa a una Salvadora, y le pide que la lleve al Santuario."
+  },
+  {
+   "id": "m",
+   "text": "Negan se sienta en el porche de Rick, con Lucille. (pausa) Y espera a que Rick vuelva."
+  }
+ ]
+}

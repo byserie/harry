@@ -1,0 +1,64 @@
+{
+ "id": "w7c4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Negan llegó a Alexandria… y se llevó todo.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 4",
+ "_hook": "Negan llegó a Alexandria… y se llevó todo.",
+ "_q": "¿Rick tenía que obedecer a Negan? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Daryl no se rindió. Ahora Negan llega a Alexandria, una semana antes de lo pactado. Con un ejército."
+  },
+  {
+   "id": "b",
+   "text": "Negan golpea la puerta con Lucille. Rick le abre. Negan entra como si fuera el dueño de todo."
+  },
+  {
+   "id": "c",
+   "text": "Negan le hace cargar a Rick a Lucille, el bate. Y Rick tiene que caminar detrás de él, como un empleado."
+  },
+  {
+   "id": "d",
+   "text": "Los Salvadores se llevan la mitad de todo. Medicamentos, comida, armas, y hasta los colchones."
+  },
+  {
+   "id": "e",
+   "text": "Daryl está con ellos, como prisionero. Pasa al lado de Rick. Se miran, pero no pueden decir nada."
+  },
+  {
+   "id": "f",
+   "text": "Negan busca todas las armas de Alexandria. Faltan dos pistolas. Negan dice: si no aparecen, alguien paga."
+  },
+  {
+   "id": "g",
+   "text": "Rosita y Spencer las buscan. Las encuentran escondidas en el lago, en una caja. Las entregan."
+  },
+  {
+   "id": "h",
+   "text": "Rosita está furiosa. Le dice a Rick: deberíamos pelear. Rick le dice: no. Si peleamos, nos matan."
+  },
+  {
+   "id": "i",
+   "text": "Michonne también está enojada. Escondió su rifle afuera, practicando sola. Pero al final, se lo entrega."
+  },
+  {
+   "id": "j",
+   "text": "Negan quema los colchones delante de todos. Solo para mostrar que puede."
+  },
+  {
+   "id": "k",
+   "text": "Rick le dice a Michonne: vamos a vivir. Esto es vivir. Es lo único que podemos hacer."
+  },
+  {
+   "id": "l",
+   "text": "Spencer, el hijo de Deanna, se acerca a Negan y habla bien de él. Quiere ser el nuevo líder."
+  },
+  {
+   "id": "m",
+   "text": "Negan se va, sonriendo. Les dice: nos vemos en una semana. (pausa) Y Alexandria se queda vacía, con miedo."
+  }
+ ]
+}

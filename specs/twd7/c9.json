@@ -1,0 +1,64 @@
+{
+ "id": "w7c9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick quería unir a todos contra Negan… y encontró algo raro.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 9",
+ "_hook": "Rick quería unir a todos contra Negan… y encontró algo raro.",
+ "_q": "¿Rick va a ganar la guerra? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick decidió pelear. Ahora, en Hilltop, Rick le pide ayuda a Gregory para pelear contra Negan."
+  },
+  {
+   "id": "b",
+   "text": "Gregory dice que no. Tiene miedo. Pero muchos de Hilltop miran a Maggie. Quieren pelear con ella."
+  },
+  {
+   "id": "c",
+   "text": "Jesús lleva a Rick y a su grupo al Reino. Rick conoce al Rey Ezequiel, y al tigre Shiva. Rick no lo puede creer."
+  },
+  {
+   "id": "d",
+   "text": "Rick le pide al Rey que se una. Le cuenta lo que hizo Negan, con Glenn y Abraham. Ezequiel escucha."
+  },
+  {
+   "id": "e",
+   "text": "Ezequiel dice: no. No quiere arriesgar a su gente. Pero deja que Daryl se quede, escondido en el Reino."
+  },
+  {
+   "id": "f",
+   "text": "De vuelta en el camino, Rick encuentra una trampa en la ruta: un cable con dinamita. Los Salvadores la pusieron."
+  },
+  {
+   "id": "g",
+   "text": "Rick y su grupo se llevan la dinamita. Y usan dos autos y el cable para detener a una horda de muertos. Funciona."
+  },
+  {
+   "id": "h",
+   "text": "Llegan a Alexandria. Gabriel no está. Se fue con un auto y toda la comida de la despensa. Nadie sabe por qué."
+  },
+  {
+   "id": "i",
+   "text": "Rick encuentra una pista en la biblioteca: una palabra escrita por Gabriel: barco. Siguen el rastro."
+  },
+  {
+   "id": "j",
+   "text": "Encuentran un barco en la playa. Lleno de cosas. Pero no hay nadie."
+  },
+  {
+   "id": "k",
+   "text": "Rick sale del barco, y ve algo. Están rodeados. Por gente rara, vestida toda de gris y negro."
+  },
+  {
+   "id": "l",
+   "text": "Son decenas. Los apuntan con armas, desde una montaña de basura."
+  },
+  {
+   "id": "m",
+   "text": "Rick los mira, y sonríe. (pausa) Porque por fin encontró a más gente para pelear contra Negan."
+  }
+ ]
+}

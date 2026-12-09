@@ -1,0 +1,64 @@
+{
+ "id": "w7c11",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Eugene llegó a la casa de Negan… y le gustó.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 11",
+ "_hook": "Eugene llegó a la casa de Negan… y le gustó.",
+ "_q": "¿Eugene es un traidor? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick hizo un trato con los Carroñeros. Ahora vamos con Eugene. Llega al Santuario como prisionero."
+  },
+  {
+   "id": "b",
+   "text": "Eugene tiene miedo de todo. Le tiembla la voz. Pero Negan no lo encierra. Le da un cuarto lindo."
+  },
+  {
+   "id": "c",
+   "text": "Negan le dice: si me ayudás, vas a tener todo. Comida, videojuegos, lo que quieras. Eugene acepta."
+  },
+  {
+   "id": "d",
+   "text": "Negan le pregunta: ¿quién sos? Y Eugene, sin dudar, dice: soy Negan."
+  },
+  {
+   "id": "e",
+   "text": "Eugene empieza a disfrutar. Come rico. Juega. Le enseña a las esposas de Negan cómo hacer cosas."
+  },
+  {
+   "id": "f",
+   "text": "Las esposas le piden a Eugene una pastilla de veneno. Dicen que es para una de ellas, que está muy triste. Eugene la fabrica."
+  },
+  {
+   "id": "g",
+   "text": "Pero Eugene se da cuenta de algo: quieren usarla para envenenar a Negan. Y Eugene se lo cuenta a Negan."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Sherry, la ex esposa de Dwight, escapa del Santuario. Desaparece."
+  },
+  {
+   "id": "i",
+   "text": "Negan sospecha. Le pregunta a Dwight: ¿la ayudaste? Dwight le dice que no."
+  },
+  {
+   "id": "j",
+   "text": "Dwight sale a buscar a Sherry. Va a la casa donde vivían antes. Encuentra una carta de ella."
+  },
+  {
+   "id": "k",
+   "text": "En la carta, Sherry dice: yo dejé escapar a Daryl. Y te amo. Pero no me busques más."
+  },
+  {
+   "id": "l",
+   "text": "Dwight llora. Y para salvarse, le echa la culpa a otro: un doctor. Negan lo castiga."
+  },
+  {
+   "id": "m",
+   "text": "Eugene, Negan y Dwight se miran. (pausa) Y Dwight, por dentro, empieza a odiar a Negan."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w7c2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Carol llegó a un reino… con un rey y un tigre.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 2",
+ "_hook": "Carol llegó a un reino… con un rey y un tigre.",
+ "_q": "¿Te gustaría vivir en el Reino? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Negan destruyó al grupo de Rick. Ahora volvemos a Carol y Morgan. Los rescatan unos hombres con armaduras."
+  },
+  {
+   "id": "b",
+   "text": "Los llevan a un lugar llamado el Reino. Hay huertas, escuelas, música. Gente feliz. Un lugar como de cuento."
+  },
+  {
+   "id": "c",
+   "text": "Y el líder es un hombre que se llama a sí mismo el Rey Ezequiel. Habla como un rey de película. Y tiene una mascota: un tigre. Se llama Shiva."
+  },
+  {
+   "id": "d",
+   "text": "Carol no lo puede creer. Se hace la tonta, la señora buena, que se sorprende de todo. Pero piensa que el Rey es un payaso."
+  },
+  {
+   "id": "e",
+   "text": "Morgan se queda. Le enseña a un chico, Benjamín, a pelear con el bastón. Benjamín lo admira."
+  },
+  {
+   "id": "f",
+   "text": "Ezequiel tiene un secreto. Le paga a los Salvadores, como todos. Les da cerdos, cada semana. Nadie en el Reino lo sabe."
+  },
+  {
+   "id": "g",
+   "text": "Y los cerdos los alimentan con muertos, para que los Salvadores coman eso sin saber. Es su venganza secreta."
+  },
+  {
+   "id": "h",
+   "text": "Carol quiere irse. Le dice a Morgan: no quiero estar con gente. Quiero estar sola."
+  },
+  {
+   "id": "i",
+   "text": "Ezequiel encuentra a Carol robando, escapándose. Y le dice la verdad: no soy un rey de verdad. Era guardián de un zoológico."
+  },
+  {
+   "id": "j",
+   "text": "Ezequiel le cuenta que salvó a Shiva, que era actor de teatro, y que la gente necesitaba alguien en quien creer. Por eso actúa como un rey."
+  },
+  {
+   "id": "k",
+   "text": "Carol se ríe por primera vez en mucho tiempo. Le dice: sos un payaso. Y él le dice: sí. Pero funciona."
+  },
+  {
+   "id": "l",
+   "text": "Ezequiel la deja irse, pero le ofrece algo: una casa sola, afuera del Reino, cerca. Donde nadie la moleste."
+  },
+  {
+   "id": "m",
+   "text": "Carol acepta la casita. (pausa) Y por primera vez, Carol está tranquila. Lejos de todos."
+  }
+ ]
+}

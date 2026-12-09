@@ -1,0 +1,64 @@
+{
+ "id": "w7c6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Tara encontró un pueblo de mujeres… y prometió un secreto.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 6",
+ "_hook": "Tara encontró un pueblo de mujeres… y prometió un secreto.",
+ "_q": "¿Tara hizo bien en guardar el secreto? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Carl se metió en el camión de los Salvadores. Ahora vamos con Tara. Despierta sola en una playa."
+  },
+  {
+   "id": "b",
+   "text": "Tara y Heath habían salido juntos a buscar cosas. Pero Heath desapareció, y Tara cayó de un puente al mar."
+  },
+  {
+   "id": "c",
+   "text": "Una chica la encuentra, en la playa. Se llama Cyndie. Le da agua y le dice: no te muevas."
+  },
+  {
+   "id": "d",
+   "text": "Tara la sigue a escondidas, por el bosque. Y descubre un pueblo entero, al lado del mar. Solo hay mujeres y chicas."
+  },
+  {
+   "id": "e",
+   "text": "Las mujeres la descubren y le disparan. Tara corre. Pero la atrapan."
+  },
+  {
+   "id": "f",
+   "text": "Se llaman Oceanside. La líder, Natania, la abuela de Cyndie, quiere saber de dónde viene Tara."
+  },
+  {
+   "id": "g",
+   "text": "Le cuentan que los Salvadores mataron a todos sus hombres. Y que ellas se escondieron acá, para que no las encuentren."
+  },
+  {
+   "id": "h",
+   "text": "Tara les miente. Dice que viene de lejos. Para proteger a Alexandria."
+  },
+  {
+   "id": "i",
+   "text": "Pero Natania quiere matarla. Tiene miedo de que Tara cuente dónde están."
+  },
+  {
+   "id": "j",
+   "text": "Tara se escapa de noche. Cyndie la ayuda. La guía por un camino lleno de muertos, en la playa."
+  },
+  {
+   "id": "k",
+   "text": "Cyndie le hace prometer algo: no le cuentes a nadie que existimos. Tara jura."
+  },
+  {
+   "id": "l",
+   "text": "Tara vuelve a Alexandria. Y se entera de que Glenn y Abraham murieron. Llora."
+  },
+  {
+   "id": "m",
+   "text": "Rosita le pregunta: ¿encontraste algo? Armas, gente, algo. (pausa) Y Tara, para cumplir su promesa, dice que no."
+  }
+ ]
+}

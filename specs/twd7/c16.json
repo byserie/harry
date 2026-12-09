@@ -1,0 +1,64 @@
+{
+ "id": "w7c16",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Empezó la guerra… y Negan no estaba solo.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 16",
+ "_hook": "Empezó la guerra… y Negan no estaba solo.",
+ "_q": "¿Quién va a ganar la guerra? 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Dwight apareció en Alexandria. Ahora Rick lo deja vivo, porque Dwight sabe todo sobre Negan."
+  },
+  {
+   "id": "b",
+   "text": "Dwight les dice cuándo va a llegar Negan. Rick prepara a todos. Los Carroñeros también están."
+  },
+  {
+   "id": "c",
+   "text": "Negan llega con camiones. Y con un ataúd. Adentro del ataúd, dice, está Sasha."
+  },
+  {
+   "id": "d",
+   "text": "Pero los Carroñeros traicionan a Rick. Se pasan al lado de Negan. Apuntan a todos los de Alexandria."
+  },
+  {
+   "id": "e",
+   "text": "Le disparan a Rick. Rick cae. Negan se ríe. Y pone a Carl de rodillas."
+  },
+  {
+   "id": "f",
+   "text": "Negan abre el ataúd. Y Sasha sale. Pero ya no es Sasha. No sobrevivió al viaje. Ahora es una muerta caminando."
+  },
+  {
+   "id": "g",
+   "text": "Sasha ataca a los Salvadores. Hay caos. Y en ese momento, aparece Shiva, el tigre, que salta encima de los Salvadores."
+  },
+  {
+   "id": "h",
+   "text": "Llegan el Reino y Hilltop. Ezequiel, Carol, Morgan, Maggie, todos. Vienen a pelear."
+  },
+  {
+   "id": "i",
+   "text": "Los Salvadores huyen. Pero en la pelea, Shiva muere, protegiendo a Ezequiel. Pantalla negra."
+  },
+  {
+   "id": "j",
+   "text": "Negan se va. Pero antes, le dice a Rick: te voy a destruir. A todos."
+  },
+  {
+   "id": "k",
+   "text": "Maggie le habla a todos: ya no estamos solos. Somos muchos. Y vamos a pelear juntos."
+  },
+  {
+   "id": "l",
+   "text": "Rick, Maggie y Ezequiel se miran. Hilltop, Alexandria y el Reino, juntos."
+  },
+  {
+   "id": "m",
+   "text": "Rick dice: vamos a ganar. (pausa) Y empieza la guerra total contra Negan."
+  }
+ ]
+}

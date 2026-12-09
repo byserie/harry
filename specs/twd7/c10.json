@@ -1,0 +1,64 @@
+{
+ "id": "w7c10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick encontró un basural lleno de gente rara… y tuvo que pelear.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 10",
+ "_hook": "Rick encontró un basural lleno de gente rara… y tuvo que pelear.",
+ "_q": "¿Los del basural son de confianza? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, a Rick lo rodeó un grupo extraño. Ahora conocemos a los Carroñeros. Viven en un basural gigante."
+  },
+  {
+   "id": "b",
+   "text": "Hablan raro, con frases cortas. Se visten igual. Y la líder se llama Jadis. Tiene el pelo corto y una mirada fría."
+  },
+  {
+   "id": "c",
+   "text": "Gabriel está con ellos. Les dio la comida de Alexandria para que lo dejen vivir. Pero se arrepiente."
+  },
+  {
+   "id": "d",
+   "text": "Rick le dice a Jadis: únanse a nosotros contra Negan. Jadis lo piensa, y dice: no."
+  },
+  {
+   "id": "e",
+   "text": "Y como castigo, tiran a Rick a un pozo de basura, desde un balcón. Rick cae entre chatarra."
+  },
+  {
+   "id": "f",
+   "text": "Adentro del pozo hay un muerto con armadura. Tiene púas y metal por todos lados. Se llama Winslow."
+  },
+  {
+   "id": "g",
+   "text": "Rick pelea con Winslow, sin armas. Se corta, se cae, esquiva. Usa la basura para defenderse."
+  },
+  {
+   "id": "h",
+   "text": "Rick le clava un fierro y lo vence. Jadis lo mira, impresionada. Y le dice: bien."
+  },
+  {
+   "id": "i",
+   "text": "Jadis acepta pelear con Rick. Pero quiere algo a cambio: armas, muchas armas. Rick dice que sí."
+  },
+  {
+   "id": "j",
+   "text": "Mientras tanto, Daryl encuentra a Carol, en su casita cerca del Reino. Se abrazan. Lloran."
+  },
+  {
+   "id": "k",
+   "text": "Carol le pregunta: ¿están todos bien? Daryl, para protegerla, le miente. Le dice que todos están bien."
+  },
+  {
+   "id": "l",
+   "text": "Carol sonríe. Y Daryl sale, triste. No le dijo que Glenn y Abraham murieron."
+  },
+  {
+   "id": "m",
+   "text": "Rick vuelve a casa con un plan. (pausa) Ahora solo necesita armas. Muchas armas."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w7c1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Negan eligió a alguien… y nada volvió a ser igual.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 1",
+ "_hook": "Negan eligió a alguien… y nada volvió a ser igual.",
+ "_q": "¿Es el capítulo más duro de toda la serie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Negan levantó el bate. Ahora vemos a quién eligió. Negan camina frente a la fila. Todos de rodillas."
+  },
+  {
+   "id": "b",
+   "text": "Negan elige a Abraham. Abraham lo mira a los ojos, sin miedo, y le dice: chupame las medias. Pantalla negra."
+  },
+  {
+   "id": "c",
+   "text": "Todos lloran. Daryl no aguanta y le pega una piña a Negan. Los Salvadores lo tiran al piso."
+  },
+  {
+   "id": "d",
+   "text": "Negan sonríe. Dice: eso no se hace. Y por culpa de Daryl, elige a otro. Elige a Glenn. Pantalla negra."
+  },
+  {
+   "id": "e",
+   "text": "Glenn, antes de irse, alcanza a decirle a Maggie: te voy a encontrar. Maggie llora. Todos lloran."
+  },
+  {
+   "id": "f",
+   "text": "Negan agarra a Rick y lo mete en la casa rodante. Le tira un hacha afuera, en la niebla. Le dice: traémela."
+  },
+  {
+   "id": "g",
+   "text": "Rick sale a la niebla, rodeado de muertos. Esquiva, corre, se cuelga del techo de la casa rodante. Y Rick ve a Glenn, a Abraham, en su cabeza."
+  },
+  {
+   "id": "h",
+   "text": "Rick vuelve con el hacha. Negan lo pone de rodillas otra vez, frente a todos. Y le dice algo horrible."
+  },
+  {
+   "id": "i",
+   "text": "Negan le dice: tenés que cortarle el brazo a tu hijo, Carl. Si no, mato a todos. Carl le dice: papá, hacelo."
+  },
+  {
+   "id": "j",
+   "text": "Rick llora, tiembla, grita. Levanta el hacha. Y en el último segundo, Negan lo frena. Era una prueba."
+  },
+  {
+   "id": "k",
+   "text": "Rick ya no mira a Negan con odio. Lo mira con miedo. Negan le dice: ahora trabajás para mí."
+  },
+  {
+   "id": "l",
+   "text": "Negan se lleva a Daryl como prisionero, en su camión. Y se va riendo, con Lucille en el hombro."
+  },
+  {
+   "id": "m",
+   "text": "Rick, Maggie y los demás quedan solos en la ruta. Rick recuerda una cena con todos, Glenn y Abraham incluidos. (pausa) Y esa cena nunca va a pasar."
+  }
+ ]
+}

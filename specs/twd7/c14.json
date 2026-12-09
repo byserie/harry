@@ -1,0 +1,64 @@
+{
+ "id": "w7c14",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rosita y Sasha fueron a matar a Negan… solas.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 14",
+ "_hook": "Rosita y Sasha fueron a matar a Negan… solas.",
+ "_q": "¿Sasha hizo bien en quedarse adentro? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, el Reino decidió pelear. Ahora vamos a Hilltop. Llegan los Salvadores. Su jefe es Simon."
+  },
+  {
+   "id": "b",
+   "text": "Simon le pide a Gregory que le entregue a alguien. Quieren al médico. Maggie y Daryl se esconden en un sótano."
+  },
+  {
+   "id": "c",
+   "text": "En el sótano, Daryl llora. Le pide perdón a Maggie. Le dice: fue mi culpa que Glenn muriera."
+  },
+  {
+   "id": "d",
+   "text": "Maggie lo abraza. Le dice: no es tu culpa. Sos uno de los buenos. Glenn lo sabía."
+  },
+  {
+   "id": "e",
+   "text": "Rosita y Sasha llegan cerca del Santuario. Suben a un edificio con un rifle. Esperan a que salga Negan."
+  },
+  {
+   "id": "f",
+   "text": "Mientras esperan, hablan. De Abraham. De Glenn. De la vida. Se hacen amigas."
+  },
+  {
+   "id": "g",
+   "text": "Ven a Eugene en la puerta del Santuario. Rosita quiere rescatarlo."
+  },
+  {
+   "id": "h",
+   "text": "Sasha ve a Negan, apunta, pero no tiene un tiro limpio. Y deciden entrar al Santuario."
+  },
+  {
+   "id": "i",
+   "text": "Sasha empuja a Rosita afuera, y cierra la puerta. Sasha entra sola. Quiere que Rosita viva."
+  },
+  {
+   "id": "j",
+   "text": "Rosita llora afuera. Golpea la puerta. Pero Sasha ya está adentro."
+  },
+  {
+   "id": "k",
+   "text": "Sasha lucha sola, adentro del Santuario. Se escuchan disparos."
+  },
+  {
+   "id": "l",
+   "text": "Rosita, sola, se va. Y en el camino, alguien la sigue. Una figura en las sombras."
+  },
+  {
+   "id": "m",
+   "text": "Rosita se da vuelta con el arma. (pausa) Y es Dwight. Dice que quiere ayudar a Rick."
+  }
+ ]
+}

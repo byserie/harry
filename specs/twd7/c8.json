@@ -1,0 +1,64 @@
+{
+ "id": "w7c8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Negan esperó a Rick… y alguien lo traicionó.",
+ "jump": "TEMPORADA 7 · CAPÍTULO 8",
+ "_hook": "Negan esperó a Rick… y alguien lo traicionó.",
+ "_q": "¿Este fue el mejor final de mitad de temporada? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Negan entró a Alexandria. Ahora Negan sigue en la casa de Rick. Cocina pasta, y se ríe."
+  },
+  {
+   "id": "b",
+   "text": "Spencer se acerca a Negan. Le dice: Rick no sirve. Yo podría liderar Alexandria."
+  },
+  {
+   "id": "c",
+   "text": "Negan lo mira y le dice: no tenés agallas. Y Negan acaba con Spencer, delante de todos. Pantalla negra."
+  },
+  {
+   "id": "d",
+   "text": "Rosita no aguanta más. Saca una pistola, con una bala que fabricó Eugene, y le dispara a Negan."
+  },
+  {
+   "id": "e",
+   "text": "Pero la bala le pega a Lucille, el bate. Negan no tiene nada. Y se enoja."
+  },
+  {
+   "id": "f",
+   "text": "Negan ordena castigar a alguien. Arat, una Salvadora, le dispara a Olivia. Pantalla negra."
+  },
+  {
+   "id": "g",
+   "text": "Negan se lleva a Eugene, porque descubre que fabricó la bala. Rick vuelve, y ve todo."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, en el Santuario, alguien le deja una nota a Daryl: vete ahora. Daryl sale de su celda."
+  },
+  {
+   "id": "i",
+   "text": "Daryl escapa con Jesús, que estaba escondido en el Santuario. Toman una moto y se van."
+  },
+  {
+   "id": "j",
+   "text": "Michonne llega cerca del Santuario. Ve cuántos Salvadores hay. Son cientos. Le dice a Rick: no podemos solos."
+  },
+  {
+   "id": "k",
+   "text": "Rick y Michonne hablan. Michonne le dice: tenemos que pelear. Y Rick, por fin, dice: sí."
+  },
+  {
+   "id": "l",
+   "text": "Rick, Michonne, Carl, Rosita, Tara y los demás van a Hilltop. Y ahí, en una casa, los está esperando alguien."
+  },
+  {
+   "id": "m",
+   "text": "Es Maggie. Y Daryl, a salvo. Rick lo abraza. (pausa) Y por primera vez desde Negan, tienen esperanza."
+  }
+ ]
+}
