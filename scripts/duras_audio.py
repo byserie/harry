@@ -8,7 +8,7 @@ Uso:
 Voz:
   - Si existe voz/<id-del-video>/<id-de-escena>.wav (o .mp3 / .m4a / .ogg), se usa TU grabación.
     Para los Shorts busca primero voz/<id-del-short>/<escena>.* y después la del video largo.
-  - Si no existe, usa una voz de prueba local (espeak-ng). Cambiala con VOICE_ENGINE.
+  - Si no existe, usa una voz local (Kokoro ef_dora, en .cache/models). Cambiala con VOICE_ENGINE.
 La animación se acomoda sola a la duración de cada escena: grabás, volvés a correr esto y renderizás.
 """
 import json
@@ -19,8 +19,8 @@ from pathlib import Path
 
 import numpy as np
 
-os.environ.setdefault("VOICE_ENGINE", "espeak:es-419+m3")
-os.environ.setdefault("VOICE_SPEED", "1.0")
+os.environ.setdefault("VOICE_ENGINE", "kokoro:ef_dora")
+os.environ.setdefault("VOICE_SPEED", "0.95")
 sys.path.insert(0, str(Path(__file__).parent))
 import audio as A  # noqa: E402
 
