@@ -367,11 +367,12 @@ const Final: React.FC<{ sp: SP }> = ({ sp }) => {
   const { W, H, vert } = ctx;
   const p = planetOf(id, d, ctx.short);
   const bg = d.bg ?? CHAPTERS[id.split("_")[0]].bg;
-  const gx = vert ? W * 0.5 : W * 0.28;
+  const gx = vert ? W * 0.5 : d.v === "tilt" || d.v === "dayyear" || d.v === "spotShrink" ? W * 0.12 : W * 0.28;
   const gy = vert ? H * 0.82 : H * 0.8;
   let scene: React.ReactNode = <BG bg={bg} W={W} H={H} t={t} />;
-  const cx = vert ? W * 0.5 : W * 0.66;
-  const cy = vert ? H * 0.5 : H * 0.48;
+  const spaceFinal = d.v === "tilt" || d.v === "dayyear" || d.v === "spotShrink";
+  const cx = vert ? W * 0.5 : spaceFinal ? W * 0.4 : W * 0.66;
+  const cy = vert ? H * 0.5 : H * 0.5;
   if (d.v === "ice") {
     scene = (
       <g>
@@ -388,8 +389,8 @@ const Final: React.FC<{ sp: SP }> = ({ sp }) => {
     scene = (
       <g>
         <Space W={W} H={H} t={t} />
-        <circle cx={vert ? W * 0.12 : W * 0.06} cy={H * 0.45} r={90} fill="#ffcf40" />
-        <circle cx={vert ? W * 0.12 : W * 0.06} cy={H * 0.45} r={150} fill="#ffcf40" opacity={0.25} />
+        <circle cx={vert ? W * 0.12 : W * 0.07} cy={H * 0.16} r={80} fill="#ffcf40" />
+        <circle cx={vert ? W * 0.12 : W * 0.07} cy={H * 0.16} r={140} fill="#ffcf40" opacity={0.25} />
         <line x1={cx - 30} y1={cy - 330} x2={cx + 30} y2={cy + 330} stroke="#fff" strokeWidth={6} strokeDasharray="20 16" transform={`rotate(70 ${cx} ${cy})`} />
       </g>
     );
@@ -417,10 +418,18 @@ const Final: React.FC<{ sp: SP }> = ({ sp }) => {
       <g>
         <Space W={W} H={H} t={t} />
         <g transform={`translate(${cx} ${cy})`}>
-          <circle r={vert ? 420 : 470} fill="#e9cfa6" stroke={INK} strokeWidth={10} />
-          {[-0.6, -0.3, 0.05, 0.35, 0.65].map((k, i) => (
-            <rect key={i} x={vert ? -420 : -470} y={k * (vert ? 420 : 470) - 26} width={vert ? 840 : 940} height={52} fill={i % 2 ? "#c98b5a" : "#b8703f"} opacity={0.7} />
-          ))}
+          <defs>
+            <clipPath id="jupclip">
+              <circle r={vert ? 400 : 380} />
+            </clipPath>
+          </defs>
+          <circle r={vert ? 400 : 380} fill="#e9cfa6" />
+          <g clipPath="url(#jupclip)">
+            {[-0.6, -0.3, 0.05, 0.35, 0.65].map((k, i) => (
+              <rect key={i} x={-420} y={k * (vert ? 400 : 380) - 26} width={840} height={52} fill={i % 2 ? "#c98b5a" : "#b8703f"} opacity={0.7} />
+            ))}
+          </g>
+          <circle r={vert ? 400 : 380} fill="none" stroke={INK} strokeWidth={10} />
           <ellipse cx={60} cy={110} rx={200 * (1 - 0.35 * shrink)} ry={110 * (1 - 0.25 * shrink)} fill="#c4462b" stroke="#8c2a17" strokeWidth={10} />
           <ellipse cx={60} cy={110} rx={130 * (1 - 0.35 * shrink)} ry={60} fill="none" stroke="#e8735a" strokeWidth={8} strokeDasharray="60 30" transform={`rotate(${t * 50} 60 110)`} />
         </g>
@@ -613,30 +622,30 @@ const Rank: React.FC<{ sp: SP }> = ({ sp }) => {
   const note = d.v === "note";
   const x0 = vert ? 70 : 300;
   const rowH = vert ? 170 : 120;
-  const y0 = vert ? H * 0.42 : H * 0.22;
+  const y0 = vert ? H * 0.4 : H * 0.22;
   return (
     <AbsoluteFill>
       <Svg W={W} H={H}>
         <Space W={W} H={H} t={t} />
       </Svg>
-      <BigText text="¿CUÁNTO DURÁS?" k={t / 0.4} x={W / 2} y={vert ? H * 0.32 : H * 0.1} size={vert ? 90 : 80} color="#ffd34d" />
+      {!(vert && note) && <BigText text="¿CUÁNTO DURÁS?" k={t / 0.4} x={W / 2} y={vert ? H * 0.31 : H * 0.1} size={vert ? 90 : 80} color="#ffd34d" />}
       {RANK.map((r, i) => {
         const tr = note ? -1 : at(r.w, 0, 0.1 + i * 0.13);
         const k = clamp((t - tr) / 0.35);
-        const barW = (vert ? 420 : 700) * (r.v / 120);
+        const barW = (vert ? 330 : 700) * (r.v / 120);
         const venus = r.p === "venus";
         return (
           <div key={r.p} style={{ position: "absolute", left: x0, top: y0 + i * rowH, display: "flex", alignItems: "center", gap: 22, opacity: k * (note ? 0.35 : 1), transform: `translateX(${(1 - k) * -80}px)` }}>
             <svg width={100} height={100} viewBox="-50 -50 100 100">
               <PlanetDisc k={r.p} x={0} y={0} r={36} t={t} />
             </svg>
-            <div style={{ width: vert ? 330 : 440, fontFamily: "Fredoka", fontWeight: 700, fontSize: vert ? 44 : 50, color: "#fff" }}>{`${i + 1}. ${r.name}`}</div>
+            <div style={{ width: vert ? 310 : 440, fontFamily: "Fredoka", fontWeight: 700, fontSize: vert ? 44 : 50, color: "#fff" }}>{`${i + 1}. ${r.name}`}</div>
             <div style={{ width: barW * k, height: 46, borderRadius: 23, background: venus ? "#ff4d4d" : PL[r.p].c, border: `5px solid ${INK}` }} />
             <div style={{ fontFamily: "Fredoka", fontWeight: 700, fontSize: vert ? 46 : 52, color: venus ? "#ff4d4d" : "#fff" }}>{r.t}</div>
           </div>
         );
       })}
-      {note && <Cards d={d} t={t} at={at} l={{ ...l, cy: vert ? H * 0.2 : H * 0.55, cx: vert ? W / 2 : W * 0.5 }} p="venus" />}
+      {note && <Cards d={d} t={t} at={at} l={{ ...l, cy: vert ? H * 0.27 : H * 0.55, cx: vert ? W / 2 : W * 0.5 }} p="venus" />}
     </AbsoluteFill>
   );
 };
@@ -679,7 +688,7 @@ const Hook: React.FC<{ sp: SP; text: string }> = ({ sp, text }) => {
         <Char t={t} x={l.dx} y={l.dy - (isGas(bg) ? 60 : 0)} s={l.ds} expr={s.e} pose={s.pose ?? "arms"} puff={s.puff} bubbles={s.bubbles} burn={s.burn} frost={s.frost} squash={s.squash} wind={s.wind} />
         <Vignette W={W} H={H} k={0.55} />
       </Svg>
-      <BigText text={text} k={t / 0.25} x={W / 2} y={H * 0.25} size={92} w={W * 0.92} />
+      <BigText text={text} k={0.5 + t / 0.25} x={W / 2} y={H * 0.25} size={92} w={W * 0.92} />
     </AbsoluteFill>
   );
 };
@@ -710,7 +719,7 @@ const SceneView: React.FC<{ id: string; ctx: Ctx; texts?: Record<string, string>
   const l = lay(ctx.vert, ctx.W, ctx.H);
   const at = (w: string, n = 0, fb = 0.5) => wordAt(ctx.audio, id, w, n) ?? fb * dur;
   const sp: SP = { id, d, t, dur, ctx, l, at };
-  const fade = clamp(f / 8);
+  const fade = sc.from === 0 ? 1 : clamp(f / 8);
   let body: React.ReactNode = null;
   switch (d?.k) {
     case "teaser": body = <Teaser sp={sp} />; break;
@@ -817,7 +826,14 @@ export const DurasVideo: React.FC<{ audio: DAudio; audioFile: string; short?: st
         </Sequence>
       ))}
       <Timer st={st} x={l.tx} y={l.ty} scale={vert ? 1.05 : 0.95} t={frame / audio.fps} />
-      {vert && <Captions words={audio.words.filter((w) => !(audio.scenes[0].id === "s_hook" && w.end <= audio.scenes[1].from / audio.fps))} time={frame / audio.fps} y={H * 0.56} W={W} />}
+      {vert && (
+        <Captions
+          words={audio.words.filter((w) => !(audio.scenes[0].id === "s_hook" && w.end <= audio.scenes[1].from / audio.fps))}
+          time={frame / audio.fps}
+          y={SCENES[[...audio.scenes].reverse().find((s) => s.from <= frame)?.id ?? ""]?.k === "rank" ? H * 0.11 : H * 0.44}
+          W={W}
+        />
+      )}
       <Audio src={staticFile(audioFile)} />
       {hits.map((h, i) => (
         <Sequence key={i} from={h.f} durationInFrames={90} layout="none">
