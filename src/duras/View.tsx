@@ -4,8 +4,14 @@ import { Audio } from "@remotion/media";
 import { Duran, DuranProps, Expr, Pose } from "./Duran";
 import { Hero } from "./Hero";
 
-/** Brunito vivo (Hero) o su fantasma. */
-const Char: React.FC<DuranProps> = (p) => (p.ghost ? <Duran {...p} /> : <Hero {...p} />);
+/** Voz del cuadro actual: apertura de boca (talk) y energía promedio (act). */
+const MouthCtx = React.createContext({ talk: 0, act: 0 });
+
+/** Brunito vivo (Hero, con lip-sync y gestos) o su fantasma. */
+const Char: React.FC<DuranProps> = (p) => {
+  const m = React.useContext(MouthCtx);
+  return p.ghost ? <Duran {...p} /> : <Hero talk={m.talk} act={m.act} {...p} />;
+};
 import { GasBG, INK, PL, PlanetDisc, PlanetKey, Rocket, Space, SurfaceBG, Vignette } from "./art";
 import { P3, Planets3D } from "./Planets3D";
 import { BigText, Captions, clamp, DataCard, ease, Timer, TimerState, Word } from "./hud";
@@ -16,6 +22,8 @@ export type DAudio = {
   durationInFrames: number;
   scenes: { id: string; from: number; dur: number }[];
   words: Word[];
+  /** Apertura de boca por cuadro, una cifra 0-9 (sale de la energía de la voz). */
+  mouth?: string;
 };
 
 type Ctx = { audio: DAudio; vert: boolean; W: number; H: number; short?: string };
@@ -74,9 +82,10 @@ const BG: React.FC<{ bg: Bg; W: number; H: number; t: number; fall?: number; win
 const Svg: React.FC<{ W: number; H: number; children?: React.ReactNode; z?: number; fx?: number; fy?: number; shake?: number; t?: number; under?: React.ReactNode; p3?: P3[] }> = ({ W, H, children, z = 1, fx, fy, shake = 0, t = 0, under, p3 }) => {
   const ox = fx ?? W / 2;
   const oy = fy ?? H / 2;
-  const sx = shake ? Math.sin(t * 70) * 12 * shake : 0;
-  const sy = shake ? Math.cos(t * 55) * 9 * shake : 0;
-  const tr = `translate(${ox + sx} ${oy + sy}) scale(${z}) translate(${-ox} ${-oy})`;
+  // temblor + cámara en mano muy suave (siempre viva)
+  const sx = (shake ? Math.sin(t * 70) * 12 * shake : 0) + Math.sin(t * 0.43) * 5 + Math.sin(t * 1.1) * 1.5;
+  const sy = (shake ? Math.cos(t * 55) * 9 * shake : 0) + Math.cos(t * 0.37) * 4;
+  const tr = `translate(${ox + sx} ${oy + sy}) scale(${z * 1.012}) translate(${-ox} ${-oy})`;
   const layer = (c: React.ReactNode) => (
     <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0 }}>
       <g transform={tr}>{c}</g>
@@ -138,6 +147,7 @@ const DuranFx: React.FC<{ sp: SP; base?: Expr; pose?: Pose; x?: number; y?: numb
       wind={f.wind}
       bubbles={f.bubbles}
       rot={rot + (float ? Math.sin(t * 0.9) * 7 : 0)}
+      shadow={!float}
     />
   );
 };
@@ -685,7 +695,7 @@ const Hook: React.FC<{ sp: SP; text: string }> = ({ sp, text }) => {
   return (
     <AbsoluteFill>
       <Svg W={W} H={H} t={t} z={1.15 - 0.1 * ease(t / 0.5)} fx={l.dx} fy={l.dy - 300} under={<BG bg={bg} W={W} H={H} t={t} wind={s.wind} />} p3={pk === "ranking" ? lineup({ W, H, t, y: H * 0.42, vert: true, r: 60 }).p3 : undefined}>
-        <Char t={t} x={l.dx} y={l.dy - (isGas(bg) ? 60 : 0)} s={l.ds} expr={s.e} pose={s.pose ?? "arms"} puff={s.puff} bubbles={s.bubbles} burn={s.burn} frost={s.frost} squash={s.squash} wind={s.wind} />
+        <Char t={t} x={l.dx} y={l.dy - (isGas(bg) ? 60 : 0)} s={l.ds} expr={s.e} pose={s.pose ?? "arms"} puff={s.puff} bubbles={s.bubbles} burn={s.burn} frost={s.frost} squash={s.squash} wind={s.wind} shadow={!isGas(bg) && bg !== "space"} />
         <Vignette W={W} H={H} k={0.55} />
       </Svg>
       <BigText text={text} k={0.5 + t / 0.25} x={W / 2} y={H * 0.25} size={92} w={W * 0.92} />
@@ -816,7 +826,13 @@ export const DurasVideo: React.FC<{ audio: DAudio; audioFile: string; short?: st
   const l = lay(vert, W, H);
   const st = timerAt(ctx, frame);
   const hits = React.useMemo(() => sfxList(ctx), [audio, short]); // eslint-disable-line react-hooks/exhaustive-deps
+  const mo = audio.mouth ?? "";
+  const mAt = (f: number) => (f >= 0 && f < mo.length ? +mo[f] / 9 : 0);
+  let acc = 0;
+  for (let k = -14; k <= 6; k++) acc += mAt(frame + k) > 0.15 ? 1 : 0;
+  const mouth = { talk: mAt(frame), act: Math.min(1, acc / 14) };
   return (
+    <MouthCtx.Provider value={mouth}>
     <AbsoluteFill style={{ background: "#070a1c" }}>
       {audio.scenes.map((sc) => (
         <Sequence key={sc.id} from={sc.from} durationInFrames={sc.dur} layout="none">
@@ -841,5 +857,6 @@ export const DurasVideo: React.FC<{ audio: DAudio; audioFile: string; short?: st
         </Sequence>
       ))}
     </AbsoluteFill>
+    </MouthCtx.Provider>
   );
 };

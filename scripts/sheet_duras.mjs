@@ -12,7 +12,7 @@ const composition = await selectComposition({ serveUrl, id: comp, browserExecuta
 const files = [];
 for (const f of frames) {
   const output = `/tmp/claude-0/s/486634591190/scratchpad/st-${f}.png`;
-  await renderStill({ composition, serveUrl, output, frame: f, scale: 0.3, browserExecutable, chromiumOptions: { gl: "angle" } });
+  await renderStill({ composition, serveUrl, output, frame: f, scale: Number(process.env.SCALE ?? 0.3), browserExecutable, chromiumOptions: { gl: "angle" } });
   files.push(output);
 }
 const args = ["-loglevel", "error", "-y"];

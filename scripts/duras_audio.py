@@ -158,6 +158,24 @@ def music(dur, marks):
     return out / (np.max(np.abs(out)) + 1e-9)
 
 
+# ---------------------------------------------------------------- boca (lip-sync)
+def mouth_track(voice, total):
+    """Apertura de boca por cuadro (0-9) según la energía de la voz: una cifra por cuadro."""
+    hop = SR // FPS
+    v = voice[: total * hop]
+    v = np.pad(v, (0, max(0, total * hop - len(v))))
+    rms = np.sqrt(np.mean(v.reshape(total, hop) ** 2, axis=1))
+    ref = np.percentile(rms[rms > 1e-4], 92) if np.any(rms > 1e-4) else 1.0
+    k = np.clip(rms / (ref + 1e-9), 0, 1) ** 0.7
+    k[rms < ref * 0.06] = 0
+    # suavizado corto (ataque rápido, caída más lenta)
+    out = np.zeros_like(k)
+    for i in range(total):
+        prev = out[i - 1] if i else 0
+        out[i] = k[i] if k[i] > prev else prev * 0.55 + k[i] * 0.45
+    return "".join(str(int(round(x * 9))) for x in out)
+
+
 # ---------------------------------------------------------------- cronograma + mezcla
 def build(cid, scenes, voice_dirs):
     sigs, real = [], []
@@ -201,7 +219,7 @@ def build(cid, scenes, voice_dirs):
     mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.89
     mix = mix[: int(dur * SR)]
     A.write_wav(A.ROOT / "public" / "audio" / f"{cid}.wav", np.stack([mix, mix], 1))
-    data = {"fps": FPS, "durationInFrames": total, "scenes": out_sc, "words": words}
+    data = {"fps": FPS, "durationInFrames": total, "scenes": out_sc, "words": words, "mouth": mouth_track(voice, total)}
     (A.ROOT / "src" / "data" / f"{cid}.audio.json").write_text(json.dumps(data, ensure_ascii=False))
     nrec = sum(real)
     print(f"{cid}: {dur:.1f}s  ({nrec}/{len(scenes)} escenas con tu voz)")

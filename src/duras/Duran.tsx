@@ -29,6 +29,10 @@ export type DuranProps = {
   opacity?: number;
   look?: number;
   pal?: Palette;
+  /** Energía de habla promediada (0-1): gestos de brazos y cabeza. */
+  act?: number;
+  /** Sombra de contacto en el piso. */
+  shadow?: boolean;
 };
 
 export type Palette = { shirt: string; pants: string; hair: string; stripe?: string; shoes?: string };
@@ -43,7 +47,10 @@ const INK = "#1b1b2f";
 const SKIN = "#f6c7a1";
 
 export const mix = (a: string, b: string, k: number) => {
-  const p = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const p = (h: string) => {
+    const x = h.length === 4 ? `#${h[1]}${h[1]}${h[2]}${h[2]}${h[3]}${h[3]}` : h;
+    return [1, 3, 5].map((i) => parseInt(x.slice(i, i + 2), 16));
+  };
   const A = p(a);
   const B = p(b);
   const c = A.map((v, i) => Math.round(v + (B[i] - v) * Math.max(0, Math.min(1, k))));
