@@ -1,0 +1,64 @@
+{
+ "id": "w8c12",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick persiguió a Negan… y cayeron en una trampa.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 12",
+ "_hook": "Rick persiguió a Negan… y cayeron en una trampa.",
+ "_q": "¿Rick debió matar a Negan? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, los de Alexandria llegaron a Hilltop. Ahora llega una mujer extraña. Se llama Georgie."
+  },
+  {
+   "id": "b",
+   "text": "Georgie viaja con dos amigos. Tiene libros con información para construir, curar y sembrar."
+  },
+  {
+   "id": "c",
+   "text": "Georgie le da a Maggie una llave y un libro. Le dice: si sobreviven a la guerra, búsquenme."
+  },
+  {
+   "id": "d",
+   "text": "Rick ve a Negan solo en el camino, en un auto. Sin Salvadores. Y decide seguirlo."
+  },
+  {
+   "id": "e",
+   "text": "Rick choca su auto contra el de Negan. Los dos salen heridos. Negan corre a un edificio abandonado."
+  },
+  {
+   "id": "f",
+   "text": "Rick lo sigue. Pelean adentro, en la oscuridad. Rick con un hacha. Negan con Lucille."
+  },
+  {
+   "id": "g",
+   "text": "Lucille cae a un fuego. Negan grita. Ve cómo se quema su bate. Es lo único que le quedaba de su esposa."
+  },
+  {
+   "id": "h",
+   "text": "Rick y Negan siguen peleando entre muertos. Rick lo empuja por una ventana."
+  },
+  {
+   "id": "i",
+   "text": "Negan escapa, herido. Camina solo por el bosque. Busca un lugar donde esconderse."
+  },
+  {
+   "id": "j",
+   "text": "Pero Jadis lo encuentra. Le apunta con un arma. Le dice: hola, Negan."
+  },
+  {
+   "id": "k",
+   "text": "Jadis lo encierra en su contenedor de metal, como hizo con Rick. Para vengarse."
+  },
+  {
+   "id": "l",
+   "text": "Mientras tanto, Simon decide que Negan murió. Y piensa tomar el control de los Salvadores."
+  },
+  {
+   "id": "m",
+   "text": "Simon le dice a los Salvadores: ahora mando yo. (pausa) Y prepara un ataque sin piedad."
+  }
+ ]
+}

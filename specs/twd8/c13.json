@@ -1,0 +1,64 @@
+{
+ "id": "w8c13",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Los Salvadores atacaron Hilltop… con armas sucias.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 13",
+ "_hook": "Los Salvadores atacaron Hilltop… con armas sucias.",
+ "_q": "¿Esta guerra se va a ganar? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Jadis atrapó a Negan. Ahora los Salvadores atacan Hilltop, de noche."
+  },
+  {
+   "id": "b",
+   "text": "Pero tienen un plan horrible. Llenaron sus armas con sangre de muertos. Si te cortan, te infectan."
+  },
+  {
+   "id": "c",
+   "text": "Maggie prepara a todos. Rick está con ellos. Ponen autos en la puerta para defenderse."
+  },
+  {
+   "id": "d",
+   "text": "La batalla empieza. Hay disparos, gritos, autos que explotan. Muchos de Hilltop caen heridos."
+  },
+  {
+   "id": "e",
+   "text": "Ezequiel, Carol y Morgan pelean juntos. Morgan sigue sin control. Ve a los Salvadores como monstruos."
+  },
+  {
+   "id": "f",
+   "text": "Los Salvadores se van, después de herir a muchos. Rick y Maggie piensan que ganaron."
+  },
+  {
+   "id": "g",
+   "text": "Pero los heridos empiezan a enfermarse. Tienen fiebre. Las heridas se ponen negras."
+  },
+  {
+   "id": "h",
+   "text": "Siddiq, el chico que Carl salvó, es médico. Ayuda a los heridos. Pero no puede salvarlos a todos."
+  },
+  {
+   "id": "i",
+   "text": "Esa noche, en la enfermería, los heridos se convierten. Atacan a los que duermen. Pantalla negra."
+  },
+  {
+   "id": "j",
+   "text": "Tara y los demás pelean dentro de Hilltop, en la oscuridad. Contra su propia gente convertida."
+  },
+  {
+   "id": "k",
+   "text": "Henry, el chico del Reino, sale solo a buscar al Salvador que mató a su hermano."
+  },
+  {
+   "id": "l",
+   "text": "Carol descubre que Henry no está. Lo busca por todo Hilltop. Y no lo encuentra."
+  },
+  {
+   "id": "m",
+   "text": "Maggie mira lo que quedó de Hilltop. (pausa) Y decide que ya no va a tener piedad."
+  }
+ ]
+}

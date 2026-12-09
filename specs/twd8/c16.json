@@ -1,0 +1,64 @@
+{
+ "id": "w8c16",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "La última batalla contra Negan… y Rick eligió algo inesperado.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 16",
+ "_hook": "La última batalla contra Negan… y Rick eligió algo inesperado.",
+ "_q": "¿Rick hizo bien en dejar vivo a Negan? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Negan preparó su trampa. Ahora los Salvadores van a pelear contra Rick, en un campo abierto."
+  },
+  {
+   "id": "b",
+   "text": "Dwight lleva a Rick y a su gente a ese campo. Los Salvadores esperan, escondidos, con armas nuevas."
+  },
+  {
+   "id": "c",
+   "text": "Negan grita: ¡disparen! Y todos los Salvadores aprietan el gatillo al mismo tiempo."
+  },
+  {
+   "id": "d",
+   "text": "Pero las armas explotan en sus manos. Eugene las saboteó. Fabricó balas falsas a propósito."
+  },
+  {
+   "id": "e",
+   "text": "Los Salvadores quedan desarmados, heridos, confundidos. Rick y su gente avanzan."
+  },
+  {
+   "id": "f",
+   "text": "Rick encuentra a Negan. Le dice: hablemos. Y le pide unos segundos, para decirle algo."
+  },
+  {
+   "id": "g",
+   "text": "Rick le dice: Carl quería que construyéramos algo juntos. Negan se queda escuchando."
+  },
+  {
+   "id": "h",
+   "text": "Y en ese momento, Rick le corta el cuello a Negan con un vidrio. Negan cae. Pantalla negra."
+  },
+  {
+   "id": "i",
+   "text": "Pero Rick grita: ¡sálvenlo! Siddiq corre a curarlo. Rick no lo mata. Lo deja vivo."
+  },
+  {
+   "id": "j",
+   "text": "Rick le dice a todos: la guerra terminó. Los Salvadores pueden volver a sus casas. Empezamos de nuevo."
+  },
+  {
+   "id": "k",
+   "text": "Maggie está furiosa. Ella quería ver muerto a Negan, por Glenn. No perdona a Rick."
+  },
+  {
+   "id": "l",
+   "text": "Rick encierra a Negan en una celda, en Alexandria. Para siempre."
+  },
+  {
+   "id": "m",
+   "text": "Rick mira a Judith y piensa en Carl. (pausa) Y por primera vez, la guerra terminó."
+  }
+ ]
+}

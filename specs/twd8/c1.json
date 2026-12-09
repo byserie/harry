@@ -1,0 +1,64 @@
+{
+ "id": "w8c1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick atacó el Santuario… y Gabriel volvió por alguien.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 1",
+ "_hook": "Rick atacó el Santuario… y Gabriel volvió por alguien.",
+ "_q": "¿Gabriel hizo bien en volver? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, empezó la guerra. Ahora Rick, Maggie y Ezequiel hablan frente a todos. Rick dice: hoy peleamos por el futuro."
+  },
+  {
+   "id": "b",
+   "text": "Los tres reinos van juntos, en autos blindados, hasta el Santuario. Son cientos. Y todos tienen miedo, pero van igual."
+  },
+  {
+   "id": "c",
+   "text": "Llegan a la reja del Santuario. Rick le da una última oportunidad a Negan: ríndete. Negan sale al balcón, y se ríe."
+  },
+  {
+   "id": "d",
+   "text": "Rick cuenta hasta diez. Y en lugar de esperar, todos disparan a las ventanas. Vidrios por todos lados. Negan se tira al piso."
+  },
+  {
+   "id": "e",
+   "text": "Daryl y su grupo traen una horda de muertos, guiados por autos con alarmas. Y los hacen chocar contra el Santuario."
+  },
+  {
+   "id": "f",
+   "text": "Los muertos rodean el Santuario. Los Salvadores quedan encerrados adentro, sin poder salir."
+  },
+  {
+   "id": "g",
+   "text": "Gregory, el cobarde de Hilltop, estaba en el Santuario. Escapa por el patio, gritando que lo salven."
+  },
+  {
+   "id": "h",
+   "text": "Gabriel lo ve. Y aunque es peligroso, vuelve a buscarlo. Gregory se sube a un auto y se va solo, dejándolo atrás."
+  },
+  {
+   "id": "i",
+   "text": "Gabriel corre y se mete en una casa rodante para esconderse de los muertos. Cierra la puerta."
+  },
+  {
+   "id": "j",
+   "text": "Y adentro, en la oscuridad, hay alguien más. Es Negan. Están los dos solos, encerrados, rodeados de muertos."
+  },
+  {
+   "id": "k",
+   "text": "Mientras tanto, Carl sale a buscar nafta. Y encuentra a un chico que está solo en el camino. Se llama Siddiq."
+  },
+  {
+   "id": "l",
+   "text": "Carl le deja comida y agua, como le enseñó su papá antes. Siddiq le sonríe desde lejos."
+  },
+  {
+   "id": "m",
+   "text": "Negan mira a Gabriel y le dice: cuéntame tus pecados. (pausa) Y la guerra recién empieza."
+  }
+ ]
+}

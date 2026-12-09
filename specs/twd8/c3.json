@@ -1,0 +1,64 @@
+{
+ "id": "w8c3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Morales apuntaba a Rick… y alguien llegó justo a tiempo.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 3",
+ "_hook": "Morales apuntaba a Rick… y alguien llegó justo a tiempo.",
+ "_q": "¿Jesús tiene razón con los prisioneros? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Morales encontró a Rick. Ahora Morales le apunta, esperando a los Salvadores."
+  },
+  {
+   "id": "b",
+   "text": "Pero Daryl entra al cuarto, y le dispara a Morales con su ballesta. Morales cae. Rick respira."
+  },
+  {
+   "id": "c",
+   "text": "Aaron encuentra a Eric herido, después de la pelea. Lo lleva lejos, a un lugar tranquilo."
+  },
+  {
+   "id": "d",
+   "text": "Eric le dice a Aaron: andá, terminá la pelea. Te amo. Aaron llora. Y tiene que dejarlo."
+  },
+  {
+   "id": "e",
+   "text": "Jesús camina con los prisioneros Salvadores, rumbo a Hilltop. Morgan quiere matarlos a todos."
+  },
+  {
+   "id": "f",
+   "text": "Jesús y Morgan pelean, palo contra palo. Jesús gana. Y le dice: no tenemos que ser como ellos."
+  },
+  {
+   "id": "g",
+   "text": "Llegan a Hilltop con los prisioneros. Gregory, que se había escapado, está ahí. Pide que lo dejen entrar."
+  },
+  {
+   "id": "h",
+   "text": "Maggie lo deja entrar. Pero ahora Maggie es la jefa. Y Gregory ya no manda nada."
+  },
+  {
+   "id": "i",
+   "text": "Maggie pone a los prisioneros en un corral, afuera. No sabe qué hacer con ellos."
+  },
+  {
+   "id": "j",
+   "text": "Rick vuelve al edificio por la bebé. La envuelve, la carga en brazos. Le pone un nombre: Gracie."
+  },
+  {
+   "id": "k",
+   "text": "Rick encuentra a un Salvador que se rindió. El hombre le dice que hay más bebés y gente buena en el Santuario."
+  },
+  {
+   "id": "l",
+   "text": "Daryl no le cree. Y le dispara. Rick se enoja. Pero Daryl le dice: es la guerra."
+  },
+  {
+   "id": "m",
+   "text": "El ejército del Reino avanza, feliz. Ezequiel sonríe. (pausa) Y de pronto, ven una ametralladora apuntándolos."
+  }
+ ]
+}

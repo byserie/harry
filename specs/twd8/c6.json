@@ -1,0 +1,64 @@
+{
+ "id": "w8c6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick fue solo a ver a Jadis… y ella lo encerró.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 6",
+ "_hook": "Rick fue solo a ver a Jadis… y ella lo encerró.",
+ "_q": "¿Rick confía demasiado en la gente? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick y Daryl se pelearon. Ahora cada uno escribe cartas, para los otros reinos."
+  },
+  {
+   "id": "b",
+   "text": "Michonne lee la carta de Rick. Maggie lee la suya. Todos dicen lo mismo: esto todavía no terminó."
+  },
+  {
+   "id": "c",
+   "text": "Rick va solo al basural de Jadis. Lleva una foto: los Salvadores encerrados por los muertos."
+  },
+  {
+   "id": "d",
+   "text": "Rick le dice a Jadis: Negan está perdiendo. Únanse de nuevo a nosotros."
+  },
+  {
+   "id": "e",
+   "text": "Jadis lo mira. Y en lugar de responder, lo ataca. Lo atrapan y lo meten en un contenedor de metal."
+  },
+  {
+   "id": "f",
+   "text": "Rick queda encerrado, solo, bajo la lluvia. Jadis le saca una foto, para su colección de arte."
+  },
+  {
+   "id": "g",
+   "text": "En Hilltop, Maggie tiene a los Salvadores prisioneros en un corral. Gregory quiere matarlos. Maggie dice que no."
+  },
+  {
+   "id": "h",
+   "text": "Maggie le dice a Jesús: si los soltamos, vuelven a pelear. Si los matamos, somos como Negan."
+  },
+  {
+   "id": "i",
+   "text": "Carl visita a Siddiq, el chico del camino. Le lleva comida. Y lo invita a vivir en Alexandria."
+  },
+  {
+   "id": "j",
+   "text": "En el Reino, Ezequiel no sale de su cuarto. Ya no es rey. Está triste, solo."
+  },
+  {
+   "id": "k",
+   "text": "Carol va a verlo. Le dice: tu gente te necesita. Aunque sea actuando. Ezequiel no responde."
+  },
+  {
+   "id": "l",
+   "text": "Michonne y Rosita salen solas, rumbo al Santuario, para ver cómo va el plan."
+  },
+  {
+   "id": "m",
+   "text": "Ven a dos Salvadores con un altavoz enorme. Quieren usarlo para alejar a los muertos. (pausa) Y Michonne saca su espada."
+  }
+ ]
+}

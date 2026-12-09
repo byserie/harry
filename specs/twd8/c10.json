@@ -1,0 +1,64 @@
+{
+ "id": "w8c10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick llamó a Negan… y le contó lo de Carl.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 10",
+ "_hook": "Rick llamó a Negan… y le contó lo de Carl.",
+ "_q": "¿Negan se arrepintió de verdad? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Carl se despidió. Ahora Rick y Michonne van al basural de Jadis. Necesitan ayuda."
+  },
+  {
+   "id": "b",
+   "text": "Pero cuando llegan, encuentran el basural vacío. Los Carroñeros ya no están."
+  },
+  {
+   "id": "c",
+   "text": "Simon había ido antes, con los Salvadores. Y por culpa de la traición, los atacó a todos. Pantalla negra."
+  },
+  {
+   "id": "d",
+   "text": "Jadis es la única que sobrevive. Se queda sola, entre la basura, en silencio."
+  },
+  {
+   "id": "e",
+   "text": "Negan se entera de lo que hizo Simon. Se enoja. Él no quería matar a tanta gente."
+  },
+  {
+   "id": "f",
+   "text": "Negan le dice a Simon: las personas son recursos. No hay que desperdiciarlas."
+  },
+  {
+   "id": "g",
+   "text": "Rick y Michonne caminan entre la basura. Ven todo destruido. Jadis los mira desde lejos."
+  },
+  {
+   "id": "h",
+   "text": "Jadis los amenaza. Les dice: váyanse. Rick y Michonne se van, sin nada."
+  },
+  {
+   "id": "i",
+   "text": "Rick agarra una radio de los Salvadores, para hablar con Negan."
+  },
+  {
+   "id": "j",
+   "text": "Rick le dice a Negan: Carl murió. Negan se queda callado. Por primera vez, no sabe qué decir."
+  },
+  {
+   "id": "k",
+   "text": "Negan le dice: lo siento. Era un buen chico. Y después grita: ¡vos lo mataste, Rick!"
+  },
+  {
+   "id": "l",
+   "text": "Negan está furioso, porque admiraba a Carl. Le dice: voy a terminar con todo esto."
+  },
+  {
+   "id": "m",
+   "text": "Jadis, sola, quema los cuerpos de su gente. (pausa) Y decide que va a vengarse."
+  }
+ ]
+}

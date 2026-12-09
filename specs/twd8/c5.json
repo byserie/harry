@@ -1,0 +1,64 @@
+{
+ "id": "w8c5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Gabriel quedó encerrado con Negan… y le confesó todo.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 5",
+ "_hook": "Gabriel quedó encerrado con Negan… y le confesó todo.",
+ "_q": "¿Negan es un monstruo o no? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Shiva salvó a Ezequiel. Ahora volvemos a la casa rodante. Gabriel y Negan, encerrados."
+  },
+  {
+   "id": "b",
+   "text": "Afuera hay cientos de muertos. Negan tiene a Lucille. Gabriel tiene una pistola. Se miran."
+  },
+  {
+   "id": "c",
+   "text": "Negan le dice: si vamos a morir acá, confesémonos. Y Negan empieza a hablar de su vida."
+  },
+  {
+   "id": "d",
+   "text": "Negan cuenta que su esposa, Lucille, se enfermó antes del fin del mundo. Y que él no fue un buen esposo."
+  },
+  {
+   "id": "e",
+   "text": "Gabriel le cuenta su peor pecado: que dejó afuera de su iglesia a toda su gente, y los muertos se los llevaron."
+  },
+  {
+   "id": "f",
+   "text": "Negan lo escucha. Y le dice: vos y yo nos parecemos más de lo que pensás."
+  },
+  {
+   "id": "g",
+   "text": "Los dos se cubren con sangre de muertos, para que no los huelan. Y salen caminando entre la horda."
+  },
+  {
+   "id": "h",
+   "text": "Llegan al Santuario. Negan le dice a Gabriel: ahora sos mi prisionero. Pero no te voy a lastimar."
+  },
+  {
+   "id": "i",
+   "text": "Adentro del Santuario, la gente está desesperada. No hay comida. Los obreros quieren salir."
+  },
+  {
+   "id": "j",
+   "text": "Simon quiere matar a todos los obreros que protestan. Negan llega justo a tiempo y lo frena."
+  },
+  {
+   "id": "k",
+   "text": "Negan le dice a su gente: tranquilos, yo los voy a sacar de acá. Y todos se arrodillan."
+  },
+  {
+   "id": "l",
+   "text": "Mientras tanto, Rick y Daryl discuten. Daryl quiere hacer explotar el Santuario. Rick dice que no, que adentro hay obreros."
+  },
+  {
+   "id": "m",
+   "text": "Rick y Daryl se pelean a las piñas. Y en la pelea, un camión se prende fuego. (pausa) Y explota."
+  }
+ ]
+}

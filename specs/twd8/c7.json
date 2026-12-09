@@ -1,0 +1,64 @@
+{
+ "id": "w8c7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Eugene tenía que elegir un lado… y eligió a Negan.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 7",
+ "_hook": "Eugene tenía que elegir un lado… y eligió a Negan.",
+ "_q": "¿Eugene es cobarde o inteligente? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick quedó encerrado en el basural. Ahora vamos al Santuario. Eugene está nervioso."
+  },
+  {
+   "id": "b",
+   "text": "Eugene tiene que encontrar la forma de sacar a los muertos de la puerta. Si no, Negan lo castiga."
+  },
+  {
+   "id": "c",
+   "text": "Eugene arma un plan: hacer volar un avión de juguete con música, para que los muertos lo sigan."
+  },
+  {
+   "id": "d",
+   "text": "Pero Dwight, a escondidas, le dispara al avión. Lo hace caer. Dwight sigue ayudando a Rick."
+  },
+  {
+   "id": "e",
+   "text": "Eugene descubre que Dwight es el traidor. Pero no se lo cuenta a Negan. Tiene miedo."
+  },
+  {
+   "id": "f",
+   "text": "Gabriel está muy enfermo, en una celda. Eugene lo visita. Gabriel le dice: hacé lo correcto."
+  },
+  {
+   "id": "g",
+   "text": "Eugene llora. Y dice: yo solo quiero sobrevivir. Elige quedarse con Negan."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, en el basural, Rick convence a Jadis. Le cuenta cómo pelear con Winslow fue su prueba."
+  },
+  {
+   "id": "i",
+   "text": "Jadis acepta pelear con Rick. Pero quiere una parte del Santuario cuando ganen."
+  },
+  {
+   "id": "j",
+   "text": "Daryl y Tara deciden atacar solos. Meten un camión de basura contra la pared del Santuario."
+  },
+  {
+   "id": "k",
+   "text": "La pared se rompe. Los muertos entran al Santuario. Hay caos adentro."
+  },
+  {
+   "id": "l",
+   "text": "Michonne llega y ve lo que hizo Daryl. Se enoja. Adentro hay obreros inocentes."
+  },
+  {
+   "id": "m",
+   "text": "Rick vuelve con los Carroñeros. Mira el Santuario. (pausa) Y está vacío. Los Salvadores escaparon."
+  }
+ ]
+}

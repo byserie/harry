@@ -1,0 +1,64 @@
+{
+ "id": "w8c14",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Negan estaba atrapado con Jadis… y logró darlo vuelta.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 14",
+ "_hook": "Negan estaba atrapado con Jadis… y logró darlo vuelta.",
+ "_q": "¿Jadis merece una segunda oportunidad? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Hilltop sufrió mucho. Ahora volvemos con Negan, encerrado en el basural."
+  },
+  {
+   "id": "b",
+   "text": "Jadis lo tiene atado. Le saca fotos. Y le dice que lo va a convertir en muerto, como castigo."
+  },
+  {
+   "id": "c",
+   "text": "Negan intenta hablar con ella, como siempre. La hace reír. La hace dudar."
+  },
+  {
+   "id": "d",
+   "text": "Negan logra soltarse. Y ahora es él el que la tiene a ella. Pero no la mata."
+  },
+  {
+   "id": "e",
+   "text": "Negan le dice a Jadis: vení conmigo. Y la lleva al Santuario, como su nueva compañera."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, Rick sale a buscar a Morgan y a Carol, que salieron a buscar a Henry."
+  },
+  {
+   "id": "g",
+   "text": "Morgan ve fantasmas. Ve a todas las personas que mató. Ya no distingue lo real."
+  },
+  {
+   "id": "h",
+   "text": "Carol encuentra a Henry, solo, en el bosque, rodeado de muertos. Lo salva justo a tiempo."
+  },
+  {
+   "id": "i",
+   "text": "Rick y Morgan encuentran a dos Salvadores. Rick quiere interrogarlos. Morgan quiere matarlos."
+  },
+  {
+   "id": "j",
+   "text": "Rick ya no es el mismo. Desde que murió Carl, cada vez se parece más a Negan."
+  },
+  {
+   "id": "k",
+   "text": "Michonne le escribe a Rick: Carl quería paz. Rick lee la carta de Carl, por fin."
+  },
+  {
+   "id": "l",
+   "text": "Carl le escribe: papá, perdona a Negan. Construye un futuro. Hazlo por mí."
+  },
+  {
+   "id": "m",
+   "text": "Rick guarda la carta. (pausa) Y empieza a dudar de todo lo que pensaba."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w8c9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Carl se estaba despidiendo… y Rick no podía hacer nada.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 9",
+ "_hook": "Carl se estaba despidiendo… y Rick no podía hacer nada.",
+ "_q": "¿Es la despedida más triste de la serie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, a Carl lo mordió un muerto. Ahora todos están escondidos en las alcantarillas."
+  },
+  {
+   "id": "b",
+   "text": "Carl tiene fiebre. Sabe que le queda poco tiempo. Y quiere hacer algo antes."
+  },
+  {
+   "id": "c",
+   "text": "Carl escribe cartas, una para cada persona que quiere. Para su papá. Para Michonne. Para Judith. Y hasta para Negan."
+  },
+  {
+   "id": "d",
+   "text": "Carl sube a Alexandria una última vez. Mira las casas quemadas. Y recuerda cuando todo era tranquilo."
+  },
+  {
+   "id": "e",
+   "text": "Carl le dice a su papá: tenés que hacer las paces. Tenés que construir algo, para Judith. Para todos."
+  },
+  {
+   "id": "f",
+   "text": "Rick llora. Le dice: no te vayas. Carl le sonríe y le dice: te quiero, papá."
+  },
+  {
+   "id": "g",
+   "text": "Michonne y Rick se quedan con él, toda la noche. Carl se duerme. Y no despierta más."
+  },
+  {
+   "id": "h",
+   "text": "Rick lo entierra al lado de la iglesia. Y por primera vez, no habla."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, en el Reino, Carol y Morgan entran a rescatar a Ezequiel. Los Salvadores lo tienen preso."
+  },
+  {
+   "id": "j",
+   "text": "Morgan pelea solo contra todos los Salvadores. Ya no se controla. Carol tiene que frenarlo."
+  },
+  {
+   "id": "k",
+   "text": "Carol libera a Ezequiel. Y Morgan encuentra a Gavin, el jefe de los Salvadores del Reino."
+  },
+  {
+   "id": "l",
+   "text": "Henry, el hermano de Benjamín, aparece. Quiere vengar a su hermano. Pero Morgan se le adelanta."
+  },
+  {
+   "id": "m",
+   "text": "Rick se sienta solo, con la carta de Carl en la mano. (pausa) Y todavía no la abre."
+  }
+ ]
+}

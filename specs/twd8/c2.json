@@ -1,0 +1,64 @@
+{
+ "id": "w8c2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick entró a un edificio… y encontró a alguien del pasado.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 2",
+ "_hook": "Rick entró a un edificio… y encontró a alguien del pasado.",
+ "_q": "¿Te acordabas de Morales? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick encerró a los Salvadores. Ahora atacan los otros puestos de Negan, todos al mismo tiempo."
+  },
+  {
+   "id": "b",
+   "text": "Aaron y su grupo atacan un edificio lleno de Salvadores. Hay disparos por todos lados. Eric, el novio de Aaron, cae herido."
+  },
+  {
+   "id": "c",
+   "text": "Jesús y Tara entran a otro puesto. Los Salvadores se rinden. Tara quiere matarlos. Jesús dice: no. Los llevamos presos."
+  },
+  {
+   "id": "d",
+   "text": "Ezequiel y Carol avanzan con el ejército del Reino. Ezequiel grita, feliz: nadie va a morir hoy."
+  },
+  {
+   "id": "e",
+   "text": "Morgan, en otro lugar, pelea con su bastón. Ya no le importa nada. Pelea como un monstruo."
+  },
+  {
+   "id": "f",
+   "text": "Rick y Daryl entran a un edificio, buscando armas de los Salvadores. Rick revisa cada cuarto, en silencio."
+  },
+  {
+   "id": "g",
+   "text": "Rick encuentra un cuarto con una cuna. Hay una bebé. Está sola. Rick la mira, y no sabe qué hacer."
+  },
+  {
+   "id": "h",
+   "text": "Y en otro cuarto, Rick ve una foto en la pared. Una foto de una familia. Y se distrae."
+  },
+  {
+   "id": "i",
+   "text": "De pronto, alguien le apunta a Rick con un arma. Le dice: hola, Rick."
+  },
+  {
+   "id": "j",
+   "text": "Rick se da vuelta. Y lo reconoce. Es Morales, un hombre del campamento de la primera temporada, en Atlanta."
+  },
+  {
+   "id": "k",
+   "text": "Morales le cuenta que perdió a toda su familia. Y que los Salvadores lo salvaron. Ahora trabaja para Negan."
+  },
+  {
+   "id": "l",
+   "text": "Morales le dice: yo te conocía. Eras un buen hombre. Y ahora mírate."
+  },
+  {
+   "id": "m",
+   "text": "Morales le apunta a Rick y dice: voy a llamar a Negan. (pausa) Y Rick está atrapado."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w8c4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Ezequiel quedó solo… y Shiva lo dio todo.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 4",
+ "_hook": "Ezequiel quedó solo… y Shiva lo dio todo.",
+ "_q": "¿Shiva fue la mejor de la serie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, el Reino iba ganando. Ahora una ametralladora dispara contra el ejército de Ezequiel."
+  },
+  {
+   "id": "b",
+   "text": "Los soldados del Reino caen. Ezequiel queda tirado, debajo de todos. Pantalla negra."
+  },
+  {
+   "id": "c",
+   "text": "Ezequiel se levanta, herido, rodeado de muertos. Cojea. Ya no habla como un rey."
+  },
+  {
+   "id": "d",
+   "text": "Un Salvador lo encuentra. Le apunta. Pero Jerry, el más fiel de Ezequiel, aparece con su hacha y lo salva."
+  },
+  {
+   "id": "e",
+   "text": "Mientras tanto, Carol pelea sola contra los Salvadores que tienen las ametralladoras. Esquiva, corre, dispara."
+  },
+  {
+   "id": "f",
+   "text": "Carol logra detener el camión con las armas. Pero los Salvadores escapan con algunas."
+  },
+  {
+   "id": "g",
+   "text": "Ezequiel y Jerry intentan escapar. Pero los muertos los rodean, en un portón. No pueden salir."
+  },
+  {
+   "id": "h",
+   "text": "Ezequiel se queda atrapado del otro lado. Le dice a Jerry: andá. Salvate. Yo me quedo."
+  },
+  {
+   "id": "i",
+   "text": "Y en ese momento, aparece Shiva. Salta encima de los muertos. Ruge. Pelea por Ezequiel."
+  },
+  {
+   "id": "j",
+   "text": "Pero son demasiados. Los muertos la rodean. Shiva se pierde entre ellos. Pantalla negra."
+  },
+  {
+   "id": "k",
+   "text": "Ezequiel llora. Su tigre, su amiga, dio la vida por él."
+  },
+  {
+   "id": "l",
+   "text": "Carol, Jerry y Ezequiel vuelven caminando al Reino. Despacio. Sin hablar."
+  },
+  {
+   "id": "m",
+   "text": "La gente del Reino lo mira. (pausa) Y Ezequiel ya no se siente un rey."
+  }
+ ]
+}

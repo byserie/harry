@@ -1,0 +1,64 @@
+{
+ "id": "w8c8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Los Salvadores escaparon… y Carl tenía un secreto.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 8",
+ "_hook": "Los Salvadores escaparon… y Carl tenía un secreto.",
+ "_q": "¿Carl es el más valiente de todos? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, los Salvadores escaparon del Santuario. Ahora atacan a los tres reinos al mismo tiempo."
+  },
+  {
+   "id": "b",
+   "text": "Simon llega a Hilltop y ataca. Negan llega a Alexandria. Gavin, otro Salvador, va al Reino."
+  },
+  {
+   "id": "c",
+   "text": "En el Reino, los Salvadores toman todo. Ezequiel se entrega para salvar a su gente. Lo encierran."
+  },
+  {
+   "id": "d",
+   "text": "En Hilltop, Maggie se entera de que los Salvadores mataron a un prisionero. Y responde mandando un ataúd a Negan."
+  },
+  {
+   "id": "e",
+   "text": "Negan llega a Alexandria con camiones y armas. Grita: ¿dónde está Rick?"
+  },
+  {
+   "id": "f",
+   "text": "Carl sale a hablar con Negan. Le dice: vine a negociar. Mientras tanto, todos se esconden."
+  },
+  {
+   "id": "g",
+   "text": "Los Salvadores tiran granadas y disparan a las casas. Alexandria se prende fuego."
+  },
+  {
+   "id": "h",
+   "text": "Carl distrae a Negan, para que la gente pueda escapar. Michonne guía a todos a las alcantarillas."
+  },
+  {
+   "id": "i",
+   "text": "Rick llega a Alexandria, tarde. Ve todo en llamas. Corre a buscar a Carl."
+  },
+  {
+   "id": "j",
+   "text": "Rick y Negan se encuentran entre las casas. Pelean. Rick dispara, pero Negan escapa."
+  },
+  {
+   "id": "k",
+   "text": "Rick baja a las alcantarillas. Encuentra a todos a salvo. Y a Carl, sentado, en silencio."
+  },
+  {
+   "id": "l",
+   "text": "Carl le muestra a su papá una mordida en el costado. Lo mordió un muerto, cuando ayudó a Siddiq."
+  },
+  {
+   "id": "m",
+   "text": "Rick no lo puede creer. Michonne llora. (pausa) Carl sonríe y dice: está bien, papá."
+  }
+ ]
+}

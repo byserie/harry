@@ -1,0 +1,64 @@
+{
+ "id": "w8c15",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Dwight fue descubierto… y Negan preparó su castigo.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 15",
+ "_hook": "Dwight fue descubierto… y Negan preparó su castigo.",
+ "_q": "¿Dwight merecía salir vivo? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick leyó la carta de Carl. Ahora Negan vuelve al Santuario. Todos creían que estaba muerto."
+  },
+  {
+   "id": "b",
+   "text": "Simon se queda helado. Él quería quedarse con el mando. Ahora Negan está de vuelta."
+  },
+  {
+   "id": "c",
+   "text": "Simon arma un plan secreto. Quiere matar a Negan y tomar el control. Le pide ayuda a Dwight."
+  },
+  {
+   "id": "d",
+   "text": "Dwight le dice que sí. Pero a escondidas, le cuenta todo a Negan."
+  },
+  {
+   "id": "e",
+   "text": "Negan deja que Simon haga su movimiento. Y cuando Simon ataca, todos los Salvadores están del lado de Negan."
+  },
+  {
+   "id": "f",
+   "text": "Negan y Simon pelean a las piñas, delante de todos. Negan gana. Pantalla negra."
+  },
+  {
+   "id": "g",
+   "text": "Después, Negan mira a Dwight. Y le dice: ya sé que sos el traidor."
+  },
+  {
+   "id": "h",
+   "text": "Negan encontró la prueba: Dwight le pasaba información a Rick todo el tiempo."
+  },
+  {
+   "id": "i",
+   "text": "Negan no lo mata. Lo usa. Le dice: vas a mentirle a Rick. Vas a llevarlo a una trampa."
+  },
+  {
+   "id": "j",
+   "text": "Mientras tanto, Aaron y Enid van a Oceanside. Les piden ayuda para pelear. Las mujeres dicen que no."
+  },
+  {
+   "id": "k",
+   "text": "Pero Cyndie ve a Enid salvarle la vida a una de ellas. Y cambia de opinión."
+  },
+  {
+   "id": "l",
+   "text": "Eugene termina las balas para Negan. Miles de balas. Pero tiene un secreto."
+  },
+  {
+   "id": "m",
+   "text": "Negan sonríe. Tiene a Dwight, tiene las balas. (pausa) Y va a terminar la guerra."
+  }
+ ]
+}

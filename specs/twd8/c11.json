@@ -1,0 +1,64 @@
+{
+ "id": "w8c11",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Los de Alexandria tenían que cruzar un pantano… con Salvadores detrás.",
+ "jump": "TEMPORADA 8 · CAPÍTULO 11",
+ "_hook": "Los de Alexandria tenían que cruzar un pantano… con Salvadores detrás.",
+ "_q": "¿Daryl es el mejor líder? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Negan supo lo de Carl. Ahora los de Alexandria caminan rumbo a Hilltop."
+  },
+  {
+   "id": "b",
+   "text": "Daryl, Tara y Rosita los guían por un pantano. Hay barro, árboles y muertos escondidos."
+  },
+  {
+   "id": "c",
+   "text": "Los Salvadores los siguen. Daryl los distrae con trampas. Pero no los pierde del todo."
+  },
+  {
+   "id": "d",
+   "text": "Tara quiere matar a Dwight, el traidor. Le dice a Daryl: él mató a Denise. Daryl le dice: lo necesitamos."
+  },
+  {
+   "id": "e",
+   "text": "Dwight los ayuda. Les muestra un camino seguro. Y engaña a los Salvadores, mandándolos a otro lado."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, Gabriel está muy enfermo. Está con el doctor Carson. Escapan juntos del Santuario."
+  },
+  {
+   "id": "g",
+   "text": "Pero Gabriel está casi ciego. No ve nada. Y Carson tiene que guiarlo por el bosque."
+  },
+  {
+   "id": "h",
+   "text": "Los Salvadores los encuentran. Carson intenta escapar. Y no lo logra. Pantalla negra."
+  },
+  {
+   "id": "i",
+   "text": "Gabriel queda solo otra vez, ciego. Y lo llevan de vuelta al Santuario."
+  },
+  {
+   "id": "j",
+   "text": "En el Santuario, Eugene arma una fábrica de balas. Hace balas para los Salvadores."
+  },
+  {
+   "id": "k",
+   "text": "Eugene se ríe solo. Pero por dentro, tiene miedo. Sabe que está ayudando al enemigo."
+  },
+  {
+   "id": "l",
+   "text": "En Hilltop, Maggie usa a los prisioneros para negociar con Negan. Quiere recuperar a su gente."
+  },
+  {
+   "id": "m",
+   "text": "Los de Alexandria llegan a Hilltop, cansados, embarrados. (pausa) Maggie los abraza a todos."
+  }
+ ]
+}
