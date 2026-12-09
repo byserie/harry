@@ -47,7 +47,7 @@ const scenes: Record<string, SceneSpec> = {
   c: {
     bg: ({ t }) => <ClaroNegan t={t} />,
     chars: [
-      C("daryl7", "Daryl", 240, [{ t: 0, expr: "anger" }, { t: w("c", "piña") - 0.5, walk: 560, run: true, dur: 0.5 }, { t: w("c", "piña"), pose: "point", dur: 0.4 }, { t: w("c", "tiran"), rot: 80, dur: 99 }]),
+      C("daryl7", "Daryl", 240, [{ t: 0, expr: "anger" }, { t: w("c", "piña") - 0.5, walk: 560, run: true, dur: 0.5 }, { t: w("c", "piña"), pose: "point", dur: 0.4 }, { t: w("c", "tiran"), rot: 80, dur: 0.4 }]),
       C("negan", "Negan", 760, [{ t: w("c", "piña") + 0.1, move: { x: 840 }, dur: 0.3 }, { t: 0, expr: "neutral" }, { t: w("c", "piña") + 0.1, expr: "surprise" }], { facing: -1, holding: () => <Bate /> }),
       C("salv1", "", 1000, [hide(0), showAt(w("c", "salvadores")), { t: w("c", "salvadores"), walk: 700, run: true, dur: 0.6 }], { facing: -1 }),
       C("maggie6", "", 120, [{ t: 0, pose: "sit", dur: 99 }, { t: 0, expr: "sadness" }], { y: 1640 }),

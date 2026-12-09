@@ -14,7 +14,7 @@ const { w, D } = T;
 const scenes: Record<string, SceneSpec> = {
   a: {
     bg: ({ t }) => <Oceanside t={t} />,
-    chars: [C("tara", "Tara", 540, [{ t: 0, rot: 80, dur: 99 }, { t: 0, expr: "sleep" }, { t: w("a", "despierta"), expr: "surprise" }, { t: w("a", "despierta"), rot: 0, dur: 0.6 }], { y: 1700 })],
+    chars: [C("tara", "Tara", 540, [{ t: 0, rot: 80, dur: 0.01 }, { t: 0, expr: "sleep" }, { t: w("a", "despierta"), expr: "surprise" }, { t: w("a", "despierta"), rot: 0, dur: 0.6 }], { y: 1700 })],
     sfx: [{ t: 0.2, s: "wind", v: 0.4 }],
     overlay: ({ t }) => (
       <>

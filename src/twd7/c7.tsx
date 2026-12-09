@@ -43,8 +43,8 @@ const scenes: Record<string, SceneSpec> = {
     bg: ({ t }) => <Santuario t={t} />,
     chars: [
       C("carl6", "Carl", 260, [{ t: 0, expr: "anger" }, { t: w("c", "dispara"), pose: "point", dur: 99 }], { holding: () => <Rifle /> }),
-      C("salv1", "", 700, [{ t: w("c", "elimina"), ...{ rot: 85 }, dur: 99 }, { t: w("c", "elimina"), move: { y: 1720 }, dur: 0.3 }], { facing: -1 }),
-      C("salv2", "", 900, [{ t: w("c", "elimina") + 0.4, rot: 85, dur: 99 }, { t: w("c", "elimina") + 0.4, move: { y: 1720 }, dur: 0.3 }], { facing: -1 }),
+      C("salv1", "", 700, [{ t: w("c", "elimina"), rot: 85, dur: 0.4 }, { t: w("c", "elimina"), move: { y: 1720 }, dur: 0.3 }], { facing: -1 }),
+      C("salv2", "", 900, [{ t: w("c", "elimina") + 0.4, rot: 85, dur: 0.4 }, { t: w("c", "elimina") + 0.4, move: { y: 1720 }, dur: 0.3 }], { facing: -1 }),
     ],
     sfx: [{ t: w("c", "dispara"), s: "shot", v: 0.7 }, { t: w("c", "elimina") + 0.3, s: "shot", v: 0.7 }],
     overlay: ({ t }) => (
@@ -57,7 +57,7 @@ const scenes: Record<string, SceneSpec> = {
   d: {
     bg: ({ t }) => <Santuario t={t} />,
     chars: [
-      C("carl6", "Carl", 400, [{ t: 0, expr: "anger" }, { t: w("d", "tira"), rot: 80, dur: 99 }, { t: w("d", "tira"), move: { y: 1720 }, dur: 0.3 }, { t: w("d", "tira"), expr: "surprise" }], { holding: (t) => (t < w("d", "tira") ? <Rifle /> : null) }),
+      C("carl6", "Carl", 400, [{ t: 0, expr: "anger" }, { t: w("d", "tira"), rot: 80, dur: 0.4 }, { t: w("d", "tira"), move: { y: 1720 }, dur: 0.3 }, { t: w("d", "tira"), expr: "surprise" }], { holding: (t) => (t < w("d", "tira") ? <Rifle /> : null) }),
       C("negan", "Negan", 860, [hide(0), showAt(w("d", "aparece")), { t: 0, expr: "joy" }, { t: w("d", "bajá"), talk: 1 }], { facing: -1, holding: () => <Bate /> }),
       C("dwight", "Dwight", 100, [hide(0), showAt(w("d", "dwight") - 0.3), { t: w("d", "dwight") - 0.3, walk: 320, run: true, dur: 0.4 }]),
     ],

@@ -23,4 +23,5 @@ const [TW, TH] = process.env.V ? [324, 576] : [576, 324];
 const layout = files.map((_, i) => `${(i % cols) * TW}_${Math.floor(i / cols) * TH}`).join("|");
 args.push("-filter_complex", files.length === 1 ? "[0:v]copy" : files.map((_, i) => `[${i}:v]`).join("") + `xstack=inputs=${files.length}:layout=${layout}:fill=black`, outSheet);
 execFileSync("ffmpeg", args);
+fs.rmSync(serveUrl, { recursive: true, force: true });
 console.log("ok", outSheet);
