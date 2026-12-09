@@ -11,6 +11,7 @@ import { Arena, Calderas, CalleTrampas, CuartoTortura, DeptoGob, Foso, MuroWoodb
 import { Celdas } from "../twd3/sets4";
 import { Cabana, CasaCampo, Depto, Funeraria, Super, Terminus, Tunel, Vias } from "../twd4/sets5";
 import { Barrio } from "./sets3";
+import { BaseAntenas, Callejon, Cantera, CabanaEastman, CasaRodante, ClaroNegan, Hilltop, Lago, Matadero, Farmacia, PasilloBase } from "../twd6/sets7";
 import { Alexandria, CampoAutos, CasaAlex, Galpon, Granero, Hospital, IglesiaAdentro, RutaSeca, Ruinas } from "../twd5/sets6";
 import { Atasco, Bar, Barranco, CalleBar, CampoNoche, EstacionBus, Granja, GraneroFrente, Iglesia, PozoDia, Ruta } from "./sets3";
 
@@ -40,6 +41,18 @@ const BG: Record<string, React.FC> = {
   alexNoche: () => <Alexandria t={1} night />,
   casaAlex: () => <CasaAlex t={1} />,
   campoAutos: () => <CampoAutos t={1} />,
+  cantera: () => <Cantera t={1} />,
+  callejon: () => <Callejon t={1} />,
+  rv: () => <CasaRodante t={1} crowd={1} />,
+  cabana6: () => <CabanaEastman t={1} />,
+  hilltop: () => <Hilltop t={1} />,
+  antenas: () => <BaseAntenas t={1} />,
+  pasilloFotos: () => <PasilloBase t={1} fotos />,
+  matadero: () => <Matadero t={1} fire={1} />,
+  farmacia: () => <Farmacia t={1} />,
+  lagoFuego: () => <Lago t={1} fire={1} />,
+  claro: () => <ClaroNegan t={1} />,
+  alexRota: () => <Alexandria t={1} dusk wall={false} />,
   rutaNoche: () => <Ruta t={1} night />,
   hospital: () => <HospitalPasillo t={1} hands={1} />,
   tanque: () => <Atlanta t={1} horde={1} tank />,
@@ -314,6 +327,47 @@ export const MiniaturaTWDT5: React.FC = () => (
       <div style={{ fontSize: 150, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 5</div>
       <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
       <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>de Terminus a Alexandria 🏘️</div>
+    </div>
+  </AbsoluteFill>
+);
+
+export const TWD6_COVERS: TwdCover[] = [
+  { s: "T6", cap: "CAP 1", l1: "MILES", l2: "de muertos 😱", c1: "#ff4a4a", bg: "cantera", a: { who: "rick5", pose: "point", expr: "focus" }, b: { who: "morgan5", pose: "surprised", expr: "surprise" } },
+  { s: "T6", cap: "CAP 2", l1: "CAROL", l2: "se disfrazó 🐺", c1: "#ffe14d", bg: "alexandria", a: { who: "carol5", pose: "hold", expr: "focus" }, b: { who: "lobo", pose: "angry", expr: "anger" } },
+  { s: "T6", cap: "CAP 3", l1: "¿GLENN", l2: "MURIÓ? 🗑️", c1: "#ff4a4a", bg: "callejon", a: { who: "glenn4", pose: "surprised", expr: "surprise" }, b: { who: "nicholas", pose: "sad", expr: "sadness" } },
+  { s: "T6", cap: "CAP 4", l1: "TODA VIDA", l2: "es preciosa 🦯", c1: "#7dff9a", bg: "cabana6", a: { who: "eastman", pose: "hold", expr: "joy" }, b: { who: "morgan3", pose: "sad", expr: "sadness" } },
+  { s: "T6", cap: "CAP 5", l1: "RODEADOS", l2: "por la horda 🧱", c1: "#ff4a4a", bg: "alexandria", a: { who: "rick5", pose: "point", expr: "focus" }, b: { who: "maggie6", pose: "sad", expr: "sadness" } },
+  { s: "T6", cap: "CAP 6", l1: "DWIGHT", l2: "lo traicionó 🐍", c1: "#ffb03a", bg: "rutaSeca", a: { who: "daryl3", pose: "angry", expr: "anger" }, b: { who: "dwight", pose: "hold", expr: "joy" } },
+  { s: "T6", cap: "CAP 7", l1: "GLENN", l2: "ESTÁ VIVO 🎈", c1: "#7dff9a", bg: "callejon", a: { who: "glenn4", pose: "cheer", expr: "joy" }, b: { who: "enid", pose: "stand", expr: "surprise" } },
+  { s: "T6", cap: "CAP 8", l1: "EL MURO", l2: "se rompió 🧱", c1: "#ff4a4a", bg: "alexRota", a: { who: "deanna", pose: "sad", expr: "sadness" }, b: { who: "rick5", pose: "surprised", expr: "surprise" } },
+  { s: "T6", cap: "CAP 9", l1: "TODOS", l2: "a pelear 🔥", c1: "#ffb03a", bg: "lagoFuego", a: { who: "rick5", pose: "armsUp", expr: "anger" }, b: { who: "carl6", pose: "stand", expr: "focus" } },
+  { s: "T6", cap: "CAP 10", l1: "RICK Y", l2: "MICHONNE 💑", c1: "#ff7ab8", bg: "casaAlex", a: { who: "rick5", pose: "wave", expr: "joy" }, b: { who: "michonne", pose: "wave", expr: "joy" } },
+  { s: "T6", cap: "CAP 11", l1: "HILLTOP", l2: "y un nombre: Negan ⛰️", c1: "#ffe14d", bg: "hilltop", a: { who: "jesus", pose: "point", expr: "joy" }, b: { who: "gregory", pose: "crossed", expr: "neutral" } },
+  { s: "T6", cap: "CAP 12", l1: "EL ATAQUE", l2: "a los Salvadores 📡", c1: "#ff4a4a", bg: "pasilloFotos", a: { who: "glenn4", pose: "sad", expr: "sadness" }, b: { who: "rick5", pose: "point", expr: "anger" } },
+  { s: "T6", cap: "CAP 13", l1: "CAROL Y", l2: "MAGGIE 💪", c1: "#ffb03a", bg: "matadero", a: { who: "carol5", pose: "point", expr: "anger" }, b: { who: "paula", pose: "surprised", expr: "surprise" } },
+  { s: "T6", cap: "CAP 14", l1: "UNA", l2: "FLECHA 🏹", c1: "#ff4a4a", bg: "farmacia", a: { who: "denise", pose: "cheer", expr: "joy" }, b: { who: "dwight", pose: "point", expr: "joy" } },
+  { s: "T6", cap: "CAP 15", l1: "CAROL", l2: "se fue 🚪", c1: "#ffe14d", bg: "rutaSeca", a: { who: "carol5", pose: "sad", expr: "sadness" }, b: { who: "morgan5", pose: "stand", expr: "focus" } },
+  { s: "T6", cap: "CAP 16", l1: "NEGAN", l2: "llegó ⚾", c1: "#ff4a4a", bg: "claro", a: { who: "negan", pose: "hold", expr: "joy" }, b: { who: "rick5", pose: "cower", expr: "anger" } },
+];
+
+export const MiniaturaTWDT6: React.FC = () => (
+  <AbsoluteFill style={{ background: "#0a0a10", overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: -200, top: -620, width: 1080, height: 1920, scale: "1.3", transformOrigin: "0 0" }}>
+      <ClaroNegan t={1} />
+    </div>
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(10,10,16,0.95) 0%, rgba(10,10,16,0.6) 45%, rgba(10,10,16,0) 75%)" }} />
+    <div style={{ position: "absolute", left: 520, top: -360, width: 1080, height: 1920, scale: "0.72", transformOrigin: "0 0" }}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <Figure who="glenn4" x={180} y={1560} scale={2.1} facing={1} pose={POSES.sad(4)} expression="sadness" showName={false} />
+        <Figure who="rick5" x={560} y={1560} scale={2.3} facing={1} pose={POSES.angry(8)} expression="anger" showName={false} />
+        <Figure who="negan" x={980} y={1560} scale={2.3} facing={-1} pose={POSES.hold(12)} expression="joy" showName={false} />
+      </svg>
+    </div>
+    <div style={{ position: "absolute", left: 30, top: 34, fontFamily: FONT, fontWeight: 700, lineHeight: 0.92 }}>
+      <div style={{ fontSize: 58, color: "#e8e8e8", ...stroke(12), letterSpacing: 3 }}>THE WALKING DEAD</div>
+      <div style={{ fontSize: 150, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 6</div>
+      <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
+      <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>de la horda a Negan ⚾</div>
     </div>
   </AbsoluteFill>
 );
