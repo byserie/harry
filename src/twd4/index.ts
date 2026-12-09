@@ -1,3 +1,10 @@
 import { HorrorDef } from "../terror/horror";
 import { w4c1 } from "./c1";
-export const TWD4: HorrorDef[] = [w4c1];
+import { w4c2 } from "./c2";
+import { w4c3 } from "./c3";
+import { w4c4 } from "./c4";
+import { w4c5 } from "./c5";
+import { w4c6 } from "./c6";
+import { w4c7 } from "./c7";
+import { w4c8 } from "./c8";
+export const TWD4: HorrorDef[] = [w4c1, w4c2, w4c3, w4c4, w4c5, w4c6, w4c7, w4c8];

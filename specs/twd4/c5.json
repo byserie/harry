@@ -32,31 +32,31 @@
   },
   {
    "id": "g",
-   "text": "Adentro, los muertos que se levantaron rodean a Hershel. Sin luz, sin ayuda, Hershel pelea con todo lo que tiene, con su pierna de madera, y gana."
-  },
-  {
-   "id": "h",
    "text": "Rick le dice a Carl que lo que él hizo con su pistola tiene que terminar. Pero hoy no. Hoy lo necesita. Le da un rifle, y juntos disparan por los huecos de la cerca."
   },
   {
-   "id": "i",
-   "text": "Al final, llegan Daryl y los demás con los remedios. Glenn y Sasha se salvan. Hershel se sienta solo, y llora en silencio."
+   "id": "h",
+   "text": "Adentro, los muertos que se levantaron rodean a Hershel. Sin luz, sin ayuda, Hershel pelea con todo lo que tiene, con su pierna de madera, y gana."
   },
   {
-   "id": "j",
+   "id": "i",
    "text": "Lizzie ve a un muerto en la celda de al lado, y le dice: tranquilo, no pasa nada. Lo llama por su nombre. Hershel la mira, preocupado. La nena no entiende que son peligrosos."
   },
   {
+   "id": "j",
+   "text": "Al final, llegan Daryl y los demás con los remedios. Glenn y Sasha se salvan. Hershel se sienta solo, y llora en silencio."
+  },
+  {
    "id": "k",
-   "text": "Rick le cuenta a Daryl lo de Carol. Daryl se queda quieto, sin hablar. Carol era su mejor amiga."
+   "text": "Al día siguiente, Rick y Carl salen al patio, y ven la huerta destruida, la cerca en el piso, los chanchos muertos. Rick se saca el uniforme de granjero, y vuelve a ponerse el arma."
   },
   {
    "id": "l",
-   "text": "Y esa noche, del otro lado de la ruta, alguien mira la prisión. Tiene un parche en el ojo. (pausa) El Gobernador volvió."
+   "text": "Rick le cuenta a Daryl lo de Carol. Daryl se queda quieto, sin hablar. Carol era su mejor amiga."
   },
   {
    "id": "m",
-   "text": "Al día siguiente, Rick y Carl salen al patio, y ven la huerta destruida, la cerca en el piso, los chanchos muertos. Rick se saca el uniforme de granjero, y vuelve a ponerse el arma."
+   "text": "Y esa noche, del otro lado de la ruta, alguien mira la prisión. Tiene un parche en el ojo. (pausa) El Gobernador volvió."
   }
  ],
  "_hook": "La prisión se llenó de enfermos… y Hershel se quedó solo con ellos.",

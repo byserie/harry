@@ -51,7 +51,7 @@ const scenes: Record<string, SceneSpec> = {
   c: {
     bg: ({ t }) => <Prision t={t} walkers={0} />,
     chars: [
-      C("daryl3", "Daryl", 360, [{ t: 0, expr: "surprise" }, { t: w("c", "nadie") - 0.5, expr: "neutral" }], { holding: () => <Ballesta /> }),
+      C("daryl3", "Daryl", 360, [{ t: 0, expr: "surprise" }, { t: w("c", "meterse") - 0.5, expr: "neutral" }], { holding: () => <Ballesta /> }),
       C("patrick", "Patrick", 560, [{ t: 0.3, walk: 500, dur: 1 }, { t: 0, expr: "joy" }, { t: 1.4, pose: "wave", dur: 1.5 }], { facing: -1 }),
       C("lizzie", "Lizzie", 700, [hide(0), showAt(w("c", "carol") - 0.2), { t: w("c", "cuchillos"), pose: "hold", dur: 99 }], { holding: () => <Cuchillo />, facing: -1 }),
       C("carol4", "Carol", 900, [hide(0), showAt(w("c", "carol") - 0.2), { t: w("c", "cuchillos"), pose: "point", dur: 2 }, { t: 0, expr: "focus" }], { facing: -1 }),
