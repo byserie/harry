@@ -12,4 +12,7 @@ import { w5c10 } from "./c10";
 import { w5c11 } from "./c11";
 import { w5c12 } from "./c12";
 import { w5c13 } from "./c13";
-export const TWD5: HorrorDef[] = [w5c1, w5c2, w5c3, w5c4, w5c5, w5c6, w5c7, w5c8, w5c9, w5c10, w5c11, w5c12, w5c13];
+import { w5c14 } from "./c14";
+import { w5c15 } from "./c15";
+import { w5c16 } from "./c16";
+export const TWD5: HorrorDef[] = [w5c1, w5c2, w5c3, w5c4, w5c5, w5c6, w5c7, w5c8, w5c9, w5c10, w5c11, w5c12, w5c13, w5c14, w5c15, w5c16];
