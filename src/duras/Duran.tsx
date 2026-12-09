@@ -122,6 +122,10 @@ const Ghost: React.FC<{ t: number; opacity: number }> = ({ t, opacity }) => {
       <path d="M -62 -450 q 22 -22 44 0" stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />
       <path d="M 18 -450 q 22 -22 44 0" stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />
       <path d="M -26 -395 q 26 24 52 0" stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />
+      <g transform="translate(70 -425) rotate(-28)">
+        <rect x={-28} y={-10} width={56} height={20} rx={9} fill="#f2d2a6" stroke="#9fb4d9" strokeWidth={4} />
+        <rect x={-9} y={-7} width={18} height={14} rx={3} fill="#e6b98a" />
+      </g>
       <circle cx={-72} cy={-410} r={14} fill="#ffc2cf" opacity={0.7} />
       <circle cx={72} cy={-410} r={14} fill="#ffc2cf" opacity={0.7} />
     </g>

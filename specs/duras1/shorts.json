@@ -19,7 +19,7 @@
       "id": "duras1_s_neptuno", "planet": "urano",
       "hook": "En Neptuno el viento sopla a MÁS de 2000 kilómetros por hora.",
       "scenes": ["un_arrive", "un_air", "un_cold", "un_wind", "un_faint", "un_death", "un_final"],
-      "override": { "un_arrive": "Urano y Neptuno, los gigantes de hielo. Primer problema: no tienen suelo. Durán no aterriza… se cae." },
+      "override": { "un_arrive": "Urano y Neptuno, los gigantes de hielo. Primer problema: no tienen suelo. Brunito no aterriza… se cae." },
       "close": "¿Y vos? ¿Cuánto aguantarías en Neptuno?"
     },
     {

@@ -3,7 +3,7 @@
   "title": "¿Cuánto sobrevivirías en cada planeta del sistema solar?",
   "scenes": [
     { "id": "i_hook", "text": "En uno de estos planetas no durarías ni lo que tardo en decir esta frase." },
-    { "id": "i_duran", "text": "Este es Durán. Hoy va a visitar cada planeta del sistema solar. ¿Las reglas? Sin traje, sin tanque de oxígeno, nada. Solo él y este cronómetro." },
+    { "id": "i_duran", "text": "Este es Brunito. Hoy va a visitar cada planeta del sistema solar. ¿Las reglas? Sin traje, sin tanque de oxígeno, nada. Solo él y este cronómetro." },
     { "id": "i_launch", "text": "Vamos del menos peor al peor de todos. Y te aviso: el último es el que más miedo da. ¿Vos cuánto durarías?" },
     { "id": "i_board", "text": "Primera parada: el planeta que más se parece a casa." },
 
@@ -23,7 +23,7 @@
     { "id": "me_death", "text": "Y en menos de dos minutos, entre el vacío y el Sol, chau." },
     { "id": "me_final", "text": "Dato loco: en los cráteres de los polos, donde nunca llega el Sol, hay hielo. Sí: hielo, en el planeta más cerca del Sol." },
 
-    { "id": "un_arrive", "text": "Tercera parada, dos por uno: Urano y Neptuno, los gigantes de hielo. Primer problema: no tienen suelo. Durán no aterriza… se cae." },
+    { "id": "un_arrive", "text": "Tercera parada, dos por uno: Urano y Neptuno, los gigantes de hielo. Primer problema: no tienen suelo. Brunito no aterriza… se cae." },
     { "id": "un_air", "text": "El aire es casi todo hidrógeno y helio, con un poco de metano, que es lo que los pinta de azul. Oxígeno: cero." },
     { "id": "un_cold", "text": "Y hace un frío absurdo: unos doscientos grados bajo cero. En Urano se midió la temperatura más baja de todos los planetas: doscientos veinticuatro bajo cero." },
     { "id": "un_wind", "text": "Y el viento… En Urano sopla a unos novecientos kilómetros por hora. En Neptuno, a más de dos mil. Los más rápidos del sistema solar." },
@@ -40,7 +40,7 @@
 
     { "id": "ju_arrive", "text": "Quinta parada: Júpiter, el más grande de todos. Adentro entran más de mil Tierras." },
     { "id": "ju_rad", "text": "Antes de llegar, cruzás los cinturones de radiación más intensos de todos los planetas. Las sondas de la NASA necesitan un blindaje especial para aguantar." },
-    { "id": "ju_grav", "text": "Adentro, la gravedad es dos veces y media la de la Tierra. Pesarías como dos Duranes y medio. Hasta respirar cuesta… si hubiera algo para respirar." },
+    { "id": "ju_grav", "text": "Adentro, la gravedad es dos veces y media la de la Tierra. Pesarías como dos Brunitos y medio. Hasta respirar cuesta… si hubiera algo para respirar." },
     { "id": "ju_spot", "text": "Y ahí está la Gran Mancha Roja: una tormenta más grande que la Tierra entera, con vientos de más de seiscientos kilómetros por hora." },
     { "id": "ju_faint", "text": "Hidrógeno, frío y aplastado: desmayo en segundos." },
     { "id": "ju_death", "text": "Y en unos cuarenta segundos, se terminó." },
@@ -49,12 +49,12 @@
     { "id": "ve_arrive", "text": "Y llegamos al peor. Te lo prometí. Venus. Desde lejos parece hermoso, todo cubierto de nubes. Pero esas nubes son de ácido sulfúrico." },
     { "id": "ve_heat", "text": "Abajo hace cuatrocientos sesenta y cinco grados. Es más caliente que Mercurio, aunque está más lejos del Sol, porque su atmósfera atrapa el calor como un invernadero." },
     { "id": "ve_pressure", "text": "Y la presión es como estar a novecientos metros bajo el mar. Te aplasta y te cocina al mismo tiempo." },
-    { "id": "ve_death", "text": "¿Cuánto durarías? Segundos. Durán no llegó ni a decir ay." },
+    { "id": "ve_death", "text": "¿Cuánto durarías? Segundos. Brunito no llegó ni a decir ay." },
     { "id": "ve_venera", "text": "Para que te des una idea: en mil novecientos ochenta y dos, la sonda soviética Venera trece aterrizó acá, blindada a propósito. Aguantó ciento veintisiete minutos. Y fue un récord." },
     { "id": "ve_final", "text": "Ah, y en Venus un día dura más que un año, y el Sol sale por el oeste. Planeta raro, si los hay." },
 
     { "id": "c_rank", "text": "Resumen: Marte, unos dos minutos. Mercurio, un minuto y medio. Urano y Neptuno, un minuto. Saturno, cincuenta segundos. Júpiter, cuarenta. Y Venus… segundos." },
     { "id": "c_note", "text": "Ojo: en casi todos te mata lo mismo, la falta de aire. Los tiempos son estimados, pero el ranking de sufrimiento es bien real." },
-    { "id": "c_hook", "text": "Y ahora, la pregunta que todos me hacen: ¿y si cayeras en el Sol? Eso, en el próximo video. Suscribite, que Durán ya está preparando el cohete." }
+    { "id": "c_hook", "text": "Y ahora, la pregunta que todos me hacen: ¿y si cayeras en el Sol? Eso, en el próximo video. Suscribite, que Brunito ya está preparando el cohete." }
   ]
 }

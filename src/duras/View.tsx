@@ -1,7 +1,11 @@
 import React from "react";
 import { AbsoluteFill, random, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
-import { Duran, Expr, Pose } from "./Duran";
+import { Duran, DuranProps, Expr, Pose } from "./Duran";
+import { Hero } from "./Hero";
+
+/** Brunito vivo (Hero) o su fantasma. */
+const Char: React.FC<DuranProps> = (p) => (p.ghost ? <Duran {...p} /> : <Hero {...p} />);
 import { GasBG, INK, PL, PlanetDisc, PlanetKey, Rocket, Space, SurfaceBG, Vignette } from "./art";
 import { P3, Planets3D } from "./Planets3D";
 import { BigText, Captions, clamp, DataCard, ease, Timer, TimerState, Word } from "./hud";
@@ -120,7 +124,7 @@ const DuranFx: React.FC<{ sp: SP; base?: Expr; pose?: Pose; x?: number; y?: numb
   const e = exprAt(d, t, at, base);
   const fl = float ? Math.sin(t * 1.6) * 18 : 0;
   return (
-    <Duran
+    <Char
       t={t}
       x={x ?? l.dx}
       y={(y ?? l.dy) + fl - (float ? 60 : 0)}
@@ -350,7 +354,7 @@ const Death: React.FC<{ sp: SP }> = ({ sp }) => {
               ))}
           </g>
         )}
-        {g > 0 && <Duran t={t} x={venus ? l.dx : bodyX - (gas ? 0 : 150)} y={l.dy - 40 - g * 260} s={l.ds * 0.9} ghost opacity={clamp(g * 2)} />}
+        {g > 0 && <Char t={t} x={venus ? l.dx : bodyX - (gas ? 0 : 150)} y={l.dy - 40 - g * 260} s={l.ds * 0.9} ghost opacity={clamp(g * 2)} />}
         <Vignette W={W} H={H} k={0.6} color={venus ? "#5a0000" : "#000"} />
       </Svg>
       <BigText text={d.deathText ?? ""} k={(t - tEnd) / 0.45} x={ctx.vert ? W / 2 : W * 0.7} y={ctx.vert ? H * 0.3 : H * 0.42} size={ctx.vert ? 110 : 120} color="#ff4d4d" rot={-4} w={ctx.vert ? W * 0.9 : 900} />
@@ -462,7 +466,7 @@ const Final: React.FC<{ sp: SP }> = ({ sp }) => {
         under={scene}
         p3={d.v === "tilt" ? [{ k: "urano", x: cx, y: cy, r: vert ? 200 : 220, tilt: 82, spin: 0.8 }] : d.v === "dayyear" ? [{ k: "venus", x: cx, y: cy + 60, r: vert ? 260 : 280, spin: -0.15 }] : undefined}
       >
-        <Duran t={t} x={gx + (ghostReach ? Math.sin(t * 2) * 60 : 0)} y={gy} s={l.ds * 0.8} ghost />
+        <Char t={t} x={gx + (ghostReach ? Math.sin(t * 2) * 60 : 0)} y={gy} s={l.ds * 0.8} ghost />
         <Vignette W={W} H={H} />
       </Svg>
       <Cards d={d} t={t} at={at} l={l} p={p} />
@@ -522,7 +526,7 @@ const Teaser: React.FC<{ sp: SP }> = ({ sp }) => {
     <AbsoluteFill>
       <Svg W={W} H={H} z={1.1 + 0.05 * u} fx={l.dx} fy={l.dy - 200} shake={u < 0.4 ? 0.7 : 0} t={t}>
         <SurfaceBG W={W} H={H} t={t} k="venus" horizon={0.66} />
-        <Duran t={t} x={l.dx} y={l.dy} s={l.ds} expr="dead" burn={1} squash={0.85} pose="limp" />
+        <Char t={t} x={l.dx} y={l.dy} s={l.ds} expr="dead" burn={1} squash={0.85} pose="limp" />
         <Vignette W={W} H={H} k={0.7} color="#5a0000" />
       </Svg>
       <AbsoluteFill style={{ background: "#ff2a2a", opacity: 0.35 * (1 - clamp(u / 0.4)) }} />
@@ -534,7 +538,7 @@ const Teaser: React.FC<{ sp: SP }> = ({ sp }) => {
 const Earth: React.FC<{ sp: SP }> = ({ sp }) => {
   const { d, t, ctx, l, at } = sp;
   const { W, H } = ctx;
-  const tName = at("duran", 0, 0.1);
+  const tName = at("brunito", 0, 0.1);
   const tW = at("cronometro", 0, 0.8);
   const pose: Pose = t > tW ? "watch" : t > tName && t < tName + 2.2 ? "wave" : "idle";
   return (
@@ -543,9 +547,9 @@ const Earth: React.FC<{ sp: SP }> = ({ sp }) => {
         <SurfaceBG W={W} H={H} t={t} k="tierra" horizon={0.66} />
         <rect x={l.rx - 160 * l.rs} y={l.dy - 6} width={320 * l.rs} height={30} fill="#7a7f86" stroke={INK} strokeWidth={6} />
         <Rocket x={l.rx} y={l.dy} s={l.rs} t={t} pilot={false} />
-        <Duran t={t} x={l.dx} y={l.dy} s={l.ds} pose={pose} expr={t > tW ? "smug" : "happy"} />
+        <Char t={t} x={l.dx} y={l.dy} s={l.ds} pose={pose} expr={t > tW ? "smug" : "happy"} />
       </Svg>
-      <BigText text="DURÁN" k={(t - tName) / 0.4} x={l.dx} y={l.dy - 690 * l.ds} size={64} color="#1b1b2f" bg="#9be22f" rot={-3} />
+      <BigText text="BRUNITO" k={(t - tName) / 0.4} x={l.dx} y={l.dy - 820 * l.ds} size={64} color="#ffffff" bg="#e8392f" rot={-3} />
       <Cards d={d} t={t} at={at} l={l} p="tierra" />
     </AbsoluteFill>
   );
@@ -645,7 +649,7 @@ const Sun: React.FC<{ sp: SP }> = ({ sp }) => {
     <AbsoluteFill>
       <Svg W={W} H={H} t={t} under={<Space W={W} H={H} t={t} tint="#3a1a08" />} p3={[{ k: "sol", x: vert ? W * 0.5 : W * 0.85, y: vert ? H * 0.95 : H * 0.55, r: (vert ? 380 : 420) * (0.6 + 0.4 * ks), spin: 0.1 }]}>
         <Rocket x={vert ? W * 0.3 : W * 0.4} y={vert ? H * 0.68 : H * 0.75} s={0.6} t={t} fire={1} rot={vert ? 150 : 60} pilot={false} />
-        <Duran t={t} x={vert ? W * 0.62 : W * 0.2} y={vert ? H * 0.62 : H * 0.8} s={l.ds * 0.8} ghost />
+        <Char t={t} x={vert ? W * 0.62 : W * 0.2} y={vert ? H * 0.62 : H * 0.8} s={l.ds * 0.8} ghost />
       </Svg>
       <BigText text="¿Y SI CAYERAS EN EL SOL?" k={(t - at("cayeras", 0, 0.3)) / 0.4} x={W / 2} y={vert ? H * 0.2 : H * 0.18} size={vert ? 96 : 104} w={W * 0.9} color="#ffd34d" />
       <BigText text="SUSCRIBITE" k={(t - at("suscribite", 0, 0.7)) / 0.4} x={vert ? W / 2 : W * 0.46} y={vert ? H * 0.38 : H * 0.42} size={64} color="#fff" bg="#e8463c" rot={-3} />
@@ -672,7 +676,7 @@ const Hook: React.FC<{ sp: SP; text: string }> = ({ sp, text }) => {
   return (
     <AbsoluteFill>
       <Svg W={W} H={H} t={t} z={1.15 - 0.1 * ease(t / 0.5)} fx={l.dx} fy={l.dy - 300} under={<BG bg={bg} W={W} H={H} t={t} wind={s.wind} />} p3={pk === "ranking" ? lineup({ W, H, t, y: H * 0.42, vert: true, r: 60 }).p3 : undefined}>
-        <Duran t={t} x={l.dx} y={l.dy - (isGas(bg) ? 60 : 0)} s={l.ds} expr={s.e} pose={s.pose ?? "arms"} puff={s.puff} bubbles={s.bubbles} burn={s.burn} frost={s.frost} squash={s.squash} wind={s.wind} />
+        <Char t={t} x={l.dx} y={l.dy - (isGas(bg) ? 60 : 0)} s={l.ds} expr={s.e} pose={s.pose ?? "arms"} puff={s.puff} bubbles={s.bubbles} burn={s.burn} frost={s.frost} squash={s.squash} wind={s.wind} />
         <Vignette W={W} H={H} k={0.55} />
       </Svg>
       <BigText text={text} k={t / 0.25} x={W / 2} y={H * 0.25} size={92} w={W * 0.92} />
@@ -688,7 +692,7 @@ const Close: React.FC<{ sp: SP; text: string }> = ({ sp, text }) => {
     <AbsoluteFill>
       <Svg W={W} H={H}>
         <BG bg={bg} W={W} H={H} t={t} />
-        <Duran t={t} x={l.dx} y={l.dy - 80} s={l.ds} ghost />
+        <Char t={t} x={l.dx} y={l.dy - 80} s={l.ds} ghost />
         <Vignette W={W} H={H} k={0.6} />
       </Svg>
       <BigText text="¿Y VOS?" k={t / 0.3} x={W / 2} y={H * 0.2} size={150} color="#ffd34d" />
@@ -737,7 +741,7 @@ const timerAt = (ctx: Ctx, frame: number): TimerState => {
   const dur = sc.dur / audio.fps;
   const at = (w: string, n = 0, fb = 0.5) => wordAt(audio, id, w, n) ?? fb * dur;
   const pre = id.split("_")[0];
-  const color = CHAPTERS[pre] ? PL[CHAPTERS[pre].p].c : "#9be22f";
+  const color = CHAPTERS[pre] ? PL[CHAPTERS[pre].p].c : "#ff3b3b";
   const off: TimerState = { value: 0, show: 0, color };
   if (id === "i_hook" || id === "s_hook") return { value: 0, show: 1, mystery: true, color: "#ff4d4d" };
   if (id === "i_duran") return { value: 0, show: clamp((t - at("cronometro", 0, 0.8)) / 0.3), color };

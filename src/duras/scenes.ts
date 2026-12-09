@@ -49,7 +49,7 @@ export const SCENES: Record<string, SceneDef> = {
   i_duran: {
     k: "earth",
     cards: [{ w: "traje", big: "SIN TRAJE", small: "" }, { w: "oxigeno", big: "SIN OXÍGENO", small: "" }],
-    sfx: [{ w: "duran", s: "pop", v: 0.5 }, { w: "traje", s: "pop" }, { w: "oxigeno", s: "pop" }, { w: "cronometro", s: "duras/tick", v: 0.8 }],
+    sfx: [{ w: "brunito", s: "pop", v: 0.5 }, { w: "traje", s: "pop" }, { w: "oxigeno", s: "pop" }, { w: "cronometro", s: "duras/tick", v: 0.8 }],
   },
   i_launch: { k: "launch", sfx: [{ at: 0.2, s: "duras/rocket", v: 0.7 }, { w: "peor", n: 1, s: "boom", v: 0.5 }, { w: "durarias", s: "pop" }] },
   i_board: { k: "board", sfx: [{ w: "primera", s: "chime", v: 0.5 }] },

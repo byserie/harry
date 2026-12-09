@@ -273,16 +273,6 @@ export const Hero: React.FC<DuranProps & { hpal?: HeroPal }> = (p) => {
             strokeWidth={6}
           />
           <path d={`M -50 ${hy - 150} q 30 -22 60 -16`} stroke={lt(hair, 0.35)} strokeWidth={7} fill="none" strokeLinecap="round" />
-          {/* antiparras en la frente */}
-          <path d={`M ${-hrx - 4} ${hy - 72} Q 0 ${hy - 100} ${hrx + 4} ${hy - 72}`} stroke="#2b2f3a" strokeWidth={18} fill="none" />
-          {[-38, 38].map((gx) => (
-            <g key={gx} transform={`translate(${gx} ${hy - 92})`}>
-              <ellipse rx={36} ry={26} fill="#8c96a8" stroke={INK} strokeWidth={6} />
-              <ellipse rx={26} ry={18} fill={pal.lens} stroke={INK} strokeWidth={4} />
-              <path d="M -16 -6 q 8 -8 18 -8" stroke="#fff" strokeWidth={5} fill="none" strokeLinecap="round" />
-            </g>
-          ))}
-          <rect x={-8} y={hy - 98} width={16} height={12} rx={4} fill="#8c96a8" stroke={INK} strokeWidth={4} />
           {eyes}
           {brows}
           {/* nariz */}
