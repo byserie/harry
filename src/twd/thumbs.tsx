@@ -11,6 +11,7 @@ import { Arena, Calderas, CalleTrampas, CuartoTortura, DeptoGob, Foso, MuroWoodb
 import { Celdas } from "../twd3/sets4";
 import { Cabana, CasaCampo, Depto, Funeraria, Super, Terminus, Tunel, Vias } from "../twd4/sets5";
 import { Barrio } from "./sets3";
+import { Basural, CasitaCarol, CeldaOscura, Feria, Oceanside, Reino, Santuario, SantuarioHall, Tigre, Trono } from "../twd7/sets8";
 import { BaseAntenas, Callejon, Cantera, CabanaEastman, CasaRodante, ClaroNegan, Hilltop, Lago, Matadero, Farmacia, PasilloBase } from "../twd6/sets7";
 import { Alexandria, CampoAutos, CasaAlex, Galpon, Granero, Hospital, IglesiaAdentro, RutaSeca, Ruinas } from "../twd5/sets6";
 import { Atasco, Bar, Barranco, CalleBar, CampoNoche, EstacionBus, Granja, GraneroFrente, Iglesia, PozoDia, Ruta } from "./sets3";
@@ -53,6 +54,16 @@ const BG: Record<string, React.FC> = {
   lagoFuego: () => <Lago t={1} fire={1} />,
   claro: () => <ClaroNegan t={1} />,
   alexRota: () => <Alexandria t={1} dusk wall={false} />,
+  reino: () => <Reino t={1} />,
+  trono: () => <Trono t={1} />,
+  santuario: () => <Santuario t={1} />,
+  hall: () => <SantuarioHall t={1} kneel />,
+  celda7: () => <CeldaOscura t={1} />,
+  ocean: () => <Oceanside t={1} />,
+  oceanNoche: () => <Oceanside t={1} night fireworks={1} />,
+  basural: () => <Basural t={1} pit />,
+  feria: () => <Feria t={1} />,
+  casitaCarol: () => <CasitaCarol t={1} />,
   rutaNoche: () => <Ruta t={1} night />,
   hospital: () => <HospitalPasillo t={1} hands={1} />,
   tanque: () => <Atlanta t={1} horde={1} tank />,
@@ -368,6 +379,47 @@ export const MiniaturaTWDT6: React.FC = () => (
       <div style={{ fontSize: 150, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 6</div>
       <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
       <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>de la horda a Negan ⚾</div>
+    </div>
+  </AbsoluteFill>
+);
+
+export const TWD7_COVERS: TwdCover[] = [
+  { s: "T7", cap: "CAP 1", l1: "NEGAN", l2: "eligió ⚾", c1: "#ff4a4a", bg: "claro", a: { who: "negan", pose: "point", expr: "joy" }, b: { who: "rick5", pose: "sad", expr: "sadness" } },
+  { s: "T7", cap: "CAP 2", l1: "UN REY", l2: "y un tigre 🐯", c1: "#ffe14d", bg: "trono", a: { who: "ezequiel", pose: "pointUp", expr: "joy" }, b: { who: "carol5", pose: "surprised", expr: "surprise" } },
+  { s: "T7", cap: "CAP 3", l1: "DARYL", l2: "encerrado 🎶", c1: "#ff4a4a", bg: "celda7", a: { who: "daryl7", pose: "sad", expr: "sadness" }, b: { who: "dwight", pose: "stand", expr: "neutral" } },
+  { s: "T7", cap: "CAP 4", l1: "SE LLEVÓ", l2: "TODO 📦", c1: "#ffb03a", bg: "alexandria", a: { who: "negan", pose: "wave", expr: "joy" }, b: { who: "rick5", pose: "sad", expr: "sadness" } },
+  { s: "T7", cap: "CAP 5", l1: "MAGGIE", l2: "en tractor 🚜", c1: "#7dff9a", bg: "hilltop", a: { who: "maggie6", pose: "point", expr: "focus" }, b: { who: "simon", pose: "crossed", expr: "joy" } },
+  { s: "T7", cap: "CAP 6", l1: "UN PUEBLO", l2: "secreto 🌊", c1: "#6ad0ff", bg: "ocean", a: { who: "tara", pose: "surprised", expr: "surprise" }, b: { who: "cyndie", pose: "point", expr: "focus" } },
+  { s: "T7", cap: "CAP 7", l1: "CARL", l2: "vs NEGAN 🎯", c1: "#ff4a4a", bg: "santuario", a: { who: "carl6", pose: "angry", expr: "anger" }, b: { who: "negan", pose: "hold", expr: "joy" } },
+  { s: "T7", cap: "CAP 8", l1: "ROSITA", l2: "disparó 🔫", c1: "#ff4a4a", bg: "alexandria", a: { who: "rosita", pose: "point", expr: "anger" }, b: { who: "negan", pose: "surprised", expr: "surprise" } },
+  { s: "T7", cap: "CAP 9", l1: "RODEADOS", l2: "otra vez 🗑️", c1: "#ffb03a", bg: "basural", a: { who: "rick5", pose: "armsUp", expr: "surprise" }, b: { who: "michonne", pose: "stand", expr: "focus" } },
+  { s: "T7", cap: "CAP 10", l1: "EL POZO", l2: "de basura 🕳️", c1: "#ff4a4a", bg: "basural", a: { who: "rick5", pose: "angry", expr: "anger" }, b: { who: "jadis", pose: "crossed", expr: "neutral" } },
+  { s: "T7", cap: "CAP 11", l1: "«SOY", l2: "NEGAN» 😱", c1: "#ff4a4a", bg: "hall", a: { who: "eugene7", pose: "pointUp", expr: "joy" }, b: { who: "negan", pose: "hold", expr: "joy" } },
+  { s: "T7", cap: "CAP 12", l1: "RICK", l2: "se cayó 🎡", c1: "#ff7ab8", bg: "feria", a: { who: "rick5", pose: "armsUp", expr: "surprise" }, b: { who: "michonne", pose: "cheer", expr: "joy" } },
+  { s: "T7", cap: "CAP 13", l1: "MORGAN", l2: "se rompió 💔", c1: "#ff4a4a", bg: "reino", a: { who: "morgan5", pose: "angry", expr: "anger" }, b: { who: "benjamin", pose: "stand", expr: "joy" } },
+  { s: "T7", cap: "CAP 14", l1: "SASHA", l2: "entró sola 🚪", c1: "#ffb03a", bg: "santuario", a: { who: "sasha", pose: "point", expr: "focus" }, b: { who: "rosita", pose: "sad", expr: "sadness" } },
+  { s: "T7", cap: "CAP 15", l1: "TARA", l2: "rompió la promesa 🎆", c1: "#6ad0ff", bg: "oceanNoche", a: { who: "tara", pose: "sad", expr: "sadness" }, b: { who: "natania", pose: "angry", expr: "anger" } },
+  { s: "T7", cap: "CAP 16", l1: "EMPIEZA", l2: "LA GUERRA ⚔️", c1: "#ff4a4a", bg: "alexandria", a: { who: "rick5", pose: "pointUp", expr: "anger" }, b: { who: "ezequiel", pose: "point", expr: "focus" } },
+];
+
+export const MiniaturaTWDT7: React.FC = () => (
+  <AbsoluteFill style={{ background: "#0a0a10", overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: -200, top: -620, width: 1080, height: 1920, scale: "1.3", transformOrigin: "0 0" }}>
+      <Trono t={1} />
+    </div>
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(10,10,16,0.95) 0%, rgba(10,10,16,0.6) 45%, rgba(10,10,16,0) 75%)" }} />
+    <div style={{ position: "absolute", left: 520, top: -360, width: 1080, height: 1920, scale: "0.72", transformOrigin: "0 0" }}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <Tigre x={120} y={1600} t={1} />
+        <Figure who="ezequiel" x={600} y={1560} scale={2.3} facing={1} pose={POSES.pointUp(8)} expression="joy" showName={false} />
+        <Figure who="negan" x={980} y={1560} scale={2.3} facing={-1} pose={POSES.hold(12)} expression="joy" showName={false} />
+      </svg>
+    </div>
+    <div style={{ position: "absolute", left: 30, top: 34, fontFamily: FONT, fontWeight: 700, lineHeight: 0.92 }}>
+      <div style={{ fontSize: 58, color: "#e8e8e8", ...stroke(12), letterSpacing: 3 }}>THE WALKING DEAD</div>
+      <div style={{ fontSize: 150, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 7</div>
+      <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
+      <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>Negan, el Reino y la guerra 👑</div>
     </div>
   </AbsoluteFill>
 );
