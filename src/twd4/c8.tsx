@@ -161,9 +161,9 @@ const scenes: Record<string, SceneSpec> = {
   k: {
     bg: ({ t }) => <Prision t={t} walkers={1} smoke={1} />,
     chars: [
-      C("rick4", "Rick", 360, [{ t: 0, pose: "cower", dur: w("k", "clava") }, { t: 0, expr: "sadness" }]),
-      C("gob4", "Gobernador", 560, [{ t: 0, pose: "hold", dur: w("k", "clava") }, { t: 0, expr: "anger" }, { t: w("k", "clava"), expr: "surprise" }, { ...lie(90), t: w("k", "tirado") }], { facing: -1 }),
-      C("michonne", "Michonne", 900, [{ t: w("k", "michonne") - 0.2, walk: 680, dur: 0.4, run: true }, { t: w("k", "clava"), pose: "armsUp", dur: 0.5 }], { facing: -1, holding: () => <Katana /> }),
+      C("rick4", "Rick", 180, [{ t: 0, pose: "cower", dur: w("k", "clava") }, { t: 0, expr: "sadness" }]),
+      C("gob4", "Gobernador", 400, [{ t: 0, pose: "hold", dur: w("k", "clava") }, { t: 0, expr: "anger" }, { t: w("k", "clava"), expr: "surprise" }, { ...lie(90), t: w("k", "tirado") }], { facing: -1 }),
+      C("michonne", "Michonne", 900, [{ t: w("k", "michonne") - 0.2, walk: 620, dur: 0.4, run: true }, { t: w("k", "clava"), pose: "armsUp", dur: 0.5 }], { facing: -1, holding: () => <Katana /> }),
       C("lilly", "Lilly", 1200, [{ t: w("k", "lilly") - 0.4, walk: 820, dur: 0.6 }, { t: w("k", "dispara"), pose: "point", dur: 2 }, { t: 0, expr: "anger" }], { facing: -1, holding: () => <Pistola /> }),
     ],
     sfx: [{ t: w("k", "clava"), s: "whoosh", v: 0.7 }, { t: w("k", "dispara"), s: "shot", v: 0.9 }],
