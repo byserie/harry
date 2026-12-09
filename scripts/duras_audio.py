@@ -21,6 +21,7 @@ import numpy as np
 
 os.environ.setdefault("VOICE_ENGINE", "kokoro:ef_dora")
 os.environ.setdefault("VOICE_SPEED", "0.95")
+os.environ.setdefault("VOICE_ACCENT", "ar")
 sys.path.insert(0, str(Path(__file__).parent))
 import audio as A  # noqa: E402
 
@@ -184,7 +185,7 @@ def build(cid, scenes, voice_dirs):
         sigs.append(sig)
         real.append(rec)
     vdur = [len(x) / SR for x in sigs]
-    durs = [max(MIN_BY_SCENE.get(s["id"], MIN_SCENE), LEAD + d + TAIL) for s, d in zip(scenes, vdur)]
+    durs = [max(s.get("min", MIN_BY_SCENE.get(s["id"], MIN_SCENE)), LEAD + d + TAIL) for s, d in zip(scenes, vdur)]
     durs[-1] += 1.2
     out_sc, words, lines, marks = [], [], [], []
     frame = 0

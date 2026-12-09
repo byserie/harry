@@ -3,6 +3,8 @@ import { AbsoluteFill, Composition, Still } from "remotion";
 import { DAudio, DurasVideo } from "./View";
 import { Duran } from "./Duran";
 import { Space } from "./art";
+import { Hero } from "./Hero";
+import { Cuarto } from "../fabrica/sets";
 import { OpcionesHeroe, OpcionesPersonaje } from "./options";
 import full from "../data/duras1.audio.json";
 import sMarte from "../data/duras1_s_marte.audio.json";
@@ -31,6 +33,18 @@ const shortComp = (id: string, audio: DAudio) => {
   const C: React.FC = () => <DurasVideo audio={audio} audioFile={`audio/${id}.wav`} short={spec.planet} texts={{ s_hook: spec.hook, s_close: spec.close }} />;
   return C;
 };
+
+/** Brunito versión argentina: matero y con gorra. */
+const BrunitoArgento: React.FC = () => (
+  <AbsoluteFill>
+    <svg width={1920} height={1080} viewBox="0 0 1920 1080">
+      <Cuarto W={1920} H={1080} t={1} />
+      <Hero t={0.4} x={420} y={1010} s={1.0} expr="happy" pose="idle" mate />
+      <Hero t={1.3} x={960} y={1010} s={1.0} expr="neutral" pose="idle" talk={0.7} act={0.9} mate />
+      <Hero t={2.1} x={1500} y={1010} s={1.0} expr="scared" pose="arms" talk={0.5} />
+    </svg>
+  </AbsoluteFill>
+);
 
 /** Hoja del personaje: las caras y estados de Durán. */
 const Personaje: React.FC = () => {
@@ -71,6 +85,7 @@ export const DurasCompositions: React.FC = () => (
       <Composition key={s.id} id={s.comp} component={shortComp(s.id, s.audio)} durationInFrames={s.audio.durationInFrames} fps={30} width={1080} height={1920} />
     ))}
     <Still id="DurasHeroe" component={OpcionesHeroe} width={1920} height={1080} />
+    <Still id="BrunitoArgento" component={BrunitoArgento} width={1920} height={1080} />
     <Still id="DurasOpciones" component={OpcionesPersonaje} width={1920} height={1080} />
     <Still id="DurasPersonaje" component={Personaje} width={1920} height={1080} />
   </>

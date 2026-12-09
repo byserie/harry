@@ -100,7 +100,14 @@ def _synth(text, out):
         for part in spec.split("+"):
             name, _, wgt = part.partition("*")
             style = style + _kokoro.get_voice_style(name) * float(wgt or 1)
-        a, sr = _kokoro.create(text, voice=style, speed=SPEED, lang="es")
+        if __import__("os").environ.get("VOICE_ACCENT") == "ar":
+            # acento rioplatense: sheísmo (yo/llamo -> "sho/shamo") y "s" aspirada antes de consonante ("ehto")
+            import re as _re
+            ph = _kokoro.tokenizer.phonemize(text, "es").replace("ʝ", "ʃ").replace("ʎ", "ʃ")
+            ph = _re.sub(r"s(?=[ˈˌ]?[pbtdkgɡfθxʃmnɲlɾrβðɣ])", "h", ph)
+            a, sr = _kokoro.create(ph, voice=style, speed=SPEED, lang="es", is_phonemes=True)
+        else:
+            a, sr = _kokoro.create(text, voice=style, speed=SPEED, lang="es")
         sf.write(str(out), a, sr, subtype="PCM_16")
     elif ENGINE.startswith("xtts"):
         import soundfile as sf
@@ -145,7 +152,7 @@ def respell(text):
 def tts(text, idx):
     CACHE.mkdir(parents=True, exist_ok=True)
     text = respell(text)
-    key = ENGINE.replace(":", "_").replace("/", "_")[-30:] + f"_s{SPEED}_" + re.sub(r"[^a-z0-9]+", "_", text.lower())[:50] + "_" + hashlib.md5(text.encode()).hexdigest()[:8]
+    key = ENGINE.replace(":", "_").replace("/", "_")[-30:] + f"_s{SPEED}{__import__('os').environ.get('VOICE_ACCENT', '')}_" + re.sub(r"[^a-z0-9]+", "_", text.lower())[:50] + "_" + hashlib.md5(text.encode()).hexdigest()[:8]
     out = CACHE / f"{key}.wav"
     if not out.exists():
         _synth(text, out)

@@ -37,9 +37,21 @@ const ARMS: Record<string, [number, number, number, number]> = {
   limp: [4, 0, 4, 0],
 };
 
-type ArmP = { side: 1 | -1; a: number; b: number; pal: HeroPal; skin: string; jacket: string; watch?: boolean; t: number; dy?: number };
+type ArmP = { side: 1 | -1; a: number; b: number; pal: HeroPal; skin: string; jacket: string; watch?: boolean; t: number; dy?: number; mate?: boolean };
 
-const Arm: React.FC<ArmP> = ({ side, a, b, pal, skin, jacket, watch, t, dy = 0 }) => {
+/** Mate con bombilla (lo sostiene en la mano). */
+const MateCup: React.FC = () => (
+  <g transform="translate(0 -20)">
+    <path d="M 18 -40 L 38 -92" stroke="#c9ced8" strokeWidth={7} strokeLinecap="round" />
+    <path d="M -24 -40 Q -34 0 -18 20 Q 0 32 18 20 Q 34 0 24 -40 Z" fill="#8a5a3a" stroke={INK} strokeWidth={5} />
+    <path d="M -24 -40 L 24 -40 L 22 -32 L -22 -32 Z" fill="#c9a24a" stroke={INK} strokeWidth={4} />
+    <ellipse cx={0} cy={-40} rx={22} ry={6} fill="#5a8a2a" stroke={INK} strokeWidth={3} />
+    <path d="M -14 -24 q 14 7 28 0" stroke="#6b4228" strokeWidth={3} fill="none" />
+    <path d="M -14 -6 q -4 -12 2 -22" stroke="#ffffff" strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.5} />
+  </g>
+);
+
+const Arm: React.FC<ArmP> = ({ side, a, b, pal, skin, jacket, watch, t, dy = 0, mate }) => {
   const sx = side * 84;
   const sy = -336 + dy;
   const u = 92;
@@ -81,6 +93,12 @@ const Arm: React.FC<ArmP> = ({ side, a, b, pal, skin, jacket, watch, t, dy = 0 }
         <path d="M -6 14 l 0 14 M 3 15 l 0 14 M 12 12 l 0 12" stroke={dk(skin, 0.4)} strokeWidth={2.6} strokeLinecap="round" />
         <ellipse cx={side * 6} cy={0} rx={6} ry={8} fill={lt(skin, 0.4)} opacity={0.6} />
       </g>
+      {mate && (
+        <g transform={`translate(${hx} ${hy + 6})`}>
+          <MateCup />
+          <ellipse cx={0} cy={6} rx={21} ry={20} fill={skin} stroke={INK} strokeWidth={6} />
+        </g>
+      )}
       {watch && (
         <g transform={`translate(${cx} ${cy})`}>
           <rect x={-26} y={-10} width={52} height={20} rx={6} fill="#2b2f3a" stroke={INK} strokeWidth={4} transform={`rotate(${handAng})`} />
@@ -100,11 +118,12 @@ const Arm: React.FC<ArmP> = ({ side, a, b, pal, skin, jacket, watch, t, dy = 0 }
   );
 };
 
-export const Hero: React.FC<DuranProps & { hpal?: HeroPal }> = (p) => {
+export const Hero: React.FC<DuranProps & { hpal?: HeroPal; mate?: boolean; cap?: boolean }> = (p) => {
   const {
     t, x, y, s = 1, face = 1, pose = "idle", expr = "neutral", talk = 0, puff = 0, frost = 0, burn = 0,
     squash = 0, wind = 0, bubbles = 0, rot = 0, walk = 0, opacity = 1, look = 0, hpal = HERO_DEFAULT, act = 0, shadow = true,
   } = p;
+  const mate = !!p.mate && (pose === "idle" || pose === "point" || pose === "watch");
   const pal = hpal;
   const alive = expr !== "dead" && expr !== "dizzy";
   const tk = alive ? Math.max(0, Math.min(1, talk)) : 0;
@@ -134,6 +153,10 @@ export const Hero: React.FC<DuranProps & { hpal?: HeroPal }> = (p) => {
       ra += g * (28 + 22 * nz(3, 1.2)) + tk * 10 * g;
       rb += g * (64 + 30 * nz(4, 0.9)) + tk * 14 * g;
     }
+  }
+  if (mate) {
+    la = 34 + Math.sin(t * 1.3) * 4;
+    lb = 112;
   }
   if (alive && pose === "idle") {
     la += Math.sin(t * 2.2 + 0.4) * 2;
@@ -212,9 +235,9 @@ export const Hero: React.FC<DuranProps & { hpal?: HeroPal }> = (p) => {
   const tilt = expr === "scared" || expr === "pain" || expr === "cold" ? -8 : expr === "smug" ? -4 : expr === "happy" ? -4 : 0;
   const brows =
     expr === "dead" || expr === "dizzy" ? null : (
-      <g fill={hair} stroke={INK} strokeWidth={4}>
-        <path d={`M -66 ${eyeY - 46 + up - tilt * 0.5} Q -42 ${eyeY - 60 + up} -16 ${eyeY - 44 + up + tilt * 0.5} L -18 ${eyeY - 36 + up + tilt * 0.5} Q -42 ${eyeY - 50 + up} -64 ${eyeY - 38 + up - tilt * 0.5} Z`} />
-        <path d={`M 66 ${eyeY - 46 + up - tilt * 0.5} Q 42 ${eyeY - 60 + up} 16 ${eyeY - 44 + up + tilt * 0.5} L 18 ${eyeY - 36 + up + tilt * 0.5} Q 42 ${eyeY - 50 + up} 64 ${eyeY - 38 + up - tilt * 0.5} Z`} />
+      <g fill={hair} stroke={INK} strokeWidth={5}>
+        <path d={`M -66 ${eyeY - 46 + up - tilt * 0.5} Q -42 ${eyeY - 60 + up} -16 ${eyeY - 44 + up + tilt * 0.5} L -18 ${eyeY - 32 + up + tilt * 0.5} Q -42 ${eyeY - 44 + up} -64 ${eyeY - 34 + up - tilt * 0.5} Z`} />
+        <path d={`M 66 ${eyeY - 46 + up - tilt * 0.5} Q 42 ${eyeY - 60 + up} 16 ${eyeY - 44 + up + tilt * 0.5} L 18 ${eyeY - 32 + up + tilt * 0.5} Q 42 ${eyeY - 44 + up} 64 ${eyeY - 34 + up - tilt * 0.5} Z`} />
       </g>
     );
 
@@ -282,7 +305,6 @@ export const Hero: React.FC<DuranProps & { hpal?: HeroPal }> = (p) => {
   const hipX = shift * 6;
   const legL = `M ${-36 + hipX} -170 L ${-40 + step * 26} -34`;
   const legR = `M ${36 + hipX} -170 L ${40 - step * 26} -34`;
-  const tuft = wind * 30 + Math.sin(t * (wind ? 20 : 2)) * (wind ? 12 : 3) + headRot * 1.5;
 
   const Boot = ({ bx }: { bx: number }) => (
     <g transform={`translate(${bx} 0)`}>
@@ -331,6 +353,14 @@ export const Hero: React.FC<DuranProps & { hpal?: HeroPal }> = (p) => {
               <ellipse cx={0} cy={-378} rx={92 * tw} ry={26} fill={mix(pal.pants, "#5a7a9a", 0.4)} stroke={INK} strokeWidth={6} />
               <path d={`M ${-70 * tw} -386 q 70 -14 140 0`} stroke={lt(mix(pal.pants, "#5a7a9a", 0.4), 0.3)} strokeWidth={4} fill="none" />
               <path d={`M ${-30} -400 l 0 26 M 30 -400 l 0 26`} stroke={dk(pack, 0.35)} strokeWidth={8} />
+              {/* termo en el bolsillo lateral */}
+              <g transform={`translate(${112 * tw} -250) rotate(8) scale(0.85)`}>
+                <rect x={-17} y={-92} width={34} height={110} rx={10} fill="#d9dee6" stroke={INK} strokeWidth={5} />
+                <rect x={-9} y={-84} width={6} height={94} rx={3} fill="#ffffff" opacity={0.8} />
+                <rect x={-19} y={-112} width={38} height={24} rx={7} fill="#2b2f3a" stroke={INK} strokeWidth={5} />
+                <rect x={-12} y={-124} width={24} height={14} rx={4} fill="#2b2f3a" stroke={INK} strokeWidth={4} />
+              </g>
+              <rect x={84 * tw} y={-262} width={44} height={64} rx={12} fill={dk(pack, 0.12)} stroke={INK} strokeWidth={5} />
             </g>
             {/* campera */}
             <g transform={`translate(0 ${upDy * 0.6})`}>
@@ -391,7 +421,7 @@ export const Hero: React.FC<DuranProps & { hpal?: HeroPal }> = (p) => {
               <rect x={-18} y={-384} width={36} height={30} fill={dk(skin, 0.12)} />
               <rect x={-18} y={-370} width={36} height={14} fill={dk(skin, 0.28)} opacity={0.7} />
             </g>
-            <Arm side={-1} a={la + (pose === "flail" ? flap : 0)} b={lb} pal={pal} skin={skin} jacket={jacket} t={t} dy={upDy} />
+            <Arm side={-1} a={la + (pose === "flail" ? flap : 0)} b={lb} pal={pal} skin={skin} jacket={jacket} t={t} dy={upDy} mate={mate} />
             <Arm side={1} a={ra + flap} b={rb} pal={pal} skin={skin} jacket={jacket} watch t={t} dy={upDy} />
             {/* cabeza */}
             <g transform={`translate(${jit} ${headDy}) rotate(${headRot} 0 -372)`}>
@@ -411,38 +441,48 @@ export const Hero: React.FC<DuranProps & { hpal?: HeroPal }> = (p) => {
               <path d={`M ${hrx * 0.55} ${hy - 70} C ${hrx * 1.05} ${hy - 30}, ${hrx * 0.95} ${hy + 70}, ${hrx * 0.3} ${hy + hry - 4} C ${hrx * 0.8} ${hy + 60}, ${hrx * 0.85} ${hy - 20}, ${hrx * 0.55} ${hy - 70} Z`} fill={dk(skin, 0.14)} opacity={0.8} />
               <ellipse cx={-hrx * 0.55} cy={hy - 40} rx={22} ry={30} fill={lt(skin, 0.4)} opacity={0.35} />
               <path d={`M -26 ${hy + hry - 14} q 26 10 52 0`} stroke={dk(skin, 0.22)} strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.7} />
-              {/* pelo */}
-              <path
-                d={`M ${-hrx - 8} ${hy - 20} C ${-hrx - 20} ${hy - 150}, ${-40} ${hy - 190}, 10 ${hy - 175} C ${60} ${hy - 200}, ${hrx + 30} ${hy - 150}, ${hrx + 8} ${hy - 20} C ${hrx - 10} ${hy - 70}, ${hrx - 40} ${hy - 90}, ${40} ${hy - 96} L 22 ${hy - 70} L 0 ${hy - 96} L -30 ${hy - 72} L -50 ${hy - 98} C ${-hrx + 30} ${hy - 90}, ${-hrx + 4} ${hy - 70}, ${-hrx - 8} ${hy - 20} Z`}
-                fill={hair}
-                stroke={INK}
-                strokeWidth={6}
-                strokeLinejoin="round"
-              />
-              <path d={`M ${-hrx - 6} ${hy - 24} l 4 34 l 12 -30 Z M ${hrx + 6} ${hy - 24} l -4 34 l -12 -30 Z`} fill={hair} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
-              <path
-                d={`M -10 ${hy - 172} C ${-20 + tuft * 0.3} ${hy - 250}, ${40 + tuft} ${hy - 270}, ${78 + tuft} ${hy - 230} C ${50 + tuft * 0.7} ${hy - 238}, ${30} ${hy - 214}, ${24} ${hy - 176} Z`}
-                fill={hair}
-                stroke={INK}
-                strokeWidth={6}
-              />
-              <g stroke={dk(hair, 0.45)} strokeWidth={3.5} fill="none" strokeLinecap="round">
-                <path d={`M -70 ${hy - 120} q 20 -30 50 -36`} />
-                <path d={`M 20 ${hy - 160} q 34 4 54 34`} />
-                <path d={`M -86 ${hy - 70} q 4 -30 22 -50`} />
-                <path d={`M 84 ${hy - 70} q -2 -30 -18 -50`} />
+              {/* barba de tres días */}
+              <defs>
+                <clipPath id="heroFace">
+                  <path d={`M ${-hrx} ${hy - 10} C ${-hrx} ${hy - hry * 1.25}, ${hrx} ${hy - hry * 1.25}, ${hrx} ${hy - 10} C ${hrx} ${hy + hry * 0.75}, ${hrx * 0.45} ${hy + hry}, 0 ${hy + hry} C ${-hrx * 0.45} ${hy + hry}, ${-hrx} ${hy + hry * 0.75}, ${-hrx} ${hy - 10} Z`} />
+                </clipPath>
+              </defs>
+              <g clipPath="url(#heroFace)">
+                <path d={`M ${-hrx} ${hy + 50} Q ${-hrx * 0.62} ${hy + 64} ${-34} ${hy + 60} Q 0 ${hy + 52} 34 ${hy + 60} Q ${hrx * 0.62} ${hy + 64} ${hrx} ${hy + 50} L ${hrx} ${hy + hry + 10} L ${-hrx} ${hy + hry + 10} Z`} fill={mix(skin, hair, 0.28)} opacity={0.5} />
+                <path d={`M -30 ${hy + 52} Q 0 ${hy + 42} 30 ${hy + 52} Q 0 ${hy + 50} -30 ${hy + 52} Z`} fill={mix(skin, hair, 0.35)} opacity={0.5} />
               </g>
-              <path d={`M -50 ${hy - 150} q 30 -22 60 -16`} stroke={lt(hair, 0.35)} strokeWidth={7} fill="none" strokeLinecap="round" />
-              <path d={`M 30 ${hy - 228} q 20 -10 34 2`} stroke={lt(hair, 0.35)} strokeWidth={5} fill="none" strokeLinecap="round" />
+              {/* rulos que asoman por los costados */}
+              {[-1, 1].map((sd) => (
+                <g key={`rulo${sd}`} fill={hair} stroke={INK} strokeWidth={4.5}>
+                  {[[-62, 15], [-44, 14], [-27, 12]].map(([dy, r], i) => (
+                    <circle key={i} cx={sd * (hrx + 2 - i * 3)} cy={hy + dy} r={r} />
+                  ))}
+                </g>
+              ))}
               {eyes}
               {brows}
+              {(p.cap ?? true) ? (
+                <g>
+                  {/* gorra con visera */}
+                  <path d={`M ${-hrx - 10} ${hy - 60} C ${-hrx - 8} ${hy - 182}, ${hrx + 8} ${hy - 182}, ${hrx + 10} ${hy - 60} Q 0 ${hy - 76} ${-hrx - 10} ${hy - 60} Z`} fill="#2b3a67" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+                  <path d={`M ${hrx * 0.3} ${hy - 160} C ${hrx * 0.9} ${hy - 148}, ${hrx + 8} ${hy - 110}, ${hrx + 9} ${hy - 64} Q ${hrx * 0.6} ${hy - 70} ${hrx * 0.32} ${hy - 72} Z`} fill="#1f2b52" opacity={0.8} />
+                  <path d={`M 0 ${hy - 164} L 0 ${hy - 74}`} stroke="#1f2b52" strokeWidth={4} />
+                  <path d={`M ${-hrx * 0.5} ${hy - 150} q ${hrx * 0.25} -18 ${hrx * 0.5} -12`} stroke="#5a6aa8" strokeWidth={7} fill="none" strokeLinecap="round" />
+                  <ellipse cx={0} cy={hy - 166} rx={13} ry={7} fill="#e8392f" stroke={INK} strokeWidth={4} />
+                  <circle cx={0} cy={hy - 112} r={22} fill="#ffffff" stroke={INK} strokeWidth={4} />
+                  <text x={0} y={hy - 102} textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={30} fill="#e8392f">B</text>
+                  {/* visera: ancha, curva y más clara arriba */}
+                  <path d={`M ${-hrx * 1.02} ${hy - 64} Q 0 ${hy - 84} ${hrx * 1.02} ${hy - 64} Q ${hrx * 1.12} ${hy - 50} ${hrx * 0.9} ${hy - 40} Q 0 ${hy - 20} ${-hrx * 0.9} ${hy - 40} Q ${-hrx * 1.12} ${hy - 50} ${-hrx * 1.02} ${hy - 64} Z`} fill="#3d4f8f" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+                  <path d={`M ${-hrx * 0.86} ${hy - 44} Q 0 ${hy - 25} ${hrx * 0.86} ${hy - 44} Q 0 ${hy - 33} ${-hrx * 0.86} ${hy - 44} Z`} fill="#1a2446" />
+                  <path d={`M ${-hrx * 0.78} ${hy - 62} Q 0 ${hy - 78} ${hrx * 0.78} ${hy - 62}`} stroke="#6a7cc0" strokeWidth={4} fill="none" strokeDasharray="9 7" />
+                  <path d={`M ${-hrx * 0.6} ${hy - 58} Q ${-hrx * 0.2} ${hy - 68} ${hrx * 0.1} ${hy - 66}`} stroke="#8a9ad6" strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.7} />
+                </g>
+              ) : (
+                <path d={`M ${-hrx - 8} ${hy - 20} C ${-hrx - 20} ${hy - 150}, ${-40} ${hy - 190}, 10 ${hy - 175} C ${60} ${hy - 200}, ${hrx + 30} ${hy - 150}, ${hrx + 8} ${hy - 20} C ${hrx - 10} ${hy - 70}, ${hrx - 40} ${hy - 90}, ${40} ${hy - 96} L 0 ${hy - 96} L -50 ${hy - 98} C ${-hrx + 30} ${hy - 90}, ${-hrx + 4} ${hy - 70}, ${-hrx - 8} ${hy - 20} Z`} fill={hair} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+              )}
               {/* nariz */}
               <path d={`M -6 ${hy + 20} Q 6 ${hy + 14} 14 ${hy + 28} Q 10 ${hy + 40} -4 ${hy + 38}`} fill={dk(skin, 0.12)} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
               <circle cx={2} cy={hy + 24} r={3} fill="#fff" opacity={0.7} />
-              {/* pecas */}
-              {[[-58, 30], [-48, 40], [-66, 42], [52, 30], [62, 40]].map(([a, b], i) => (
-                <circle key={i} cx={a} cy={hy + b} r={3.2} fill={dk(skin, 0.35)} />
-              ))}
               {/* rubor suave */}
               <ellipse cx={-60} cy={hy + 52} rx={18 + 10 * puff} ry={10 + 6 * puff} fill="#ff8d8d" opacity={0.18 + 0.4 * puff + (expr === "happy" || expr === "smug" ? 0.25 : 0)} />
               <ellipse cx={56} cy={hy + 64} rx={14 + 10 * puff} ry={8 + 6 * puff} fill="#ff8d8d" opacity={0.14 + 0.4 * puff + (expr === "happy" || expr === "smug" ? 0.2 : 0)} />

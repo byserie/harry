@@ -287,6 +287,7 @@ export const SURF: Record<string, Surface> = {
   mercurioDia: { skyA: "#05060d", skyB: "#0c0e1e", skyC: "#1a1c32", ground: "#9b9894", groundB: "#6e6b67", rock: "#6a6763", hill: "#85827e", far: "#5c5a58", sun: { r: 120, c: "#fff8d6", x: 0.82, y: 0.2 }, stars: true },
   mercurioNoche: { skyA: "#02030a", skyB: "#070a18", skyC: "#0f1328", ground: "#3d4150", groundB: "#262935", rock: "#2a2d38", hill: "#30333f", far: "#22252f", stars: true },
   venus: { skyA: "#9a5a16", skyB: "#d8902e", skyC: "#f5c25a", ground: "#7a4318", groundB: "#55290c", rock: "#5a2c0e", hill: "#6e3a14", far: "#a8682a", haze: "#f6c25a", dust: "#ffcf6a" },
+  atardecer: { skyA: "#5a3a8a", skyB: "#ff8a5a", skyC: "#ffd27a", ground: "#5a8a3a", groundB: "#3f6a2a", rock: "#6a5a5a", hill: "#7a6a8a", far: "#b07a8a", sun: { r: 70, c: "#ffe9a8", x: 0.7, y: 0.6 }, dust: "#ffe0a0" },
   tierra: { skyA: "#4aa6ff", skyB: "#8fd0ff", skyC: "#d8f2ff", ground: "#5cbf5a", groundB: "#3f9a45", rock: "#8a8f96", hill: "#7ccf6e", far: "#9cc9d8", sun: { r: 50, c: "#fff4a3", x: 0.15, y: 0.18 } },
 };
 
