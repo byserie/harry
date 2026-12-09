@@ -5,7 +5,7 @@ import { Pistola, Rifle } from "../twd/weapons";
 import { Camion } from "../twd4/sets5";
 import { Alexandria } from "../twd5/sets6";
 import { C, Card, RED, W, hide, showAt } from "../twd3/kit";
-import { Katana, Negro } from "../twd3/sets4";
+import { Katana } from "../twd3/sets4";
 import { Bate } from "../twd6/sets7";
 import { Ataud, Tigre } from "./sets8";
 import data from "../data/w7c16.audio.json";
@@ -155,16 +155,18 @@ const scenes: Record<string, SceneSpec> = {
   },
   i: {
     bg: ({ t }) => <Alexandria t={t} gate={1} />,
-    fx: ({ t }) => <W><Tigre x={360} t={t} /></W>,
+    fx: ({ t }) => <W><Tigre x={360} t={t} roar={t > w("i", "shiva") && t < w("i", "shiva") + 1} /></W>,
     chars: [
-      C("ezequiel", "Ezequiel", 820, [{ t: 0, expr: "surprise" }, { t: w("i", "shiva"), expr: "sadness" }], { facing: -1 }),
-      C("salv1", "", 1000, [{ t: 0, walk: 1150, run: true, dur: 1 }]),
+      C("ezequiel", "Ezequiel", 820, [{ t: 0, expr: "focus" }, { t: w("i", "shiva"), expr: "joy" }], { facing: -1 }),
+      C("negan", "Negan", 1000, [{ t: 0, expr: "anger" }, hide(w("i", "shiva"))], { facing: -1, holding: () => <Bate /> }),
+      C("salv1", "", 900, [{ t: 0, walk: 1150, run: true, dur: 1 }]),
     ],
-    sfx: [{ t: w("i", "pantalla"), s: "boom", v: 0.4 }],
+    sfx: [{ t: w("i", "shiva"), s: "roar", v: 0.7 }],
     overlay: ({ t }) => (
       <>
-        <Negro t={t} t0={w("i", "shiva") + 0.2} t1={D("i") + 0.3} />
-        <Card t={t} t0={0.2} t1={w("i", "shiva")} text="🏃 *LOS SALVADORES HUYEN*" />
+        <Card t={t} t0={0.2} t1={w("i", "negan") - 0.2} text="🏃 *LOS SALVADORES HUYEN*" />
+        <Card t={t} t0={w("i", "negan") - 0.2} t1={w("i", "shiva") - 0.2} text="😡 *EL PLAN DE NEGAN SALIÓ MAL*" color={RED} />
+        <Card t={t} t0={w("i", "shiva") - 0.2} t1={D("i") + 0.2} text="🐯 *SHIVA RUGE*" />
       </>
     ),
   },
