@@ -11,3 +11,4 @@ out
 public/audio/*.wav
 __pycache__/
 public/audio/edits/
+*.tmp.mp4
