@@ -11,6 +11,7 @@ import { Arena, Calderas, CalleTrampas, CuartoTortura, DeptoGob, Foso, MuroWoodb
 import { Celdas } from "../twd3/sets4";
 import { Cabana, CasaCampo, Depto, Funeraria, Super, Terminus, Tunel, Vias } from "../twd4/sets5";
 import { Barrio } from "./sets3";
+import { CampSusu, Cementerio as Cementerio9, Frontera, LagoHelado, Museo, Nieve, Puente as Puente9 } from "../twd9/sets10";
 import { Alcantarilla as Alcantarilla8, CampoBatalla, Enfermeria, Llamas, Pantano as Pantano8 } from "../twd8/sets9";
 import { Basural, CasitaCarol, CeldaOscura, Feria, Oceanside, Reino, Santuario, SantuarioHall, Tigre, Trono } from "../twd7/sets8";
 import { BaseAntenas, Callejon, Cantera, CabanaEastman, CasaRodante, ClaroNegan, Hilltop, Lago, Matadero, Farmacia, PasilloBase } from "../twd6/sets7";
@@ -64,6 +65,14 @@ const BG: Record<string, React.FC> = {
   oceanNoche: () => <Oceanside t={1} night fireworks={1} />,
   basural: () => <Basural t={1} pit />,
   feria: () => <Feria t={1} />,
+  museo: () => <Museo t={1} crack={1} />,
+  puente9: () => <Puente9 t={1} />,
+  puenteBoom: () => <Puente9 t={1} boom={1} />,
+  susu: () => <CampSusu t={1} />,
+  nieve: () => <Nieve t={1} storm={0.6} />,
+  lago: () => <LagoHelado t={1} crack={1} />,
+  frontera: () => <Frontera t={1} />,
+  cementerio9: () => <Cementerio9 t={1} />,
   cloaca8: () => <Alcantarilla8 t={1} />,
   pantano8: () => <Pantano8 t={1} />,
   enfermeria: () => <Enfermeria t={1} dark />,
@@ -466,6 +475,46 @@ export const MiniaturaTWDT8: React.FC = () => (
       <div style={{ fontSize: 150, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 8</div>
       <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
       <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>La guerra total contra Negan ⚔️</div>
+    </div>
+  </AbsoluteFill>
+);
+
+export const TWD9_COVERS: TwdCover[] = [
+  { s: "T9", cap: "CAP 1", l1: "QUIEREN", l2: "a Maggie muerta 🪦", c1: "#ff4a4a", bg: "cementerio9", a: { who: "maggie6", pose: "angry", expr: "anger" }, b: { who: "gregory", pose: "cower", expr: "surprise" } },
+  { s: "T9", cap: "CAP 2", l1: "EL", l2: "PUENTE 🌉", c1: "#ffb03a", bg: "puente9", a: { who: "aaron", pose: "cower", expr: "surprise" }, b: { who: "enid", pose: "point", expr: "focus" } },
+  { s: "T9", cap: "CAP 3", l1: "¿QUIÉN", l2: "MANDA? ❓", c1: "#ff4a4a", bg: "puente9", a: { who: "rick5", pose: "think", expr: "focus" }, b: { who: "daryl7", pose: "crossed", expr: "anger" } },
+  { s: "T9", cap: "CAP 4", l1: "RICK vs", l2: "DARYL 👊", c1: "#ffb03a", bg: "bosque", a: { who: "rick5", pose: "angry", expr: "anger" }, b: { who: "daryl7", pose: "angry", expr: "anger" } },
+  { s: "T9", cap: "CAP 5", l1: "ADIÓS", l2: "RICK 🚁", c1: "#ff4a4a", bg: "puenteBoom", a: { who: "rick5", pose: "point", expr: "focus" }, b: { who: "judith", pose: "wave", expr: "joy" } },
+  { s: "T9", cap: "CAP 6", l1: "SEIS AÑOS", l2: "DESPUÉS ⏩", c1: "#6ad0ff", bg: "alexandria", a: { who: "judith", pose: "point", expr: "joy" }, b: { who: "magna", pose: "stand", expr: "neutral" } },
+  { s: "T9", cap: "CAP 7", l1: "DARYL", l2: "solo 🐕", c1: "#7dff9a", bg: "bosque", a: { who: "daryl9", pose: "sad", expr: "sadness" }, b: { who: "carol9", pose: "wave", expr: "joy" } },
+  { s: "T9", cap: "CAP 8", l1: "LOS MUERTOS", l2: "HABLAN 😱", c1: "#ff4a4a", bg: "cementerio9", a: { who: "jesus", pose: "surprised", expr: "surprise" }, b: { who: "susu", pose: "stand", expr: "neutral" } },
+  { s: "T9", cap: "CAP 9", l1: "NEGAN", l2: "se escapó 🔓", c1: "#ffb03a", bg: "alexandria", a: { who: "negan9", pose: "wave", expr: "joy" }, b: { who: "lydia", pose: "cower", expr: "surprise" } },
+  { s: "T9", cap: "CAP 10", l1: "LLEGÓ", l2: "ALFA 💀", c1: "#ff4a4a", bg: "hilltop", a: { who: "alpha", pose: "point", expr: "anger" }, b: { who: "daryl9", pose: "stand", expr: "focus" } },
+  { s: "T9", cap: "CAP 11", l1: "HENRY,", l2: "atrapado ⛓️", c1: "#ff4a4a", bg: "susu", a: { who: "henry9", pose: "armsUp", expr: "surprise" }, b: { who: "alpha", pose: "point", expr: "anger" } },
+  { s: "T9", cap: "CAP 12", l1: "DARYL vs", l2: "BETA 💥", c1: "#ffb03a", bg: "bosque", a: { who: "daryl9", pose: "angry", expr: "anger" }, b: { who: "beta", pose: "angry", expr: "anger" } },
+  { s: "T9", cap: "CAP 13", l1: "ALFA EN", l2: "LA FERIA 🎡", c1: "#ff7ab8", bg: "feria", a: { who: "alpha", pose: "crossed", expr: "neutral" }, b: { who: "henry9", pose: "cheer", expr: "joy" } },
+  { s: "T9", cap: "CAP 14", l1: "EL SECRETO", l2: "de Michonne ❌", c1: "#ff4a4a", bg: "alexandria", a: { who: "michonne", pose: "sad", expr: "sadness" }, b: { who: "jocelyn", pose: "wave", expr: "joy" } },
+  { s: "T9", cap: "CAP 15", l1: "LA", l2: "FRONTERA 🚫", c1: "#ff4a4a", bg: "frontera", a: { who: "alpha", pose: "point", expr: "anger" }, b: { who: "carol9", pose: "sad", expr: "sadness" } },
+  { s: "T9", cap: "CAP 16", l1: "LA", l2: "TORMENTA ❄️", c1: "#6ad0ff", bg: "nieve", a: { who: "negan9", pose: "hold", expr: "focus" }, b: { who: "judith", pose: "cower", expr: "sleep" } },
+];
+
+export const MiniaturaTWDT9: React.FC = () => (
+  <AbsoluteFill style={{ background: "#0a0a10", overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: -200, top: -620, width: 1080, height: 1920, scale: "1.3", transformOrigin: "0 0" }}>
+      <CampSusu t={1} />
+    </div>
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(10,10,16,0.95) 0%, rgba(10,10,16,0.6) 45%, rgba(10,10,16,0) 75%)" }} />
+    <div style={{ position: "absolute", left: 520, top: -360, width: 1080, height: 1920, scale: "0.72", transformOrigin: "0 0" }}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <Figure who="daryl9" x={420} y={1560} scale={2.3} facing={1} pose={POSES.point(8)} expression="focus" showName={false} />
+        <Figure who="alpha" x={900} y={1560} scale={2.3} facing={-1} pose={POSES.crossed(12)} expression="anger" showName={false} />
+      </svg>
+    </div>
+    <div style={{ position: "absolute", left: 30, top: 34, fontFamily: FONT, fontWeight: 700, lineHeight: 0.92 }}>
+      <div style={{ fontSize: 58, color: "#e8e8e8", ...stroke(12), letterSpacing: 3 }}>THE WALKING DEAD</div>
+      <div style={{ fontSize: 150, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 9</div>
+      <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
+      <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>Adiós Rick y llegan los Susurradores 🎭</div>
     </div>
   </AbsoluteFill>
 );
