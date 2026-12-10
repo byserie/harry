@@ -1,7 +1,7 @@
 #!/bin/bash
 # Cola maestra: termina T4 y luego T5..T11 en orden.
 cd "$(dirname "$0")/.."
-while kill -0 9219 2>/dev/null || kill -0 8071 2>/dev/null; do sleep 60; done
+scripts/compile_twd_wide.sh 4 > /tmp/claude-0/wide4.log 2>&1 || scripts/compile_twd_wide.sh 4 > /tmp/claude-0/wide4.log 2>&1
 scripts/temporada_repo.sh 4 && scripts/video_largo.sh 4 && [ $(find temporada-4 -name '*.mp4' -size +99M | wc -l) -eq 0 ] && {
   git add temporada-4
   git -c user.name="Pelis en 5 Minutos" -c user.email="noreply@example.com" commit -qm "Temporada 4: capítulos, portadas, textos y video largo
