@@ -4,7 +4,8 @@ set -e
 cd "$(dirname "$0")/.."
 S=${1:?temporada}; D=temporada-$S
 mkdir -p $D/capitulos $D/portadas $D/video-largo
-for c in $(seq 1 16); do
+N=$(ls src/data/w${S}c*.audio.json | wc -l)
+for c in $(seq 1 $N); do
   n=$(printf %02d $c); src=out/twd$S/twd-t$S-cap$c.mp4; dst=$D/capitulos/capitulo-$n.mp4
   [ -s $src ] || { echo "falta $src"; continue; }
   if [ ! -s $dst ]; then

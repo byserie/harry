@@ -7,7 +7,8 @@ mkdir -p $O
 ENC="-c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -ar 48000 -ac 2"
 R() { [ -s "$2" ] && return 0; rm -rf /tmp/remotion-*; npx remotion render $1 $2.tmp.mp4 --codec=h264 --crf=18 --concurrency=4 --frames=$3 > /tmp/claude-0/W$S-$1.log 2>&1; mv $2.tmp.mp4 $2; }
 : > $O/list.txt
-for c in $(seq 1 16); do
+N=$(ls src/data/w${S}c*.audio.json | wc -l)
+for c in $(seq 1 $N); do
   FR=$(python3 - $c $S <<'P'
 import json,sys
 c=int(sys.argv[1]); d=json.load(open(f'src/data/w{sys.argv[2]}c{c}.audio.json'))
