@@ -1,0 +1,64 @@
+{
+ "id": "w11c20",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Daryl encontró a Leah… y tuvo que pelear con ella.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 20",
+ "_hook": "Daryl encontró a Leah… y tuvo que pelear con ella.",
+ "_q": "¿Daryl hizo lo correcto? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Lance amenazó a Maggie. Ahora Daryl busca a los chicos y encuentra a Leah."
+  },
+  {
+   "id": "b",
+   "text": "Leah trabaja para Lance ahora. Es la nueva cazadora."
+  },
+  {
+   "id": "c",
+   "text": "Leah le dice a Daryl: yo cuido a los chicos. Tenés que entregarte."
+  },
+  {
+   "id": "d",
+   "text": "Daryl no puede creerlo. Le dice: vos no sos así."
+  },
+  {
+   "id": "e",
+   "text": "Leah apunta a Daryl. Daryl apunta a Leah."
+  },
+  {
+   "id": "f",
+   "text": "Pelean en el bosque. Los dos saben lo que quieren."
+  },
+  {
+   "id": "g",
+   "text": "Daryl gana. Leah cae. Pantalla negra."
+  },
+  {
+   "id": "h",
+   "text": "Daryl se queda solo, con su perro. Triste."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Carol llega a la Commonwealth. Pide ver a Pamela."
+  },
+  {
+   "id": "j",
+   "text": "Carol le cuenta a Pamela lo que Lance hizo. Pamela no sabía."
+  },
+  {
+   "id": "k",
+   "text": "Pamela se enoja con Lance. Le quita el poder."
+  },
+  {
+   "id": "l",
+   "text": "Lance huye. Pero se lleva un secreto."
+  },
+  {
+   "id": "m",
+   "text": "Daryl mira el camino. (pausa) Sabe dónde están los chicos."
+  }
+ ]
+}

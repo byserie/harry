@@ -1,0 +1,64 @@
+{
+ "id": "w11c18",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "La Commonwealth tomó Alexandria… y se llevó a los chicos.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 18",
+ "_hook": "La Commonwealth tomó Alexandria… y se llevó a los chicos.",
+ "_q": "¿Pamela es peor que Negan? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, la ciudad explotó. Ahora Lance y sus soldados llegan a Alexandria y Hilltop."
+  },
+  {
+   "id": "b",
+   "text": "Lance dice: ahora todo esto es de la Commonwealth."
+  },
+  {
+   "id": "c",
+   "text": "Arrestan a Maggie, Gabriel, Aaron y otros. Los llevan presos a un campo."
+  },
+  {
+   "id": "d",
+   "text": "Carol y Daryl se escapan. Nadie sabe dónde están."
+  },
+  {
+   "id": "e",
+   "text": "Los chicos se quedan solos. Judith, RJ, Coco y Hershel."
+  },
+  {
+   "id": "f",
+   "text": "Los soldados se llevan a los chicos a otro lugar. Para usarlos."
+  },
+  {
+   "id": "g",
+   "text": "Judith grita. Pero no puede hacer nada."
+  },
+  {
+   "id": "h",
+   "text": "En el campo, los presos trabajan sin parar. Comen poco."
+  },
+  {
+   "id": "i",
+   "text": "Maggie se pone de pie y le dice a todos: no nos van a romper."
+  },
+  {
+   "id": "j",
+   "text": "Mientras tanto, Negan y Annie se esconden. Pero los atrapan también."
+  },
+  {
+   "id": "k",
+   "text": "Negan termina en el campo, junto a Maggie."
+  },
+  {
+   "id": "l",
+   "text": "Maggie lo mira. Por primera vez, están del mismo lado."
+  },
+  {
+   "id": "m",
+   "text": "Lance sonríe. (pausa) Cree que ganó."
+  }
+ ]
+}

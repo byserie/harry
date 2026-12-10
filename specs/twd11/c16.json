@@ -1,0 +1,64 @@
+{
+ "id": "w11c16",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Hubo un accidente con el hijo de Pamela… y culparon a Eugene.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 16",
+ "_hook": "Hubo un accidente con el hijo de Pamela… y culparon a Eugene.",
+ "_q": "¿Eugene es culpable? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, la ciudad se puso nerviosa. Ahora Sebastian va a un depósito con Eugene."
+  },
+  {
+   "id": "b",
+   "text": "Sebastian quiere encontrar un tesoro escondido. Obliga a Eugene a ayudarlo."
+  },
+  {
+   "id": "c",
+   "text": "Adentro del depósito hay muertos encerrados."
+  },
+  {
+   "id": "d",
+   "text": "Sebastian abre una puerta sin querer. Los muertos salen."
+  },
+  {
+   "id": "e",
+   "text": "Eugene intenta ayudar. Pero Sebastian cae. Pantalla negra."
+  },
+  {
+   "id": "f",
+   "text": "Eugene vuelve solo. Le cuenta a todos lo que pasó."
+  },
+  {
+   "id": "g",
+   "text": "Pamela llora. Su hijo ya no está."
+  },
+  {
+   "id": "h",
+   "text": "Pamela le dice a Lance: quiero un culpable."
+  },
+  {
+   "id": "i",
+   "text": "Lance arresta a Eugene. Dice que fue él."
+  },
+  {
+   "id": "j",
+   "text": "Max llora. Sabe que Eugene no lo hizo."
+  },
+  {
+   "id": "k",
+   "text": "Ezequiel, Yumiko y Princess quieren ayudar a Eugene."
+  },
+  {
+   "id": "l",
+   "text": "Yumiko le dice: voy a ser tu abogada."
+  },
+  {
+   "id": "m",
+   "text": "Eugene, en la celda, mira por la ventana. (pausa) Lo van a juzgar."
+  }
+ ]
+}

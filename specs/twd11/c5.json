@@ -1,0 +1,64 @@
+{
+ "id": "w11c5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Daryl cayó en manos de los Segadores… y encontró a alguien de su pasado.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 5",
+ "_hook": "Daryl cayó en manos de los Segadores… y encontró a alguien de su pasado.",
+ "_q": "¿Leah es buena o mala? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, llegaron a la Commonwealth. Ahora Aaron, Carol, Lydia y Jerry van al viejo Hilltop."
+  },
+  {
+   "id": "b",
+   "text": "Hilltop está en ruinas. Solo queda ceniza."
+  },
+  {
+   "id": "c",
+   "text": "Un Segador los ataca. Lo capturan. Aaron lo interroga, muy enojado."
+  },
+  {
+   "id": "d",
+   "text": "Carol lo convence de hablar. El Segador les dice: hay una base. Se llama Meridian."
+  },
+  {
+   "id": "e",
+   "text": "Mientras tanto, Daryl es capturado por los Segadores. Lo llevan a Meridian."
+  },
+  {
+   "id": "f",
+   "text": "En Meridian vive Pope, el jefe de los Segadores. Es un hombre loco y violento."
+  },
+  {
+   "id": "g",
+   "text": "Ahí, Daryl ve a una mujer. Se llama Leah. Daryl la conoce."
+  },
+  {
+   "id": "h",
+   "text": "Leah vivió con Daryl en el bosque, cuando él buscaba a Rick. Fue su pareja."
+  },
+  {
+   "id": "i",
+   "text": "Leah le dice: ¿qué hacés acá? Daryl le miente a Pope para salvarse."
+  },
+  {
+   "id": "j",
+   "text": "Pope pone a prueba a Daryl. Le dice: si nos traicionás, te quemamos."
+  },
+  {
+   "id": "k",
+   "text": "Aaron se calma. Le perdona la vida al Segador."
+  },
+  {
+   "id": "l",
+   "text": "Carol le dice a Lydia: no todos los malos son malos."
+  },
+  {
+   "id": "m",
+   "text": "Daryl mira a Leah. (pausa) No sabe si confiar en ella."
+  }
+ ]
+}

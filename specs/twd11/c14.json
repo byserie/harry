@@ -1,0 +1,64 @@
+{
+ "id": "w11c14",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El hijo de Pamela robó medicinas… y nadie lo castigó.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 14",
+ "_hook": "El hijo de Pamela robó medicinas… y nadie lo castigó.",
+ "_q": "¿Sebastian es el peor? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Aaron y Gabriel escaparon. Ahora en la Commonwealth, Sebastian hace de las suyas."
+  },
+  {
+   "id": "b",
+   "text": "Sebastian roba medicinas del hospital. Para él y sus amigos."
+  },
+  {
+   "id": "c",
+   "text": "Ezequiel descubre que faltan medicinas. Hay gente enferma que las necesita."
+  },
+  {
+   "id": "d",
+   "text": "Ezequiel se queja con los jefes. Pero le dicen: no te metas."
+  },
+  {
+   "id": "e",
+   "text": "Max encuentra pruebas: Sebastian tiene un depósito secreto lleno de cosas robadas."
+  },
+  {
+   "id": "f",
+   "text": "Eugene, Max, Yumiko y Princess hacen un plan para mostrarle al mundo la verdad."
+  },
+  {
+   "id": "g",
+   "text": "Princess se disfraza y entra a una fiesta de Sebastian. Graba todo."
+  },
+  {
+   "id": "h",
+   "text": "Sebastian la descubre. Se enoja. Pero Princess escapa."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Daryl y Carol hablan en un banco."
+  },
+  {
+   "id": "j",
+   "text": "Carol le dice: estoy jugando el juego de Lance. Pero voy a ganar."
+  },
+  {
+   "id": "k",
+   "text": "Daryl confía en Carol. Siempre lo hizo."
+  },
+  {
+   "id": "l",
+   "text": "Max sube el video a todos los parlantes de la ciudad."
+  },
+  {
+   "id": "m",
+   "text": "Todos escuchan la verdad. (pausa) Pamela está furiosa."
+  }
+ ]
+}

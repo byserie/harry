@@ -1,0 +1,64 @@
+{
+ "id": "w11c13",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Aaron y Gabriel viajaron a una aldea… y era una trampa.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 13",
+ "_hook": "Aaron y Gabriel viajaron a una aldea… y era una trampa.",
+ "_q": "¿Lance es el verdadero villano? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Pamela visitó Hilltop. Ahora Lance manda a Aaron y Gabriel en una misión."
+  },
+  {
+   "id": "b",
+   "text": "Tienen que ir a Riverbend, una aldea al lado de un río. Algo raro pasa ahí."
+  },
+  {
+   "id": "c",
+   "text": "En Riverbend vive un grupo extraño, los Señores de la Guerra."
+  },
+  {
+   "id": "d",
+   "text": "El jefe de los Señores de la Guerra es Toby. Sonríe pero no es bueno."
+  },
+  {
+   "id": "e",
+   "text": "Toby los recibe con una cena. Pero Aaron siente que algo anda mal."
+  },
+  {
+   "id": "f",
+   "text": "De pronto, encierran a Aaron y Gabriel. Es una trampa."
+  },
+  {
+   "id": "g",
+   "text": "Toby quiere hacer un trato con Lance. Usar a Aaron y Gabriel como rehenes."
+  },
+  {
+   "id": "h",
+   "text": "Gabriel le dice a Aaron: tenemos que salir de acá."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Lance se entera de todo. Y no hace nada."
+  },
+  {
+   "id": "j",
+   "text": "Lance quiere que los Señores de la Guerra pierdan. Pero sin ensuciarse."
+  },
+  {
+   "id": "k",
+   "text": "Aaron y Gabriel escapan de noche. Pelean con los guardias."
+  },
+  {
+   "id": "l",
+   "text": "Llegan a Alexandria, cansados. Le cuentan a Maggie todo."
+  },
+  {
+   "id": "m",
+   "text": "Maggie aprieta los dientes. (pausa) Lance los usó."
+  }
+ ]
+}

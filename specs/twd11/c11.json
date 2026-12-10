@@ -1,0 +1,64 @@
+{
+ "id": "w11c11",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Daryl y Rosita en una misión… y descubrieron un secreto.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 11",
+ "_hook": "Daryl y Rosita en una misión… y descubrieron un secreto.",
+ "_q": "¿La Commonwealth esconde algo? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, se mudaron a la Commonwealth. Ahora Daryl y Rosita salen en una misión con los soldados."
+  },
+  {
+   "id": "b",
+   "text": "Tienen que buscar a una persona desaparecida, fuera de la ciudad."
+  },
+  {
+   "id": "c",
+   "text": "En el camino encuentran pistas. Alguien se escapó de la Commonwealth a propósito."
+  },
+  {
+   "id": "d",
+   "text": "Daryl sospecha que los jefes mienten."
+  },
+  {
+   "id": "e",
+   "text": "Mientras tanto, Eugene ayuda a Max con su hermano. Su hermano es Mercer, el jefe de los soldados."
+  },
+  {
+   "id": "f",
+   "text": "Mercer protege a Max. Pero es leal a Pamela."
+  },
+  {
+   "id": "g",
+   "text": "Ezequiel descubre que en el hospital, los ricos van primero. Los pobres esperan."
+  },
+  {
+   "id": "h",
+   "text": "Ezequiel se enoja. Le dice a Tomi: esto no es justo."
+  },
+  {
+   "id": "i",
+   "text": "Daryl y Rosita encuentran a la persona. Está asustada."
+  },
+  {
+   "id": "j",
+   "text": "Les dice: la Commonwealth no es lo que parece. Hay gente que desaparece."
+  },
+  {
+   "id": "k",
+   "text": "Rosita le dice a Daryl: hay que tener cuidado."
+  },
+  {
+   "id": "l",
+   "text": "Daryl la mira serio. Volverán a la ciudad, callados."
+  },
+  {
+   "id": "m",
+   "text": "En la Commonwealth, Lance mira unos papeles. (pausa) Tiene un plan para todos."
+  }
+ ]
+}

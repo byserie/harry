@@ -1,0 +1,64 @@
+{
+ "id": "w11c17",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Eugene fue a juicio… y la ciudad explotó.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 17",
+ "_hook": "Eugene fue a juicio… y la ciudad explotó.",
+ "_q": "¿Eugene debe quedar libre? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, culparon a Eugene. Ahora empieza su juicio, frente a toda la ciudad."
+  },
+  {
+   "id": "b",
+   "text": "Pamela quiere que sea castigado. Lance tiene todo preparado."
+  },
+  {
+   "id": "c",
+   "text": "Yumiko defiende a Eugene. Dice que fue un accidente."
+  },
+  {
+   "id": "d",
+   "text": "La gente afuera grita. Muchos apoyan a Eugene."
+  },
+  {
+   "id": "e",
+   "text": "El juez decide: Eugene es culpable. Pero no lo castigan todavía."
+  },
+  {
+   "id": "f",
+   "text": "La gente se enoja. Hay peleas en la calle."
+  },
+  {
+   "id": "g",
+   "text": "Pamela cierra la ciudad. Nadie puede entrar ni salir."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Daryl ve todo. Le dice a Carol: tenemos que irnos de acá."
+  },
+  {
+   "id": "i",
+   "text": "Carol le dice: todavía no. Primero hay que ayudar a Eugene."
+  },
+  {
+   "id": "j",
+   "text": "Mercer no quiere disparar contra la gente. Duda otra vez."
+  },
+  {
+   "id": "k",
+   "text": "Rosita protege a Coco, su hija, en medio del caos."
+  },
+  {
+   "id": "l",
+   "text": "Lance aprovecha el caos para ganar poder."
+  },
+  {
+   "id": "m",
+   "text": "Pamela mira desde su balcón. (pausa) Ahora va por todos."
+  }
+ ]
+}

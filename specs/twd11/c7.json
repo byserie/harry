@@ -1,0 +1,64 @@
+{
+ "id": "w11c7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Pope quemó a su propio Segador… y Daryl tuvo que elegir.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 7",
+ "_hook": "Pope quemó a su propio Segador… y Daryl tuvo que elegir.",
+ "_q": "¿Daryl tiene que traicionar a Pope? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Connie volvió. Ahora Maggie prepara el ataque a Meridian."
+  },
+  {
+   "id": "b",
+   "text": "Maggie, Gabriel, Elijah, Negan y otros se acercan de noche a la base."
+  },
+  {
+   "id": "c",
+   "text": "Negan volvió. Dice que estaba solo en el bosque. Maggie no le cree."
+  },
+  {
+   "id": "d",
+   "text": "En Meridian, Pope castiga a un Segador por haber perdido una pelea."
+  },
+  {
+   "id": "e",
+   "text": "Pope lo empuja al fuego, frente a todos. Daryl mira, horrorizado. Pantalla negra."
+  },
+  {
+   "id": "f",
+   "text": "Pope les dice a todos: así terminan los débiles."
+  },
+  {
+   "id": "g",
+   "text": "Daryl le dice a Leah: Pope está loco. Tenemos que irnos."
+  },
+  {
+   "id": "h",
+   "text": "Leah duda. Los Segadores son su familia."
+  },
+  {
+   "id": "i",
+   "text": "Afuera, Maggie ve las luces de Meridian. Prepara a su grupo."
+  },
+  {
+   "id": "j",
+   "text": "Gabriel le dice: esta vez no hay vuelta atrás."
+  },
+  {
+   "id": "k",
+   "text": "Negan dice: yo voy primero."
+  },
+  {
+   "id": "l",
+   "text": "Daryl abre una puerta, en secreto, para que entre Maggie."
+  },
+  {
+   "id": "m",
+   "text": "Pope ve a Daryl. (pausa) Y sonríe, porque ya sabe todo."
+  }
+ ]
+}

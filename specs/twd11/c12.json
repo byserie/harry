@@ -1,0 +1,64 @@
+{
+ "id": "w11c12",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Pamela visitó Hilltop… y Maggie no la quería ahí.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 12",
+ "_hook": "Pamela visitó Hilltop… y Maggie no la quería ahí.",
+ "_q": "¿Maggie tiene razón? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Daryl descubrió un secreto. Ahora la Commonwealth ayuda a reconstruir Hilltop y Alexandria."
+  },
+  {
+   "id": "b",
+   "text": "Llegan soldados, comida y obreros. Todos parecen felices."
+  },
+  {
+   "id": "c",
+   "text": "Pero Maggie no confía. Le dice a Gabriel: esto nos va a salir caro."
+  },
+  {
+   "id": "d",
+   "text": "Pamela llega a Hilltop en persona, con sus soldados."
+  },
+  {
+   "id": "e",
+   "text": "Pamela le dice a Maggie: podemos ser amigas. Juntas somos más fuertes."
+  },
+  {
+   "id": "f",
+   "text": "Maggie le dice: Hilltop no está en venta."
+  },
+  {
+   "id": "g",
+   "text": "Mientras tanto, Negan vive en una casa lejos de todos. Se casó con una mujer. Se llama Annie."
+  },
+  {
+   "id": "h",
+   "text": "Negan trabaja en el campo. Está tranquilo. Ya no quiere pelear."
+  },
+  {
+   "id": "i",
+   "text": "Annie le dice a Negan: estoy esperando un bebé."
+  },
+  {
+   "id": "j",
+   "text": "Negan no lo puede creer. Va a ser papá."
+  },
+  {
+   "id": "k",
+   "text": "En la Commonwealth, Sebastian roba cosas y se ríe. Nadie lo para."
+  },
+  {
+   "id": "l",
+   "text": "Eugene y Max ven lo que hace Sebastian. Max graba todo."
+  },
+  {
+   "id": "m",
+   "text": "Maggie mira a Pamela irse. (pausa) Sabe que va a volver."
+  }
+ ]
+}

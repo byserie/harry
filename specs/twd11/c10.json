@@ -1,0 +1,64 @@
+{
+ "id": "w11c10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Se mudaron a la Commonwealth… y apareció un hombre peligroso.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 10",
+ "_hook": "Se mudaron a la Commonwealth… y apareció un hombre peligroso.",
+ "_q": "¿Confías en la Commonwealth? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, ganaron la guerra. Ahora todos se mudan a la Commonwealth. Es otro mundo."
+  },
+  {
+   "id": "b",
+   "text": "Hay fiestas, ropa nueva, hasta música. Es Halloween y todos se disfrazan."
+  },
+  {
+   "id": "c",
+   "text": "Carol conoce a Lance. Es el ayudante de la jefa de la Commonwealth. Sonríe mucho."
+  },
+  {
+   "id": "d",
+   "text": "Lance le dice a Carol: acá todo tiene un precio."
+  },
+  {
+   "id": "e",
+   "text": "Daryl y Rosita trabajan como soldados de la Commonwealth. Usan armaduras blancas."
+  },
+  {
+   "id": "f",
+   "text": "Daryl no se siente cómodo. No le gusta recibir órdenes."
+  },
+  {
+   "id": "g",
+   "text": "Eugene y Max hacen las paces. Empiezan a salir juntos."
+  },
+  {
+   "id": "h",
+   "text": "En la fiesta, Sebastian, el hijo de la jefa, se burla de todos."
+  },
+  {
+   "id": "i",
+   "text": "Sebastian es un chico malcriado. Hace lo que quiere porque su mamá manda."
+  },
+  {
+   "id": "j",
+   "text": "Ezequiel trabaja en el hospital. Ayuda a la gente que no tiene dinero."
+  },
+  {
+   "id": "k",
+   "text": "Pamela, la jefa, da un discurso. Todos aplauden."
+  },
+  {
+   "id": "l",
+   "text": "Carol mira a Lance y a Pamela. Sospecha algo."
+  },
+  {
+   "id": "m",
+   "text": "Lance mira a Carol. (pausa) También sospecha de ella."
+  }
+ ]
+}

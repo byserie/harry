@@ -1,0 +1,64 @@
+{
+ "id": "w11c23",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Una manada gigante entró a la Commonwealth… y todo cambió.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 23",
+ "_hook": "Una manada gigante entró a la Commonwealth… y todo cambió.",
+ "_q": "¿Pueden salvar la Commonwealth? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, rescataron a los chicos. Ahora una manada gigante entra a la Commonwealth."
+  },
+  {
+   "id": "b",
+   "text": "Pamela abre las puertas para que la gente no se vaya. Un error enorme."
+  },
+  {
+   "id": "c",
+   "text": "Los muertos entran. La gente grita y corre."
+  },
+  {
+   "id": "d",
+   "text": "Daryl, Carol, Maggie y Negan entran a la ciudad. Para ayudar."
+  },
+  {
+   "id": "e",
+   "text": "Rosita salva a Coco de un muerto. Pero algo le pasa a Rosita."
+  },
+  {
+   "id": "f",
+   "text": "Rosita tiene una herida. No le dice a nadie."
+  },
+  {
+   "id": "g",
+   "text": "Luke, el músico, se queda atrás. Le llega su final. Pantalla negra."
+  },
+  {
+   "id": "h",
+   "text": "Jules llora por Luke. Todos sufren."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Eugene y Max se refugian en un edificio."
+  },
+  {
+   "id": "j",
+   "text": "Ezequiel cuida a los heridos en el hospital."
+  },
+  {
+   "id": "k",
+   "text": "Judith se separa del grupo. Busca a Daryl."
+  },
+  {
+   "id": "l",
+   "text": "Un soldado dispara por error. Judith cae. Daryl la carga."
+  },
+  {
+   "id": "m",
+   "text": "Daryl corre con Judith en brazos. (pausa) Tiene que salvarla."
+  }
+ ]
+}

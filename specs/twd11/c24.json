@@ -1,0 +1,64 @@
+{
+ "id": "w11c24",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "El último capítulo de la serie… y un final que nadie esperaba.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 24",
+ "_hook": "El último capítulo de la serie… y un final que nadie esperaba.",
+ "_q": "¿Te gustó el final de la serie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, la manada entró. Ahora Daryl lleva a Judith al hospital. Ezequiel la opera."
+  },
+  {
+   "id": "b",
+   "text": "Judith se salva. Daryl suspira por fin."
+  },
+  {
+   "id": "c",
+   "text": "Pamela quiere escapar. Pero la gente la rodea."
+  },
+  {
+   "id": "d",
+   "text": "Pamela cae entre los muertos. Pantalla negra."
+  },
+  {
+   "id": "e",
+   "text": "Todos juntos llevan la manada fuera de la ciudad, con antorchas."
+  },
+  {
+   "id": "f",
+   "text": "La Commonwealth se salva. La gente festeja."
+  },
+  {
+   "id": "g",
+   "text": "Pero Rosita revela su herida. Le dice a todos: no me queda mucho."
+  },
+  {
+   "id": "h",
+   "text": "Rosita se despide de Coco y de Eugene. Se va en paz."
+  },
+  {
+   "id": "i",
+   "text": "Un año después, la Commonwealth es un lugar justo. Todos viven juntos."
+  },
+  {
+   "id": "j",
+   "text": "Daryl se va en moto. Quiere ver qué hay más allá."
+  },
+  {
+   "id": "k",
+   "text": "Carol lo despide en el camino. Le dice: volvé pronto."
+  },
+  {
+   "id": "l",
+   "text": "Y lejos, muy lejos, Rick y Michonne siguen vivos. Se buscan."
+  },
+  {
+   "id": "m",
+   "text": "Así termina The Walking Dead. (pausa) Pero la historia sigue."
+  }
+ ]
+}

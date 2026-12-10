@@ -1,0 +1,64 @@
+{
+ "id": "w11c21",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rescataron a los presos… y fueron directo a buscar a los chicos.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 21",
+ "_hook": "Rescataron a los presos… y fueron directo a buscar a los chicos.",
+ "_q": "¿El plan va a funcionar? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Daryl peleó con Leah. Ahora en el campo, los presos escapan."
+  },
+  {
+   "id": "b",
+   "text": "Negan y Maggie lideran la fuga. Corren de noche."
+  },
+  {
+   "id": "c",
+   "text": "Los soldados los persiguen. Hay disparos."
+  },
+  {
+   "id": "d",
+   "text": "Gabriel y Aaron ayudan a los más débiles."
+  },
+  {
+   "id": "e",
+   "text": "Daryl aparece con un camión. Los sube a todos."
+  },
+  {
+   "id": "f",
+   "text": "Daryl le dice a Maggie: sé dónde están los chicos. En el Puesto Veintidós."
+  },
+  {
+   "id": "g",
+   "text": "Mientras tanto, Lance se esconde. Tiene un plan para hacerse jefe."
+  },
+  {
+   "id": "h",
+   "text": "En el Puesto Veintidós, Judith cuida a los chicos."
+  },
+  {
+   "id": "i",
+   "text": "Judith le dice a RJ: van a venir a buscarnos."
+  },
+  {
+   "id": "j",
+   "text": "Coco llora. Hershel la abraza."
+  },
+  {
+   "id": "k",
+   "text": "Maggie, Negan, Daryl y Carol llegan al puesto, de noche."
+  },
+  {
+   "id": "l",
+   "text": "Ven a los guardias. Preparan el ataque."
+  },
+  {
+   "id": "m",
+   "text": "Maggie aprieta su arma. (pausa) Ahora o nunca."
+  }
+ ]
+}

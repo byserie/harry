@@ -1,0 +1,64 @@
+{
+ "id": "w11c6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Connie estaba viva… y escapó de una casa llena de sombras.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 6",
+ "_hook": "Connie estaba viva… y escapó de una casa llena de sombras.",
+ "_q": "¿Te gustó volver a ver a Connie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Daryl llegó a Meridian. Ahora volvemos con Connie, la que se perdió en la cueva."
+  },
+  {
+   "id": "b",
+   "text": "Connie está viva. Vive escondida con Virgil, el de la isla."
+  },
+  {
+   "id": "c",
+   "text": "Una noche, se meten en una casa vieja. Hay ruidos raros en las paredes."
+  },
+  {
+   "id": "d",
+   "text": "En la casa viven personas salvajes, que se esconden en los techos."
+  },
+  {
+   "id": "e",
+   "text": "Connie no oye, pero siente que algo se mueve. Los salvajes las atacan."
+  },
+  {
+   "id": "f",
+   "text": "Connie y Virgil se esconden. Pelean con lo que encuentran."
+  },
+  {
+   "id": "g",
+   "text": "Kelly, la hermana de Connie, la está buscando, con Magna y Daryl."
+  },
+  {
+   "id": "h",
+   "text": "Connie sale de la casa, sucia y herida. Y ve a Kelly. Corre hacia ella."
+  },
+  {
+   "id": "i",
+   "text": "Las dos hermanas se abrazan. Lloran como nunca."
+  },
+  {
+   "id": "j",
+   "text": "Mientras tanto, en Meridian, Daryl y Leah hablan en secreto."
+  },
+  {
+   "id": "k",
+   "text": "Leah le dice: Pope perdió la cabeza. Algún día se va a terminar."
+  },
+  {
+   "id": "l",
+   "text": "Daryl le dice: vení conmigo. Pero Leah no puede."
+  },
+  {
+   "id": "m",
+   "text": "Connie le escribe a Kelly en la mano: (pausa) te encontré."
+  }
+ ]
+}

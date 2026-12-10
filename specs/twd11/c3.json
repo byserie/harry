@@ -1,0 +1,64 @@
+{
+ "id": "w11c3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Los Segadores los cazaron en el bosque… uno por uno.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 3",
+ "_hook": "Los Segadores los cazaron en el bosque… uno por uno.",
+ "_q": "¿Los Segadores dan miedo? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Maggie dejó solo a Negan. Ahora, al salir del túnel, aparecen los Segadores."
+  },
+  {
+   "id": "b",
+   "text": "Los Segadores usan máscaras y capas. Atacan sin hacer ruido."
+  },
+  {
+   "id": "c",
+   "text": "Maggie, Negan, Gabriel y Alden corren por el bosque. Se separan."
+  },
+  {
+   "id": "d",
+   "text": "Alden se lastima la pierna. Maggie no lo puede cargar."
+  },
+  {
+   "id": "e",
+   "text": "Gabriel se esconde. Un Segador lo encuentra. Gabriel pelea y gana."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, Daryl, Rosita y Carol llegan a la base militar. Encuentran comida."
+  },
+  {
+   "id": "g",
+   "text": "Pero los muertos los rodean. Daryl y su perro pelean. Pantalla negra."
+  },
+  {
+   "id": "h",
+   "text": "En la Commonwealth, Eugene, Ezequiel, Yumiko y Princess hacen una prueba más."
+  },
+  {
+   "id": "i",
+   "text": "Ezequiel encuentra a alguien conocido. Es una mujer del Reino. Está viva."
+  },
+  {
+   "id": "j",
+   "text": "Princess hace amigos rápido. Pero un soldado la mira raro."
+  },
+  {
+   "id": "k",
+   "text": "Maggie encuentra a Alden. Lo ayuda a esconderse en un árbol."
+  },
+  {
+   "id": "l",
+   "text": "Negan desaparece en el bosque. Nadie sabe a dónde fue."
+  },
+  {
+   "id": "m",
+   "text": "Maggie mira el bosque. (pausa) Los Segadores siguen cerca."
+  }
+ ]
+}

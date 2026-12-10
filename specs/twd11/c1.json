@@ -1,0 +1,64 @@
+{
+ "id": "w11c1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Se morían de hambre… y entraron a un túnel lleno de muertos.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 1",
+ "_hook": "Se morían de hambre… y entraron a un túnel lleno de muertos.",
+ "_q": "¿Entrarías al túnel? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Maggie volvió. Ahora Alexandria está rota. No hay comida para todos."
+  },
+  {
+   "id": "b",
+   "text": "Maggie cuenta que su comunidad fue atacada por unos tipos con máscaras. Los Segadores."
+  },
+  {
+   "id": "c",
+   "text": "Maggie tiene un plan: ir a una base militar abandonada, llena de comida."
+  },
+  {
+   "id": "d",
+   "text": "Para llegar, hay que cruzar un túnel del subte. Oscuro, largo y lleno de muertos."
+  },
+  {
+   "id": "e",
+   "text": "Maggie, Negan, Gabriel, Elijah, Alden y Cole entran al túnel con linternas."
+  },
+  {
+   "id": "f",
+   "text": "Negan hace chistes. Maggie no se ríe. Ella todavía lo odia."
+  },
+  {
+   "id": "g",
+   "text": "Mientras tanto, Daryl, Rosita, Carol y Kelly van a la base por el bosque."
+  },
+  {
+   "id": "h",
+   "text": "En el túnel, los muertos aparecen de golpe. Agatha cae y no se levanta. Pantalla negra."
+  },
+  {
+   "id": "i",
+   "text": "Maggie y Negan quedan atrapados en un vagón, rodeados de muertos."
+  },
+  {
+   "id": "j",
+   "text": "Lejos de ahí, Eugene, Ezequiel, Yumiko y Princess están presos en un vagón de tren."
+  },
+  {
+   "id": "k",
+   "text": "Unos soldados con armaduras blancas los interrogan, uno por uno."
+  },
+  {
+   "id": "l",
+   "text": "Les preguntan: ¿de dónde vienen? ¿Cuántos son?"
+  },
+  {
+   "id": "m",
+   "text": "Maggie mira a Negan en la oscuridad. (pausa) Uno de los dos no va a salir."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w11c15",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Pamela se enfureció… y la ciudad empezó a romperse.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 15",
+ "_hook": "Pamela se enfureció… y la ciudad empezó a romperse.",
+ "_q": "¿La Commonwealth va a caer? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, la verdad de Sebastian salió a la luz. Ahora la Commonwealth está nerviosa."
+  },
+  {
+   "id": "b",
+   "text": "La gente pide justicia. Quieren que castiguen a Sebastian."
+  },
+  {
+   "id": "c",
+   "text": "Pamela protege a su hijo. Dice que todo es mentira."
+  },
+  {
+   "id": "d",
+   "text": "Lance busca a los culpables. Sospecha de Eugene."
+  },
+  {
+   "id": "e",
+   "text": "Max tiene miedo. Eugene le dice: yo te cuido."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, Yumiko trabaja con Pamela. Ve cómo piensa."
+  },
+  {
+   "id": "g",
+   "text": "Yumiko le dice a Tomi: esta gente no es buena."
+  },
+  {
+   "id": "h",
+   "text": "Carol le hace un favor a Lance para ganar su confianza."
+  },
+  {
+   "id": "i",
+   "text": "Daryl y Rosita reciben órdenes extrañas. Llevar armas a un lugar secreto."
+  },
+  {
+   "id": "j",
+   "text": "Rosita le dice a Daryl: esto huele mal."
+  },
+  {
+   "id": "k",
+   "text": "Mercer duda. ¿Debe seguir a Pamela o a su gente?"
+  },
+  {
+   "id": "l",
+   "text": "Sebastian sale a la calle, como si nada. Se burla de todos."
+  },
+  {
+   "id": "m",
+   "text": "Eugene lo mira. (pausa) Algo va a pasar."
+  }
+ ]
+}

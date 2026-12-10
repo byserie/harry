@@ -1,0 +1,64 @@
+{
+ "id": "w11c8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Atacaron Meridian… y el líder de los Segadores cayó.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 8",
+ "_hook": "Atacaron Meridian… y el líder de los Segadores cayó.",
+ "_q": "¿Pope merecía caer? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Pope descubrió a Daryl. Ahora Maggie ataca Meridian."
+  },
+  {
+   "id": "b",
+   "text": "Hay disparos, gritos y fuego. Los Segadores defienden su base."
+  },
+  {
+   "id": "c",
+   "text": "Pope atrapa a Daryl. Lo quiere matar frente a todos."
+  },
+  {
+   "id": "d",
+   "text": "Pero Leah aparece por la espalda. Y hace caer a Pope. Pantalla negra."
+  },
+  {
+   "id": "e",
+   "text": "Leah es la nueva líder de los Segadores. Le dice a Daryl: andate."
+  },
+  {
+   "id": "f",
+   "text": "Maggie entra a la base. Pelea con los Segadores que quedan."
+  },
+  {
+   "id": "g",
+   "text": "Negan salva a Maggie en una escalera. Maggie no le dice nada."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, en la Commonwealth, Eugene sale con Stephanie."
+  },
+  {
+   "id": "i",
+   "text": "Hay algo raro. Stephanie no recuerda cosas que se dijeron por radio."
+  },
+  {
+   "id": "j",
+   "text": "Eugene sospecha: ¿y si no es ella?"
+  },
+  {
+   "id": "k",
+   "text": "En Meridian, Maggie busca a Leah. Leah se escapa."
+  },
+  {
+   "id": "l",
+   "text": "Daryl ayuda a Maggie. Ahora saben que la guerra con los Segadores terminó casi."
+  },
+  {
+   "id": "m",
+   "text": "Leah mira desde lejos. (pausa) Todavía no terminó."
+  }
+ ]
+}

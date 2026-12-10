@@ -1,0 +1,64 @@
+{
+ "id": "w11c19",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Los muertos aprendieron cosas nuevas… y Negan lo vio primero.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 19",
+ "_hook": "Los muertos aprendieron cosas nuevas… y Negan lo vio primero.",
+ "_q": "¿Los muertos están evolucionando? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, la Commonwealth los encerró. Ahora en el campo, Negan ve algo raro."
+  },
+  {
+   "id": "b",
+   "text": "Un muerto abre una puerta. Otro trepa una pared."
+  },
+  {
+   "id": "c",
+   "text": "Negan le dice a Maggie: los muertos están cambiando."
+  },
+  {
+   "id": "d",
+   "text": "Maggie no le cree. Hasta que ve uno con un palo."
+  },
+  {
+   "id": "e",
+   "text": "Los presos tienen un plan: escapar del campo de noche."
+  },
+  {
+   "id": "f",
+   "text": "Negan, Maggie y Gabriel cavan un pozo detrás de una carpa."
+  },
+  {
+   "id": "g",
+   "text": "Mientras tanto, Carol y Daryl buscan a los chicos."
+  },
+  {
+   "id": "h",
+   "text": "Encuentran pistas de los soldados en el bosque."
+  },
+  {
+   "id": "i",
+   "text": "Annie se esconde y le pasa información a Negan."
+  },
+  {
+   "id": "j",
+   "text": "Un soldado descubre el plan. Lance aparece."
+  },
+  {
+   "id": "k",
+   "text": "Lance le dice a Maggie: si escapan, los chicos pagan."
+  },
+  {
+   "id": "l",
+   "text": "Maggie aprieta los puños. No puede hacer nada."
+  },
+  {
+   "id": "m",
+   "text": "Negan le dice a Maggie: (pausa) vamos a salir de acá, te lo prometo."
+  }
+ ]
+}

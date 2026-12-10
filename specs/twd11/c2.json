@@ -1,0 +1,64 @@
+{
+ "id": "w11c2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Maggie y Negan atrapados… y Maggie lo dejó colgando.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 2",
+ "_hook": "Maggie y Negan atrapados… y Maggie lo dejó colgando.",
+ "_q": "¿Maggie hizo bien? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, entraron al túnel. Ahora Maggie y Negan siguen atrapados, juntos."
+  },
+  {
+   "id": "b",
+   "text": "Tienen que trabajar juntos para salir. Pero no se tienen confianza."
+  },
+  {
+   "id": "c",
+   "text": "Negan le da una mano a Maggie para cruzar un vagón. Maggie la agarra."
+  },
+  {
+   "id": "d",
+   "text": "Pero después, Maggie resbala. Negan la salva otra vez."
+  },
+  {
+   "id": "e",
+   "text": "Más adelante, Negan queda colgando sobre los muertos. Le pide ayuda a Maggie."
+  },
+  {
+   "id": "f",
+   "text": "Maggie lo mira. Y se va, sin ayudarlo."
+  },
+  {
+   "id": "g",
+   "text": "Negan se salva solo. Llega al grupo, furioso. Pero no dice nada."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, en el tren, a Princess la interrogan. Tiene miedo. Habla sin parar."
+  },
+  {
+   "id": "i",
+   "text": "Los soldados le dicen: si mienten, se quedan presos para siempre."
+  },
+  {
+   "id": "j",
+   "text": "Eugene les cuenta la verdad: vino a conocer a Stephanie."
+  },
+  {
+   "id": "k",
+   "text": "Ezequiel trata de calmar a todos. Yumiko piensa en su hermano."
+  },
+  {
+   "id": "l",
+   "text": "Al final, los soldados les dicen: bienvenidos a la Commonwealth."
+  },
+  {
+   "id": "m",
+   "text": "Negan mira a Maggie. (pausa) Ahora sabe que ella no lo perdonó."
+  }
+ ]
+}

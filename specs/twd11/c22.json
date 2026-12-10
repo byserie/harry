@@ -1,0 +1,64 @@
+{
+ "id": "w11c22",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rescataron a los chicos… y Lance pagó por todo.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 22",
+ "_hook": "Rescataron a los chicos… y Lance pagó por todo.",
+ "_q": "¿Lance tuvo su merecido? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, llegaron al puesto. Ahora atacan para rescatar a los chicos."
+  },
+  {
+   "id": "b",
+   "text": "Daryl, Negan, Maggie y Carol pelean contra los guardias."
+  },
+  {
+   "id": "c",
+   "text": "Judith abre la puerta desde adentro. Ayuda a escapar a los chicos."
+  },
+  {
+   "id": "d",
+   "text": "Maggie encuentra a Hershel. Lo abraza fuerte."
+  },
+  {
+   "id": "e",
+   "text": "Rosita encuentra a Coco. Llora de alegría."
+  },
+  {
+   "id": "f",
+   "text": "Lance aparece, con un arma. Quiere usar a los chicos para salvarse."
+  },
+  {
+   "id": "g",
+   "text": "Maggie se pone delante de los chicos. No les va a pasar nada."
+  },
+  {
+   "id": "h",
+   "text": "Lance pierde la pelea. Pantalla negra."
+  },
+  {
+   "id": "i",
+   "text": "Todos huyen del puesto. Libres por fin."
+  },
+  {
+   "id": "j",
+   "text": "Mientras tanto, en la Commonwealth, Pamela pierde el control."
+  },
+  {
+   "id": "k",
+   "text": "La gente ya no la quiere. Se arma un lío en la ciudad."
+  },
+  {
+   "id": "l",
+   "text": "Y una manada gigante de muertos camina hacia la Commonwealth."
+  },
+  {
+   "id": "m",
+   "text": "Daryl mira el horizonte. (pausa) La batalla final se acerca."
+  }
+ ]
+}

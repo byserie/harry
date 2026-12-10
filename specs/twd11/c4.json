@@ -1,0 +1,64 @@
+{
+ "id": "w11c4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Llegaron a la Commonwealth… y era una ciudad perfecta.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 4",
+ "_hook": "Llegaron a la Commonwealth… y era una ciudad perfecta.",
+ "_q": "¿Vivirías en la Commonwealth? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, los Segadores atacaron. Ahora el grupo de Eugene entra por fin a la Commonwealth."
+  },
+  {
+   "id": "b",
+   "text": "Es una ciudad enorme, limpia. Hay tiendas, luces, hasta un restaurante."
+  },
+  {
+   "id": "c",
+   "text": "Yumiko pregunta por su hermano, Tomi. Le dicen que vive ahí. Corre a buscarlo."
+  },
+  {
+   "id": "d",
+   "text": "Yumiko encuentra a Tomi. Es médico. Los dos lloran y se abrazan."
+  },
+  {
+   "id": "e",
+   "text": "Eugene busca a Stephanie. No está. Nadie sabe dónde está."
+  },
+  {
+   "id": "f",
+   "text": "Ezequiel tiene que trabajar. Lo mandan a limpiar calles, con un uniforme."
+  },
+  {
+   "id": "g",
+   "text": "Princess conoce a Mercer. Es el jefe de los soldados. Serio, muy alto."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Maggie y su grupo se juntan de nuevo. Están cansados, heridos."
+  },
+  {
+   "id": "i",
+   "text": "Gabriel le dice a Maggie: tenemos que llegar a la base. Por la comida."
+  },
+  {
+   "id": "j",
+   "text": "Daryl aparece con su perro. Todos se alegran."
+  },
+  {
+   "id": "k",
+   "text": "Pero nadie sabe dónde está Negan."
+  },
+  {
+   "id": "l",
+   "text": "En la Commonwealth, Eugene ve una cara conocida. Es Stephanie, al fin."
+  },
+  {
+   "id": "m",
+   "text": "Eugene sonríe. (pausa) Pero ella esconde algo."
+  }
+ ]
+}

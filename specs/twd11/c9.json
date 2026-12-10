@@ -1,0 +1,64 @@
+{
+ "id": "w11c9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "La última batalla contra los Segadores… en una iglesia.",
+ "jump": "TEMPORADA 11 · CAPÍTULO 9",
+ "_hook": "La última batalla contra los Segadores… en una iglesia.",
+ "_q": "¿Maggie es la mejor líder? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Pope cayó. Ahora Leah y los Segadores que quedan se esconden en una iglesia."
+  },
+  {
+   "id": "b",
+   "text": "Maggie rodea la iglesia con su grupo. Quiere terminar esto."
+  },
+  {
+   "id": "c",
+   "text": "Leah le dice a Daryl por radio: vos sos el que me traicionó."
+  },
+  {
+   "id": "d",
+   "text": "Maggie usa a los muertos para atacar la iglesia."
+  },
+  {
+   "id": "e",
+   "text": "Los Segadores salen, uno por uno. Maggie y su grupo pelean."
+  },
+  {
+   "id": "f",
+   "text": "Leah escapa, otra vez, por un camino escondido."
+  },
+  {
+   "id": "g",
+   "text": "Gabriel se lastima, pero sigue peleando."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Eugene descubre la verdad: Stephanie es otra persona. Su nombre real es Max."
+  },
+  {
+   "id": "i",
+   "text": "Max le cuenta: hablé con vos por radio, pero me hice pasar por otra."
+  },
+  {
+   "id": "j",
+   "text": "Eugene se enoja. Pero Max le dice: lo que te dije era real."
+  },
+  {
+   "id": "k",
+   "text": "Maggie y los suyos ganan. Meridian ahora es de ellos."
+  },
+  {
+   "id": "l",
+   "text": "Pero hay que volver a casa. Llevan comida para Alexandria."
+  },
+  {
+   "id": "m",
+   "text": "Maggie mira el horizonte. (pausa) La Commonwealth los está esperando."
+  }
+ ]
+}
