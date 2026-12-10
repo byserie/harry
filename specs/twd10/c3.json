@@ -1,0 +1,64 @@
+{
+ "id": "w10c3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Los muertos atacaron Alexandria… y no paraban nunca.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 3",
+ "_hook": "Los muertos atacaron Alexandria… y no paraban nunca.",
+ "_q": "¿Carol está perdiendo la cabeza? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, conocimos el pasado de Alfa. Ahora los muertos atacan Alexandria. Uno tras otro."
+  },
+  {
+   "id": "b",
+   "text": "Llegan de a montones, todos los días. Nadie puede dormir."
+  },
+  {
+   "id": "c",
+   "text": "Carol pelea sin parar. Hace días que no duerme. Ve cosas raras."
+  },
+  {
+   "id": "d",
+   "text": "Carol ve a Henry, su hijo, en una calle. Corre hacia él. Pero no está."
+  },
+  {
+   "id": "e",
+   "text": "Todos sospechan: Alfa manda a los muertos a propósito. Para cansarlos."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, Negan trabaja en el campo. Le dejaron salir de la celda para ayudar."
+  },
+  {
+   "id": "g",
+   "text": "Margo, una chica de Hilltop, odia a Lydia. Le dice: es tu culpa que Henry murió."
+  },
+  {
+   "id": "h",
+   "text": "Margo y sus amigos empujan a Lydia. Negan ve todo. Y la defiende."
+  },
+  {
+   "id": "i",
+   "text": "Negan le pega a Margo para salvar a Lydia. Margo cae al piso. Pantalla negra."
+  },
+  {
+   "id": "j",
+   "text": "Todos en Alexandria están furiosos. Dicen: Negan es un asesino otra vez."
+  },
+  {
+   "id": "k",
+   "text": "Lydia les dice: él me salvó. Pero nadie la escucha."
+  },
+  {
+   "id": "l",
+   "text": "Encierran a Negan otra vez en su celda. Gabriel lo vigila."
+  },
+  {
+   "id": "m",
+   "text": "Carol, agotada, cierra los ojos. (pausa) Y ve otra vez a Henry."
+  }
+ ]
+}

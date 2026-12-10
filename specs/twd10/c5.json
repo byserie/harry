@@ -1,0 +1,64 @@
+{
+ "id": "w10c5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Negan escapó… y fue directo a buscar a Alfa.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 5",
+ "_hook": "Negan escapó… y fue directo a buscar a Alfa.",
+ "_q": "¿Negan traicionó a todos? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Negan pensaba en escapar. Ahora hay una tormenta en Alexandria. La celda se abre."
+  },
+  {
+   "id": "b",
+   "text": "Negan escapa. Brandon lo ayuda a salir de Alexandria."
+  },
+  {
+   "id": "c",
+   "text": "Negan camina por el bosque. Brandon lo sigue, como si fuera su fan."
+  },
+  {
+   "id": "d",
+   "text": "Brandon mata a una mamá y su hijo, sin piedad. Negan se enoja."
+  },
+  {
+   "id": "e",
+   "text": "Negan le dice a Brandon: no somos iguales. Y lo deja atrás. Pantalla negra."
+  },
+  {
+   "id": "f",
+   "text": "Negan sigue solo. Hasta que encuentra a los Susurradores."
+  },
+  {
+   "id": "g",
+   "text": "Negan les dice: quiero hablar con Alfa. Quiero unirme a ustedes."
+  },
+  {
+   "id": "h",
+   "text": "Los Susurradores lo atan. Lo llevan con Beta."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Ezequiel le cuenta a Siddiq lo del bulto. Es cáncer."
+  },
+  {
+   "id": "j",
+   "text": "Siddiq le dice: hay que buscar ayuda. Ezequiel le pide que no le diga a nadie."
+  },
+  {
+   "id": "k",
+   "text": "En el bosque, Gama, la Susurradora, se encuentra con Aaron en un río."
+  },
+  {
+   "id": "l",
+   "text": "Aaron le ayuda a lavarse una herida. Gama no sabe qué decir."
+  },
+  {
+   "id": "m",
+   "text": "Negan llega frente a Alfa. (pausa) Y Alfa le pone una máscara de muerto."
+  }
+ ]
+}

@@ -11,6 +11,7 @@ import { Arena, Calderas, CalleTrampas, CuartoTortura, DeptoGob, Foso, MuroWoodb
 import { Celdas } from "../twd3/sets4";
 import { Cabana, CasaCampo, Depto, Funeraria, Super, Terminus, Tunel, Vias } from "../twd4/sets5";
 import { Barrio } from "./sets3";
+import { Cueva, Isla, Playa, Torre } from "../twd10/sets11";
 import { CampSusu, Cementerio as Cementerio9, Frontera, LagoHelado, Museo, Nieve, Puente as Puente9 } from "../twd9/sets10";
 import { Alcantarilla as Alcantarilla8, CampoBatalla, Enfermeria, Llamas, Pantano as Pantano8 } from "../twd8/sets9";
 import { Basural, CasitaCarol, CeldaOscura, Feria, Oceanside, Reino, Santuario, SantuarioHall, Tigre, Trono } from "../twd7/sets8";
@@ -73,6 +74,11 @@ const BG: Record<string, React.FC> = {
   lago: () => <LagoHelado t={1} crack={1} />,
   frontera: () => <Frontera t={1} />,
   cementerio9: () => <Cementerio9 t={1} />,
+  playa10: () => <Playa t={1.2} fall={0.6} dusk />,
+  cueva: () => <Cueva t={1} hole={0.6} />,
+  torre: () => <><Torre t={1} night /><svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><Horda t={1} k={1} /></svg></>,
+  isla: () => <Isla t={1} />,
+  hilltopFuego: () => <><Hilltop t={1} night /><svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><g transform="translate(0 200)"><Llamas t={1} /></g></svg></>,
   cloaca8: () => <Alcantarilla8 t={1} />,
   pantano8: () => <Pantano8 t={1} />,
   enfermeria: () => <Enfermeria t={1} dark />,
@@ -515,6 +521,46 @@ export const MiniaturaTWDT9: React.FC = () => (
       <div style={{ fontSize: 150, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 9</div>
       <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
       <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>Adiós Rick y llegan los Susurradores 🎭</div>
+    </div>
+  </AbsoluteFill>
+);
+
+export const TWD10_COVERS: TwdCover[] = [
+  { s: "T10", cap: "CAP 1", l1: "CAYÓ UN", l2: "SATÉLITE ☄️", c1: "#ffb03a", bg: "playa10", a: { who: "michonne", pose: "pointUp", expr: "surprise" }, b: { who: "carol9", pose: "surprised", expr: "surprise" } },
+  { s: "T10", cap: "CAP 2", l1: "EL PASADO", l2: "de Alfa 🎭", c1: "#ff4a4a", bg: "susu", a: { who: "dee", pose: "stand", expr: "sadness" }, b: { who: "beta", pose: "stand", expr: "neutral" } },
+  { s: "T10", cap: "CAP 3", l1: "NEGAN", l2: "otra vez 😱", c1: "#ff4a4a", bg: "alexandria", a: { who: "negan9", pose: "angry", expr: "anger" }, b: { who: "lydia", pose: "cower", expr: "surprise" } },
+  { s: "T10", cap: "CAP 4", l1: "CAYÓ", l2: "LA PARED 🌳", c1: "#ffb03a", bg: "hilltop", a: { who: "lydia", pose: "point", expr: "focus" }, b: { who: "daryl9", pose: "stand", expr: "focus" } },
+  { s: "T10", cap: "CAP 5", l1: "NEGAN", l2: "ESCAPÓ 🔓", c1: "#ff4a4a", bg: "susu", a: { who: "negan9", pose: "wave", expr: "joy" }, b: { who: "alpha", pose: "crossed", expr: "neutral" } },
+  { s: "T10", cap: "CAP 6", l1: "NEGAN,", l2: "SUSURRADOR 🎭", c1: "#ffb03a", bg: "susu", a: { who: "negan9", pose: "shrug", expr: "joy" }, b: { who: "beta", pose: "angry", expr: "anger" } },
+  { s: "T10", cap: "CAP 7", l1: "HAY UN", l2: "ESPÍA 🕵️", c1: "#ff4a4a", bg: "enfermeria", a: { who: "siddiq", pose: "surprised", expr: "surprise" }, b: { who: "dante", pose: "crossed", expr: "anger" } },
+  { s: "T10", cap: "CAP 8", l1: "LA", l2: "CUEVA 🕳️", c1: "#ff4a4a", bg: "cueva", a: { who: "carol9", pose: "point", expr: "focus" }, b: { who: "daryl9", pose: "surprised", expr: "surprise" } },
+  { s: "T10", cap: "CAP 9", l1: "¿CONNIE", l2: "VIVE? ❓", c1: "#7dff9a", bg: "cueva", a: { who: "connie", pose: "hold", expr: "focus" }, b: { who: "kelly", pose: "sad", expr: "sadness" } },
+  { s: "T10", cap: "CAP 10", l1: "BETA", l2: "ATACA 🌙", c1: "#ff4a4a", bg: "alexandria", a: { who: "daryl9", pose: "angry", expr: "anger" }, b: { who: "beta", pose: "angry", expr: "anger" } },
+  { s: "T10", cap: "CAP 11", l1: "HILLTOP", l2: "EN LLAMAS 🔥", c1: "#ff7a3a", bg: "hilltopFuego", a: { who: "ezequiel", pose: "hold", expr: "focus" }, b: { who: "carol9", pose: "point", expr: "focus" } },
+  { s: "T10", cap: "CAP 12", l1: "LA TRAICIÓN", l2: "de Negan 🔪", c1: "#ff4a4a", bg: "bosque", a: { who: "negan9", pose: "crossed", expr: "joy" }, b: { who: "alpha", pose: "surprised", expr: "surprise" } },
+  { s: "T10", cap: "CAP 13", l1: "¡RICK", l2: "ESTÁ VIVO! 🤠", c1: "#7dff9a", bg: "isla", a: { who: "michonne", pose: "cheer", expr: "joy" }, b: { who: "virgil", pose: "sad", expr: "sadness" } },
+  { s: "T10", cap: "CAP 14", l1: "LA", l2: "TORRE 🏥", c1: "#ffb03a", bg: "torre", a: { who: "negan9", pose: "point", expr: "focus" }, b: { who: "daryl9", pose: "angry", expr: "anger" } },
+  { s: "T10", cap: "CAP 15", l1: "ENTRE", l2: "MUERTOS 🧟", c1: "#ff4a4a", bg: "torre", a: { who: "lydia", pose: "point", expr: "focus" }, b: { who: "eugene", pose: "armsUp", expr: "surprise" } },
+  { s: "T10", cap: "CAP 16", l1: "VOLVIÓ", l2: "MAGGIE 😱", c1: "#ff4a4a", bg: "torre", a: { who: "maggie10", pose: "point", expr: "anger" }, b: { who: "negan9", pose: "surprised", expr: "surprise" } },
+];
+
+export const MiniaturaTWDT10: React.FC = () => (
+  <AbsoluteFill style={{ background: "#0a0a10", overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: -200, top: -620, width: 1080, height: 1920, scale: "1.3", transformOrigin: "0 0" }}>
+      <Cueva t={1} hole={0.7} />
+    </div>
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(10,10,16,0.95) 0%, rgba(10,10,16,0.6) 45%, rgba(10,10,16,0) 75%)" }} />
+    <div style={{ position: "absolute", left: 520, top: -360, width: 1080, height: 1920, scale: "0.72", transformOrigin: "0 0" }}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <Figure who="negan9" x={420} y={1560} scale={2.3} facing={1} pose={POSES.crossed(8)} expression="joy" showName={false} />
+        <Figure who="beta" x={900} y={1560} scale={2.3} facing={-1} pose={POSES.point(12)} expression="anger" showName={false} />
+      </svg>
+    </div>
+    <div style={{ position: "absolute", left: 30, top: 34, fontFamily: FONT, fontWeight: 700, lineHeight: 0.92 }}>
+      <div style={{ fontSize: 58, color: "#e8e8e8", ...stroke(12), letterSpacing: 3 }}>THE WALKING DEAD</div>
+      <div style={{ fontSize: 140, color: "#ff3a3a", ...stroke(20), rotate: "-3deg", marginTop: 6 }}>TEMPORADA 10</div>
+      <div style={{ fontSize: 96, color: "#ffe14d", ...stroke(16), rotate: "-3deg" }}>COMPLETA</div>
+      <div style={{ marginTop: 22, display: "inline-block", fontSize: 44, color: "#0a0a10", background: "#fff", border: "6px solid #0a0a10", borderRadius: 22, padding: "6px 24px", rotate: "2deg" }}>El fin de los Susurradores 🎭</div>
     </div>
   </AbsoluteFill>
 );

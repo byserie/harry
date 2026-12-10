@@ -1,0 +1,64 @@
+{
+ "id": "w10c1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Un satélite cayó del cielo… justo en la frontera de Alfa.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 1",
+ "_hook": "Un satélite cayó del cielo… justo en la frontera de Alfa.",
+ "_q": "¿Cruzarías la frontera? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Alfa marcó una frontera. Ahora pasaron unos meses. Todos entrenan en Oceanside, en la playa."
+  },
+  {
+   "id": "b",
+   "text": "Ezequiel, Carol, Daryl y Michonne preparan a la gente. Nadie sabe cuándo van a volver los Susurradores."
+  },
+  {
+   "id": "c",
+   "text": "De pronto, algo cae del cielo. Es un satélite viejo, en llamas."
+  },
+  {
+   "id": "d",
+   "text": "El satélite cae del otro lado de la frontera. El bosque se prende fuego."
+  },
+  {
+   "id": "e",
+   "text": "Si el fuego llega a Oceanside, pierden todo. Tienen que apagarlo."
+  },
+  {
+   "id": "f",
+   "text": "Pero cruzar la frontera es peligroso. Alfa dijo: si cruzan, mueren."
+  },
+  {
+   "id": "g",
+   "text": "Michonne decide cruzar igual. Todos corren a apagar el fuego."
+  },
+  {
+   "id": "h",
+   "text": "Trabajan toda la noche. Apagan el fuego justo a tiempo."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Carol ve algo en la playa. Es Alfa, mirándola desde lejos."
+  },
+  {
+   "id": "j",
+   "text": "Carol no lo piensa. Le dispara. Pero Alfa desaparece entre los árboles."
+  },
+  {
+   "id": "k",
+   "text": "Daryl se enoja con Carol. Le dice: si Alfa se entera, viene la guerra."
+  },
+  {
+   "id": "l",
+   "text": "Ezequiel tiene un bulto en el cuello. No se lo cuenta a nadie."
+  },
+  {
+   "id": "m",
+   "text": "Carol mira el mar, sola. (pausa) Ella quiere vengar a Henry, cueste lo que cueste."
+  }
+ ]
+}

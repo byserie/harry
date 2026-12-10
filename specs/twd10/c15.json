@@ -1,0 +1,64 @@
+{
+ "id": "w10c15",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "La torre estaba rodeada… y tenían un último plan.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 15",
+ "_hook": "La torre estaba rodeada… y tenían un último plan.",
+ "_q": "¿El plan va a funcionar? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Beta se acercó. Ahora la torre está rodeada de muertos. No hay salida."
+  },
+  {
+   "id": "b",
+   "text": "Carol tiene un plan: usar música para distraer a la manada."
+  },
+  {
+   "id": "c",
+   "text": "Ponen parlantes en un auto. La música suena fuerte. Los muertos la siguen."
+  },
+  {
+   "id": "d",
+   "text": "Daryl, Lydia, Negan y Carol se ponen pieles de muerto. Caminan entre la manada."
+  },
+  {
+   "id": "e",
+   "text": "Caminan despacio. No hacen ruido. Los muertos no los notan."
+  },
+  {
+   "id": "f",
+   "text": "Pero un Susurrador los reconoce. Grita. Los muertos se enojan."
+  },
+  {
+   "id": "g",
+   "text": "Lydia guía al grupo hacia la música. Daryl la protege."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Eugene y su grupo llegan a un lugar extraño. Unos soldados con armaduras blancas los rodean."
+  },
+  {
+   "id": "i",
+   "text": "Los soldados les apuntan. Les dicen: no se muevan."
+  },
+  {
+   "id": "j",
+   "text": "Ezequiel y Yumiko levantan las manos. Princess tiembla."
+  },
+  {
+   "id": "k",
+   "text": "En la torre, Gabriel y Rosita protegen a los heridos."
+  },
+  {
+   "id": "l",
+   "text": "Daryl ve a Beta a lo lejos. Lo mira fijo."
+  },
+  {
+   "id": "m",
+   "text": "Daryl agarra su cuchillo. (pausa) Y va directo hacia Beta."
+  }
+ ]
+}

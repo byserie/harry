@@ -1,0 +1,64 @@
+{
+ "id": "w10c9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Connie quedó atrapada en la cueva… y nadie sabe si está viva.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 9",
+ "_hook": "Connie quedó atrapada en la cueva… y nadie sabe si está viva.",
+ "_q": "¿Connie sigue viva? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, cayeron en la trampa de Alfa. Ahora Daryl quiere volver a la cueva por Connie."
+  },
+  {
+   "id": "b",
+   "text": "Kelly, la hermana de Connie, está destrozada. No puede dejar de llorar."
+  },
+  {
+   "id": "c",
+   "text": "Magna culpa a Carol. Le dice: vos nos trajiste acá."
+  },
+  {
+   "id": "d",
+   "text": "Daryl vuelve a la entrada de la cueva. Escucha muertos. No escucha a Connie."
+  },
+  {
+   "id": "e",
+   "text": "Connie, adentro, está sola. Camina en la oscuridad, con una linterna."
+  },
+  {
+   "id": "f",
+   "text": "Connie no oye a los muertos. Pero los siente. Se esconde."
+  },
+  {
+   "id": "g",
+   "text": "Mientras tanto, Michonne se va de Alexandria. Va a buscar armas a una isla."
+  },
+  {
+   "id": "h",
+   "text": "Michonne le dice a Judith: vuelvo pronto. Judith la abraza."
+  },
+  {
+   "id": "i",
+   "text": "En Alexandria, Gabriel y Rosita se preparan. Saben que Alfa va a atacar."
+  },
+  {
+   "id": "j",
+   "text": "Eugene sigue hablando con Stephanie por radio. Le promete conocerla."
+  },
+  {
+   "id": "k",
+   "text": "Daryl no se rinde. Busca otra entrada a la cueva."
+  },
+  {
+   "id": "l",
+   "text": "Carol se queda sola. Piensa en todo lo que perdió."
+  },
+  {
+   "id": "m",
+   "text": "Y en la oscuridad, Connie escribe en una libreta. (pausa) Sigue viva."
+  }
+ ]
+}

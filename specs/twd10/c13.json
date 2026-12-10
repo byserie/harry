@@ -1,0 +1,64 @@
+{
+ "id": "w10c13",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Michonne encontró algo de Rick… y se tuvo que ir.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 13",
+ "_hook": "Michonne encontró algo de Rick… y se tuvo que ir.",
+ "_q": "¿Michonne hizo bien en irse? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Negan mató a Alfa. Ahora Michonne viaja a una isla, buscando armas."
+  },
+  {
+   "id": "b",
+   "text": "En la isla conoce a Virgil, un hombre que perdió a su familia."
+  },
+  {
+   "id": "c",
+   "text": "Virgil le promete armas. Pero la engaña. La encierra."
+  },
+  {
+   "id": "d",
+   "text": "Michonne sueña con cómo hubiera sido su vida. Con Rick. Con su hijo."
+  },
+  {
+   "id": "e",
+   "text": "Michonne se escapa. Y encuentra a otros prisioneros de Virgil."
+  },
+  {
+   "id": "f",
+   "text": "Virgil le pide perdón. Le dice: solo quería volver con mi familia."
+  },
+  {
+   "id": "g",
+   "text": "Pero en la isla, Michonne encuentra algo que la deja helada."
+  },
+  {
+   "id": "h",
+   "text": "Unas botas. Las botas de Rick. Y un celular con un dibujo de Judith."
+  },
+  {
+   "id": "i",
+   "text": "Michonne entiende: Rick está vivo. En algún lugar."
+  },
+  {
+   "id": "j",
+   "text": "Michonne llama a Judith por radio. Le dice: no puedo volver todavía."
+  },
+  {
+   "id": "k",
+   "text": "Judith le dice: andá a buscarlo. Te quiero, mamá."
+  },
+  {
+   "id": "l",
+   "text": "Michonne camina con unos desconocidos por el camino."
+  },
+  {
+   "id": "m",
+   "text": "Michonne mira hacia adelante. (pausa) Va a buscar a Rick."
+  }
+ ]
+}

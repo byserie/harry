@@ -1,0 +1,64 @@
+{
+ "id": "w10c7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Siddiq descubrió un secreto… y lo pagó caro.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 7",
+ "_hook": "Siddiq descubrió un secreto… y lo pagó caro.",
+ "_q": "¿Sospechabas de Dante? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Negan se ganó a Alfa. Ahora en Alexandria, la gente se enferma. Tienen fiebre."
+  },
+  {
+   "id": "b",
+   "text": "Siddiq piensa que el agua está contaminada. Alguien la ensució a propósito."
+  },
+  {
+   "id": "c",
+   "text": "Siddiq investiga. Revisa los tanques de agua. Encuentra pedazos de muertos adentro."
+  },
+  {
+   "id": "d",
+   "text": "Siddiq recuerda la feria. Y entiende algo. Dante estaba ahí. Dante era un Susurrador."
+  },
+  {
+   "id": "e",
+   "text": "Dante lo descubre. Dante le dice: sí, soy un espía de Alfa."
+  },
+  {
+   "id": "f",
+   "text": "Siddiq intenta escapar. Pero Dante lo ataca. Pantalla negra."
+  },
+  {
+   "id": "g",
+   "text": "Rosita encuentra a Siddiq. Ya es tarde. Rosita llora sobre su cuerpo."
+  },
+  {
+   "id": "h",
+   "text": "Dante intenta escapar. Pero Rosita lo descubre. Y Dante pierde."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Carol y Daryl siguen al Susurrador. Llegan cerca de una cueva."
+  },
+  {
+   "id": "j",
+   "text": "Carol quiere entrar. Daryl le dice: no. Y discuten."
+  },
+  {
+   "id": "k",
+   "text": "Ezequiel encuentra a Carol. Le pregunta: ¿por qué siempre te vas sola?"
+  },
+  {
+   "id": "l",
+   "text": "Carol le dice: porque Henry está muerto. Y alguien tiene que pagar."
+  },
+  {
+   "id": "m",
+   "text": "Rosita mira a su bebé. (pausa) Siddiq era el papá. Y ya no está."
+  }
+ ]
+}

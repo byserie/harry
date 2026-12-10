@@ -1,0 +1,64 @@
+{
+ "id": "w10c14",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Beta quería vengar a Alfa… y juntó la manada más grande.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 14",
+ "_hook": "Beta quería vengar a Alfa… y juntó la manada más grande.",
+ "_q": "¿Beta da más miedo que Alfa? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Michonne se fue. Ahora Beta junta a todos los Susurradores. Está furioso."
+  },
+  {
+   "id": "b",
+   "text": "Beta camina con la cabeza de Alfa en la mano. La habla como si estuviera viva."
+  },
+  {
+   "id": "c",
+   "text": "Beta les dice: vamos a terminar lo que ella empezó."
+  },
+  {
+   "id": "d",
+   "text": "Mientras tanto, los de Alexandria y Hilltop se esconden en una torre vieja."
+  },
+  {
+   "id": "e",
+   "text": "Están cansados, heridos, sin comida."
+  },
+  {
+   "id": "f",
+   "text": "Carol y Daryl preparan un plan. Necesitan alejar la manada de la torre."
+  },
+  {
+   "id": "g",
+   "text": "Lydia les dice: yo sé cómo caminan los Susurradores. Puedo guiarlos."
+  },
+  {
+   "id": "h",
+   "text": "Eugene, Ezequiel, Yumiko y Princess viajan para encontrar a Stephanie."
+  },
+  {
+   "id": "i",
+   "text": "Princess es una chica rara, que habla mucho. Pero es buena."
+  },
+  {
+   "id": "j",
+   "text": "En la torre, Negan llega. Nadie confía en él."
+  },
+  {
+   "id": "k",
+   "text": "Negan les dice: maté a Alfa. Y les muestra la verdad."
+  },
+  {
+   "id": "l",
+   "text": "Daryl le dice: si nos traicionás, te mato yo."
+  },
+  {
+   "id": "m",
+   "text": "Beta y su manada se acercan a la torre. (pausa) La batalla final empieza."
+  }
+ ]
+}

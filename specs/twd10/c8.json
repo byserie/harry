@@ -1,0 +1,64 @@
+{
+ "id": "w10c8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Carol quería vengarse… y metió a todos en una cueva llena de muertos.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 8",
+ "_hook": "Carol quería vengarse… y metió a todos en una cueva llena de muertos.",
+ "_q": "¿Carol tiene la culpa? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, murió Siddiq. Ahora Carol tiene un plan secreto."
+  },
+  {
+   "id": "b",
+   "text": "Carol quiere encontrar la manada de Alfa, escondida en una cueva. Y destruirla."
+  },
+  {
+   "id": "c",
+   "text": "Convence a Daryl, Magna, Connie, Kelly y Aaron. Salen juntos."
+  },
+  {
+   "id": "d",
+   "text": "Mientras tanto, Alfa le muestra a Negan su manada. Es enorme. Miles de muertos."
+  },
+  {
+   "id": "e",
+   "text": "Negan se queda helado. Pero no dice nada."
+  },
+  {
+   "id": "f",
+   "text": "Carol y su grupo llegan a la cueva. Entran con antorchas."
+  },
+  {
+   "id": "g",
+   "text": "Pero la cueva es una trampa. Alfa sabía que iban a venir."
+  },
+  {
+   "id": "h",
+   "text": "Los Susurradores derrumban la entrada. El grupo queda adentro, con los muertos."
+  },
+  {
+   "id": "i",
+   "text": "Daryl, Carol, Magna, Connie, Kelly y otros pelean en la oscuridad."
+  },
+  {
+   "id": "j",
+   "text": "Connie y Kelly se separan del grupo. Connie se pierde en los túneles."
+  },
+  {
+   "id": "k",
+   "text": "Daryl busca una salida. Ve una luz. Hay un agujero en el techo."
+  },
+  {
+   "id": "l",
+   "text": "Daryl ayuda a todos a salir. Pero Connie no aparece."
+  },
+  {
+   "id": "m",
+   "text": "Afuera, Carol mira la cueva. (pausa) Y sabe que todo es su culpa."
+  }
+ ]
+}

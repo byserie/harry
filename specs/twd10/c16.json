@@ -1,0 +1,64 @@
+{
+ "id": "w10c16",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Daryl y Beta pelearon… y la manada se lo comió todo.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 16",
+ "_hook": "Daryl y Beta pelearon… y la manada se lo comió todo.",
+ "_q": "¿Es el mejor final de temporada? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Daryl fue hacia Beta. Ahora los dos pelean en medio de la manada."
+  },
+  {
+   "id": "b",
+   "text": "Beta es más grande. Pero Daryl es más rápido. Pelean con cuchillos."
+  },
+  {
+   "id": "c",
+   "text": "Negan ayuda a Daryl. Juntos, empujan a Beta."
+  },
+  {
+   "id": "d",
+   "text": "Daryl le gana a Beta. Y los muertos lo rodean. Pantalla negra."
+  },
+  {
+   "id": "e",
+   "text": "La manada sigue la música, lejos de la torre. Todos se salvan."
+  },
+  {
+   "id": "f",
+   "text": "Lydia abraza a Daryl. Negan se saca la máscara de muerto."
+  },
+  {
+   "id": "g",
+   "text": "Los Susurradores se quedan sin líder. Se van, perdidos."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Eugene y su grupo están presos. Los soldados blancos los llevan a algún lugar."
+  },
+  {
+   "id": "i",
+   "text": "En la torre, todos celebran. Por fin, la guerra con los Susurradores terminó."
+  },
+  {
+   "id": "j",
+   "text": "Pero Negan está solo. Nadie lo quiere cerca, aunque ayudó."
+  },
+  {
+   "id": "k",
+   "text": "Y de pronto, alguien llega a caballo. Es una mujer. Es Maggie."
+  },
+  {
+   "id": "l",
+   "text": "Maggie vuelve, después de años. Mira a todos, sorprendida."
+  },
+  {
+   "id": "m",
+   "text": "Maggie ve a Negan. (pausa) Y su cara cambia por completo."
+  }
+ ]
+}

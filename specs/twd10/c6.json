@@ -1,0 +1,64 @@
+{
+ "id": "w10c6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Negan se unió a los Susurradores… y tuvo que caminar entre muertos.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 6",
+ "_hook": "Negan se unió a los Susurradores… y tuvo que caminar entre muertos.",
+ "_q": "¿Negan está jugando un juego doble? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Negan llegó con Alfa. Ahora Alfa lo pone a prueba."
+  },
+  {
+   "id": "b",
+   "text": "Alfa obliga a Negan a usar una piel de muerto. Y a caminar con la manada."
+  },
+  {
+   "id": "c",
+   "text": "Negan lo hace. Pero hace chistes todo el tiempo. Los Susurradores no se ríen."
+  },
+  {
+   "id": "d",
+   "text": "Beta odia a Negan. Lo quiere matar. Alfa no lo deja."
+  },
+  {
+   "id": "e",
+   "text": "Mientras tanto, Eugene habla por radio con una mujer misteriosa. Se llama Stephanie."
+  },
+  {
+   "id": "f",
+   "text": "Eugene no sabe dónde está ella. Pero le gusta su voz. Hablan todas las noches."
+  },
+  {
+   "id": "g",
+   "text": "Carol y Daryl salen de caza. Encuentran a un Susurrador solo. Lo capturan."
+  },
+  {
+   "id": "h",
+   "text": "El Susurrador les cuenta que Alfa tiene una manada gigante, escondida en una cueva."
+  },
+  {
+   "id": "i",
+   "text": "Carol quiere ir a buscarla. Daryl le dice: es una trampa."
+  },
+  {
+   "id": "j",
+   "text": "Siddiq tiene pesadillas cada noche. Ve a su amigo Dante. Algo raro pasa con él."
+  },
+  {
+   "id": "k",
+   "text": "Dante es el nuevo ayudante de Siddiq. Es simpático. Todos lo quieren."
+  },
+  {
+   "id": "l",
+   "text": "Negan mata a un Susurrador que lo provocó. Alfa lo mira, y sonríe."
+  },
+  {
+   "id": "m",
+   "text": "Alfa le dice a Negan: ahora sos uno de nosotros. (pausa) Y Negan le guiña el ojo."
+  }
+ ]
+}

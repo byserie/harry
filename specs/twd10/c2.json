@@ -1,0 +1,64 @@
+{
+ "id": "w10c2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Así nació Alfa… y nadie se imaginaba su pasado.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 2",
+ "_hook": "Así nació Alfa… y nadie se imaginaba su pasado.",
+ "_q": "¿Alfa nació mala? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Carol le disparó a Alfa. Ahora volvemos al pasado, al principio de todo."
+  },
+  {
+   "id": "b",
+   "text": "Antes de los muertos, Alfa se llamaba Dee. Era una mamá con miedo. Tenía una hija: Lydia."
+  },
+  {
+   "id": "c",
+   "text": "Cuando todo empezó, Dee y Lydia se escondieron. Dee aprendió a ser dura. Muy dura."
+  },
+  {
+   "id": "d",
+   "text": "Un día conocieron a un hombre grande, silencioso. Era Beta. Vivía solo, en un hospital abandonado."
+  },
+  {
+   "id": "e",
+   "text": "Beta estaba escondido con una máscara. Dee lo encontró. Y le dijo: venite con nosotros."
+  },
+  {
+   "id": "f",
+   "text": "Así nacieron los Susurradores. Gente que camina entre los muertos, vestida como ellos."
+  },
+  {
+   "id": "g",
+   "text": "Ahora, en el presente, Alfa está furiosa por el disparo de Carol. Pero no ataca."
+  },
+  {
+   "id": "h",
+   "text": "Alfa camina sola con un muerto especial. Lo trata como si fuera su hija perdida."
+  },
+  {
+   "id": "i",
+   "text": "Gama, una de sus Susurradoras, quiere ser como Alfa. Pero Alfa la pone a prueba."
+  },
+  {
+   "id": "j",
+   "text": "Alfa le dice a Gama: si querés ser fuerte, tenés que soltar todo."
+  },
+  {
+   "id": "k",
+   "text": "Mientras tanto, Beta mira a Alfa con miedo. Ella ya no es la misma."
+  },
+  {
+   "id": "l",
+   "text": "Alfa le dice a Beta: no tenemos hijos. No tenemos nombre. Solo tenemos la manada."
+  },
+  {
+   "id": "m",
+   "text": "Alfa mira su mapa. (pausa) Y empieza a planear la guerra."
+  }
+ ]
+}

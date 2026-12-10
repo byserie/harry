@@ -1,0 +1,64 @@
+{
+ "id": "w10c10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Beta atacó Alexandria… disfrazado entre los muertos.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 10",
+ "_hook": "Beta atacó Alexandria… disfrazado entre los muertos.",
+ "_q": "¿Beta es el villano más fuerte? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Connie quedó atrapada. Ahora Beta llega a Alexandria, de noche, con los Susurradores."
+  },
+  {
+   "id": "b",
+   "text": "Los Susurradores entran sin hacer ruido. Atacan a los guardias."
+  },
+  {
+   "id": "c",
+   "text": "Gabriel y Rosita pelean. Rosita protege a su bebé."
+  },
+  {
+   "id": "d",
+   "text": "Beta busca a Lydia. Quiere llevársela con Alfa."
+  },
+  {
+   "id": "e",
+   "text": "Lydia se esconde. Pero Beta la encuentra."
+  },
+  {
+   "id": "f",
+   "text": "Daryl llega justo a tiempo. Pelea con Beta, otra vez."
+  },
+  {
+   "id": "g",
+   "text": "Beta es más fuerte. Pero Daryl tiene su ballesta. Le dispara."
+  },
+  {
+   "id": "h",
+   "text": "Beta escapa, herido. Los Susurradores se van."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, en el bosque, Negan y Alfa caminan juntos."
+  },
+  {
+   "id": "j",
+   "text": "Negan le dice a Alfa: te voy a mostrar algo. Un lugar especial."
+  },
+  {
+   "id": "k",
+   "text": "Alfa lo sigue. Confía en él. Por primera vez."
+  },
+  {
+   "id": "l",
+   "text": "Lydia abraza a Daryl. Le dice: gracias por volver."
+  },
+  {
+   "id": "m",
+   "text": "Negan mira a Alfa. (pausa) Tiene un plan que nadie conoce."
+  }
+ ]
+}

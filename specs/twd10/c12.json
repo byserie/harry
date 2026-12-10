@@ -1,0 +1,64 @@
+{
+ "id": "w10c12",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Negan llevó a Alfa a un lugar especial… y la traicionó.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 12",
+ "_hook": "Negan llevó a Alfa a un lugar especial… y la traicionó.",
+ "_q": "¿Negan hizo lo correcto? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Hilltop se quemó. Ahora Negan y Alfa caminan solos por el bosque."
+  },
+  {
+   "id": "b",
+   "text": "Negan le dice: quiero mostrarte algo. Un pueblo tranquilo, lejos de todo."
+  },
+  {
+   "id": "c",
+   "text": "Alfa le cuenta su pasado a Negan. Le habla de Lydia."
+  },
+  {
+   "id": "d",
+   "text": "Alfa le dice: por eso la dejé ir. Para que fuera libre."
+  },
+  {
+   "id": "e",
+   "text": "Negan escucha. Asiente. Pero tiene un cuchillo escondido."
+  },
+  {
+   "id": "f",
+   "text": "Llegan a un lugar abandonado. Alfa mira a su alrededor."
+  },
+  {
+   "id": "g",
+   "text": "Negan la ataca por la espalda, con su cuchillo. Pantalla negra."
+  },
+  {
+   "id": "h",
+   "text": "Negan lo planeó todo desde el principio. Era un trato secreto con Carol."
+  },
+  {
+   "id": "i",
+   "text": "Negan carga la cabeza de Alfa en una bolsa. Y camina, de vuelta."
+  },
+  {
+   "id": "j",
+   "text": "Negan se encuentra con Carol en el bosque. Le muestra la bolsa."
+  },
+  {
+   "id": "k",
+   "text": "Carol mira. No dice nada. Solo asiente."
+  },
+  {
+   "id": "l",
+   "text": "Mientras tanto, Beta encuentra el lugar donde murió Alfa. Grita, desesperado."
+  },
+  {
+   "id": "m",
+   "text": "Beta jura venganza. (pausa) Y ahora él manda a los Susurradores."
+  }
+ ]
+}

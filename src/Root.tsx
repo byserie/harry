@@ -13,6 +13,7 @@ import { TWD6 } from "./twd6";
 import { TWD7 } from "./twd7";
 import { TWD8 } from "./twd8";
 import { TWD9 } from "./twd9";
+import { TWD10 } from "./twd10";
 import { p3full, p3fullAudio } from "./peli3/full";
 import { p4full, p4fullAudio } from "./peli4/full";
 import { p5full, p5fullAudio } from "./peli5/full";
@@ -53,7 +54,7 @@ import { w2c12 } from "./twd/s2c12";
 import { w2c13 } from "./twd/s2c13";
 import { twd2, twd3, twd4, twd5, twd6 } from "./twd/chapters";
 import { PARTE1 } from "./parte1/stories";
-import { MiniaturaTWDT1, MiniaturaTWDT2, MiniaturaTWDT3, MiniaturaTWDT4, MiniaturaTWDT5, MiniaturaTWDT6, MiniaturaTWDT7, MiniaturaTWDT8, MiniaturaTWDT9, PortadaTWD, TarjetaCapTWD, TWD_COVERS, TWD2_COVERS, TWD3_COVERS, TWD4_COVERS, TWD5_COVERS, TWD6_COVERS, TWD7_COVERS, TWD8_COVERS, TWD9_COVERS } from "./twd/thumbs";
+import { MiniaturaTWDT1, MiniaturaTWDT2, MiniaturaTWDT3, MiniaturaTWDT4, MiniaturaTWDT5, MiniaturaTWDT6, MiniaturaTWDT7, MiniaturaTWDT8, MiniaturaTWDT9, MiniaturaTWDT10, PortadaTWD, TarjetaCapTWD, TWD_COVERS, TWD2_COVERS, TWD3_COVERS, TWD4_COVERS, TWD5_COVERS, TWD6_COVERS, TWD7_COVERS, TWD8_COVERS, TWD9_COVERS, TWD10_COVERS } from "./twd/thumbs";
 import { s1def, s2def, s3def, s4def, s5def, s6def, s9def, s10def } from "./terror/stories3";
 import { Flyer500 } from "./rd/flyer";
 import { PromoReto, retoFrames } from "./rd/reto";
@@ -350,6 +351,10 @@ export const RemotionRoot: React.FC = () => {
       {TWD9_COVERS.map((d, i) => (
         <Still key={`twd9${i}`} id={`PortadaTWD9c${i + 1}`} component={() => <PortadaTWD d={d} />} width={1080} height={1920} />
       ))}
+      <Still id="MiniaturaTWDT10" component={MiniaturaTWDT10} width={1280} height={720} />
+      {TWD10_COVERS.map((d, i) => (
+        <Still key={`twd10${i}`} id={`PortadaTWD10c${i + 1}`} component={() => <PortadaTWD d={d} />} width={1080} height={1920} />
+      ))}
       {TWD8_COVERS.map((d, i) => (
         <Still key={`twd8${i}`} id={`PortadaTWD8c${i + 1}`} component={() => <PortadaTWD d={d} />} width={1080} height={1920} />
       ))}
@@ -411,6 +416,12 @@ export const RemotionRoot: React.FC = () => {
       ))}
       {TWD9.map((d) => (
         <Composition key={`T9W${d.id}`} id={`TerrorW-${d.id}`} component={() => <LandCtx.Provider value><WideCtx.Provider value><HorrorShort def={d} noBadge /></WideCtx.Provider></LandCtx.Provider>} durationInFrames={d.audio.durationInFrames} fps={30} width={1920} height={1080} />
+      ))}
+      {TWD10.map((d) => (
+        <Composition key={`T10${d.id}`} id={`Terror-${d.id}`} component={() => <HorrorShort def={d} />} durationInFrames={d.audio.durationInFrames} fps={30} width={1080} height={1920} />
+      ))}
+      {TWD10.map((d) => (
+        <Composition key={`T10W${d.id}`} id={`TerrorW-${d.id}`} component={() => <LandCtx.Provider value><WideCtx.Provider value><HorrorShort def={d} noBadge /></WideCtx.Provider></LandCtx.Provider>} durationInFrames={d.audio.durationInFrames} fps={30} width={1920} height={1080} />
       ))}
       {TWD2X.map((d) => (
         <Composition key={`V${d.id}`} id={`Terror-${d.id}`} component={() => <HorrorShort def={d} />} durationInFrames={d.audio.durationInFrames} fps={30} width={1080} height={1920} />

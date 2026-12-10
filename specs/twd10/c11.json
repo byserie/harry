@@ -1,0 +1,64 @@
+{
+ "id": "w10c11",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Los Susurradores atacaron Hilltop… con una manada de muertos.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 11",
+ "_hook": "Los Susurradores atacaron Hilltop… con una manada de muertos.",
+ "_q": "¿Hilltop puede resistir? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Beta atacó Alexandria. Ahora Alfa manda la manada gigante hacia Hilltop."
+  },
+  {
+   "id": "b",
+   "text": "Miles de muertos caminan hacia Hilltop. Los Susurradores los guían."
+  },
+  {
+   "id": "c",
+   "text": "En Hilltop, todos se preparan. Ezequiel, Carol, Daryl y los demás."
+  },
+  {
+   "id": "d",
+   "text": "Ezequiel tiene miedo. Pero está listo para pelear, aunque esté enfermo."
+  },
+  {
+   "id": "e",
+   "text": "Los muertos llegan. Rompen la puerta. Hilltop se llena de muertos."
+  },
+  {
+   "id": "f",
+   "text": "Los Susurradores tiran antorchas. Hilltop se prende fuego."
+  },
+  {
+   "id": "g",
+   "text": "Todos pelean entre las llamas. Es un caos total."
+  },
+  {
+   "id": "h",
+   "text": "Daryl salva a varios. Carol pelea al lado de Ezequiel."
+  },
+  {
+   "id": "i",
+   "text": "Earl, el herrero, lucha por proteger a su familia."
+  },
+  {
+   "id": "j",
+   "text": "La casa grande de Hilltop se quema. Todo lo que construyeron se pierde."
+  },
+  {
+   "id": "k",
+   "text": "Ezequiel cae, cansado. Carol lo levanta."
+  },
+  {
+   "id": "l",
+   "text": "Al amanecer, Hilltop está destruido. Todos huyen al bosque."
+  },
+  {
+   "id": "m",
+   "text": "Daryl mira el humo. (pausa) Y se pregunta dónde está Negan."
+  }
+ ]
+}

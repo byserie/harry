@@ -1,0 +1,64 @@
+{
+ "id": "w10c4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Un árbol gigante rompió la pared de Hilltop.",
+ "jump": "TEMPORADA 10 · CAPÍTULO 4",
+ "_hook": "Un árbol gigante rompió la pared de Hilltop.",
+ "_q": "¿Negan merece otra oportunidad? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Negan defendió a Lydia. Ahora en Hilltop, de noche, un árbol gigante cae."
+  },
+  {
+   "id": "b",
+   "text": "El árbol rompe la pared. Los muertos empiezan a entrar."
+  },
+  {
+   "id": "c",
+   "text": "Todos corren a la pared. Daryl, Lydia y los demás pelean juntos."
+  },
+  {
+   "id": "d",
+   "text": "Lydia salva a varios. Algunos empiezan a confiar en ella."
+  },
+  {
+   "id": "e",
+   "text": "Pero Lydia piensa que es su culpa. Que los muertos vienen por ella."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, Negan está en la celda. Gabriel le dice: tenés que pagar por lo que hiciste."
+  },
+  {
+   "id": "g",
+   "text": "Pero hay gente de Alexandria que quiere castigar a Negan por su cuenta."
+  },
+  {
+   "id": "h",
+   "text": "Brandon, un chico de Alexandria, admira a Negan. Quiere ayudarlo a escapar."
+  },
+  {
+   "id": "i",
+   "text": "Negan no confía en Brandon. Pero tampoco quiere morir encerrado."
+  },
+  {
+   "id": "j",
+   "text": "Daryl habla con Lydia. Le dice: no tenés que pagar por lo que hizo tu mamá."
+  },
+  {
+   "id": "k",
+   "text": "Lydia llora. Le dice a Daryl: vos sos lo más parecido a una familia."
+  },
+  {
+   "id": "l",
+   "text": "Siddiq, el médico, tiene pesadillas. Recuerda algo terrible de la feria."
+  },
+  {
+   "id": "m",
+   "text": "Negan mira la puerta de su celda. (pausa) Está pensando en escapar."
+  }
+ ]
+}
