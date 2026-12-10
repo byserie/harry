@@ -1,0 +1,64 @@
+{
+ "id": "w9c13",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "La feria del Reino iba a ser una fiesta… pero algo salió mal.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 13",
+ "_hook": "La feria del Reino iba a ser una fiesta… pero algo salió mal.",
+ "_q": "¿Te gustan las ferias del Reino? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, escaparon de Beta. Ahora Daryl y los chicos llegan a Hilltop. Lydia está a salvo."
+  },
+  {
+   "id": "b",
+   "text": "Pero Alfa no se rinde. Manda a sus Susurradores a buscar a Lydia."
+  },
+  {
+   "id": "c",
+   "text": "Alfa encuentra a Daryl en el bosque. Le dice: no podés quedarte con mi hija."
+  },
+  {
+   "id": "d",
+   "text": "Daryl le dice: Lydia no es tuya. Es libre de elegir."
+  },
+  {
+   "id": "e",
+   "text": "Alfa se enoja. Pero se va. Tiene otro plan."
+  },
+  {
+   "id": "f",
+   "text": "Mientras tanto, en el Reino, Ezequiel anuncia la feria. Todos van a ir."
+  },
+  {
+   "id": "g",
+   "text": "Carol y Ezequiel se reconcilian. Él la mira y le sonríe."
+  },
+  {
+   "id": "h",
+   "text": "Michonne decide ir a la feria con Judith. Para hacer las paces con todos."
+  },
+  {
+   "id": "i",
+   "text": "Tara, la líder de Hilltop, también va. Lleva a Henry y a Lydia."
+  },
+  {
+   "id": "j",
+   "text": "Enid y Alden se enamoran en el camino. Ríen, felices."
+  },
+  {
+   "id": "k",
+   "text": "En la feria hay música, comida y juegos. Todos se olvidan de los muertos por un rato."
+  },
+  {
+   "id": "l",
+   "text": "Pero Alfa está en la feria. Disfrazada. Nadie se da cuenta."
+  },
+  {
+   "id": "m",
+   "text": "Alfa mira a todos, en silencio. (pausa) Y prepara algo terrible."
+  }
+ ]
+}

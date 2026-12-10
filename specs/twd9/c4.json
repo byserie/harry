@@ -1,0 +1,64 @@
+{
+ "id": "w9c4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Daryl y Rick pelearon… y cayeron a un pozo lleno de muertos.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 4",
+ "_hook": "Daryl y Rick pelearon… y cayeron a un pozo lleno de muertos.",
+ "_q": "¿Daryl tenía razón? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Maggie salió a matar a Negan. Ahora Daryl ayuda a Maggie, en secreto."
+  },
+  {
+   "id": "b",
+   "text": "Rick se entera. Sale a buscarlos. Y encuentra a Daryl en el bosque."
+  },
+  {
+   "id": "c",
+   "text": "Rick y Daryl discuten. Daryl le grita: Glenn está muerto, y Negan sigue vivo."
+  },
+  {
+   "id": "d",
+   "text": "Los dos se pelean a las piñas. Ruedan por el piso. Y caen a un pozo."
+  },
+  {
+   "id": "e",
+   "text": "El pozo está lleno de barro y de muertos. Los dos tienen que dejar de pelear para sobrevivir."
+  },
+  {
+   "id": "f",
+   "text": "Daryl se lastima la pierna. Rick lo ayuda. Juntos matan a los muertos."
+  },
+  {
+   "id": "g",
+   "text": "Salen del pozo, cansados. Daryl le dice: yo también extraño a Carl."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Michonne visita a Negan otra vez. Él le cuenta de su esposa, Lucille."
+  },
+  {
+   "id": "i",
+   "text": "Negan le dice: siempre vas a perder a alguien. No importa lo que hagas."
+  },
+  {
+   "id": "j",
+   "text": "Michonne vuelve a su casa, pensativa. Judith la está esperando."
+  },
+  {
+   "id": "k",
+   "text": "Anne, en otro lugar, encuentra a Gabriel. Lo ata. Quiere entregarlo al helicóptero."
+  },
+  {
+   "id": "l",
+   "text": "Gabriel le pide que no lo haga. Anne no lo escucha."
+  },
+  {
+   "id": "m",
+   "text": "Daryl y Rick ven una manada gigante de muertos. (pausa) Y van directo al puente."
+  }
+ ]
+}

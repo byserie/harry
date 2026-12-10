@@ -1,0 +1,64 @@
+{
+ "id": "w9c2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Construían un puente… y alguien perdió el brazo.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 2",
+ "_hook": "Construían un puente… y alguien perdió el brazo.",
+ "_q": "¿Aaron es el más fuerte del grupo? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Maggie castigó a Gregory. Ahora todos trabajan juntos en un gran proyecto: un puente."
+  },
+  {
+   "id": "b",
+   "text": "El puente va a unir a todas las comunidades. Rick lo dirige. Daryl cuida a los Salvadores que trabajan."
+  },
+  {
+   "id": "c",
+   "text": "Daryl no confía en los Salvadores. Y Justin, uno de ellos, no quiere trabajar. Siempre pelea."
+  },
+  {
+   "id": "d",
+   "text": "Rick habla con Daryl. Daryl le dice: todo esto es para que Negan siga vivo. Y yo no lo soporto."
+  },
+  {
+   "id": "e",
+   "text": "Un día, unos muertos se acercan a la obra. Todos se preparan para pelear."
+  },
+  {
+   "id": "f",
+   "text": "En el caos, un tronco gigante cae sobre el brazo de Aaron. Aaron grita."
+  },
+  {
+   "id": "g",
+   "text": "Enid, la médica más joven, tiene que actuar rápido. Le corta el brazo para salvarlo. Pantalla negra."
+  },
+  {
+   "id": "h",
+   "text": "Aaron sobrevive. Débil, pero vivo. Enid lo cuida toda la noche."
+  },
+  {
+   "id": "i",
+   "text": "Mientras tanto, Michonne visita a Negan en su celda. Negan sonríe. Quiere hablar."
+  },
+  {
+   "id": "j",
+   "text": "Negan le pregunta por Judith. Michonne no le contesta. Se va, enojada."
+  },
+  {
+   "id": "k",
+   "text": "Justin le falta el respeto a Rick. Y Daryl lo golpea frente a todos."
+  },
+  {
+   "id": "l",
+   "text": "Rick se enoja con Daryl. Los dos amigos ya no piensan igual."
+  },
+  {
+   "id": "m",
+   "text": "Daryl mira el puente. (pausa) Y no sabe cuánto tiempo más va a aguantar."
+  }
+ ]
+}

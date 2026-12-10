@@ -1,0 +1,64 @@
+{
+ "id": "w9c12",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Escaparon de los Susurradores… pero Beta los alcanzó.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 12",
+ "_hook": "Escaparon de los Susurradores… pero Beta los alcanzó.",
+ "_q": "¿Beta da miedo? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, escaparon de Alfa. Ahora Daryl, Henry, Lydia y Connie corren por el bosque."
+  },
+  {
+   "id": "b",
+   "text": "Beta los persigue con su cuchillo. Es muy rápido y silencioso."
+  },
+  {
+   "id": "c",
+   "text": "Daryl pelea contra Beta. Beta es fuerte, casi imposible de vencer."
+  },
+  {
+   "id": "d",
+   "text": "Daryl usa un tronco. Golpea a Beta y lo hace caer."
+  },
+  {
+   "id": "e",
+   "text": "Mientras tanto, Alfa le dice a sus Susurradores: somos los muertos. Los muertos no tienen nombre."
+  },
+  {
+   "id": "f",
+   "text": "Alfa no deja que nadie diga su nombre. Ni siquiera Lydia."
+  },
+  {
+   "id": "g",
+   "text": "En Alexandria, Negan sale de la celda para trabajar. Michonne lo vigila."
+  },
+  {
+   "id": "h",
+   "text": "Negan le pregunta a Judith: ¿cómo estás? Judith le dice: no somos amigos."
+  },
+  {
+   "id": "i",
+   "text": "Pero Judith empieza a hablar con Negan. Le pregunta cosas de antes."
+  },
+  {
+   "id": "j",
+   "text": "Daryl y los chicos llegan a un campamento abandonado. Descansan."
+  },
+  {
+   "id": "k",
+   "text": "Lydia le dice a Henry: mi mamá nunca me quiso. Henry le toma la mano."
+  },
+  {
+   "id": "l",
+   "text": "Connie se queda atrás. Hace guardia, mientras los demás duermen."
+  },
+  {
+   "id": "m",
+   "text": "Daryl ve a los Susurradores a lo lejos. (pausa) Y se van, sin atacar."
+  }
+ ]
+}

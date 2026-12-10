@@ -1,0 +1,64 @@
+{
+ "id": "w9c15",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "La feria terminó… y Alfa cruzó un límite.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 15",
+ "_hook": "La feria terminó… y Alfa cruzó un límite.",
+ "_q": "¿Este es el capítulo más triste de TWD? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Michonne contó su secreto. Ahora la feria del Reino está llena de gente feliz."
+  },
+  {
+   "id": "b",
+   "text": "Hay música, juegos y comida. Henry y Lydia bailan juntos."
+  },
+  {
+   "id": "c",
+   "text": "Alfa camina entre la gente. Nadie sabe que es ella."
+  },
+  {
+   "id": "d",
+   "text": "Alfa mira a Lydia bailar. No dice nada. Solo la observa."
+  },
+  {
+   "id": "e",
+   "text": "Mientras tanto, Daryl recibe un mensaje. Hay alguien en el bosque."
+  },
+  {
+   "id": "f",
+   "text": "Alfa vuelve al bosque. Se saca la máscara. Su plan ya empezó."
+  },
+  {
+   "id": "g",
+   "text": "Alfa captura a diez personas que volvían de la feria. Entre ellas, Tara, Enid y Henry."
+  },
+  {
+   "id": "h",
+   "text": "Alfa le dice a Daryl: mirá lo que hicimos. Y le muestra una línea en el mapa."
+  },
+  {
+   "id": "i",
+   "text": "Alfa le dice: si cruzan esta frontera, van a morir todos. Pantalla negra."
+  },
+  {
+   "id": "j",
+   "text": "Daryl, Michonne y Carol encuentran a los diez. Ya es tarde."
+  },
+  {
+   "id": "k",
+   "text": "Carol ve a Henry. Llora. Ezequiel la abraza."
+  },
+  {
+   "id": "l",
+   "text": "Lydia se culpa. Dice: esto es por mí."
+  },
+  {
+   "id": "m",
+   "text": "Todos se quedan en silencio, en la nieve. (pausa) La guerra con los Susurradores empezó."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w9c3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Un Salvador desapareció… y todos sospechan de todos.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 3",
+ "_hook": "Un Salvador desapareció… y todos sospechan de todos.",
+ "_q": "¿Quién crees que fue? 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Aaron perdió el brazo. Ahora Justin, el Salvador problemático, desaparece de noche."
+  },
+  {
+   "id": "b",
+   "text": "Rick y Daryl lo buscan. Encuentran un mensaje escrito en una pared: ¿quién manda?"
+  },
+  {
+   "id": "c",
+   "text": "Los Salvadores dicen que alguien los está cazando. Tienen miedo. Quieren irse."
+  },
+  {
+   "id": "d",
+   "text": "Rick sospecha de Maggie, de Daryl, de todos. Nadie confía en nadie."
+  },
+  {
+   "id": "e",
+   "text": "Rick encuentra a Justin. Muerto, en el bosque. Pantalla negra."
+  },
+  {
+   "id": "f",
+   "text": "Daryl le dice a Rick: esto pasa porque dejaste vivo a Negan."
+  },
+  {
+   "id": "g",
+   "text": "Mientras tanto, Jadis, que ahora se llama Anne, tiene una radio secreta. Habla con alguien en un helicóptero."
+  },
+  {
+   "id": "h",
+   "text": "Anne le pide al helicóptero que venga a buscarla. Les promete algo a cambio."
+  },
+  {
+   "id": "i",
+   "text": "Rick descubre que los asesinos son de Oceanside. Las mujeres se vengaban de los Salvadores, por matar a sus hombres."
+  },
+  {
+   "id": "j",
+   "text": "Cyndie, la líder de Oceanside, admite todo. Dice: ellos mataron a nuestros papás y hermanos."
+  },
+  {
+   "id": "k",
+   "text": "Rick no sabe qué hacer. Si lo cuenta, la paz se rompe."
+  },
+  {
+   "id": "l",
+   "text": "Maggie, en Hilltop, toma una decisión. Sale rumbo a Alexandria."
+  },
+  {
+   "id": "m",
+   "text": "Maggie lleva su arma y una sola idea. (pausa) Va a matar a Negan."
+  }
+ ]
+}

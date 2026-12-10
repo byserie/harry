@@ -1,0 +1,64 @@
+{
+ "id": "w9c9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Negan escapó de su celda… y volvió solo.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 9",
+ "_hook": "Negan escapó de su celda… y volvió solo.",
+ "_q": "¿Negan merecía salir libre? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, murió Jesús. Ahora en Hilltop lo despiden, bajo la lluvia."
+  },
+  {
+   "id": "b",
+   "text": "Daryl capturó a una de los Susurradores. Es una chica joven. Se llama Lydia."
+  },
+  {
+   "id": "c",
+   "text": "Lydia no quiere hablar. Está asustada. Su mamá es la líder de los Susurradores."
+  },
+  {
+   "id": "d",
+   "text": "Mientras tanto, en Alexandria, Negan encuentra la celda abierta. Y escapa."
+  },
+  {
+   "id": "e",
+   "text": "Negan camina por un pueblo vacío. Está solo. Libre por primera vez en años."
+  },
+  {
+   "id": "f",
+   "text": "Negan encuentra a un perro. Le habla. Le dice: ¿querés venir conmigo?"
+  },
+  {
+   "id": "g",
+   "text": "Pero Negan se da cuenta: ya no tiene a dónde ir. Nadie lo espera."
+  },
+  {
+   "id": "h",
+   "text": "Negan vuelve solo a Alexandria. Judith lo ve llegar. Y Negan entra a su celda."
+  },
+  {
+   "id": "i",
+   "text": "En Hilltop, Henry visita a Lydia en su celda. Le lleva comida. Le habla con cariño."
+  },
+  {
+   "id": "j",
+   "text": "Lydia le cuenta a Henry su historia. Su papá murió. Su mamá la hizo dura."
+  },
+  {
+   "id": "k",
+   "text": "Henry le cree. Quiere ayudarla. Los demás no confían en ella."
+  },
+  {
+   "id": "l",
+   "text": "Magna y su grupo vuelven a su viejo campamento. Lo encuentran destruido por los muertos."
+  },
+  {
+   "id": "m",
+   "text": "Y en las puertas de Hilltop, llega alguien. (pausa) La mamá de Lydia. Se llama Alfa."
+  }
+ ]
+}

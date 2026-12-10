@@ -1,0 +1,64 @@
+{
+ "id": "w9c1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Pasó un año y medio… y alguien quiere a Maggie muerta.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 1",
+ "_hook": "Pasó un año y medio… y alguien quiere a Maggie muerta.",
+ "_q": "¿Maggie hizo bien con Gregory? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Pasó un año y medio desde la guerra. Ahora todos viven en paz. Los Salvadores trabajan junto a los demás."
+  },
+  {
+   "id": "b",
+   "text": "Rick, Michonne, Daryl, Ezequiel y Carol van a Washington. Entran a un museo viejo, lleno de cosas antiguas."
+  },
+  {
+   "id": "c",
+   "text": "Buscan semillas y una carreta, para sembrar y viajar. Pero el museo tiene un piso de vidrio."
+  },
+  {
+   "id": "d",
+   "text": "Abajo hay muertos. El vidrio cruje. Todos caminan despacio, sin respirar."
+  },
+  {
+   "id": "e",
+   "text": "Ezequiel se tropieza. El vidrio se rompe un poco. Michonne lo agarra justo a tiempo."
+  },
+  {
+   "id": "f",
+   "text": "Salen con la carreta y las semillas. Pero a Ken, un chico de Hilltop, lo muerde un muerto."
+  },
+  {
+   "id": "g",
+   "text": "Ken muere en Hilltop. Sus papás, Earl y Tammy, están destrozados."
+  },
+  {
+   "id": "h",
+   "text": "Gregory, el antiguo líder de Hilltop, odia a Maggie. Quiere volver a mandar."
+  },
+  {
+   "id": "i",
+   "text": "Gregory emborracha a Earl. Le dice: Maggie tiene la culpa de lo de Ken."
+  },
+  {
+   "id": "j",
+   "text": "De noche, Earl ataca a Maggie en el cementerio. Pero Maggie se defiende y lo para."
+  },
+  {
+   "id": "k",
+   "text": "Maggie descubre que Gregory lo planeó todo. Y decide castigarlo frente a todos. Pantalla negra."
+  },
+  {
+   "id": "l",
+   "text": "Mientras tanto, Ezequiel le pide a Carol que se case con él. Carol no dice que no. Guarda el anillo."
+  },
+  {
+   "id": "m",
+   "text": "Maggie mira Hilltop desde su ventana. (pausa) Ahora todos saben quién manda."
+  }
+ ]
+}

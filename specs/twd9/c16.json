@@ -1,0 +1,64 @@
+{
+ "id": "w9c16",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Llegó una tormenta de nieve… y tenían que cruzar un lago congelado.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 16",
+ "_hook": "Llegó una tormenta de nieve… y tenían que cruzar un lago congelado.",
+ "_q": "¿Negan se ganó una segunda oportunidad? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Alfa mató a diez personas. Ahora llega el invierno. Una tormenta de nieve gigante."
+  },
+  {
+   "id": "b",
+   "text": "El Reino tiene que abandonar todo. Sus casas están rotas. Ya no pueden quedarse."
+  },
+  {
+   "id": "c",
+   "text": "Ezequiel y Carol guían a su gente hacia Hilltop. Pero hay mucha nieve."
+  },
+  {
+   "id": "d",
+   "text": "Para llegar más rápido, tienen que cruzar un lago congelado. El hielo cruje."
+  },
+  {
+   "id": "e",
+   "text": "Todos caminan despacio sobre el hielo. Un muerto aparece. El hielo se rompe."
+  },
+  {
+   "id": "f",
+   "text": "Daryl y Michonne ayudan a los demás a cruzar. Nadie se cae."
+  },
+  {
+   "id": "g",
+   "text": "Mientras tanto, en Alexandria, la nieve tapa todo. Judith sale a buscar a su perro."
+  },
+  {
+   "id": "h",
+   "text": "Negan sale detrás de Judith. La encuentra en la nieve, muerta de frío."
+  },
+  {
+   "id": "i",
+   "text": "Negan la carga en brazos y la lleva a casa. Le salva la vida."
+  },
+  {
+   "id": "j",
+   "text": "Michonne ve a Negan con Judith. No dice nada. Pero algo cambió."
+  },
+  {
+   "id": "k",
+   "text": "Carol y Ezequiel se separan. Carol se va a Alexandria. Ezequiel se queda en Hilltop."
+  },
+  {
+   "id": "l",
+   "text": "Ezequiel le devuelve el anillo a Carol. Ella lo guarda en su bolsillo."
+  },
+  {
+   "id": "m",
+   "text": "En una radio de Alexandria, alguien escucha una voz. (pausa) ¿Hay alguien ahí?"
+  }
+ ]
+}

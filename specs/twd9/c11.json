@@ -1,0 +1,64 @@
+{
+ "id": "w9c11",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Henry siguió a Lydia… y cayó en manos de los Susurradores.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 11",
+ "_hook": "Henry siguió a Lydia… y cayó en manos de los Susurradores.",
+ "_q": "¿Henry fue valiente o tonto? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Lydia volvió con Alfa. Ahora Henry sale solo de Hilltop, a buscarla."
+  },
+  {
+   "id": "b",
+   "text": "Henry camina por el bosque. Sigue las huellas de los Susurradores."
+  },
+  {
+   "id": "c",
+   "text": "Mientras tanto, Ezequiel prepara una gran feria en el Reino. Quiere unir a todos otra vez."
+  },
+  {
+   "id": "d",
+   "text": "Ezequiel y Carol están distanciados. Carol extraña a Henry."
+  },
+  {
+   "id": "e",
+   "text": "Henry llega al campamento de los Susurradores. Y lo atrapan."
+  },
+  {
+   "id": "f",
+   "text": "Alfa lo ata. Lo deja junto a Lydia. Los dos están en peligro."
+  },
+  {
+   "id": "g",
+   "text": "Daryl sale a buscar a Henry. Lleva a Connie, la chica sorda del grupo de Magna."
+  },
+  {
+   "id": "h",
+   "text": "Connie y Daryl se entienden con señas. Daryl aprendió un poco."
+  },
+  {
+   "id": "i",
+   "text": "Daryl y Connie se esconden. Ven el campamento de los Susurradores."
+  },
+  {
+   "id": "j",
+   "text": "Lydia libera a Henry. Le dice: si te quedás, te van a matar."
+  },
+  {
+   "id": "k",
+   "text": "Henry le dice: vení conmigo. Lydia duda. Y decide ir."
+  },
+  {
+   "id": "l",
+   "text": "Daryl, Henry, Lydia y Connie escapan. Beta los persigue."
+  },
+  {
+   "id": "m",
+   "text": "Daryl le dice a Henry: ahora corremos. (pausa) Y los Susurradores los siguen."
+  }
+ ]
+}

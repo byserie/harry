@@ -1,0 +1,64 @@
+{
+ "id": "w9c5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Rick estaba herido… y tenía que salvar a todos solo.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 5",
+ "_hook": "Rick estaba herido… y tenía que salvar a todos solo.",
+ "_q": "¿Es el mejor capítulo de la serie? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, una manada gigante se acercaba. Ahora Rick está herido. Se cayó de su caballo sobre un fierro."
+  },
+  {
+   "id": "b",
+   "text": "Rick tiene una herida grave en el costado. Sangra. Pero se levanta. Tiene que alejar a los muertos de los campamentos."
+  },
+  {
+   "id": "c",
+   "text": "Rick cabalga solo, con la manada detrás. Se marea. Empieza a ver cosas."
+  },
+  {
+   "id": "d",
+   "text": "Rick sueña con Shane, su viejo amigo. Shane le dice: tú eras el buen tipo."
+  },
+  {
+   "id": "e",
+   "text": "Después ve a Hershel, en la granja. Hershel le dice: ya hiciste suficiente."
+  },
+  {
+   "id": "f",
+   "text": "Y después ve a Sasha. Ella le habla de Abraham, de Glenn. De los que se fueron."
+  },
+  {
+   "id": "g",
+   "text": "Rick llega al puente. Los muertos lo siguen. Del otro lado, sus amigos le gritan."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Maggie llega a la celda de Negan. Le apunta. Le dice: ponete de rodillas."
+  },
+  {
+   "id": "i",
+   "text": "Pero Negan está destruido. Llora. Le pide morir para estar con su esposa."
+  },
+  {
+   "id": "j",
+   "text": "Maggie lo deja vivo. Le dice: eso sería demasiado fácil. Y se va."
+  },
+  {
+   "id": "k",
+   "text": "Rick ve dinamita en el puente. La dispara. El puente explota con los muertos encima."
+  },
+  {
+   "id": "l",
+   "text": "Anne ve a Rick, herido, en el río. Llama al helicóptero. Se lo llevan. Todos creen que Rick murió."
+  },
+  {
+   "id": "m",
+   "text": "Pasan seis años. (pausa) Y una nena con el sombrero de Carl salva a unos desconocidos. Es Judith."
+  }
+ ]
+}

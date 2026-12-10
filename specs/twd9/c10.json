@@ -1,0 +1,64 @@
+{
+ "id": "w9c10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Alfa llegó a Hilltop… y quiere a su hija de vuelta.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 10",
+ "_hook": "Alfa llegó a Hilltop… y quiere a su hija de vuelta.",
+ "_q": "¿Lydia debería volver con su mamá? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, llegó Alfa. Ahora Alfa llega a Hilltop con sus Susurradores, disfrazados de muertos."
+  },
+  {
+   "id": "b",
+   "text": "Alfa se saca la máscara. Es una mujer calva, con una mirada fría."
+  },
+  {
+   "id": "c",
+   "text": "Alfa le dice a Daryl: quiero a mi hija. O vamos a destruir todo."
+  },
+  {
+   "id": "d",
+   "text": "Daryl y Michonne no saben qué hacer. Si devuelven a Lydia, la van a lastimar."
+  },
+  {
+   "id": "e",
+   "text": "Lydia, en su celda, le cuenta a Henry cómo murió su papá. La versión verdadera."
+  },
+  {
+   "id": "f",
+   "text": "Lydia recuerda que su mamá mató a su papá, porque él quería protegerla."
+  },
+  {
+   "id": "g",
+   "text": "Henry le dice a Lydia: no tenés que volver. Acá podés estar a salvo."
+  },
+  {
+   "id": "h",
+   "text": "Mientras tanto, Beta, el segundo de Alfa, espera afuera. Es enorme y silencioso."
+  },
+  {
+   "id": "i",
+   "text": "Daryl y Michonne hablan con Alfa. Alfa trae a dos personas de Hilltop. Las tiene de rehenes."
+  },
+  {
+   "id": "j",
+   "text": "Alfa propone un cambio: los rehenes por Lydia."
+  },
+  {
+   "id": "k",
+   "text": "Lydia decide volver con su mamá, para salvar a todos. Henry está destrozado."
+  },
+  {
+   "id": "l",
+   "text": "Alfa abraza a Lydia frente a todos. Pero después la abofetea."
+  },
+  {
+   "id": "m",
+   "text": "Henry mira cómo se la llevan. (pausa) Y decide que va a ir a buscarla."
+  }
+ ]
+}

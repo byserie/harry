@@ -1,0 +1,64 @@
+{
+ "id": "w9c14",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Michonne guardaba un secreto… y por fin lo contó.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 14",
+ "_hook": "Michonne guardaba un secreto… y por fin lo contó.",
+ "_q": "¿Michonne hizo bien en cerrar las puertas? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Alfa se infiltró en la feria. Ahora volvemos al pasado, para entender un secreto de Michonne."
+  },
+  {
+   "id": "b",
+   "text": "Hace años, en Alexandria, llegó una mujer llamada Jocelyn. Era una vieja amiga de Michonne."
+  },
+  {
+   "id": "c",
+   "text": "Jocelyn traía a un grupo de niños. Michonne la recibió con alegría."
+  },
+  {
+   "id": "d",
+   "text": "Pero de noche, Jocelyn se llevó a todos los niños de Alexandria. Incluida Judith."
+  },
+  {
+   "id": "e",
+   "text": "Michonne y Daryl salieron a buscarlos. Los encontraron en una escuela."
+  },
+  {
+   "id": "f",
+   "text": "Jocelyn había enseñado a los niños a pelear. A atacar a los adultos."
+  },
+  {
+   "id": "g",
+   "text": "Jocelyn los atrapó. Les marcó la espalda con hierro caliente. Pantalla negra."
+  },
+  {
+   "id": "h",
+   "text": "Michonne y Daryl escaparon. Michonne tuvo que pelear contra Jocelyn."
+  },
+  {
+   "id": "i",
+   "text": "Michonne salvó a Judith. Pero quedó con miedo para siempre."
+  },
+  {
+   "id": "j",
+   "text": "Por eso Michonne cerró Alexandria. Por eso no confía en nadie de afuera."
+  },
+  {
+   "id": "k",
+   "text": "Judith le pregunta: ¿por qué no confiás en nadie? Michonne, por fin, le cuenta todo."
+  },
+  {
+   "id": "l",
+   "text": "Michonne le dice: te prometo que nunca más voy a dejar que nadie te lastime."
+  },
+  {
+   "id": "m",
+   "text": "Michonne decide abrir Alexandria otra vez. (pausa) Para ayudar a los demás."
+  }
+ ]
+}

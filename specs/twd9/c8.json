@@ -1,0 +1,64 @@
+{
+ "id": "w9c8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Buscaban a Eugene… y los muertos empezaron a hablar.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 8",
+ "_hook": "Buscaban a Eugene… y los muertos empezaron a hablar.",
+ "_q": "¿Sabías que los muertos podían hablar? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rosita llegó herida. Ahora Daryl, Aaron y Jesús salen a buscar a Eugene."
+  },
+  {
+   "id": "b",
+   "text": "Eugene está escondido en un granero, con una pierna lastimada. Sus amigos lo encuentran."
+  },
+  {
+   "id": "c",
+   "text": "Pero escuchan algo raro. Los muertos susurran. Hablan."
+  },
+  {
+   "id": "d",
+   "text": "Daryl, Aaron, Jesús y Eugene escapan a un cementerio. Los muertos los siguen."
+  },
+  {
+   "id": "e",
+   "text": "Daryl y su perro pelean. Jesús salta y pelea con su espada."
+  },
+  {
+   "id": "f",
+   "text": "Jesús ataca a un muerto que se mueve raro. Pero no es un muerto. Es una persona disfrazada."
+  },
+  {
+   "id": "g",
+   "text": "La persona disfrazada ataca a Jesús por la espalda. Jesús cae. Pantalla negra."
+  },
+  {
+   "id": "h",
+   "text": "Daryl se da cuenta. Los que susurran no son muertos. Son personas, con pieles de muertos encima."
+  },
+  {
+   "id": "i",
+   "text": "Daryl mata a uno de ellos. Le saca la máscara. Es un hombre."
+  },
+  {
+   "id": "j",
+   "text": "Aaron y Daryl cargan el cuerpo de Jesús. Lo llevan de vuelta a Hilltop."
+  },
+  {
+   "id": "k",
+   "text": "Mientras tanto, Michonne y su grupo van a Hilltop. Ella todavía no confía en nadie."
+  },
+  {
+   "id": "l",
+   "text": "En Hilltop, todos lloran a Jesús. Fue el que los unió a todos."
+  },
+  {
+   "id": "m",
+   "text": "Los Susurradores los rodean. (pausa) Y ahora saben que existen."
+  }
+ ]
+}

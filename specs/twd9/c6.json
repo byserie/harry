@@ -1,0 +1,64 @@
+{
+ "id": "w9c6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Pasaron seis años… y llegó un grupo nuevo a Alexandria.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 6",
+ "_hook": "Pasaron seis años… y llegó un grupo nuevo a Alexandria.",
+ "_q": "¿Confiarías en el grupo de Magna? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, Rick desapareció. Ahora pasaron seis años. Judith llevó a un grupo nuevo a Alexandria."
+  },
+  {
+   "id": "b",
+   "text": "El grupo es de cinco personas: Magna, Yumiko, Connie, Kelly y Luke. Viajaron mucho tiempo."
+  },
+  {
+   "id": "c",
+   "text": "Michonne no los quiere. Ella ya no confía en nadie de afuera. Desde que pasó algo con Daryl."
+  },
+  {
+   "id": "d",
+   "text": "Michonne y Daryl tienen marcas en la espalda. Nadie sabe por qué. Es un secreto."
+  },
+  {
+   "id": "e",
+   "text": "El consejo de Alexandria entrevista al grupo. Gabriel, Aaron y Siddiq les preguntan todo."
+  },
+  {
+   "id": "f",
+   "text": "Connie es sorda. Kelly, su hermana, le traduce con señas."
+  },
+  {
+   "id": "g",
+   "text": "Luke es profesor de música. Ama la música más que nada."
+  },
+  {
+   "id": "h",
+   "text": "Magna esconde un cuchillo. Michonne lo descubre. Se enoja."
+  },
+  {
+   "id": "i",
+   "text": "Pero Judith defiende al grupo. Le dice a Michonne: papá hubiera ayudado."
+  },
+  {
+   "id": "j",
+   "text": "Michonne decide llevarlos a Hilltop. Lejos de Alexandria."
+  },
+  {
+   "id": "k",
+   "text": "Mientras tanto, Rosita y Eugene salen a buscar una señal de radio. Se separan."
+  },
+  {
+   "id": "l",
+   "text": "Rosita encuentra una manada. Los muertos susurran. Hablan."
+  },
+  {
+   "id": "m",
+   "text": "Rosita se esconde, en silencio. (pausa) Y escucha a un muerto decir: ¿dónde están?"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "w9c7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Carol volvió a ver a Daryl… y él ya no era el mismo.",
+ "jump": "TEMPORADA 9 · CAPÍTULO 7",
+ "_hook": "Carol volvió a ver a Daryl… y él ya no era el mismo.",
+ "_q": "¿Daryl debería volver al grupo? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el capítulo anterior, llegó el grupo de Magna. Ahora Carol viaja con Henry, que ya creció."
+  },
+  {
+   "id": "b",
+   "text": "Henry va a Hilltop para aprender a ser herrero. Carol lo acompaña, nerviosa."
+  },
+  {
+   "id": "c",
+   "text": "En el camino, Carol se separa para visitar a Daryl. Daryl vive solo, en el bosque, con un perro."
+  },
+  {
+   "id": "d",
+   "text": "Daryl se dejó el pelo largo. Ya no sale. Ya no habla mucho."
+  },
+  {
+   "id": "e",
+   "text": "Carol le pregunta: ¿por qué no volviste? Daryl le dice: no puedo. Todo me recuerda a Rick."
+  },
+  {
+   "id": "f",
+   "text": "Daryl todavía busca a Rick. Busca en el río. Nunca encontró el cuerpo."
+  },
+  {
+   "id": "g",
+   "text": "Mientras tanto, Michonne lleva a Magna y su grupo a Hilltop. Magna quiere saber de Maggie."
+  },
+  {
+   "id": "h",
+   "text": "Michonne les cuenta que Maggie se fue a otra comunidad, con su hijo."
+  },
+  {
+   "id": "i",
+   "text": "En Hilltop, Henry conoce a Earl, el herrero. Henry quiere aprender rápido."
+  },
+  {
+   "id": "j",
+   "text": "Pero Henry pelea con unos chicos y termina castigado."
+  },
+  {
+   "id": "k",
+   "text": "Luke encuentra un violín viejo, un Stradivarius. Lo toca. Todos lo escuchan."
+  },
+  {
+   "id": "l",
+   "text": "Daryl decide ir con Carol a Hilltop. Por un rato."
+  },
+  {
+   "id": "m",
+   "text": "Y Rosita llega a Hilltop, herida, cayéndose. (pausa) Grita: Eugene está solo."
+  }
+ ]
+}
