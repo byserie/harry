@@ -5,7 +5,7 @@ files=sorted(glob.glob(f"specs/twd{s}/c*.json"),key=lambda f:int(re.findall(r'c(
 out=[]
 for f in files:
     n=int(re.findall(r'c(\d+)',f)[-1]); d=json.load(open(f)); h=d["_hook"]; q=d["_q"]
-    title=f"The Walking Dead T{s} Cap {n} | {h}"
+    title=f"The Walking Dead T{s} Cap {n} | {d.get('_title',h)}"
     assert len(title)<=100,(n,len(title))
     out.append(f"""========== CAPÍTULO {n} ==========
 --- TIKTOK ---
