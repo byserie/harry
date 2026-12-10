@@ -1,0 +1,18 @@
+import { HorrorDef } from "../terror/horror";
+import { w9c1 } from "./c1";
+import { w9c2 } from "./c2";
+import { w9c3 } from "./c3";
+import { w9c4 } from "./c4";
+import { w9c5 } from "./c5";
+import { w9c6 } from "./c6";
+import { w9c7 } from "./c7";
+import { w9c8 } from "./c8";
+import { w9c9 } from "./c9";
+import { w9c10 } from "./c10";
+import { w9c11 } from "./c11";
+import { w9c12 } from "./c12";
+import { w9c13 } from "./c13";
+import { w9c14 } from "./c14";
+import { w9c15 } from "./c15";
+import { w9c16 } from "./c16";
+export const TWD9: HorrorDef[] = [w9c1, w9c2, w9c3, w9c4, w9c5, w9c6, w9c7, w9c8, w9c9, w9c10, w9c11, w9c12, w9c13, w9c14, w9c15, w9c16];
