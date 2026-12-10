@@ -31,7 +31,7 @@ Resumen y comentario de fan de toda la Temporada {S} de The Walking Dead: {m['r'
 
 Resumen y comentario de fan. The Walking Dead pertenece a AMC. No afiliado.
 
-#thewalkingdead #twd #resumen #twdtemporada{S} #temporadacompleta {m['h']} #zombies #series #seriesrecomendadas #resumendeseries #amc #walkingdead
+#thewalkingdead #twd #resumen #twdtemporada{S} #temporadacompleta
 
 NOTA: GitHub no acepta archivos de más de 100 MB, por eso el video largo está cortado en {np} partes (parte-1 a parte-{np}, en orden).
 """
