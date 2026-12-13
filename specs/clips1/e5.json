@@ -1,0 +1,32 @@
+{
+ "id": "x1e5",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Encontraron el último hospital del mundo… y estaba por explotar.",
+ "jump": "TEMPORADA 1 · MOMENTO ÉPICO",
+ "_hook": "Encontraron el último hospital del mundo… y estaba por explotar.",
+ "_q": "¿Vos te habrías quedado en el CDC? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Buscando una cura, el grupo llega al CDC. Las puertas están cerradas y los muertos se acercan. Rick grita a una cámara pidiendo ayuda. (pausa) Y la puerta se abre."
+  },
+  {
+   "id": "b",
+   "text": "Adentro hay un solo científico, el doctor Jenner. Les da comida, duchas, camas. Por primera vez en meses, están a salvo."
+  },
+  {
+   "id": "c",
+   "text": "Pero Jenner les confiesa algo: no hay cura. Todos ya están infectados. (pausa) Y el edificio se va a autodestruir cuando se acabe la energía."
+  },
+  {
+   "id": "d",
+   "text": "Una cuenta regresiva empieza. Rick convence a Jenner de abrir la puerta. Andrea quiere quedarse, pero Dale se queda con ella, y al final la convence de salir."
+  },
+  {
+   "id": "e",
+   "text": "Escapan por una ventana justo a tiempo. (pausa) El CDC explota detrás de ellos. Y ahora, sin esperanza, el grupo está solo en el mundo."
+  }
+ ]
+}

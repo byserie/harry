@@ -21,10 +21,11 @@ else:
 print(f"{st}-{d['questionFrom']-1}")
 P
 )
-  R TerrorW-w${S}c$c $O/raw$c.mp4 $FR
+  [ -s $O/p$c.mp4 ] || R TerrorW-w${S}c$c $O/raw$c.mp4 $FR
   D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $O/raw$c.mp4)
   FO=$(python3 -c "print(max(0,$D-0.1))")
   [ -s $O/p$c.mp4 ] || ffmpeg -y -loglevel error -i $O/raw$c.mp4 -vf "eq=contrast=1.08:saturation=1.12,noise=alls=5:allf=t" -af "afade=in:d=0.06,afade=out:st=$FO:d=0.1" $ENC $O/p$c.mp4
+  [ -s $O/p$c.mp4 ] && rm -f $O/raw$c.mp4
   echo "file 'p$c.mp4'" >> $O/list.txt
 done
 ffmpeg -y -loglevel error -f concat -safe 0 -i $O/list.txt -c copy -movflags +faststart out/twd$S/twd-temporada-$S-completa-horizontal.mp4

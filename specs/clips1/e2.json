@@ -1,0 +1,28 @@
+{
+ "id": "x1e2",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Entró a Atlanta a caballo… y terminó encerrado en un tanque.",
+ "jump": "TEMPORADA 1 · MOMENTO ÉPICO",
+ "_hook": "Entró a Atlanta a caballo… y terminó encerrado en un tanque.",
+ "_q": "¿Glenn fue el mejor personaje de la T1? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Rick llega solo a Atlanta, a caballo, buscando a su familia. Pero la ciudad está llena de muertos. (pausa) Cientos lo rodean en segundos."
+  },
+  {
+   "id": "b",
+   "text": "Se cae del caballo y se mete abajo de un tanque. Sin salida, se mete adentro y cierra la escotilla. Está atrapado."
+  },
+  {
+   "id": "c",
+   "text": "Entonces una voz sale de la radio del tanque. Es Glenn. (pausa) Le dice: hola, vos, el del tanque. ¿Estás cómodo ahí adentro?"
+  },
+  {
+   "id": "d",
+   "text": "Glenn le explica cómo escapar, y los dos corren por un callejón. Rick acaba de conocer al grupo que va a cambiarle la vida."
+  }
+ ]
+}

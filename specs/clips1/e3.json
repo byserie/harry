@@ -1,0 +1,28 @@
+{
+ "id": "x1e3",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Esposaron a Merle en una azotea… y la llave se perdió.",
+ "jump": "TEMPORADA 1 · MOMENTO ÉPICO",
+ "_hook": "Esposaron a Merle en una azotea… y la llave se perdió.",
+ "_q": "¿Rick hizo bien en esposar a Merle? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En una tienda de Atlanta, el grupo de Glenn está escondido. Y Merle, el hermano de Daryl, está fuera de control. Le pega a T-Dog y apunta a todos."
+  },
+  {
+   "id": "b",
+   "text": "Rick no aguanta más. Lo reduce y lo esposa a un caño en la azotea. (pausa) Merle grita, insulta, jura venganza."
+  },
+  {
+   "id": "c",
+   "text": "Los muertos entran a la tienda y el grupo tiene que escapar rápido. T-Dog corre a soltarlo, pero se le cae la llave por una rendija. (pausa) Y lo dejan ahí, encadenado."
+  },
+  {
+   "id": "d",
+   "text": "Cuando Daryl vuelve de cazar y se entera, se vuelve loco. Y cuando vuelven a la azotea, Merle ya no está. Solo queda su mano."
+  }
+ ]
+}

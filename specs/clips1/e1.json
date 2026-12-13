@@ -1,0 +1,24 @@
+{
+ "id": "x1e1",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Se despertó solo en un hospital… y el mundo ya se había terminado.",
+ "jump": "TEMPORADA 1 · MOMENTO ÉPICO",
+ "_hook": "Se despertó solo en un hospital… y el mundo ya se había terminado.",
+ "_q": "¿Vos habrías abierto esa puerta? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Rick Grimes es policía. En un tiroteo le pegan un tiro y queda en coma. Cuando se despierta, el hospital está vacío. No hay médicos, no hay nadie."
+  },
+  {
+   "id": "b",
+   "text": "Camina por el pasillo y encuentra una puerta encadenada. Tiene escrito: no abrir, hay muertos adentro. (pausa) Y de abajo de la puerta salen manos."
+  },
+  {
+   "id": "c",
+   "text": "Rick sale corriendo afuera. El mundo se terminó mientras él dormía. (pausa) Y lo único que quiere es encontrar a su familia: Lori y Carl."
+  }
+ ]
+}

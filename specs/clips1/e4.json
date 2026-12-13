@@ -1,0 +1,28 @@
+{
+ "id": "x1e4",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Estaban cenando junto al fuego… y los muertos atacaron el campamento.",
+ "jump": "TEMPORADA 1 · MOMENTO ÉPICO",
+ "_hook": "Estaban cenando junto al fuego… y los muertos atacaron el campamento.",
+ "_q": "¿El campamento tendría que haber tenido guardia? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En las afueras de Atlanta, el grupo vive en un campamento: Shane, Lori, Carl, Dale, Andrea, Carol. Esa noche cenan juntos alrededor del fuego."
+  },
+  {
+   "id": "b",
+   "text": "Andrea se levanta a buscar algo, y de la oscuridad aparece un muerto. (pausa) Y después otro. Y otro. Es un ataque."
+  },
+  {
+   "id": "c",
+   "text": "Shane y Rick disparan, Daryl llega del bosque con la ballesta. Pero algunos del grupo no sobreviven. Entre ellos, Amy, la hermana de Andrea."
+  },
+  {
+   "id": "d",
+   "text": "Andrea se queda toda la noche al lado de su hermana. (pausa) Esa noche el grupo entiende que no hay ningún lugar seguro."
+  }
+ ]
+}

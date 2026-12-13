@@ -8,6 +8,7 @@ import { TWD2X } from "./twd/s2extra";
 import { ElencoT3, SetsT3 } from "./twd3/elenco";
 import { TWD3 } from "./twd3";
 import { TWD4 } from "./twd4";
+import { CLIPS1 } from "./clips1/clips";
 import { TWD5 } from "./twd5";
 import { TWD6 } from "./twd6";
 import { TWD7 } from "./twd7";
@@ -385,6 +386,9 @@ export const RemotionRoot: React.FC = () => {
       ))}
       {TWD3.map((d) => (
         <Composition key={`T3W${d.id}`} id={`TerrorW-${d.id}`} component={() => <LandCtx.Provider value><WideCtx.Provider value><HorrorShort def={d} noBadge /></WideCtx.Provider></LandCtx.Provider>} durationInFrames={d.audio.durationInFrames} fps={30} width={1920} height={1080} />
+      ))}
+      {CLIPS1.map((d) => (
+        <Composition key={`C1${d.id}`} id={`Terror-${d.id}`} component={() => <HorrorShort def={d} />} durationInFrames={d.audio.durationInFrames} fps={30} width={1080} height={1920} />
       ))}
       {TWD4.map((d) => (
         <Composition key={`T4${d.id}`} id={`Terror-${d.id}`} component={() => <HorrorShort def={d} />} durationInFrames={d.audio.durationInFrames} fps={30} width={1080} height={1920} />
