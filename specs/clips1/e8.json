@@ -1,0 +1,28 @@
+{
+ "id": "x1e8",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Llegó del bosque con su ballesta… y casi mata al nene.",
+ "jump": "TEMPORADA 1 · MOMENTO ÉPICO",
+ "_hook": "Llegó del bosque con su ballesta… y casi mata al nene.",
+ "_q": "¿Daryl fue el mejor personaje de la T1? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En el campamento, un muerto aparece comiendo un ciervo. El grupo lo rodea y lo derriba con palos."
+  },
+  {
+   "id": "b",
+   "text": "De repente, alguien sale del bosque, furioso. Es Daryl Dixon, con su ballesta y una tira de ardillas al hombro. (pausa) Ese ciervo era suyo."
+  },
+  {
+   "id": "c",
+   "text": "Daryl pregunta por su hermano, Merle. Y Rick le tiene que decir la verdad: lo dejaron esposado en una azotea."
+  },
+  {
+   "id": "d",
+   "text": "Daryl se vuelve loco y se tira encima de Rick. Shane lo frena. (pausa) Y así, Daryl se une al grupo para volver a Atlanta."
+  }
+ ]
+}

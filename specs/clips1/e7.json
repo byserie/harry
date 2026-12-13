@@ -1,0 +1,28 @@
+{
+ "id": "x1e7",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Volvió de la muerte… y encontró a su familia en el bosque.",
+ "jump": "TEMPORADA 1 · MOMENTO ÉPICO",
+ "_hook": "Volvió de la muerte… y encontró a su familia en el bosque.",
+ "_q": "¿Cuál fue el momento más emotivo de la T1? 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Lori y Carl creen que Rick está muerto. Shane les dijo que no sobrevivió en el hospital. (pausa) Y los cuidó como si fueran su familia."
+  },
+  {
+   "id": "b",
+   "text": "Rick escapa de Atlanta con Glenn, en un auto con la alarma sonando. Llegan al campamento, y Glenn presenta al nuevo."
+  },
+  {
+   "id": "c",
+   "text": "Rick baja del auto. Y ahí, entre los árboles, ve a un nene. (pausa) Es Carl. Y atrás, Lori."
+  },
+  {
+   "id": "d",
+   "text": "Rick corre y los abraza. Carl llora, Lori no lo puede creer. Todos aplauden. (pausa) Todos, menos Shane."
+  }
+ ]
+}

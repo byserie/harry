@@ -11,11 +11,11 @@ import d3 from "../data/x1e3.audio.json";
 import d4 from "../data/x1e4.audio.json";
 import d5 from "../data/x1e5.audio.json";
 
-const def = (id: string, data: any, n: number, hook: string, hookScene: string, q: string, mk: (D: (s: string) => number) => Record<string, SceneSpec>): HorrorDef => {
+export const def = (id: string, data: any, n: number, hook: string, hookScene: string, q: string, mk: (D: (s: string) => number) => Record<string, SceneSpec>): HorrorDef => {
   const T = tools(data, id);
   return { id, audio: T.audio, scenes: mk(T.D), hook, hookScene, hookAt: 0.3, hookSfx: "heartbeat", question: q, cta: "Sígueme para más momentos épicos 👆", part: `T1 · ÉPICO ${n}`, dyn: true };
 };
-const card = (t0: number, t1: number, text: string, color?: string) => ({ t }: { t: number }) => <Card t={t} t0={t0} t1={t1} text={text} color={color} />;
+export const card = (t0: number, t1: number, text: string, color?: string) => ({ t }: { t: number }) => <Card t={t} t0={t0} t1={t1} text={text} color={color} />;
 
 export const x1e1 = def("x1e1", d1, 1, "Se despertó solo en un hospital… y el mundo ya se había TERMINADO.", "b", "¿Vos habrías abierto esa puerta? SÍ o NO 👇", (D) => ({
   a: { bg: ({ t }) => <HospitalPasillo t={t} />, chars: [], under: ({ t }) => <Sprs t={t} list={[{ n: "rick", x: 540, from: -200, in: 1 }]} />, overlay: card(0.5, D("a"), "🏥 *SOLO* EN EL HOSPITAL"), sfx: [{ t: 0.3, s: "heartbeat", v: 0.6 }] },

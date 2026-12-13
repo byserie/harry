@@ -1,0 +1,28 @@
+{
+ "id": "x1e10",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Su mejor amigo le apuntó con un rifle… y nadie lo vio. Casi.",
+ "jump": "TEMPORADA 1 · MOMENTO ÉPICO",
+ "_hook": "Su mejor amigo le apuntó con un rifle… y nadie lo vio. Casi.",
+ "_q": "¿Shane habría disparado? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Shane está cazando en el bosque. Entre los árboles, ve a Rick, de espaldas, sin saber que está ahí."
+  },
+  {
+   "id": "b",
+   "text": "Shane levanta el rifle. Apunta a la cabeza de su mejor amigo. (pausa) Si Rick muere, Lori y Carl vuelven a ser suyos."
+  },
+  {
+   "id": "c",
+   "text": "Su dedo se acerca al gatillo. Pero entonces, una voz atrás suyo. (pausa) Es Dale. Lo está mirando."
+  },
+  {
+   "id": "d",
+   "text": "Shane baja el arma. Dale no dice nada. (pausa) Pero desde ese día, Dale sabe quién es Shane de verdad."
+  }
+ ]
+}

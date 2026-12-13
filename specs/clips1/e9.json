@@ -1,0 +1,28 @@
+{
+ "id": "x1e9",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Fueron a rescatar a Glenn… y encontraron un asilo de ancianos.",
+ "jump": "TEMPORADA 1 · MOMENTO ÉPICO",
+ "_hook": "Fueron a rescatar a Glenn… y encontraron un asilo de ancianos.",
+ "_q": "¿Rick hizo bien en dejarles armas a los Vatos? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "En Atlanta, una banda armada atrapa a Glenn. Se llaman los Vatos. Y piden las armas de Rick a cambio de él."
+  },
+  {
+   "id": "b",
+   "text": "Rick, Daryl y T-Dog entran a su guarida, listos para pelear. Las armas apuntan de los dos lados. (pausa) Todo puede explotar."
+  },
+  {
+   "id": "c",
+   "text": "Pero aparece una abuela. Y Rick descubre la verdad: los Vatos no son malos. Cuidan a los ancianos de un asilo que nadie más quiso proteger."
+  },
+  {
+   "id": "d",
+   "text": "Rick les deja la mitad de las armas y se lleva a Glenn de vuelta. (pausa) A veces, los malos no son los que parecen."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "x1e6",
+ "hook": 2.6,
+ "question": 3.6,
+ "hookStyle": "narr",
+ "hookVoice": "Para cruzar Atlanta… se disfrazaron de MUERTOS.",
+ "jump": "TEMPORADA 1 · MOMENTO ÉPICO",
+ "_hook": "Para cruzar Atlanta… se disfrazaron de MUERTOS.",
+ "_q": "¿Vos te habrías animado a hacer eso? SÍ o NO 👇",
+ "scenes": [
+  {
+   "id": "a",
+   "text": "Rick y Glenn están rodeados en una tienda de Atlanta. Afuera hay cientos de muertos, y no hay forma de llegar al camión."
+  },
+  {
+   "id": "b",
+   "text": "Entonces Rick tiene una idea loca. Los muertos se reconocen por el olor. (pausa) Si ellos huelen como muertos, pueden caminar entre ellos."
+  },
+  {
+   "id": "c",
+   "text": "Se ponen ropa vieja y sucia de muerto, y salen a la calle. Caminan despacio, en silencio, entre la horda. Nadie los mira."
+  },
+  {
+   "id": "d",
+   "text": "Pero empieza a llover, y la lluvia les lava el olor. (pausa) Los muertos se dan vuelta. Y Rick y Glenn tienen que correr por sus vidas."
+  }
+ ]
+}

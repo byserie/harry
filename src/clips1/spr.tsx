@@ -8,7 +8,7 @@ const SIZE: Record<string, [number, number]> = {
 };
 export type SprP = {
   n: keyof typeof SIZE | string; x: number; t: number; y?: number; h?: number;
-  in?: number; from?: number; flip?: boolean; out?: number; to?: number; run?: boolean; hop?: number; alpha?: number; quiet?: boolean;
+  in?: number; from?: number; flip?: boolean; out?: number; to?: number; run?: boolean; hop?: number; alpha?: number; quiet?: boolean; dur?: number;
 };
 const ease = Easing.bezier(0.3, 0, 0.2, 1);
 /** Marioneta: la misma ilustración recortada en cabeza, torso, brazos y piernas, cada parte con su giro. */
@@ -45,13 +45,14 @@ export const Rig: React.FC<{ href: string; w: number; h: number; t: number; walk
 };
 
 /** Personaje recortado de la ilustración: entra deslizando, respira, se mueve. */
-export const Spr: React.FC<SprP> = ({ n, x, t, y = 1600, h, in: tin = 0, from, flip, out, to, run, hop, alpha = 1, quiet }) => {
+export const Spr: React.FC<SprP> = ({ n, x, t, y = 1600, h, in: tin = 0, from, flip, out, to, run, hop, alpha = 1, quiet, dur }) => {
+  const DUR = dur ?? (run ? 0.7 : 1.1);
   const [w0, h0] = SIZE[n];
   const H = (h ?? 760) * (n === "carl" ? 0.8 : 1) * (h0 / 650);
   const Wd = (H * w0) / h0;
-  let cx = from === undefined ? x : interpolate(t, [tin, tin + (run ? 0.7 : 1.1)], [from, x], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
-  if (out !== undefined && to !== undefined) cx = interpolate(t, [out, out + (run ? 0.7 : 1.1)], [cx, to], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
-  const moving = (from !== undefined && t > tin && t < tin + 1.1) || (out !== undefined && t > out && t < out + 1.1);
+  let cx = from === undefined ? x : interpolate(t, [tin, tin + DUR], [from, x], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
+  if (out !== undefined && to !== undefined) cx = interpolate(t, [out, out + DUR], [cx, to], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
+  const moving = (from !== undefined && t > tin && t < tin + DUR) || (out !== undefined && t > out && t < out + DUR);
   const step = moving ? Math.abs(Math.sin(t * 8)) * (run ? 22 : 10) : 0;
   const breathe = 1 + Math.sin(t * 2.2 + x) * 0.008;
   const jump = hop !== undefined && t > hop && t < hop + 0.5 ? Math.sin(((t - hop) / 0.5) * Math.PI) * 60 : 0;
