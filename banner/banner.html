@@ -1,0 +1,20 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:2560px;height:1440px;overflow:hidden;background:#070b1f;font-family:Georgia,serif}
+.sky{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 120%,#2b1d5c 0%,#12143a 45%,#070b1f 80%)}
+.moon{position:absolute;left:2230px;top:160px;width:170px;height:170px;border-radius:50%;background:#fff6d8;box-shadow:0 0 90px 30px rgba(255,240,190,.35)}
+.castle{position:absolute;left:0;bottom:0;width:2560px;height:520px}
+.title{position:absolute;left:0;right:0;top:575px;text-align:center;color:#ffd86b;font-size:90px;font-weight:bold;letter-spacing:4px;text-shadow:0 0 30px rgba(255,200,80,.6),0 6px 0 #6b3d00}
+.sub{position:absolute;left:0;right:0;top:705px;text-align:center;color:#e9e4ff;font-size:52px;letter-spacing:2px}
+.btn{position:absolute;left:1080px;top:795px;width:400px;height:96px;border-radius:48px;background:#e62117;color:#fff;font:bold 50px Arial,sans-serif;display:flex;align-items:center;justify-content:center;gap:18px;box-shadow:0 0 40px rgba(230,33,23,.7)}
+.bell{font-size:44px}
+.spark{position:absolute;border-radius:50%;background:#fff}
+</style></head><body><div class="sky"></div><div class="moon"></div>
+<div id="stars"></div>
+<svg class="castle" viewBox="0 0 2560 520" preserveAspectRatio="none"><path fill="#04050f" d="M0 520V380l120-40 140 30 120-60 160 50 140-90 150 70 0-120 30-60 30 60v120h60V210l40-90 40 90v90h70V250l35-70 35 70v70h60V150l45-110 45 110v140h80V230l40-80 40 80v90h70V200l40-90 40 90v130l130 40 160-80 150 60 140-40 150 50 200-30 0 270z"/>
+<g fill="#ffcf5a"><rect x="975" y="300" width="14" height="22"/><rect x="1160" y="260" width="14" height="22"/><rect x="1290" y="230" width="14" height="22"/><rect x="1300" y="330" width="14" height="22"/><rect x="1450" y="280" width="14" height="22"/><rect x="1590" y="260" width="14" height="22"/></g></svg>
+<div class="title">HARRY POTTER RESUMIDO</div>
+<div class="sub">Toda la saga, película por película, en 5 minutos</div>
+<div class="btn">SUSCRIBITE <span class="bell">🔔</span></div>
+<script>let h='';for(let i=0;i<260;i++){const s=Math.random()*3+1;h+=`<div class="spark" style="left:${Math.random()*2560}px;top:${Math.random()*950}px;width:${s}px;height:${s}px;opacity:${.3+Math.random()*.7}"></div>`}
+for(let i=0;i<40;i++){const a=i/40*Math.PI*2,r=60+Math.random()*120;h+=`<div class="spark" style="left:${1480+Math.cos(a)*r}px;top:${843+Math.sin(a)*r*.5}px;width:5px;height:5px;background:#ffe9a0;box-shadow:0 0 12px #ffd86b;opacity:.8"></div>`}
+document.getElementById('stars').innerHTML=h</script></body></html>
